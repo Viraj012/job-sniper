@@ -489,6 +489,7 @@
 "openaisolutionsengineeradssolutionsportuguesespeakingsanfrancisco",
 "openaisystemssoftwareengineerbmcmanagementplane",
 "openaisystemssoftwareengineersecurityfirstpartyhardware",
+"oracleplatformsoftwareengineer2",
 "oraclesoftwaredeveloper2",
 "palantirbackendsoftwareengineerapplicationdevelopment",
 "palantirbackendsoftwareengineerdataconnectors",
@@ -1041,6 +1042,7 @@
 "Marvell": 1,
 "Meow": 2,
 "Nvidia": 1,
+"Oracle": 1,
 "Raytheon": 1,
 "SEI": 1,
 "Salesforce": 2,
@@ -1071,11 +1073,11 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 72,
-"scanned": 37135,
+"runs": 73,
+"scanned": 37132,
 "sections": {
 "aggregator": 26,
-"big_tech": 15
+"big_tech": 16
 }
 },
 "_week": {
@@ -1095,6 +1097,7 @@
 "January": 1,
 "Marvell": 1,
 "Meow": 2,
+"Oracle": 1,
 "Raytheon": 1,
 "SEI": 1,
 "Salesforce": 2,
@@ -1167,7 +1170,7 @@
 ],
 "sections": {
 "aggregator": 26,
-"big_tech": 12
+"big_tech": 13
 },
 "start": "Dec 21",
 "week": "2026-W52"
@@ -16023,6 +16026,7 @@
 "343183",
 "344195",
 "346775",
+"349126",
 "350052",
 "351322",
 "351325",
@@ -23177,7 +23181,8 @@
 "8501360",
 "8501550",
 "8502393",
-"8505825"
+"8505825",
+"8506653"
 ],
 "big_tech:Twilio": [
 "6372770",
@@ -32295,6 +32300,7 @@
 "8325517",
 "8325992",
 "8327583",
+"8334077",
 "8334093",
 "8334413",
 "8334897",
@@ -33041,7 +33047,8 @@
 "6292158004",
 "6292903004",
 "6293627004",
-"6301339004"
+"6301339004",
+"6304825004"
 ],
 "startup:Middesk": [
 "3a82222e-34cf-4a7f-af7d-4b269456788d",
@@ -36110,6 +36117,7 @@
 "3e316509-47fb-45c9-a79f-5a427d78e773",
 "3f83ac24-5da2-4b9b-a372-d207e86a417a",
 "3f9c2d39-8502-43f2-b7df-04c8038e8ee9",
+"4042f026-bc8a-4267-a0db-d527c2c70340",
 "425e8806-7fae-4ad7-939f-2d4b0c8e79cc",
 "44d4d728-5ca8-4290-85b4-e014e450fcf4",
 "44fd5e00-0ddf-4efb-8e81-18caddc331b1",
