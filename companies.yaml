@@ -60,6 +60,7 @@ filters:
     - '\bfellow\b'
     - '\bhead of\b'
     - '\barchitect\b'
+    - clearance|ts/sci|polygraph|\bsecret\b   # cleared roles need US citizenship
     - \bsales\b|account executive|business development|marketing|recruit|customer success|people partner|counsel|paralegal|accountant   # non-engineering roles that say "New Grad"
   # USA only. A job passes if ANY of its locations is in the US.
   location_include:
@@ -82,6 +83,11 @@ filters:
     - australia|sydney|melbourne|new zealand|brazil|s[aã]o paulo|(?<!new )mexico|argentina|colombia|chile|costa rica
     - philippines|vietnam|indonesia|malaysia|thailand|uae|dubai|saudi|south africa|nigeria|kenya|egypt
     - emea|apac|latam|europe|asia|international
+
+# Work authorization: jobs requiring US citizenship or a security clearance are always skipped.
+# Export-controlled jobs (ITAR/EAR, "U.S. person" = citizens + green card holders) are skipped too;
+# set this to false if you have a green card.
+block_us_person_only: true
 
 # Early-career titles get an @everyone ping, so your phone buzzes even if the channel is muted
 priority_titles:

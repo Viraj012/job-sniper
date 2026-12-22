@@ -59,10 +59,10 @@ def _ts(value):
 
 
 def _strip_html(text):
-    text = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", text or "")
+    text = html.unescape(html.unescape(text or ""))  # some boards (Greenhouse) double-escape their HTML
+    text = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", text)
     text = re.sub(r"(?i)<br\s*/?>|</(p|li|div|h\d|ul|ol)>", "\n", text)
-    text = html.unescape(re.sub(r"<[^>]+>", " ", text))
-    text = html.unescape(text)  # some boards double-escape
+    text = re.sub(r"<[^>]+>", " ", text)
     return re.sub(r"[ \t\r\f\v]+", " ", re.sub(r"\n\s*\n+", "\n\n", text)).strip()
 
 
@@ -316,6 +316,7 @@ def fetch_simplify(url, **_):
         "id": j["id"],
         "title": j["title"],
         "company": j.get("company_name", "?"),
+        "citizen_only": "citizenship is required" in (j.get("sponsorship") or "").lower(),
         "location": "; ".join(j.get("locations") or []),
         "url": j["url"],
         "posted": _ts(j.get("date_posted")),
@@ -576,6 +577,48 @@ def analyze(job, my_skills):
         job["years"] = min(years)
 
 
+# Jobs a non-citizen can't take. Checked against the full job description.
+_CITIZEN = re.compile(
+    r"(must|required to|need to|requires?)\s+(be\s+)?(a\s+)?(u\.?s\.?|united states)\s+citizen"
+    r"|(u\.?s\.?|united states)\s+citizen(ship)?\s+(is\s+)?(required|only|mandatory)"
+    r"|(only|exclusively)\s+(open\s+to\s+)?(u\.?s\.?|united states)\s+citizens"
+    r"|requires?\s+(u\.?s\.?|united states)\s+citizenship|citizenship\s+is\s+(a\s+)?(required|requirement)", re.I)
+_CLEARANCE = re.compile(r"(security|secret|top secret|ts/sci|\bsci|public trust|doe\s+[lq]\w*)\s+(security\s+)?"
+                        r"clearance|\bts/sci\b|polygraph|clearance\s+is\s+required", re.I)
+_US_PERSON = re.compile(r"u\.?s\.?\s+persons?\b|\bitar\b|export[- ]control", re.I)
+_US_PERSON_RULE = re.compile(r"citizen|permanent resident|green card|u\.?s\.?\s+person", re.I)
+_OPTIONAL = re.compile(r"benefici|preferred|a plus|\bplus\b|nice to have|not (necessary|required)|bonus|helpful|desired", re.I)
+_NO_SPONSOR = re.compile(
+    r"(not|unable to|cannot|can't|won't|will not|does not|do not|no)\s+(be\s+able\s+to\s+)?(currently\s+)?"
+    r"(provide|offer|support|sponsor)\w*\s+(\w+\s+){0,3}?(visa|immigration|sponsorship|h-?1b|work authori)"
+    r"|sponsorship\s+(is\s+)?(not\s+available|unavailable)|without\s+(the\s+need\s+for\s+)?(current\s+or\s+future\s+)?"
+    r"(employer\s+|visa\s+)?sponsorship|\bno\s+(visa\s+)?sponsorship", re.I)
+
+
+def _window(text, m, n=160):
+    return text[max(0, m.start() - n): m.end() + n]
+
+
+def work_auth_check(job, block_us_person=True):
+    """Sets job['citizen_only'] (drop it) and job['no_sponsor'] (warn) from the description."""
+    desc = job.get("desc") or ""
+    reason = "U.S. citizens only" if job.get("citizen_only") else ""
+    if not reason and _CITIZEN.search(desc):
+        reason = "U.S. citizens only"
+    if not reason:
+        for m in _CLEARANCE.finditer(desc):  # "clearance is beneficial / not necessary" doesn't count
+            if not _OPTIONAL.search(_window(desc, m, 120)):
+                reason = "security clearance required"
+                break
+    if not reason and block_us_person:
+        for m in _US_PERSON.finditer(desc):  # export-control (ITAR/EAR) jobs: citizens + green card holders only
+            if _US_PERSON_RULE.search(_window(desc, m, 300)):
+                reason = "U.S. person only (export control)"
+                break
+    job["citizen_only"] = reason
+    job["no_sponsor"] = bool(_NO_SPONSOR.search(desc))
+
+
 def is_hot(job):
     age = age_hours(job)
     return age is not None and age < 1 and job.get("posted") is not None
@@ -593,6 +636,8 @@ def discord_send(webhook, job, section, mention=False):
         fields.append({"name": "🎯 Resume match", "value": f"**{job['match']}%**{miss}"[:1000], "inline": True})
     if job.get("years"):
         fields.append({"name": "📅 Experience", "value": f"{job['years']}+ years", "inline": True})
+    if job.get("no_sponsor"):
+        fields.append({"name": "🛂 Visa", "value": "⚠️ Says no visa sponsorship", "inline": True})
     fields.append({"name": "🔗 Source", "value": job["source_label"], "inline": True})
     embed = {
         "title": (("🔥 " if is_hot(job) else "") + job["title"])[:250],
@@ -823,8 +868,13 @@ def main():
             fetch_description(j)
             add_pay(j)
             analyze(j, my_skills)
+            work_auth_check(j, cfg.get("block_us_person_only", True))
         with ThreadPoolExecutor(max_workers=6) as pool:
             list(pool.map(prep, all_alerts))
+        blocked = [a for a in all_alerts if a[0].get("citizen_only")]
+        for j, _, _ in blocked:  # still marked as seen, so they never come back
+            print(f"   ⛔ skipped {j['company']}: {j['title']} ({j['citizen_only']})")
+        all_alerts = [a for a in all_alerts if not a[0].get("citizen_only")]
     if mode != "--test":
         for j, sections, key in all_alerts:
             total_new += 1
