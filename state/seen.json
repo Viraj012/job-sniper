@@ -1074,8 +1074,8 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 82,
-"scanned": 37136,
+"runs": 83,
+"scanned": 37131,
 "sections": {
 "aggregator": 27,
 "big_tech": 17
@@ -4417,7 +4417,8 @@
 "10635474",
 "10635999",
 "10636036",
-"10636048"
+"10636048",
+"10636215"
 ],
 "big_tech:Anduril": [
 "4159543007",
@@ -13198,6 +13199,8 @@
 "144390",
 "144433",
 "144440",
+"144472",
+"144473",
 "144952",
 "145003",
 "145022",
@@ -17838,6 +17841,7 @@
 "/job/Canada---Vancouver/Field-Marketing-Analyst_JR369995",
 "/job/France---Paris/Customer-Success-Manager--Marketing-cloud_JR365359",
 "/job/France---Paris/Senior-Success-Architect---Marketing-cloud_JR369850",
+"/job/Georgia---Remote/Named-Account-Executive--Higher-Education_JR361787",
 "/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
 "/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
 "/job/India---Bangalore/Principal-Member-of-Technical-Staff--PMTS----Core-Metadata-Platform--Informatica-CDGC-_JR339999",
@@ -25356,6 +25360,7 @@
 "cf38cf65-d821-402d-819b-cb9c89194513",
 "cfa4b2c7-0364-48a8-9c00-afc7ded98daf",
 "d181ce5a-a906-4656-a748-f4128a43dd48",
+"d1c0a2f1-489f-4a6f-a2cf-54c14aab7cea",
 "d2e5385e-4ea1-41eb-8160-15bab47aad91",
 "d3a7605d-7e6e-4361-bc00-04db50418c1e",
 "d4cd1583-c376-4a80-ad4c-5521316febff",
