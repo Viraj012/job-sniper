@@ -759,8 +759,8 @@
 "DraftKings": 1,
 "Microsoft": 1
 },
-"runs": 46,
-"scanned": 31508,
+"runs": 47,
+"scanned": 31507,
 "sections": {
 "aggregator": 26,
 "big_tech": 8
@@ -13084,6 +13084,7 @@
 "8458688",
 "8470894",
 "8471130",
+"8471265",
 "8474778",
 "8477458",
 "8484120",
@@ -14565,6 +14566,7 @@
 "/job/Australia---Sydney/Enterprise-Account-Executive_JR313065",
 "/job/Australia---Sydney/SMB---Growth-Account-Executive_JR360034",
 "/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Public-Sector--Nonprofit---Education_JR373344",
+"/job/California---Irvine/Small--Medium-and-Growth-Business---Account-Executive---Irvine_JR364153",
 "/job/California---San-Francisco-Metro---Remote/Program-Manager_JR371683",
 "/job/California---San-Francisco-Metro---Remote/Senior-Director--Content-Design---Slack_JR366375-2",
 "/job/California---San-Francisco/Agentic-Customer-Success-Manager-Senior-Manager_JR373330-1",
