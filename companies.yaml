@@ -201,19 +201,19 @@ companies:
     - { name: Akamai, ats: oracle, host: fa-extu-saasfaprod1.fa.ocs.oraclecloud.com, site: CX_1 }
     - { name: Spotify, ats: lever, slug: spotify }   # 0 open jobs right now; picks them up when they post
     - { name: Canva, ats: smartrecruiters, company_id: Canva }
-    - { name: Rippling, ats: rippling, slug: rippling }
+    - { name: Rippling, ats: rippling, slug: rippling, runner: home }
     - { name: Applied Intuition, ats: ashby, slug: applied }
     - { name: Kraken, ats: ashby, slug: kraken.com }
     - { name: Chainalysis, ats: ashby, slug: chainalysis-careers }
-    # Workday sites (Workday often rate-limits GitHub's servers; these may fail some runs)
-    - { name: Intel, ats: workday, host: intel.wd1.myworkdayjobs.com, tenant: intel, site: External }
+    # Workday sites. "runner: home" = blocked from GitHub's servers, checked from your Mac instead
+    - { name: Intel, ats: workday, host: intel.wd1.myworkdayjobs.com, tenant: intel, site: External, runner: home }
     - { name: Capital One, ats: workday, host: capitalone.wd12.myworkdayjobs.com, tenant: capitalone, site: Capital_One }
-    - { name: CrowdStrike, ats: workday, host: crowdstrike.wd5.myworkdayjobs.com, tenant: crowdstrike, site: crowdstrikecareers }
-    - { name: Zillow, ats: workday, host: zillow.wd5.myworkdayjobs.com, tenant: zillow, site: Zillow_Group_External }
-    - { name: Snap, ats: workday, host: snapchat.wd1.myworkdayjobs.com, tenant: snapchat, site: snap }
-    - { name: Workday, ats: workday, host: workday.wd5.myworkdayjobs.com, tenant: workday, site: Workday }
+    - { name: CrowdStrike, ats: workday, host: crowdstrike.wd5.myworkdayjobs.com, tenant: crowdstrike, site: crowdstrikecareers, runner: home }
+    - { name: Zillow, ats: workday, host: zillow.wd5.myworkdayjobs.com, tenant: zillow, site: Zillow_Group_External, runner: home }
+    - { name: Snap, ats: workday, host: snapchat.wd1.myworkdayjobs.com, tenant: snapchat, site: snap, runner: home }
+    - { name: Workday, ats: workday, host: workday.wd5.myworkdayjobs.com, tenant: workday, site: Workday, runner: home }
     - { name: Expedia, ats: workday, host: expedia.wd108.myworkdayjobs.com, tenant: expedia, site: search }
-    - { name: Unity, ats: workday, host: unitytech.wd1.myworkdayjobs.com, tenant: unitytech, site: Unity }
+    - { name: Unity, ats: workday, host: unitytech.wd1.myworkdayjobs.com, tenant: unitytech, site: Unity, runner: home }
 
   startup:
     - { name: OpenAI, ats: ashby, slug: openai }
@@ -364,14 +364,14 @@ companies:
     - { name: Generate Biomedicines, ats: greenhouse, slug: generatebiomedicines }
     - { name: ezCater, ats: greenhouse, slug: ezcaterinc }
     - { name: Boston Scientific, ats: eightfold, host: bostonscientific.eightfold.ai, domain: bostonscientific.com }
-    - { name: Fidelity Investments, ats: workday, host: fmr.wd1.myworkdayjobs.com, tenant: fmr, site: FidelityCareers }
-    - { name: State Street, ats: workday, host: statestreet.wd1.myworkdayjobs.com, tenant: statestreet, site: Global }
-    - { name: Vertex Pharmaceuticals, ats: workday, host: vrtx.wd501.myworkdayjobs.com, tenant: vrtx, site: Vertex_Careers }
-    - { name: Moderna, ats: workday, host: modernatx.wd1.myworkdayjobs.com, tenant: modernatx, site: M_tx }
-    - { name: Boston Dynamics, ats: workday, host: bostondynamics.wd1.myworkdayjobs.com, tenant: bostondynamics, site: Boston_Dynamics }
+    - { name: Fidelity Investments, ats: workday, host: fmr.wd1.myworkdayjobs.com, tenant: fmr, site: FidelityCareers, runner: home }
+    - { name: State Street, ats: workday, host: statestreet.wd1.myworkdayjobs.com, tenant: statestreet, site: Global, runner: home }
+    - { name: Vertex Pharmaceuticals, ats: workday, host: vrtx.wd501.myworkdayjobs.com, tenant: vrtx, site: Vertex_Careers, runner: home }
+    - { name: Moderna, ats: workday, host: modernatx.wd1.myworkdayjobs.com, tenant: modernatx, site: M_tx, runner: home }
+    - { name: Boston Dynamics, ats: workday, host: bostondynamics.wd1.myworkdayjobs.com, tenant: bostondynamics, site: Boston_Dynamics, runner: home }
     - { name: Flywire, ats: workday, host: flywire.wd108.myworkdayjobs.com, tenant: flywire, site: flywirecareers }
-    - { name: Rapid7, ats: workday, host: mymoose.wd1.myworkdayjobs.com, tenant: mymoose, site: careers }
-    - { name: Chewy, ats: workday, host: chewy.wd5.myworkdayjobs.com, tenant: chewy, site: External }
+    - { name: Rapid7, ats: workday, host: mymoose.wd1.myworkdayjobs.com, tenant: mymoose, site: careers, runner: home }
+    - { name: Chewy, ats: workday, host: chewy.wd5.myworkdayjobs.com, tenant: chewy, site: External, runner: home }
 
 # Google and Meta: not scraped (Google's robots.txt and Meta's terms forbid automated collection).
 #   Use their official job-alert emails instead.

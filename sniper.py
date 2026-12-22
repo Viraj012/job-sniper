@@ -31,7 +31,7 @@ import yaml
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CONFIG_PATH = os.path.join(ROOT, "companies.yaml")
-STATE_PATH = os.path.join(ROOT, "state", "seen.json")
+STATE_PATH = os.getenv("STATE_PATH") or os.path.join(ROOT, "state", "seen.json")
 HEADERS = {"User-Agent": "Mozilla/5.0 (personal job alert bot)"}
 TIMEOUT = 45  # Anduril's board is ~2,600 jobs and sometimes slow
 MAX_ALERTS_PER_SOURCE = 25  # protects you from a 300-message spam storm if a board reshuffles IDs
@@ -1205,14 +1205,20 @@ def main():
     max_age_lists = cfg.get("job_list_max_age_hours", 12)
     state = json.load(open(STATE_PATH)) if os.path.exists(STATE_PATH) else {}
 
+    # GitHub runs skip "runner: home" companies (their sites block GitHub's servers); the Mac runner
+    # (RUNNER=home) checks only those.
+    runner = os.getenv("RUNNER", "github")
     sources = []
     for category, companies in cfg.get("companies", {}).items():
         for c in companies or []:
-            sources.append({**c, "category": category})
+            if c.get("runner", "github") == runner:
+                sources.append({**c, "category": category})
     aggregators = [{"ats": "simplify", **a, "category": "aggregator"} for a in cfg.get("aggregators", [])]
+    if runner != "github":
+        aggregators = []
 
     # Auto-discovered startups: boards linked from HN "Who is hiring?" posts (refreshed once a day).
-    if cfg.get("auto_discover_startups", True) and mode != "--test":
+    if cfg.get("auto_discover_startups", True) and mode != "--test" and runner == "github":
         today = datetime.now(LOCAL_TZ).strftime("%Y-%m-%d")
         if state.get("_hn_boards_day") != today:
             try:
@@ -1364,7 +1370,11 @@ def main():
     if mode == "--test":
         print(f"\n{len(errors)} source(s) failed." if errors else "\nAll sources OK.")
         return
-    if mode != "--dry-run":
+    if mode != "--dry-run" and runner != "github":
+        os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
+        with open(STATE_PATH, "w") as f:  # Mac runner: just save what it has seen; reports come from GitHub
+            json.dump(state, f, indent=0, sort_keys=True)
+    elif mode != "--dry-run":
         # daily report: counts reset at midnight Boston time, sent once after daily_summary_hour
         now_local = datetime.now(LOCAL_TZ)
         st = state.get("_stats") or {}
