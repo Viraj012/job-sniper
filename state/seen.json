@@ -715,12 +715,12 @@
 "companies": 62,
 "date": "2026-12-22",
 "errors": {
-"Anduril": 1,
+"Anduril": 2,
 "DraftKings": 1,
 "Microsoft": 1
 },
-"runs": 7,
-"scanned": 14871,
+"runs": 8,
+"scanned": 14868,
 "sections": {}
 },
 "aggregator:Simplify New Grad": [
@@ -9018,6 +9018,7 @@
 "/job/Australia---Sydney/SMB---Growth-Account-Executive_JR360034",
 "/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Public-Sector--Nonprofit---Education_JR373344",
 "/job/California---San-Francisco-Metro---Remote/Program-Manager_JR371683",
+"/job/California---San-Francisco-Metro---Remote/Senior-Director--Content-Design---Slack_JR366375-2",
 "/job/California---San-Francisco/Agentic-Customer-Success-Manager-Senior-Manager_JR373330-1",
 "/job/California---San-Francisco/Director--AI-Labs-Scouts_JR364780",
 "/job/California---San-Francisco/Enterprise-Account-Executive--Apromore-Specialist_JR344578",
