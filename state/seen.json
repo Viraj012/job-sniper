@@ -212,6 +212,7 @@
 "liquidaimemberoftechnicalstaffproductengineerdeveloperplatform",
 "liquidaimemberoftechnicalstaffresearchengineerliquidlabs",
 "liquidaimemberoftechnicalstaffresearchengineeromni",
+"microsoftsoftwareengineeriiaiinfrastructure",
 "mistralappliedaiengineerprototypingnewyork",
 "mistralappliedaiforwarddeployedmachinelearningengineer",
 "mistralresearchengineercodeagentsinfra",
@@ -711,14 +712,14 @@
 ],
 "_stats": {
 "alerts": {},
-"companies": 62,
+"companies": 63,
 "date": "2026-12-22",
 "errors": {
 "DraftKings": 1,
 "Microsoft": 1
 },
-"runs": 2,
-"scanned": 17511,
+"runs": 3,
+"scanned": 17516,
 "sections": {}
 },
 "aggregator:Simplify New Grad": [
@@ -4608,6 +4609,7 @@
 "5316571007",
 "5316575007",
 "5316583007",
+"5316585007",
 "5316639007",
 "5316641007",
 "5316643007",
@@ -7643,6 +7645,18 @@
 "8996624002",
 "8996924002",
 "8996937002"
+],
+"big_tech:Microsoft": [
+"200048292",
+"200053606",
+"200056276",
+"200065296",
+"200066855",
+"200068115",
+"200069229",
+"200071882",
+"200072032",
+"200072051"
 ],
 "big_tech:MongoDB": [
 "5607962",
@@ -14903,6 +14917,7 @@
 "4444d839-3f58-4369-a241-985acbbbf2f9",
 "445b8437-ce19-4344-8cd8-fafab39dda80",
 "44a25d94-eea2-45e0-945c-386a6f6753ec",
+"44bea54b-dcf0-4176-85c6-29e739c711f3",
 "45729308-98e6-4104-8899-2392a76ddb2f",
 "45a0886d-a60d-4d5a-9afa-785a75042044",
 "460b4295-3803-4dda-983d-3b0fea0b0fc4",
