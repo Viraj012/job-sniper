@@ -1010,15 +1010,15 @@
 "tastylive": 1,
 "tastytrade": 1
 },
-"companies": 228,
+"companies": 229,
 "date": "2026-12-22",
 "errors": {
 "Anduril": 2,
 "DraftKings": 1,
 "Microsoft": 3
 },
-"runs": 56,
-"scanned": 34911,
+"runs": 57,
+"scanned": 34922,
 "sections": {
 "aggregator": 26,
 "big_tech": 9
@@ -16104,6 +16104,7 @@
 "/job/Taiwan---Remote/Account-Executive--Agentforce-Marketing_JR372873",
 "/job/Texas---Austin/Strategic-Account-Executive_JR367484-1",
 "/job/United-Kingdom---London/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732",
+"/job/Virginia---Mclean/AVP--Sales--Digital--Global-Public-Sector_JR371944",
 "/job/Washington---Bellevue/Industry-Security-Executive--Healthcare---Life-Sciences--Office-of-the-CISO_JR372565-1",
 "/job/Washington---Bellevue/Network-Engineer--Multiple-Levels-_JR372299",
 "/job/Washington---Bellevue/Security-GRC-Senior-Analyst_JR370176",
@@ -34458,6 +34459,7 @@
 "8230113003",
 "8231677003",
 "8237030003",
+"8237071003",
 "8238350003",
 "8239169003",
 "8241645003"
