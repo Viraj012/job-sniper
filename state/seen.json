@@ -122,7 +122,11 @@
 "anthropicsoftwareengineertokensandpromptstructures",
 "applecomputationalphotographycomputervisionmachinelearningengineer",
 "applecomputeruntimesoftwareengineer",
+"applejobtitlesoftwaredevelopmentengineerintestcharginginductivepower",
 "applemachinelearningengineersensingconnectivity",
+"applemachinelearningresearchengineergraphicscomputeaccel",
+"applesoftwaredevelopmentengineerintestenergytechnologies",
+"applesoftwareengineerdevicemanagementpartnerscoreos",
 "cohereforwarddeployedengineeragenticplatform",
 "cohereforwarddeployedengineerinference",
 "coherememberoftechnicalstaffmodelefficiency",
@@ -728,7 +732,7 @@
 "alerts": {
 "Amazon": 1,
 "Amentum": 3,
-"Apple": 2,
+"Apple": 6,
 "Boeing": 2,
 "Early Warning": 1,
 "GDIT": 4,
@@ -754,17 +758,17 @@
 "DraftKings": 1,
 "Microsoft": 1
 },
-"runs": 42,
-"scanned": 31517,
+"runs": 43,
+"scanned": 31515,
 "sections": {
 "aggregator": 25,
-"big_tech": 4
+"big_tech": 8
 }
 },
 "_week": {
 "alerts": {
 "Amentum": 3,
-"Apple": 1,
+"Apple": 5,
 "Boeing": 2,
 "Early Warning": 1,
 "GDIT": 4,
@@ -788,6 +792,12 @@
 "Early Warning",
 "Software Engineer - Java - Paze",
 "https://earlywarning.wd5.myworkdayjobs.com/en-US/earlywarningcareers/job/Scottsdale/Software-Engineer---Java--Paze_REQ2026933"
+],
+[
+100,
+"Apple",
+"Job Title Software Development Engineer in Test - Charging & Inductive Power",
+"https://jobs.apple.com/en-us/details/200702583/job-title-software-development-engineer-in-test-charging-inductive-power?team=SFTWR"
 ],
 [
 89,
@@ -814,6 +824,18 @@
 "https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f"
 ],
 [
+80,
+"Apple",
+" Software Development Engineer in Test - Energy Technologies",
+"https://jobs.apple.com/en-us/details/200700248/software-development-engineer-in-test-energy-technologies?team=SFTWR"
+],
+[
+80,
+"Apple",
+"Software Engineer - Device Management & Partners, CoreOS",
+"https://jobs.apple.com/en-us/details/200702580/software-engineer-device-management-partners-coreos?team=SFTWR"
+],
+[
 75,
 "Boeing",
 "Embedded Software Engineer - Entry-Level",
@@ -824,23 +846,11 @@
 "Meow",
 "Software Engineer - December 2026 Graduates",
 "https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f"
-],
-[
-75,
-"Trimble",
-"Software Engineer",
-"https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---CO-Westminster/Software-Engineer_R57531"
-],
-[
-60,
-"Apple",
-"Computational Photography/Computer Vision Machine Learning Engineer ",
-"https://jobs.apple.com/en-us/details/200702572/computational-photography-computer-vision-machine-learning-engineer?team=SFTWR"
 ]
 ],
 "sections": {
 "aggregator": 25,
-"big_tech": 1
+"big_tech": 5
 },
 "start": "Dec 21",
 "week": "2026-W52"
@@ -6712,7 +6722,10 @@
 "5335091007",
 "5335093007",
 "5335102007",
-"5335110007"
+"5335110007",
+"5335111007",
+"5335114007",
+"5335115007"
 ],
 "big_tech:Apple": [
 "200671949",
@@ -6723,6 +6736,7 @@
 "200699602",
 "200699604",
 "200700006",
+"200700248",
 "200700399",
 "200701229",
 "200701727",
@@ -6733,7 +6747,10 @@
 "200702298",
 "200702309",
 "200702418",
-"200702572"
+"200702572",
+"200702574",
+"200702580",
+"200702583"
 ],
 "big_tech:Asana": [
 "5694272",
@@ -9669,7 +9686,8 @@
 "8508936",
 "8509384",
 "8509688",
-"8509858"
+"8509858",
+"8509962"
 ],
 "big_tech:Dropbox": [
 "6330333",
