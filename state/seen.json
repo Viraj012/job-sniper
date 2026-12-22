@@ -113,6 +113,7 @@
 "anthropicsoftwareengineerresearchproductivity",
 "anthropicsoftwareengineerresearchtools",
 "anthropicsoftwareengineertokensandpromptstructures",
+"applecomputeruntimesoftwareengineer",
 "applemachinelearningengineersensingconnectivity",
 "cohereforwarddeployedengineeragenticplatform",
 "cohereforwarddeployedengineerinference",
@@ -714,6 +715,7 @@
 "_stats": {
 "alerts": {
 "Amazon": 1,
+"Apple": 1,
 "Nvidia": 1
 },
 "companies": 63,
@@ -723,10 +725,10 @@
 "DraftKings": 1,
 "Microsoft": 1
 },
-"runs": 12,
-"scanned": 17503,
+"runs": 13,
+"scanned": 17501,
 "sections": {
-"big_tech": 2
+"big_tech": 3
 }
 },
 "aggregator:Simplify New Grad": [
@@ -5035,7 +5037,8 @@
 "200701810",
 "200701920",
 "200702298",
-"200702309"
+"200702309",
+"200702418"
 ],
 "big_tech:Cloudflare": [
 "5390243",
@@ -6225,6 +6228,7 @@
 "8802705002",
 "8802708002",
 "8805655002",
+"8806815002",
 "8807797002",
 "8811265002",
 "8811713002",
