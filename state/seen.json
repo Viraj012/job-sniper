@@ -654,6 +654,7 @@
 "salesforcesoftwareengineer",
 "salesforcesoftwareengineeringlmtsbackenddistributedsystems",
 "salesforcesoftwareengineeringpmts",
+"salesforcesoftwareengineersmts",
 "scaleaiforwarddeployedsoftwareengineerpublicsector",
 "scaleaifrontieragentsengineerappliedai",
 "scaleaifrontieragentsengineerforwarddeployedengineering",
@@ -1041,13 +1042,13 @@
 "Nvidia": 1,
 "Raytheon": 1,
 "SEI": 1,
-"Salesforce": 1,
+"Salesforce": 2,
 "Symbotic": 1,
 "Trimble": 1,
 "tastylive": 1,
 "tastytrade": 1
 },
-"companies": 262,
+"companies": 263,
 "date": "2026-12-22",
 "errors": {
 "Anduril": 2,
@@ -1069,11 +1070,11 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 69,
-"scanned": 37129,
+"runs": 70,
+"scanned": 37150,
 "sections": {
 "aggregator": 26,
-"big_tech": 12
+"big_tech": 13
 }
 },
 "_week": {
@@ -1095,7 +1096,7 @@
 "Meow": 2,
 "Raytheon": 1,
 "SEI": 1,
-"Salesforce": 1,
+"Salesforce": 2,
 "Symbotic": 1,
 "Trimble": 1,
 "tastylive": 1,
@@ -1133,6 +1134,12 @@
 "https://careers.cisco.com/global/en/job/2033185"
 ],
 [
+100,
+"Salesforce",
+"Software Engineer SMTS",
+"https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer-SMTS_JR373274"
+],
+[
 89,
 "GDIT",
 "Full-Stack Software Developer - TS/SCI with Polygraph",
@@ -1155,17 +1162,11 @@
 "Meow",
 "Software Engineer",
 "https://jobs.ashbyhq.com/meow/4f310bc4-fc16-4c3c-9c80-1225a0a1dc6c"
-],
-[
-80,
-"January",
-"Software Engineer",
-"https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f"
 ]
 ],
 "sections": {
 "aggregator": 26,
-"big_tech": 9
+"big_tech": 10
 },
 "start": "Dec 21",
 "week": "2026-W52"
@@ -11411,7 +11412,8 @@
 "8509858",
 "8509875",
 "8509962",
-"8509974"
+"8509974",
+"8510190"
 ],
 "big_tech:Dropbox": [
 "6330333",
@@ -14609,6 +14611,7 @@
 "200066855",
 "200068115",
 "200069229",
+"200069779",
 "200071528",
 "200071882",
 "200072006",
@@ -15487,10 +15490,12 @@
 "JR2026648",
 "JR2026956",
 "JR2027645",
+"JR2027859",
 "JR2028122",
 "JR2028162",
 "JR2028777",
 "JR2028906",
+"JR2029051",
 "JR2029216",
 "JR2029252",
 "JR2029297",
@@ -17795,6 +17800,7 @@
 "/job/California---San-Francisco/Senior-Motion-Designer_JR370384",
 "/job/California---San-Francisco/Senior-Software-Engineer---Management-Plane-Engineering_JR369964",
 "/job/California---San-Francisco/Small--Medium-and-Growth-Business---Account-Executive---San-Francisco_JR364157",
+"/job/California---San-Francisco/Software-Engineer-SMTS_JR373274",
 "/job/California---San-Francisco/Software-Engineering-PMTS_JR372718",
 "/job/California---San-Francisco/Staff-Software-Engineer--Data-Infrastructure_JR363305-1",
 "/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2",
