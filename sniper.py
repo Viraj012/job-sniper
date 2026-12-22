@@ -14,6 +14,7 @@ Usage:
   python sniper.py --ping     # send a test message to every Discord channel
   python sniper.py --summary  # normal run, then send today's daily report right away
 """
+import html
 import json
 import os
 import re
@@ -139,15 +140,18 @@ def fetch_workday(host, tenant, site, pages=3, **_):
     return list(jobs.values())
 
 
-def fetch_eightfold(host, domain, pages=6, **_):
-    """Eightfold career sites (e.g. jobs.nvidia.com). Newest first, 10 per page."""
+def fetch_eightfold(host, domain, pages=6, location="", filters=None, **_):
+    """Eightfold career sites (jobs.nvidia.com, apply.careers.microsoft.com). Newest first, 10 per page."""
     jobs = {}
     for page in range(pages):
-        r = requests.get(
-            f"https://{host}/api/pcsx/search",
-            params={"domain": domain, "query": "", "location": "", "start": page * 10, "sort_by": "timestamp"},
-            headers={**HEADERS, "Accept": "application/json"}, timeout=TIMEOUT,
-        )
+        params = {"domain": domain, "query": "", "location": location, "start": page * 10,
+                  "sort_by": "timestamp", **(filters or {})}
+        for wait in (2, 5, 10, None):  # Eightfold sometimes answers 429 "try again later"
+            r = requests.get(f"https://{host}/api/pcsx/search", params=params,
+                             headers={**HEADERS, "Accept": "application/json"}, timeout=TIMEOUT)
+            if r.status_code != 429 or wait is None:
+                break
+            time.sleep(wait)
         r.raise_for_status()
         positions = (r.json().get("data") or {}).get("positions") or []
         for j in positions:
@@ -158,13 +162,111 @@ def fetch_eightfold(host, domain, pages=6, **_):
                 "title": j.get("name", ""),
                 "location": "; ".join(j.get("locations") or []),
                 "url": f"https://{host}{j.get('positionUrl', '')}",
-                "posted": None,  # postedTs is only a date, so show it as text
+                "posted": None,  # treat postedTs as a date (Nvidia only gives midnight)
                 "posted_day": posted,
                 "posted_text": posted.strftime("%b %d") if posted else "",
             }
         if len(positions) < 10:
             break
+        time.sleep(1)
     return list(jobs.values())
+
+
+BROWSER_UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+
+
+def _midnight(d):
+    return datetime(d.year, d.month, d.day, tzinfo=timezone.utc)
+
+
+def fetch_apple(teams=("SFTWR", "MLAI"), location="postLocation-USA", pages=2, **_):
+    """jobs.apple.com search API (needs a CSRF token from the same session). Newest first, 20 per page."""
+    s = requests.Session()
+    s.headers["User-Agent"] = BROWSER_UA
+    tok = s.get("https://jobs.apple.com/api/v1/CSRFToken", timeout=TIMEOUT).headers["x-apple-csrf-token"]
+    jobs = {}
+    for page in range(1, pages + 1):
+        body = {"query": "", "page": page, "locale": "en-us", "sort": "newest",
+                "filters": {"locations": [location], "teams": [{"team": f"teamsAndSubTeams-{t}"} for t in teams]},
+                "format": {"longDate": "MMMM D, YYYY", "mediumDate": "MMM D, YYYY"}}
+        r = s.post("https://jobs.apple.com/api/v1/search", json=body, timeout=TIMEOUT,
+                   headers={"x-apple-csrf-token": tok, "Origin": "https://jobs.apple.com",
+                            "Referer": "https://jobs.apple.com/en-us/search"})
+        r.raise_for_status()
+        rows = (r.json().get("res") or {}).get("searchResults") or []
+        for j in rows:
+            pid = j["positionId"]
+            if pid in jobs or j.get("type") == "PIPE":  # PIPE = evergreen retail roles whose date always says "now"
+                continue
+            g = j.get("postDateInGMT")
+            ts = _ts(re.sub(r"(\.\d{6})\d*", r"\1", g)) if g else None
+            jobs[pid] = {
+                "id": pid,
+                "title": j["postingTitle"],
+                "location": "; ".join(loc["name"] for loc in j.get("locations", [])),
+                "url": f"https://jobs.apple.com/en-us/details/{pid}/{j.get('transformedPostingTitle', '')}"
+                       f"?team={(j.get('team') or {}).get('teamCode', '')}",
+                "posted": ts,
+                "posted_text": j.get("postingDate", ""),
+                "us": True,  # the search itself is limited to the USA
+            }
+        if len(rows) < 20:
+            break
+    return list(jobs.values())
+
+
+def fetch_adobe(categories=("Engineering and Product",), country="United States of America", **_):
+    """careers.adobe.com (Phenom). One request returns every matching job; we sort by date ourselves."""
+    body = {"lang": "en_us", "deviceType": "desktop", "country": "us", "pageName": "search-results",
+            "ddoKey": "refineSearch", "sortBy": "Most recent", "subsearch": "", "from": 0, "jobs": True,
+            "counts": False, "all_fields": ["category", "country"], "size": 500, "clearAll": False,
+            "jdsource": "facets", "isSliderEnable": False, "pageId": "page11", "siteType": "external",
+            "keywords": "", "global": True, "locationData": {},
+            "selected_fields": {"country": [country], "category": list(categories)}}
+    r = requests.post("https://careers.adobe.com/widgets", json=body, timeout=TIMEOUT,
+                      headers={"User-Agent": BROWSER_UA, "Origin": "https://careers.adobe.com",
+                               "Referer": "https://careers.adobe.com/us/en/search-results"})
+    r.raise_for_status()
+    out = []
+    for j in r.json()["refineSearch"]["data"]["jobs"]:
+        pd = j.get("postedDate") or ""
+        day = _midnight(datetime.strptime(pd[:10], "%Y-%m-%d")) if pd else None
+        out.append({
+            "id": j["jobId"],
+            "title": j["title"],
+            "location": "; ".join(j.get("multi_location") or [j.get("location", "")]),
+            "url": f"https://careers.adobe.com/us/en/job/{j['jobId']}",
+            "posted": None, "posted_day": day, "posted_text": pd[:10], "us": True,
+        })
+    return out
+
+
+def fetch_draftkings(country="United States", pages=3, **_):
+    """careers.draftkings.com job list (HTML, newest first, 20 per page) + sitemap for posting dates."""
+    s = requests.Session()
+    s.headers.update({"User-Agent": BROWSER_UA, "Accept": "text/html,application/xhtml+xml,*/*;q=0.8",
+                      "Accept-Language": "en-US,en;q=0.9"})
+    sm = s.get("https://careers.draftkings.com/sitemap.xml", timeout=TIMEOUT).text
+    lastmod = dict(re.findall(r"/jobs/(jr\d+)/[^<]*</loc>\s*<lastmod>([^<]+)</lastmod>", sm))
+    pat = re.compile(r'<a href="(/jobs/(jr\d+)/[^"]+)" class="stretched-link js-view-job">([^<]+)</a>'
+                     r'.*?map-marker"></use></svg>\s*([^<]+?)\s*</li>', re.S)
+    out = []
+    for page in range(1, pages + 1):
+        r = s.get("https://careers.draftkings.com/jobs/", params={"country": country, "page": page}, timeout=TIMEOUT)
+        r.raise_for_status()
+        rows = pat.findall(r.text)
+        if page == 1 and not rows and "js-view-job" not in r.text:
+            raise RuntimeError("DraftKings page layout changed or blocked")
+        for path, jid, title, loc in rows:
+            lm = lastmod.get(jid)
+            day = _midnight(_ts(lm)) if lm and _ts(lm) else None
+            out.append({"id": jid.upper(), "title": html.unescape(title.strip()), "location": html.unescape(loc),
+                        "url": "https://careers.draftkings.com" + path,
+                        "posted": None, "posted_day": day, "posted_text": lm[:10] if lm else "", "us": True})
+        if len(rows) < 20:
+            break
+    return out
 
 
 def fetch_amazon(searches=("software engineer",), **_):
@@ -205,7 +307,8 @@ def fetch_simplify(url, **_):
 
 FETCHERS = {
     "greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
-    "workday": fetch_workday, "eightfold": fetch_eightfold, "amazon": fetch_amazon, "simplify": fetch_simplify,
+    "workday": fetch_workday, "eightfold": fetch_eightfold, "amazon": fetch_amazon,
+    "apple": fetch_apple, "adobe": fetch_adobe, "draftkings": fetch_draftkings, "simplify": fetch_simplify,
 }
 
 
@@ -262,7 +365,7 @@ def passes(job, flt):
         return False
     if flt["exclude"] and flt["exclude"].search(t):
         return False
-    if loc and not in_usa(loc, flt):
+    if loc and not job.get("us") and not in_usa(loc, flt):
         return False
     return True
 

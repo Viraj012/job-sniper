@@ -9,6 +9,7 @@
 #   workday     → <tenant>.wdN.myworkdayjobs.com/<site>   (needs host/tenant/site)
 #   eightfold   → Eightfold career sites, e.g. jobs.nvidia.com      (needs host/domain)
 #   amazon      → amazon.jobs search
+#   apple / adobe / draftkings → built-in fetchers for those official sites
 # Find a company's slug: open their careers page, click a job, look at the URL.
 # ─────────────────────────────────────────────────────────────
 
@@ -106,7 +107,10 @@ companies:
     - { name: Amazon, ats: amazon, searches: ["software development engineer", "machine learning", "solutions architect"] }
     - { name: Nvidia, ats: eightfold, host: jobs.nvidia.com, domain: nvidia.com }   # official site jobs.nvidia.com
     - { name: Salesforce, ats: workday, host: salesforce.wd12.myworkdayjobs.com, tenant: salesforce, site: External_Career_Site }
-    - { name: Adobe, ats: workday, host: adobe.wd5.myworkdayjobs.com, tenant: adobe, site: external_experienced }
+    - { name: Adobe, ats: adobe }        # official site careers.adobe.com
+    - { name: Microsoft, ats: eightfold, host: apply.careers.microsoft.com, domain: microsoft.com, location: United States, pages: 2,
+        filters: { filter_profession: ["software engineering", "research, applied, & data sciences"] } }
+    - { name: Apple, ats: apple }        # official site jobs.apple.com (Software + ML/AI teams, USA)
     - { name: Palantir, ats: lever, slug: palantir }
     - { name: Databricks, ats: greenhouse, slug: databricks }
     - { name: Stripe, ats: greenhouse, slug: stripe }
@@ -158,7 +162,7 @@ companies:
     - { name: HubSpot, ats: greenhouse, slug: hubspotjobs }
     - { name: Toast, ats: greenhouse, slug: toast }
     - { name: Klaviyo, ats: greenhouse, slug: klaviyo }
-    - { name: DraftKings, ats: workday, host: draftkings.wd1.myworkdayjobs.com, tenant: draftkings, site: draftkings }
+    - { name: DraftKings, ats: draftkings }   # official site careers.draftkings.com
     - { name: Whoop, ats: ashby, slug: whoop }
     - { name: Formlabs, ats: greenhouse, slug: formlabs }
     - { name: Liquid AI, ats: ashby, slug: liquid-ai }
@@ -169,6 +173,8 @@ companies:
     - { name: Ginkgo Bioworks, ats: greenhouse, slug: ginkgobioworks }
     - { name: Cambridge Mobile Telematics, ats: greenhouse, slug: cmt }
 
+# Google and Meta: not scraped (Google's robots.txt and Meta's terms forbid automated collection).
+#   Use their official job-alert emails instead.
 # Not included (no public job feed, or Workday blocks GitHub's servers):
 #   Cursor, Rapid7, Wayfair, Rippling, Retool, MathWorks, Boston Dynamics, Flywire, Akamai
 
