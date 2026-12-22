@@ -1,0 +1,129 @@
+# ─────────────────────────────────────────────────────────────
+# Job Sniper config. Edit freely, then run:  python sniper.py --test
+#
+# ats options:
+#   auto        → tries Greenhouse, then Ashby, then Lever (slug = name in careers URL)
+#   greenhouse  → job-boards.greenhouse.io/<slug>
+#   ashby       → jobs.ashbyhq.com/<slug>
+#   lever       → jobs.lever.co/<slug>
+#   workday     → <tenant>.wdN.myworkdayjobs.com/<site>   (needs host/tenant/site)
+#   amazon      → amazon.jobs search
+# Find a company's slug: open their careers page, click a job, look at the URL.
+# ─────────────────────────────────────────────────────────────
+
+filters:
+  # A job must match at least one of these (case-insensitive regex)
+  title_include:
+    - forward deployed
+    - deployed engineer
+    - solutions engineer
+    - applied ai
+    - ai engineer
+    - machine learning
+    - '\bml\b'
+    - software engineer
+    - software (development|dev) engineer
+    - '\bsde\b'
+    - member of technical staff
+    - '(backend|back-end|frontend|front-end|full[- ]?stack|platform|infrastructure|research|product|founding|data|mobile|ios|android) engineer'
+    - software developer
+    - new grad
+    - early career
+    - university grad
+  # ...and none of these
+  title_exclude:
+    - '(?<!technical )\bstaff\b'   # blocks "Staff Engineer" but keeps "Member of Technical Staff"
+    - principal
+    - director
+    - '\bvp\b'
+    - manager
+    - '\bintern\b'
+    - '\bsr\.?\b'
+    - senior
+    - '\blead\b'
+  # Location must match one of these (jobs with no location always pass)
+  location_include:
+    - united states
+    - '\bUS\b'
+    - '\bUSA\b'
+    - remote
+    - boston
+    - new york
+    - '\bnyc\b'
+    - '\bsf\b'
+    - san francisco
+    - seattle
+    - san jose
+    - santa clara
+    - sunnyvale
+    - mountain view
+    - palo alto
+    - austin
+    - denver
+    - chicago
+    - los angeles
+    - atlanta
+    - lehi
+    - california
+    - washington
+    - texas
+    - massachusetts
+    - '\d+ locations'   # Workday shows multi-location jobs as "3 Locations"
+    - '\b(CA|NY|MA|WA|TX|IL|CO|VA|NJ|GA|NC|PA)\b'
+
+# Any job (from any section) in these locations ALSO gets posted to the Boston section
+boston_locations:
+  - boston
+  - cambridge, ma
+  - somerville
+  - waltham
+  - burlington, ma
+  - '\bMA\b'
+  - massachusetts
+
+companies:
+  big_tech:
+    - { name: Amazon, ats: amazon, searches: ["software development engineer", "machine learning", "solutions architect"] }
+    - { name: Nvidia, ats: workday, host: nvidia.wd5.myworkdayjobs.com, tenant: nvidia, site: NVIDIAExternalCareerSite }
+    - { name: Salesforce, ats: workday, host: salesforce.wd12.myworkdayjobs.com, tenant: salesforce, site: External_Career_Site }
+    - { name: Adobe, ats: workday, host: adobe.wd5.myworkdayjobs.com, tenant: adobe, site: external_experienced }
+    - { name: Palantir, ats: lever, slug: palantir }
+    - { name: Databricks, ats: greenhouse, slug: databricks }
+    - { name: Stripe, ats: greenhouse, slug: stripe }
+    - { name: Airbnb, ats: greenhouse, slug: airbnb }
+    - { name: Pinterest, ats: greenhouse, slug: pinterest }
+    - { name: Reddit, ats: greenhouse, slug: reddit }
+
+  startup:
+    - { name: OpenAI, ats: ashby, slug: openai }
+    - { name: Anthropic, ats: greenhouse, slug: anthropic }
+    - { name: Ramp, ats: ashby, slug: ramp }
+    - { name: Linear, ats: ashby, slug: linear }
+    - { name: Vercel, ats: greenhouse, slug: vercel }
+    - { name: Scale AI, ats: greenhouse, slug: scaleai }
+    - { name: Glean, ats: greenhouse, slug: gleanwork }
+    - { name: Perplexity, ats: ashby, slug: perplexity }
+    - { name: Cohere, ats: ashby, slug: cohere }
+    - { name: Sierra, ats: ashby, slug: sierra }
+    - { name: Decagon, ats: ashby, slug: decagon }
+    - { name: Notion, ats: ashby, slug: notion }
+    - { name: Hebbia, ats: ashby, slug: hebbia-ai }
+    - { name: Harvey, ats: ashby, slug: harvey }
+    - { name: Mistral, ats: ashby, slug: mistral.ai }
+
+  boston:   # Boston-headquartered companies
+    - { name: HubSpot, ats: greenhouse, slug: hubspotjobs }
+    - { name: Toast, ats: greenhouse, slug: toast }
+    - { name: Klaviyo, ats: greenhouse, slug: klaviyo }
+    - { name: DraftKings, ats: workday, host: draftkings.wd1.myworkdayjobs.com, tenant: draftkings, site: draftkings }
+    - { name: Whoop, ats: ashby, slug: whoop }
+    - { name: Formlabs, ats: greenhouse, slug: formlabs }
+    - { name: Liquid AI, ats: ashby, slug: liquid-ai }
+    - { name: Lila Sciences, ats: greenhouse, slug: lilasciences }
+
+# Removed (custom careers sites, no supported job board found): Cursor, Rapid7
+
+# Backup layer: slower, but catches companies you didn't list.
+# Anything already caught from an official site is skipped automatically.
+aggregators:
+  - { name: Simplify New Grad, url: "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json" }
