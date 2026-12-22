@@ -270,6 +270,7 @@
 "notionsoftwareengineerwebinfrastructure",
 "nvidiacloudservicessoftwareengineer",
 "nvidiamlandaiphysicaldesignmethodologyengineer",
+"nvidiasoftwareengineerfullstacknewcollegegrad2027",
 "nvidiasystemsoftwareengineernewcollegegrad2027",
 "openaiandroidengineerappliedfoundations",
 "openaiandroidengineerchatgptlibraryteam",
@@ -1041,7 +1042,7 @@
 "January": 1,
 "Marvell": 1,
 "Meow": 2,
-"Nvidia": 1,
+"Nvidia": 2,
 "Oracle": 1,
 "Raytheon": 1,
 "SEI": 1,
@@ -1073,11 +1074,11 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 73,
+"runs": 74,
 "scanned": 37132,
 "sections": {
 "aggregator": 26,
-"big_tech": 16
+"big_tech": 17
 }
 },
 "_week": {
@@ -1097,6 +1098,7 @@
 "January": 1,
 "Marvell": 1,
 "Meow": 2,
+"Nvidia": 1,
 "Oracle": 1,
 "Raytheon": 1,
 "SEI": 1,
@@ -1170,7 +1172,7 @@
 ],
 "sections": {
 "aggregator": 26,
-"big_tech": 13
+"big_tech": 14
 },
 "start": "Dec 21",
 "week": "2026-W52"
@@ -15523,6 +15525,7 @@
 "JR2031280",
 "JR2031509",
 "JR2031553",
+"JR2031572",
 "JR2031573",
 "JR2031589",
 "JR2031675",
