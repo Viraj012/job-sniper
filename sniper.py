@@ -476,10 +476,310 @@ def discover_hn_boards(months=2):
     return list(found.values())
 
 
+# ── Big-company career sites (Goldman GraphQL, Oracle Recruiting Cloud, Avature, embedded-JSON pages)
+def fetch_goldman(pages=2, functions=("Software Engineering", "Quantitative Engineering", "Data Engineering"), **_):
+    """higher.gs.com GraphQL (api-higher.gs.com). USA + job-function filtered, newest first, exact post time."""
+    q = ("query GetRoles($s: RoleSearchQueryInput!) { roleSearch(searchQueryInput: $s) { totalCount items { "
+         "roleId jobTitle jobFunction lastPostedDate locations { city state country } "
+         "compensation { minSalary maxSalary currency } externalSource { sourceId } } } }")
+    filters = [{"filterCategoryType": "LOCATION", "filters": [{"filter": "United States", "subFilters": []}]}]
+    if functions:
+        filters.append({"filterCategoryType": "JOB_FUNCTION",
+                        "filters": [{"filter": f, "subFilters": []} for f in functions]})
+    out = {}
+    for page in range(pages):
+        v = {"s": {"page": {"pageSize": 50, "pageNumber": page},
+                   "sort": {"sortStrategy": "POSTED_DATE", "sortOrder": "DESC"},
+                   "filters": filters, "experiences": ["EARLY_CAREER", "PROFESSIONAL"], "searchTerm": ""}}
+        r = requests.post("https://api-higher.gs.com/gateway/api/v1/graphql", json={"query": q, "variables": v},
+                          headers={"User-Agent": BROWSER_UA, "Origin": "https://higher.gs.com",
+                                   "Referer": "https://higher.gs.com/"}, timeout=TIMEOUT)
+        r.raise_for_status()
+        items = r.json()["data"]["roleSearch"]["items"]
+        for j in items:
+            if j["roleId"].endswith("NOTICE_OF_FILING_LCA"):  # labor-condition notices, not jobs
+                continue
+            sid = (j.get("externalSource") or {}).get("sourceId") or j["roleId"]
+            comp = j.get("compensation") or {}
+            ts = _ts(j.get("lastPostedDate"))
+            out[sid] = {
+                "id": sid, "title": j["jobTitle"],
+                "location": "; ".join(", ".join(x for x in (l.get("city"), l.get("state"), l.get("country")) if x)
+                                      for l in j.get("locations") or []),
+                "url": f"https://higher.gs.com/roles/{sid}",
+                "posted": ts, "posted_text": ts.strftime("%b %d %H:%M UTC") if ts else "", "us": True,
+                "pay": (f"${comp['minSalary']:,.0f} - ${comp['maxSalary']:,.0f}"
+                        if comp.get("minSalary") and comp.get("maxSalary") else ""),
+            }
+        if len(items) < 50:
+            break
+    return list(out.values())
+
+
+def fetch_oracle(host, site, job_url="", locations=(), location_id=None, categories=(), pages=2, **_):
+    """Oracle Recruiting Cloud public REST (JPMorgan, Oracle, Uber, Akamai). 25 per page, newest first, date-only.
+    locations / categories are facet ids (see locationsFacet / categoriesFacet in any response)."""
+    out = {}
+    for page in range(pages):
+        finder = f"findReqs;siteNumber={site},limit=25,offset={page * 25},sortBy=POSTING_DATES_DESC"
+        if location_id:
+            finder += f",locationId={location_id}"
+        if locations:
+            finder += ",selectedLocationsFacet=" + ";".join(map(str, locations))
+        if categories:
+            finder += ",selectedCategoriesFacet=" + ";".join(map(str, categories))
+        r = requests.get(f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions"
+                         f"?onlyData=true&expand=requisitionList.secondaryLocations&finder={finder}",
+                         headers={"User-Agent": BROWSER_UA, "Accept": "application/json"}, timeout=TIMEOUT)
+        r.raise_for_status()
+        rows = (r.json().get("items") or [{}])[0].get("requisitionList") or []
+        for j in rows:
+            pd = j.get("PostedDate") or ""
+            locs = [j.get("PrimaryLocation") or ""] + [x.get("Name", "") for x in j.get("secondaryLocations") or []]
+            out[j["Id"]] = {
+                "id": j["Id"], "title": j["Title"], "location": "; ".join(l for l in locs if l),
+                "url": job_url.format(id=j["Id"]) if job_url
+                       else f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{j['Id']}",
+                "posted": None, "posted_day": _midnight(datetime.strptime(pd[:10], "%Y-%m-%d")) if pd else None,
+                "posted_text": pd, "us": bool(locations or location_id),
+            }
+        if len(rows) < 25:
+            break
+        time.sleep(1)
+    return list(out.values())
+
+
+def fetch_avature(host, path="careers/SearchJobs", per_page=12, pages=3, **_):
+    """Avature career portals (bloomberg.avature.net, careers.twosigma.com). Server-rendered HTML list.
+    Bloomberg's default order is newest first; Two Sigma's is A-Z (72 jobs -> set pages: 8, per_page: 10)."""
+    s = requests.Session()
+    s.headers["User-Agent"] = BROWSER_UA
+    pat = re.compile(r'<a class="link" href="(https://[^"]+/JobDetail/[^"]+?/(\d+))">\s*([^<]+?)\s*</a>'
+                     r'.*?(?:list-item-location|paragraph_inner-span)">([^<]*)<', re.S)
+    out = {}
+    for page in range(pages):
+        r = s.get(f"https://{host}/{path}/", params={"jobRecordsPerPage": per_page, "jobOffset": page * per_page},
+                  timeout=TIMEOUT)
+        r.raise_for_status()
+        rows = pat.findall(r.text)
+        for url, jid, title, loc in rows:
+            out[jid] = {"id": jid, "title": html.unescape(title), "location": html.unescape(loc.strip()), "url": url,
+                        "posted": None, "posted_text": ""}
+        if len(rows) < per_page:
+            break
+        time.sleep(1)
+    return list(out.values())
+
+
+def fetch_atlassian(**_):
+    """atlassian.com/company/careers/all-jobs embeds every job as JSON (~200 jobs, ~1.8 MB page). No dates."""
+    r = requests.get("https://www.atlassian.com/company/careers/all-jobs", headers={"User-Agent": BROWSER_UA},
+                     timeout=TIMEOUT)
+    r.raise_for_status()
+    key = '"careersGallery","parameters":{"data":{"type":"json","value":'
+    i = r.text.find(key)
+    if i < 0:
+        raise RuntimeError("Atlassian page layout changed")
+    arr, _ = json.JSONDecoder().raw_decode(r.text, i + len(key))
+    out = []
+    for a in arr:
+        f = a["fields"]
+        locs = f.get("locations") or []
+        named = [l for l in locs if l != "Remote - Remote"]  # bare "Remote - Remote" is attached to non-US jobs too
+        out.append({"id": f["id"], "title": f["title"], "location": "; ".join(named or locs),
+                    "url": f"https://www.atlassian.com/company/careers/details/{f['id']}",
+                    "posted": None, "posted_text": "", "category": f.get("category")})
+    return out
+
+
+def fetch_shopify(**_):
+    """shopify.com/careers embeds every open role as JSON ("roles":[...]). No dates on the list."""
+    r = requests.get("https://www.shopify.com/careers", headers={"User-Agent": BROWSER_UA}, timeout=TIMEOUT)
+    r.raise_for_status()
+    m = re.search(r'"roles":(\[\{"id":"[0-9a-f-]{36}")', r.text)
+    if not m:
+        raise RuntimeError("Shopify page layout changed")
+    arr, _ = json.JSONDecoder().raw_decode(r.text, m.start(1))
+    return [{"id": j["id"], "title": j["title"], "location": "; ".join(j.get("locations") or [j.get("location", "")]),
+             "url": "https://www.shopify.com" + j["href"], "posted": None, "posted_text": ""} for j in arr]
+
+
+def _date_only(text):
+    return _midnight(datetime.strptime(text[:10], "%Y-%m-%d")) if text else None
+
+
+def fetch_eightfold_v2(host, domain, location="", teams=(), pages=3, **_):
+    """Older Eightfold API (/api/apply/v2/jobs) for sites where /api/pcsx is off (Netflix). 10 per page, newest first."""
+    jobs = {}
+    for page in range(pages):
+        for wait in (3, 8, 15, 30, None):  # Eightfold sometimes answers 429 "try again later"
+            r = requests.get(f"https://{host}/api/apply/v2/jobs", timeout=TIMEOUT,
+                             headers={**HEADERS, "Accept": "application/json"},
+                             params={"domain": domain, "query": "", "location": location, "start": page * 10,
+                                     "num": 10, "sort_by": "timestamp", "Teams": list(teams)})
+            if r.status_code != 429 or wait is None:
+                break
+            time.sleep(wait)
+        r.raise_for_status()
+        pos = r.json().get("positions") or []
+        for j in pos:
+            jid = str(j.get("ats_job_id") or j["id"])
+            day = _midnight(datetime.fromtimestamp(j["t_create"], timezone.utc)) if j.get("t_create") else None
+            jobs[jid] = {"id": jid, "title": j.get("name", ""), "location": "; ".join(j.get("locations") or []),
+                         "url": j.get("canonicalPositionUrl") or f"https://{host}/careers/job/{j['id']}",
+                         "posted": None, "posted_day": day, "posted_text": day.strftime("%b %d") if day else ""}
+        if len(pos) < 10:
+            break
+        time.sleep(1)
+    return list(jobs.values())
+
+def fetch_phenom(host, locale="us/en", categories=(), country="United States of America", **_):
+    """Phenom career sites (careers.cisco.com, jobs.ebayinc.com, careers.adobe.com). One request, all matches."""
+    sel = {"country": [country]}
+    if categories:
+        sel["category"] = list(categories)
+    body = {"lang": "en_us", "deviceType": "desktop", "country": "us", "pageName": "search-results",
+            "ddoKey": "refineSearch", "sortBy": "Most recent", "subsearch": "", "from": 0, "jobs": True,
+            "counts": False, "all_fields": ["category", "country"], "size": 500, "clearAll": False,
+            "jdsource": "facets", "isSliderEnable": False, "pageId": "page11", "siteType": "external",
+            "keywords": "", "global": True, "locationData": {}, "selected_fields": sel}
+    r = requests.post(f"https://{host}/widgets", json=body, timeout=TIMEOUT,
+                      headers={"User-Agent": BROWSER_UA, "Origin": f"https://{host}",
+                               "Referer": f"https://{host}/{locale}/search-results"})
+    r.raise_for_status()
+    out = []
+    for j in r.json()["refineSearch"]["data"]["jobs"]:
+        pd = j.get("postedDate") or ""
+        out.append({"id": j["jobId"], "title": j["title"],
+                    "location": "; ".join(j.get("multi_location") or [j.get("location", "")]),
+                    "url": f"https://{host}/{locale}/job/{j['jobId']}",
+                    "posted": None, "posted_day": _date_only(pd), "posted_text": pd[:10], "us": True})
+    return out
+
+def fetch_ibm(categories=("Software Engineering", "Data & Analytics", "Research"), size=100, **_):
+    """ibm.com/careers search API (Elasticsearch behind www.ibm.com/careers/search). Newest first, date-only."""
+    must = [{"term": {"field_keyword_05": "United States"}}]
+    if categories:
+        must.append({"terms": {"field_keyword_08": list(categories)}})
+    body = {"appId": "careers", "scopes": ["careers2"], "query": {"bool": {"must": []}},
+            "post_filter": {"bool": {"must": must}}, "size": size, "sort": [{"dcdate": "desc"}, "_score"],
+            "lang": "zz", "localeSelector": {}, "sm": {"query": "", "lang": "zz"},
+            "_source": ["title", "url", "dcdate", "field_keyword_08", "field_keyword_18", "field_keyword_19"]}
+    r = requests.post("https://www-api.ibm.com/search/api/v2", json=body, timeout=TIMEOUT,
+                      headers={**HEADERS, "Content-Type": "application/json"})
+    r.raise_for_status()
+    out = []
+    for h in r.json()["hits"]["hits"]:
+        s = h["_source"]
+        jid = (re.search(r"jobId=(\d+)", s.get("url", "")) or [None, h["_id"]])[1]
+        out.append({"id": jid, "title": s.get("title", ""), "location": s.get("field_keyword_19", ""),
+                    "url": s.get("url", ""), "posted": None, "posted_day": _date_only(s.get("dcdate")),
+                    "posted_text": s.get("dcdate", ""), "us": True})
+    return out
+
+def fetch_workable(slug, pages=10, **_):
+    """apply.workable.com public v3 API (Hugging Face). 'published' is date-only (midnight UTC)."""
+    jobs, body = [], {"query": "", "location": [], "department": [], "worktype": [], "remote": []}
+    for _page in range(pages):
+        r = requests.post(f"https://apply.workable.com/api/v3/accounts/{slug}/jobs", json=body,
+                          headers={**HEADERS, "Accept": "application/json"}, timeout=TIMEOUT)
+        r.raise_for_status()
+        data = r.json()
+        for j in data.get("results", []):
+            loc = j.get("location") or {}
+            where = ", ".join(x for x in (loc.get("city"), loc.get("region"), loc.get("country")) if x)
+            published = _ts(j.get("published"))
+            jobs.append({
+                "id": j["shortcode"],
+                "title": j.get("title", ""),
+                "location": ("Remote, " + where if j.get("remote") else where).strip(", "),
+                "url": f"https://apply.workable.com/{slug}/j/{j['shortcode']}/",
+                "posted": None,  # date only, so don't treat as a precise timestamp
+                "posted_day": published,
+                "posted_text": published.strftime("%b %d") if published else "",
+            })
+        if not data.get("nextPage"):
+            break
+        body = {**body, "token": data["nextPage"]}
+    return jobs
+
+
+def fetch_smartrecruiters(company_id, country="", pages=5, **_):
+    """api.smartrecruiters.com public Posting API (Canva). Newest first, up to 100 per page."""
+    jobs = []
+    for page in range(pages):
+        params = {"limit": 100, "offset": page * 100}
+        if country:
+            params["country"] = country  # e.g. "us"
+        r = requests.get(f"https://api.smartrecruiters.com/v1/companies/{company_id}/postings",
+                         params=params, headers={**HEADERS, "Accept": "application/json"}, timeout=TIMEOUT)
+        r.raise_for_status()
+        data = r.json()
+        content = data.get("content", [])
+        for j in content:
+            posted = _ts(j.get("releasedDate"))
+            loc = j.get("location") or {}
+            jobs.append({
+                "id": str(j["id"]),
+                "title": j.get("name", ""),
+                "location": ("Remote, " if loc.get("remote") else "") + (loc.get("fullLocation") or loc.get("city") or ""),
+                "url": f"https://jobs.smartrecruiters.com/{company_id}/{j['id']}",
+                "posted": posted,
+                "posted_text": posted.strftime("%b %d %H:%M UTC") if posted else "",
+            })
+        if (page + 1) * 100 >= data.get("totalFound", 0) or not content:
+            break
+    return jobs
+
+
+def fetch_rippling(slug, page_size=100, max_pages=20, **_):
+    """ats.rippling.com public board API. The list has no posting date (new IDs are caught by the seen-set).
+    Note: Cloudflare challenges browser-looking UAs without JS; the plain bot UA gets JSON."""
+    jobs = []
+    for page in range(max_pages):
+        r = requests.get(f"https://ats.rippling.com/api/v2/board/{slug}/jobs",
+                         params={"page": page, "pageSize": page_size},
+                         headers={**HEADERS, "Accept": "application/json"}, timeout=TIMEOUT)
+        r.raise_for_status()
+        data = r.json()
+        for j in data.get("items", []):
+            jobs.append({
+                "id": j["id"],
+                "title": j.get("name", ""),
+                "location": "; ".join(l.get("name", "") for l in j.get("locations") or []),
+                "url": j.get("url") or f"https://ats.rippling.com/{slug}/jobs/{j['id']}",
+                "posted": None,
+                "posted_text": "",
+            })
+        if page + 1 >= data.get("totalPages", 0):
+            break
+        time.sleep(0.5)
+    return jobs
+
+
+def fetch_gem(slug, **_):
+    """jobs.gem.com public job-board API (Groq, Retool). Greenhouse-like shape."""
+    r = requests.get(f"https://api.gem.com/job_board/v0/{slug}/job_posts/", headers=HEADERS, timeout=TIMEOUT)
+    r.raise_for_status()
+    return [{
+        "id": str(j["id"]),
+        "title": j.get("title", ""),
+        "location": (j.get("location") or {}).get("name", ""),
+        "url": j.get("absolute_url") or f"https://jobs.gem.com/{slug}/{j['id']}",
+        "posted": _ts(j.get("first_published_at") or j.get("created_at")),
+        "posted_text": "",
+        "desc": j.get("content_plain") or "",
+    } for j in r.json()]
+
+
 FETCHERS = {
     "greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
     "workday": fetch_workday, "eightfold": fetch_eightfold, "amazon": fetch_amazon,
-    "apple": fetch_apple, "adobe": fetch_adobe, "draftkings": fetch_draftkings, "speedyapply": fetch_speedyapply, "hn": fetch_hn_whoshiring, "simplify": fetch_simplify,
+    "apple": fetch_apple, "adobe": fetch_adobe, "draftkings": fetch_draftkings, "speedyapply": fetch_speedyapply, "hn": fetch_hn_whoshiring,
+    "goldman": fetch_goldman, "oracle": fetch_oracle, "avature": fetch_avature,
+    "atlassian": fetch_atlassian, "shopify": fetch_shopify, "eightfold_v2": fetch_eightfold_v2,
+    "phenom": fetch_phenom, "ibm": fetch_ibm, "workable": fetch_workable, "smartrecruiters": fetch_smartrecruiters,
+    "rippling": fetch_rippling, "gem": fetch_gem, "simplify": fetch_simplify,
 }
 
 

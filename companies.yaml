@@ -177,6 +177,43 @@ companies:
     - { name: Hudson River Trading, ats: greenhouse, slug: wehrtyou }
     - { name: Jump Trading, ats: greenhouse, slug: jumptrading }
     - { name: IMC Trading, ats: greenhouse, slug: imc }
+    - { name: Optiver, ats: greenhouse, slug: optiverus }
+    - { name: DRW, ats: greenhouse, slug: drweng }
+    - { name: Goldman Sachs, ats: goldman }         # official site higher.gs.com
+    - { name: JPMorgan Chase, ats: oracle, host: jpmc.fa.oraclecloud.com, site: CX_1001,
+        locations: [300000000289738], categories: [300000086152753, 300000086152508] }   # USA; Software Eng + Data Science
+    - { name: Bloomberg, ats: avature, host: bloomberg.avature.net }
+    - { name: Two Sigma, ats: avature, host: careers.twosigma.com, path: careers/OpenRoles, per_page: 10, pages: 8 }
+    - { name: Atlassian, ats: atlassian }
+    - { name: Shopify, ats: shopify }
+    - { name: Netflix, ats: eightfold_v2, host: explore.jobs.netflix.net, domain: netflix.com, location: United States, teams: [Engineering, "Data & Insights"] }
+    - { name: Qualcomm, ats: eightfold, host: careers.qualcomm.com, domain: qualcomm.com, location: United States, pages: 2,
+        filters: { filter_job_family: ["software engineering", "machine learning engineering", "software applications engineering"] } }
+    - { name: PayPal, ats: eightfold, host: paypal.eightfold.ai, domain: paypal.com, location: United States, pages: 2,
+        filters: { filter_job_category: ["Software Engineering", "Machine Learning Engineering", "Data Engineering"] } }
+    - { name: Cisco, ats: phenom, host: careers.cisco.com, locale: global/en, categories: ["Product and Engineering"] }
+    - { name: eBay, ats: phenom, host: jobs.ebayinc.com, locale: us/en, categories: [Engineering, "Data Science"] }
+    - { name: Oracle, ats: oracle, host: eeho.fa.us2.oraclecloud.com, site: CX_45001, job_url: "https://careers.oracle.com/en/sites/jobsearch/job/{id}",
+        location_id: 300000000149325, categories: [302958497961752] }
+    - { name: Uber, ats: oracle, host: iaziqy.fa.ocs.oraclecloud.com, site: CX_1, job_url: "https://jobs.uber.com/en/jobs/{id}/",
+        location_id: 300000000484560, categories: [300000024063965, 300000024063824] }
+    - { name: IBM, ats: ibm }
+    - { name: Akamai, ats: oracle, host: fa-extu-saasfaprod1.fa.ocs.oraclecloud.com, site: CX_1 }
+    - { name: Spotify, ats: lever, slug: spotify }   # 0 open jobs right now; picks them up when they post
+    - { name: Canva, ats: smartrecruiters, company_id: Canva }
+    - { name: Rippling, ats: rippling, slug: rippling }
+    - { name: Applied Intuition, ats: ashby, slug: applied }
+    - { name: Kraken, ats: ashby, slug: kraken.com }
+    - { name: Chainalysis, ats: ashby, slug: chainalysis-careers }
+    # Workday sites (Workday often rate-limits GitHub's servers; these may fail some runs)
+    - { name: Intel, ats: workday, host: intel.wd1.myworkdayjobs.com, tenant: intel, site: External }
+    - { name: Capital One, ats: workday, host: capitalone.wd12.myworkdayjobs.com, tenant: capitalone, site: Capital_One }
+    - { name: CrowdStrike, ats: workday, host: crowdstrike.wd5.myworkdayjobs.com, tenant: crowdstrike, site: crowdstrikecareers }
+    - { name: Zillow, ats: workday, host: zillow.wd5.myworkdayjobs.com, tenant: zillow, site: Zillow_Group_External }
+    - { name: Snap, ats: workday, host: snapchat.wd1.myworkdayjobs.com, tenant: snapchat, site: snap }
+    - { name: Workday, ats: workday, host: workday.wd5.myworkdayjobs.com, tenant: workday, site: Workday }
+    - { name: Expedia, ats: workday, host: expedia.wd108.myworkdayjobs.com, tenant: expedia, site: search }
+    - { name: Unity, ats: workday, host: unitytech.wd1.myworkdayjobs.com, tenant: unitytech, site: Unity }
 
   startup:
     - { name: OpenAI, ats: ashby, slug: openai }
@@ -251,6 +288,13 @@ companies:
     - { name: Benchling, ats: ashby, slug: benchling }
     - { name: Quora, ats: ashby, slug: quora }
     - { name: Atom Computing, ats: lever, slug: atomcomputing }
+    - { name: Hugging Face, ats: workable, slug: huggingface }
+    - { name: Groq, ats: gem, slug: groq }
+    - { name: Retool, ats: gem, slug: retool }
+    - { name: Clay, ats: ashby, slug: claylabs }
+    - { name: Hippocratic AI, ats: ashby, slug: "Hippocratic AI" }
+    - { name: Skild AI, ats: greenhouse, slug: skildai-careers }
+    - { name: Character.AI, ats: ashby, slug: character }
     # Small startups discovered through HN "Who is hiring?" (more are auto-discovered daily)
     - { name: "9 Mothers", ats: ashby, slug: "9-mothers" }
     - { name: "Ai2 (Allen Institute)", ats: greenhouse, slug: "thealleninstitute" }
@@ -318,11 +362,21 @@ companies:
     - { name: Form Energy, ats: ashby, slug: formenergy }
     - { name: Lightmatter, ats: greenhouse, slug: lightmatter }
     - { name: Generate Biomedicines, ats: greenhouse, slug: generatebiomedicines }
+    - { name: ezCater, ats: greenhouse, slug: ezcaterinc }
+    - { name: Boston Scientific, ats: eightfold, host: bostonscientific.eightfold.ai, domain: bostonscientific.com }
+    - { name: Fidelity Investments, ats: workday, host: fmr.wd1.myworkdayjobs.com, tenant: fmr, site: FidelityCareers }
+    - { name: State Street, ats: workday, host: statestreet.wd1.myworkdayjobs.com, tenant: statestreet, site: Global }
+    - { name: Vertex Pharmaceuticals, ats: workday, host: vrtx.wd501.myworkdayjobs.com, tenant: vrtx, site: Vertex_Careers }
+    - { name: Moderna, ats: workday, host: modernatx.wd1.myworkdayjobs.com, tenant: modernatx, site: M_tx }
+    - { name: Boston Dynamics, ats: workday, host: bostondynamics.wd1.myworkdayjobs.com, tenant: bostondynamics, site: Boston_Dynamics }
+    - { name: Flywire, ats: workday, host: flywire.wd108.myworkdayjobs.com, tenant: flywire, site: flywirecareers }
+    - { name: Rapid7, ats: workday, host: mymoose.wd1.myworkdayjobs.com, tenant: mymoose, site: careers }
+    - { name: Chewy, ats: workday, host: chewy.wd5.myworkdayjobs.com, tenant: chewy, site: External }
 
 # Google and Meta: not scraped (Google's robots.txt and Meta's terms forbid automated collection).
 #   Use their official job-alert emails instead.
-# Not included (no public job feed, or Workday blocks GitHub's servers):
-#   Cursor, Rapid7, Wayfair, Rippling, Retool, MathWorks, Boston Dynamics, Flywire, Akamai
+# Not included: Citadel, Tesla, Etsy (bot walls); Cursor, Wayfair, MathWorks, Deel, Marqeta, Liberty Mutual,
+#   Rivian, Pegasystems (no allowed public feed); Palo Alto Networks (its robots.txt disallows the job site).
 
 # Backup layer: slower, but catches companies you didn't list.
 # (Vansh's list was removed: it re-adds months-old jobs with today's date.)
