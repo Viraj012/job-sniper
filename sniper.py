@@ -350,10 +350,136 @@ def fetch_speedyapply(url, **_):
     return out
 
 
+# ── Hacker News "Ask HN: Who is hiring?" (official public API via Algolia; founders post their own jobs)
+ALGOLIA = "https://hn.algolia.com/api/v1"
+
+_HN_ROLE = re.compile(r"engineer|developer|scientist|swe\b|sde\b|programmer|architect|researcher|"
+                   r"member of technical staff|\bmts\b|founding|intern|new grad|ml\b|\bai\b|devops|sre\b|"
+                   r"full[- ]?stack|back[- ]?end|front[- ]?end|data|designer|manager|lead|head of|"
+                   r"product|analyst|hiring|roles?\b|positions?\b", re.I)
+_HN_REMOTE = re.compile(r"\bremote\b|\bwfh\b|anywhere|distributed", re.I)
+_HN_ONSITE = re.compile(r"\bon[- ]?site\b|\bin[- ]?office\b|\bin[- ]?person\b|\bhybrid\b", re.I)
+_HN_LOC = re.compile(r"\bremote\b|\bonsite\b|\bon-site\b|\bhybrid\b|\b(US|USA|U\.S\.|United States|North America|"
+                  r"NYC|SF|SFBA|Bay Area|New York|San Francisco|Boston|Seattle|Austin|Los Angeles|LA|Chicago|"
+                  r"Denver|Atlanta|Miami|Washington|DC|Cambridge|Palo Alto|Mountain View|Berkeley|Oakland|"
+                  r"Toronto|London|Berlin|Europe|EU|UK|Canada|Remote)\b|,\s*[A-Z]{2}\b", re.I)
+_HN_URL = re.compile(r"https?://|www\.|\.(com|io|ai|co|dev|org|net|so|app)\b", re.I)
+_HN_ATS = re.compile(r"https?://(?:job-boards\.|boards\.)?greenhouse\.io/[\w-]+|https?://jobs\.ashbyhq\.com/[\w.-]+|"
+                  r"https?://jobs\.lever\.co/[\w-]+|https?://apply\.workable\.com/[\w-]+|https?://[\w-]+\.breezy\.hr|"
+                  r"https?://[\w-]+\.recruitee\.com|https?://wellfound\.com/company/[\w-]+|"
+                  r"https?://www\.ycombinator\.com/companies/[\w-]+/jobs", re.I)
+_HN_VISA = re.compile(r"[^.\n|]*\b(visa|h-?1b|sponsor\w*|green card|work authori[sz]ation|"
+                   r"us citizens?(hip)?|security clearance)\b[^.\n|]*", re.I)
+
+
+def _hn_plain(h):
+    h = html.unescape(re.sub(r"(?i)<p>|<br\s*/?>", "\n", h or ""))
+    return re.sub(r"<[^>]+>", "", h).strip()
+
+
+def _hn_current_thread():
+    """Newest 'Ask HN: Who is hiring?' story by user whoishiring (story_id, title)."""
+    r = requests.get(f"{ALGOLIA}/search_by_date", headers=HEADERS, timeout=TIMEOUT,
+                     params={"tags": "story,author_whoishiring", "hitsPerPage": 10})
+    r.raise_for_status()
+    for h in r.json()["hits"]:  # newest first; skip "Who wants to be hired?" and "Freelancer?"
+        if h["title"].lower().startswith("ask hn: who is hiring"):
+            return int(h["objectID"]), h["title"]
+    raise RuntimeError("no 'Who is hiring?' thread found")
+
+
+def _hn_parse(c, story_id):
+    raw = c.get("comment_text") or ""
+    text = _hn_plain(raw)
+    header = text.split("\n", 1)[0].strip()
+    parts = [p.strip() for p in re.split(r"\s*[|•]\s*", header) if p.strip()]
+    company = re.sub(r"\s*\(.*?\)\s*$", "", parts[0]) if parts else ""
+    rest = parts[1:]
+    loc_parts = [p for p in rest if _HN_LOC.search(p) and not _HN_URL.search(p)]
+    role_parts = [p for p in rest if p not in loc_parts and _HN_ROLE.search(p) and not _HN_URL.search(p)
+                  and not _HN_VISA.fullmatch(p)]
+    links = list(dict.fromkeys(html.unescape(u) for u in re.findall(r'href="([^"]+)"', raw)))
+    ats = list(dict.fromkeys(m.group(0) for u in links for m in [_HN_ATS.match(u)] if m))
+    visa = "; ".join(dict.fromkeys(m.group(0).strip() for m in _HN_VISA.finditer(text)))[:300]
+    hn_url = f"https://news.ycombinator.com/item?id={c['objectID']}"
+    return {
+        "id": f"hn-{c['objectID']}",
+        "company": company[:80],
+        "title": (" / ".join(role_parts) or header)[:200],
+        "location": " / ".join(loc_parts)[:200],
+        "url": (ats or links or [hn_url])[0],
+        "posted": datetime.fromtimestamp(c["created_at_i"], tz=timezone.utc),
+        "desc": text,
+        # extras (ignored by code that doesn't know them)
+        "hn_url": hn_url,
+        "remote": bool(_HN_REMOTE.search(header)),
+        "onsite": bool(_HN_ONSITE.search(header)),
+        "visa": visa,
+        "links": links,
+        "ats_links": ats,
+        "thread_id": story_id,
+        "multi_role": True,
+    }
+
+
+def fetch_hn_whoshiring(lookback_hours=72, **_):
+    """Top-level comments in the current 'Ask HN: Who is hiring?' thread from the last N hours.
+
+    One search request per 1000 comments (normally 1). Algolia indexes new HN comments within ~1-3 min.
+    """
+    story_id, _title = _hn_current_thread()
+    since = int(time.time() - lookback_hours * 3600)
+    out, page = [], 0
+    while True:
+        r = requests.get(f"{ALGOLIA}/search_by_date", headers=HEADERS, timeout=TIMEOUT, params={
+            "tags": f"comment,story_{story_id}", "numericFilters": f"created_at_i>{since}",
+            "hitsPerPage": 1000, "page": page})
+        r.raise_for_status()
+        d = r.json()
+        out += [_hn_parse(c, story_id) for c in d["hits"]
+                if c.get("parent_id") == story_id and c.get("comment_text")]  # top-level = job posts
+        page += 1
+        if page >= d.get("nbPages", 0):
+            return out
+
+
+def discover_hn_boards(months=2):
+    """Greenhouse/Ashby/Lever boards linked from recent HN hiring threads -> [[ats, slug, company], ...]."""
+    r = requests.get(f"{ALGOLIA}/search_by_date", headers=HEADERS, timeout=TIMEOUT,
+                     params={"tags": "story,author_whoishiring", "hitsPerPage": 3 * months + 3})
+    r.raise_for_status()
+    threads = [int(h["objectID"]) for h in r.json()["hits"]
+               if h["title"].lower().startswith("ask hn: who is hiring")][:months]
+    pat = re.compile(r"(?:job-boards\.|boards\.)?greenhouse\.io/([\w-]+)|jobs\.ashbyhq\.com/([\w.%-]+)|"
+                     r"jobs\.lever\.co/([\w-]+)", re.I)
+    found = {}
+    for sid in threads:
+        page = 0
+        while True:
+            d = requests.get(f"{ALGOLIA}/search_by_date", headers=HEADERS, timeout=TIMEOUT, params={
+                "tags": f"comment,story_{sid}", "hitsPerPage": 1000, "page": page}).json()
+            for c in d["hits"]:
+                if c.get("parent_id") != sid:
+                    continue
+                company = re.sub(r"\s*\(.*$", "", _hn_plain(c.get("comment_text")).split("|", 1)[0]).strip()[:40]
+                for m in pat.finditer(html.unescape(c.get("comment_text") or "")):
+                    ats = ["greenhouse", "ashby", "lever"][[i for i, g in enumerate(m.groups()) if g][0]]
+                    slug = [g for g in m.groups() if g][0]
+                    if slug.lower() not in ("embed", "j", "v1", "api", "jobs"):
+                        name = company if company and ":" not in company and len(company) <= 30 \
+                            and not company.lower().startswith(("update", "hiring", "we ")) \
+                            else slug.replace("-", " ").title()
+                        found.setdefault((ats, slug.lower()), [ats, slug, name])
+            page += 1
+            if page >= d.get("nbPages", 0):
+                break
+    return list(found.values())
+
+
 FETCHERS = {
     "greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
     "workday": fetch_workday, "eightfold": fetch_eightfold, "amazon": fetch_amazon,
-    "apple": fetch_apple, "adobe": fetch_adobe, "draftkings": fetch_draftkings, "speedyapply": fetch_speedyapply, "simplify": fetch_simplify,
+    "apple": fetch_apple, "adobe": fetch_adobe, "draftkings": fetch_draftkings, "speedyapply": fetch_speedyapply, "hn": fetch_hn_whoshiring, "simplify": fetch_simplify,
 }
 
 
@@ -404,11 +530,18 @@ def in_usa(loc, flt):
     return False
 
 
-def passes(job, flt):
-    t, loc = job["title"], job.get("location") or ""
+def _title_ok(t, flt):
     if flt["include"] and not flt["include"].search(t):
         return False
-    if flt["exclude"] and flt["exclude"].search(t):
+    return not (flt["exclude"] and flt["exclude"].search(t))
+
+
+def passes(job, flt):
+    t, loc = job["title"], job.get("location") or ""
+    if job.get("multi_role"):  # HN posts list several roles: keep the post if any one role fits
+        if not any(_title_ok(part, flt) for part in re.split(r"\s*(?:/|,|;|\band\b|\bor\b)\s*", t) if part):
+            return False
+    elif not _title_ok(t, flt):
         return False
     if loc and not job.get("us") and not in_usa(loc, flt):
         return False
@@ -778,6 +911,22 @@ def main():
             sources.append({**c, "category": category})
     aggregators = [{"ats": "simplify", **a, "category": "aggregator"} for a in cfg.get("aggregators", [])]
 
+    # Auto-discovered startups: boards linked from HN "Who is hiring?" posts (refreshed once a day).
+    if cfg.get("auto_discover_startups", True) and mode != "--test":
+        today = datetime.now(LOCAL_TZ).strftime("%Y-%m-%d")
+        if state.get("_hn_boards_day") != today:
+            try:
+                state["_hn_boards"] = discover_hn_boards()
+                state["_hn_boards_day"] = today
+                print(f"  🔎 HN discovery: {len(state['_hn_boards'])} startup job boards")
+            except Exception as e:  # noqa: BLE001
+                print(f"  ! HN discovery failed: {str(e)[:80]}")
+        known = {(s.get("ats"), str(s.get("slug", "")).lower()) for s in sources}
+        for ats, slug, company in state.get("_hn_boards", []):
+            if (ats, slug.lower()) not in known:
+                sources.append({"name": f"{company} (via HN)", "ats": ats, "slug": slug,
+                                "category": "startup", "quiet": True})
+
     def run(src):
         try:
             jobs, ats = fetch_source(src, state)
@@ -816,6 +965,8 @@ def main():
     for src, jobs, ats, err in results:
         name = src["name"]
         if err:
+            if src.get("quiet"):
+                continue  # auto-discovered board that's gone or renamed: ignore silently
             errors.append(f"{name}: {err}")
             failed_names.append(name)
             print(f"✗ {name:<22} ERROR {str(err)[:90]}")
@@ -836,7 +987,8 @@ def main():
 
         alerts, stale = [], 0
         for j in new:
-            if not is_fresh(j, max_age_lists if src["category"] == "aggregator" else max_age):
+            limit = src.get("max_age_hours") or (max_age_lists if src["category"] == "aggregator" else max_age)
+            if not is_fresh(j, limit):
                 stale += 1  # newly visible but posted long ago (repost, reshuffle, slow aggregator)
                 continue
             j.setdefault("company", name)
@@ -846,7 +998,7 @@ def main():
                 continue  # already caught from the company itself - skip the slow copy
             if src["category"] != "aggregator":
                 caught.add(ck)
-            sections = [src["category"]]
+            sections = [src.get("channel") or src["category"]]
             if src["category"] != "boston" and flt["boston"] and flt["boston"].search(j.get("location") or ""):
                 sections.append("boston")
             alerts.append((j, sections))

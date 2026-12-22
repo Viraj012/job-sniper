@@ -251,6 +251,48 @@ companies:
     - { name: Benchling, ats: ashby, slug: benchling }
     - { name: Quora, ats: ashby, slug: quora }
     - { name: Atom Computing, ats: lever, slug: atomcomputing }
+    # Small startups discovered through HN "Who is hiring?" (more are auto-discovered daily)
+    - { name: "9 Mothers", ats: ashby, slug: "9-mothers" }
+    - { name: "Ai2 (Allen Institute)", ats: greenhouse, slug: "thealleninstitute" }
+    - { name: "Artificial Analysis", ats: ashby, slug: "artificialanalysis" }
+    - { name: "AIUC", ats: ashby, slug: "aiuc" }
+    - { name: "Bonfire Analytics", ats: ashby, slug: "bonfireanalytics" }
+    - { name: "Coast", ats: greenhouse, slug: "coast" }
+    - { name: "Confido", ats: ashby, slug: "confido" }
+    - { name: "Ditto", ats: ashby, slug: "ditto" }
+    - { name: "Duranta", ats: lever, slug: "getduranta" }
+    - { name: "Fig", ats: ashby, slug: "growfig" }
+    - { name: "Footprint", ats: ashby, slug: "footprint" }
+    - { name: "Forus", ats: ashby, slug: "forus" }
+    - { name: "Gauss Labs", ats: lever, slug: "gausslabs" }
+    - { name: "Justworks", ats: greenhouse, slug: "justworks" }
+    - { name: "K2 Space", ats: greenhouse, slug: "k2spacecorporation" }
+    - { name: "LiveKit", ats: ashby, slug: "livekit" }
+    - { name: "Loft Orbital", ats: lever, slug: "loftorbital" }
+    - { name: "Maincode", ats: ashby, slug: "maincode" }
+    - { name: "Middesk", ats: ashby, slug: "middesk" }
+    - { name: "Nango", ats: ashby, slug: "Nango" }
+    - { name: "Navi AI", ats: ashby, slug: "navi" }
+    - { name: "New Lantern", ats: ashby, slug: "newlantern" }
+    - { name: "Obsidian Security", ats: greenhouse, slug: "obsidiansecurity" }
+    - { name: "Odyssey", ats: ashby, slug: "odyssey" }
+    - { name: "Oklo", ats: greenhouse, slug: "oklo" }
+    - { name: "OneCrew", ats: ashby, slug: "onecrew" }
+    - { name: "Oneleet", ats: ashby, slug: "oneleet" }
+    - { name: "Pear VC portfolio", ats: ashby, slug: "Pear-VC" }
+    - { name: "Prior Labs", ats: ashby, slug: "prior-labs" }
+    - { name: "Provectus", ats: lever, slug: "provectus" }
+    - { name: "Radical Numerics", ats: ashby, slug: "radical-numerics" }
+    - { name: "Rebar", ats: ashby, slug: "rebar" }
+    - { name: "Reducto", ats: ashby, slug: "reducto" }
+    - { name: "Reframe Systems", ats: ashby, slug: "reframesystems" }
+    - { name: "Runway", ats: ashby, slug: "runway-ml" }
+    - { name: "SentiLink", ats: ashby, slug: "sentilink" }
+    - { name: "Solace Health", ats: ashby, slug: "Solace" }
+    - { name: "Somana", ats: ashby, slug: "somana.tech" }
+    - { name: "SpruceID", ats: ashby, slug: "spruceid" }
+    - { name: "Tolmo", ats: ashby, slug: "tolmo" }
+    - { name: "Voltai", ats: ashby, slug: "voltai.careers" }
 
   boston:   # Boston-area companies
     - { name: HubSpot, ats: greenhouse, slug: hubspotjobs }
@@ -288,3 +330,5 @@ companies:
 aggregators:
   - { name: Simplify New Grad, url: "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json" }
   - { name: SpeedyApply New Grad, ats: speedyapply, url: "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md" }
+  # Founders post their own openings here (official HN API). Exact timestamps, so treat like an official site.
+  - { name: HN Who's Hiring, ats: hn, channel: startup, max_age_hours: 1, lookback_hours: 6 }
