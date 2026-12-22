@@ -49,6 +49,14 @@ def _ts(value):
         return None
 
 
+def _day(text):
+    """'December 22, 2026' -> date-level datetime (Amazon)."""
+    try:
+        return datetime.strptime(text.strip(), "%B %d, %Y").replace(tzinfo=timezone.utc)
+    except (AttributeError, ValueError):
+        return None
+
+
 def fetch_greenhouse(slug, **_):
     r = requests.get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs", headers=HEADERS, timeout=TIMEOUT)
     r.raise_for_status()
@@ -73,6 +81,7 @@ def fetch_lever(slug, **_):
         "location": (j.get("categories") or {}).get("location", ""),
         "url": j["hostedUrl"],
         "posted": _ts(j.get("createdAt")),
+        "date_is_created": True,  # Lever only exposes creation time, which can predate going live
     } for j in data]
 
 
@@ -141,6 +150,7 @@ def fetch_eightfold(host, domain, pages=6, **_):
                 "location": "; ".join(j.get("locations") or []),
                 "url": f"https://{host}{j.get('positionUrl', '')}",
                 "posted": None,  # postedTs is only a date, so show it as text
+                "posted_day": posted,
                 "posted_text": posted.strftime("%b %d") if posted else "",
             }
         if len(positions) < 10:
@@ -165,6 +175,7 @@ def fetch_amazon(searches=("software engineer",), **_):
                 "location": j.get("normalized_location") or j.get("location", ""),
                 "url": "https://www.amazon.jobs" + j.get("job_path", ""),
                 "posted": None,
+                "posted_day": _day(j.get("posted_date")),
                 "posted_text": j.get("posted_date", ""),
             }
     return list(jobs.values())
@@ -229,6 +240,28 @@ def passes(job, flt):
     if flt["location"] and loc and not flt["location"].search(loc):
         return False
     return True
+
+
+def age_hours(job):
+    """How long ago the company posted this job, in hours (None if the source doesn't say)."""
+    now = datetime.now(timezone.utc)
+    if job.get("posted"):
+        return max(0.0, (now - job["posted"]).total_seconds() / 3600)
+    if job.get("posted_day"):  # date only: same day counts as 0 h, yesterday as 24 h, ...
+        return max(0, (now.date() - job["posted_day"].date()).days) * 24.0
+    m = re.search(r"posted (today|yesterday|(\d+)\+? days? ago)", job.get("posted_text") or "", re.I)  # Workday
+    if m:
+        word = m.group(1).lower()
+        return 0.0 if word == "today" else 24.0 if word == "yesterday" else int(m.group(2)) * 24.0
+    return None
+
+
+def is_fresh(job, max_age_hours):
+    age = age_hours(job)
+    if age is None or not max_age_hours:
+        return True  # unknown date: the job only just appeared on the board, so let it through
+    limit = max(max_age_hours, 14 * 24) if job.get("date_is_created") else max_age_hours
+    return age <= limit
 
 
 def norm(s):
@@ -324,6 +357,7 @@ def main():
         return ping()
     cfg = yaml.safe_load(open(CONFIG_PATH))
     flt = compile_filters(cfg)
+    max_age = cfg.get("max_age_hours", 48)
     state = json.load(open(STATE_PATH)) if os.path.exists(STATE_PATH) else {}
 
     sources = []
@@ -366,8 +400,11 @@ def main():
         seen = set(state.get(key, []))
         new = [j for j in relevant if j["id"] not in seen]
 
-        alerts = []
+        alerts, stale = [], 0
         for j in new:
+            if not is_fresh(j, max_age):
+                stale += 1  # newly visible but posted long ago (repost, reshuffle, slow aggregator)
+                continue
             j.setdefault("company", name)
             j["source_label"] = "Official site" if src["category"] != "aggregator" else name
             ck = norm(j["company"]) + norm(j["title"])
@@ -380,6 +417,8 @@ def main():
                 sections.append("boston")
             alerts.append((j, sections))
 
+        if stale and not first_run:
+            print(f"   ↳ ignored {stale} job(s) that appeared now but were posted over {max_age} h ago")
         if first_run:
             print(f"   ↳ first run for {name}: remembered {len(relevant)} existing jobs silently")
         elif len(alerts) > MAX_ALERTS_PER_SOURCE:
