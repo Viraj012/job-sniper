@@ -13,9 +13,12 @@
 # Find a company's slug: open their careers page, click a job, look at the URL.
 # ─────────────────────────────────────────────────────────────
 
-# Only alert on jobs the company posted within this many hours.
-# Older jobs that newly show up (reposts, board reshuffles, slow job-board copies) are ignored.
-max_age_hours: 24
+# Freshness. The bot checks every 5 min, so real new postings are minutes old when found.
+# Official sites: posted within this many hours. Sites that only publish a date (Amazon, Nvidia,
+# Microsoft, Adobe, Salesforce/Workday) must say "today".
+max_age_hours: 1
+# Job lists (Simplify, Vansh, SpeedyApply) lag behind companies by nature: same-day jobs only.
+job_list_max_age_hours: 12
 
 # Daily report in Discord ("today: N new jobs ...") after this hour, Boston time (0-23)
 daily_summary_hour: 21

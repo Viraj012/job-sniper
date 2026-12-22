@@ -38,6 +38,7 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (personal job alert bot)"}
 TIMEOUT = 45  # Anduril's board is ~2,600 jobs and sometimes slow
 MAX_ALERTS_PER_SOURCE = 25  # protects you from a 300-message spam storm if a board reshuffles IDs
 LOCAL_TZ = ZoneInfo("America/New_York")
+US_PACIFIC = ZoneInfo("America/Los_Angeles")  # last US time zone to change date, so "today" never ends early
 REMOTE = re.compile(r"remote|anywhere|distributed", re.I)
 
 COLORS = {"big_tech": 0x4285F4, "startup": 0x22C55E, "boston": 0xC8102E, "aggregator": 0x9CA3AF}
@@ -419,8 +420,8 @@ def age_hours(job):
     now = datetime.now(timezone.utc)
     if job.get("posted"):
         return max(0.0, (now - job["posted"]).total_seconds() / 3600)
-    if job.get("posted_day"):  # date only: same day counts as 0 h, yesterday as 24 h, ...
-        return max(0, (now.date() - job["posted_day"].date()).days) * 24.0
+    if job.get("posted_day"):  # date only: today counts as 0 h, yesterday as 24 h (US Pacific calendar)
+        return max(0, (now.astimezone(US_PACIFIC).date() - job["posted_day"].date()).days) * 24.0
     m = re.search(r"posted (today|yesterday|(\d+)\+? days? ago)", job.get("posted_text") or "", re.I)  # Workday
     if m:
         word = m.group(1).lower()
@@ -443,6 +444,11 @@ def norm(s):
 # ───────────────────────── notifications ─────────────────────────
 
 def age_text(job):
+    if job.get("posted_day") and not job.get("posted"):  # site publishes a date only
+        age = age_hours(job)
+        return "Today (just appeared)" if age == 0 else "Yesterday" if age == 24 else job["posted_day"].strftime("%b %d")
+    if re.search(r"posted today", job.get("posted_text") or "", re.I):
+        return "Today (just appeared)"
     if job.get("posted"):
         mins = int((datetime.now(timezone.utc) - job["posted"]).total_seconds() // 60)
         if mins < 0:
@@ -766,7 +772,8 @@ def main():
         return ping()
     cfg = yaml.safe_load(open(CONFIG_PATH))
     flt = compile_filters(cfg)
-    max_age = cfg.get("max_age_hours", 24)
+    max_age = cfg.get("max_age_hours", 1)
+    max_age_lists = cfg.get("job_list_max_age_hours", 12)
     state = json.load(open(STATE_PATH)) if os.path.exists(STATE_PATH) else {}
 
     sources = []
@@ -817,7 +824,7 @@ def main():
 
         alerts, stale = [], 0
         for j in new:
-            if not is_fresh(j, max_age):
+            if not is_fresh(j, max_age_lists if src["category"] == "aggregator" else max_age):
                 stale += 1  # newly visible but posted long ago (repost, reshuffle, slow aggregator)
                 continue
             j.setdefault("company", name)
@@ -833,7 +840,7 @@ def main():
             alerts.append((j, sections))
 
         if stale and not first_run:
-            print(f"   ↳ ignored {stale} job(s) that appeared now but were posted over {max_age} h ago")
+            print(f"   ↳ ignored {stale} job(s) that appeared now but weren't posted recently")
         if first_run:
             print(f"   ↳ first run for {name}: remembered {len(relevant)} existing jobs silently")
         elif len(alerts) > MAX_ALERTS_PER_SOURCE:
@@ -847,6 +854,15 @@ def main():
         pending.append((key, seen, {j["id"] for j in keep}))
 
     # Oldest first, freshest last: the newest message in each channel is always the freshest job.
+    merged = {}
+    for j, secs, key in all_alerts:  # same job listed once per location → one alert with all locations
+        k = norm(j["company"]) + norm(j["title"])
+        if k not in merged:
+            merged[k] = (j, secs, key)
+        elif j.get("location") and j["location"] not in (merged[k][0].get("location") or ""):
+            m = merged[k][0]
+            m["location"] = f"{m.get('location') or ''}; {j['location']}".strip("; ")
+    all_alerts = list(merged.values())
     all_alerts.sort(key=lambda a: -(age_hours(a[0]) or 0))
     failed, sent = set(), []
     my_skills = {x.strip().lower() for x in os.getenv("RESUME_SKILLS", "").split(",") if x.strip()}
