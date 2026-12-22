@@ -320,7 +320,8 @@ def fetch_simplify(url, **_):
         "location": "; ".join(j.get("locations") or []),
         "url": j["url"],
         "posted": _ts(j.get("date_posted")),
-    } for j in r.json() if j.get("active") and j.get("is_visible", True)]
+        "closed": not j.get("active"),  # closed listings are kept only to date-check the other lists
+    } for j in r.json() if j.get("is_visible", True)]
 
 
 def fetch_speedyapply(url, **_):
@@ -788,7 +789,23 @@ def main():
     with ThreadPoolExecutor(max_workers=12) as pool:
         results = list(pool.map(run, sources))
     # 2) Aggregators after, so they can be deduped against company hits
-    results += [run(a) for a in aggregators]
+    agg = [run(a) for a in aggregators]
+    # Job lists date a job by when *they* added it, so an old job re-added today looks brand new.
+    # Use the earliest date any list has for the same company + title (closed listings included).
+    earliest = {}
+    for _, jobs, _, err in agg:
+        for j in jobs if not err else []:
+            d = j.get("posted") or j.get("posted_day")
+            k = norm(j.get("company")) + norm(j["title"])
+            if d and (k not in earliest or d < earliest[k]):
+                earliest[k] = d
+    for i, (src, jobs, ats, err) in enumerate(agg):
+        for j in jobs:
+            e = earliest.get(norm(j.get("company")) + norm(j["title"]))
+            if e and e < (j.get("posted") or j.get("posted_day") or e):
+                j["posted"], j["posted_day"] = e, None
+        agg[i] = (src, [j for j in jobs if not j.get("closed")], ats, err)
+    results += agg
 
     caught = set()  # norm(company)+norm(title) caught from official sites this run or earlier
     for key in state.get("_caught", []):

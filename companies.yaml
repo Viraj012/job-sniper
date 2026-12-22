@@ -17,7 +17,7 @@
 # Official sites: posted within this many hours. Sites that only publish a date (Amazon, Nvidia,
 # Microsoft, Adobe, Salesforce/Workday) must say "today".
 max_age_hours: 1
-# Job lists (Simplify, Vansh, SpeedyApply) lag behind companies by nature: same-day jobs only.
+# Job lists (Simplify, SpeedyApply) lag behind companies by nature: same-day jobs only.
 job_list_max_age_hours: 12
 
 # Daily report in Discord ("today: N new jobs ...") after this hour, Boston time (0-23)
@@ -271,8 +271,8 @@ companies:
 #   Cursor, Rapid7, Wayfair, Rippling, Retool, MathWorks, Boston Dynamics, Flywire, Akamai
 
 # Backup layer: slower, but catches companies you didn't list.
+# (Vansh's list was removed: it re-adds months-old jobs with today's date.)
 # Anything already caught from an official site is skipped automatically.
 aggregators:
   - { name: Simplify New Grad, url: "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json" }
-  - { name: Vansh New Grad, url: "https://raw.githubusercontent.com/vanshb03/New-Grad-2027/dev/.github/scripts/listings.json" }
   - { name: SpeedyApply New Grad, ats: speedyapply, url: "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md" }
