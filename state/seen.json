@@ -22,6 +22,7 @@
 "amazonsoftwaredevelopmentengineeramazonleotrustservicesamazonleotrustservices",
 "amazonsoftwaredevelopmentengineeramazonmskmanagedstreamingforkafka",
 "amazonsoftwaredevelopmentengineeramazonquicksuite",
+"amazonsoftwaredevelopmentengineerawsdataservicesearlycareer2027us",
 "amazonsoftwaredevelopmentengineerglacier",
 "amazonsoftwaredevelopmentengineerii",
 "amazonsoftwaredevelopmentengineeriiamazoncompensationtechnology",
@@ -1022,7 +1023,7 @@
 "_hn_boards_day": "2026-12-22",
 "_stats": {
 "alerts": {
-"Amazon": 2,
+"Amazon": 3,
 "Amentum": 3,
 "Apple": 6,
 "Boeing": 2,
@@ -1066,16 +1067,16 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 63,
-"scanned": 37157,
+"runs": 64,
+"scanned": 37159,
 "sections": {
 "aggregator": 26,
-"big_tech": 10
+"big_tech": 11
 }
 },
 "_week": {
 "alerts": {
-"Amazon": 1,
+"Amazon": 2,
 "Amentum": 3,
 "Apple": 5,
 "Boeing": 2,
@@ -1129,6 +1130,12 @@
 "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Herndon/Full-Stack-Software-Developer--TS-SCI-with-Polygraph_RQ234047-1"
 ],
 [
+86,
+"Amazon",
+"Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
+"https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us"
+],
+[
 82,
 "GDIT",
 "Software Engineer-Jr",
@@ -1151,17 +1158,11 @@
 "Apple",
 " Software Development Engineer in Test - Energy Technologies",
 "https://jobs.apple.com/en-us/details/200700248/software-development-engineer-in-test-energy-technologies?team=SFTWR"
-],
-[
-80,
-"Apple",
-"Software Engineer - Device Management & Partners, CoreOS",
-"https://jobs.apple.com/en-us/details/200702580/software-engineer-device-management-partners-coreos?team=SFTWR"
 ]
 ],
 "sections": {
 "aggregator": 26,
-"big_tech": 7
+"big_tech": 8
 },
 "start": "Dec 21",
 "week": "2026-W52"
@@ -4397,7 +4398,8 @@
 "10635341",
 "10635413",
 "10635474",
-"10635999"
+"10635999",
+"10636036"
 ],
 "big_tech:Anduril": [
 "4159543007",
@@ -11533,6 +11535,7 @@
 "/job/Washington---Seattle-Campus/Senior-Manager---Planning---Product-Operations_R-112048",
 "/job/Washington---Seattle-Campus/Senior-Manager--Finance_R-110597",
 "/job/Washington---Seattle-Campus/Senior-Manager--Machine-Learning-Science_R-112125-1",
+"/job/Washington---Seattle-Campus/Senior-Manager--Payment-Strategy---Planning_R-111496",
 "/job/Washington---Seattle-Campus/Senior-Product-Designer---Supply_R-111936",
 "/job/Washington---Seattle-Campus/Senior-Product-Marketing-Manager_R-111692-1",
 "/job/Washington---Seattle-Campus/Senior-Product-Marketing-Manager_R-111886-1",
@@ -25717,6 +25720,7 @@
 "639382",
 "639386",
 "639390",
+"639393",
 "639400",
 "639401",
 "639403",
@@ -29328,7 +29332,10 @@
 "8996086002",
 "8996095002",
 "8996111002",
-"8996112002"
+"8996112002",
+"8997326002",
+"8997957002",
+"8997961002"
 ],
 "startup:Cerebras": [
 "022da778-f070-4f97-9c6b-b2622ef8b7b7",
