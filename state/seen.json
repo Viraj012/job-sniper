@@ -754,8 +754,8 @@
 "DraftKings": 1,
 "Microsoft": 1
 },
-"runs": 41,
-"scanned": 31513,
+"runs": 42,
+"scanned": 31517,
 "sections": {
 "aggregator": 25,
 "big_tech": 4
@@ -6572,6 +6572,7 @@
 "5329100007",
 "5329101007",
 "5329160007",
+"5329163007",
 "5329214007",
 "5329256007",
 "5329257007",
@@ -6658,6 +6659,7 @@
 "5333809007",
 "5333829007",
 "5333837007",
+"5333897007",
 "5333947007",
 "5333962007",
 "5333970007",
@@ -6665,6 +6667,7 @@
 "5333982007",
 "5334019007",
 "5334086007",
+"5334106007",
 "5334165007",
 "5334166007",
 "5334186007",
@@ -6707,7 +6710,9 @@
 "5335070007",
 "5335073007",
 "5335091007",
-"5335093007"
+"5335093007",
+"5335102007",
+"5335110007"
 ],
 "big_tech:Apple": [
 "200671949",
@@ -14532,6 +14537,7 @@
 "big_tech:Salesforce": [
 "/job/Argentina---Buenos-Aires/Senior-Software-Engineering---Industry---Emerging-Solutions_JR368821",
 "/job/Australia---Sydney/Account-Executive---Commercial_JR242535",
+"/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387",
 "/job/Australia---Sydney/Enterprise-Account-Executive_JR313065",
 "/job/Australia---Sydney/SMB---Growth-Account-Executive_JR360034",
 "/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Public-Sector--Nonprofit---Education_JR373344",
@@ -18998,6 +19004,7 @@
 "8995844002",
 "8996123002",
 "8996132002",
+"8996216002",
 "8996267002",
 "8996282002",
 "8996299002",
@@ -19006,6 +19013,7 @@
 "8996335002",
 "8996337002",
 "8996341002",
+"8996358002",
 "8996366002",
 "8997366002",
 "8997532002",
