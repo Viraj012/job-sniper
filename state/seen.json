@@ -41,8 +41,14 @@
 "amazonsoftwaredevengineerkeymanagementservice",
 "amazonsoftwareengineeraimlamazonneurontraining",
 "amazonsolutionsarchitectiiappliedaisolutionspartnergtm",
+"andurilscientificsoftwareengineer",
 "andurilsoftwareengineer",
 "andurilsoftwareengineerairmissiledefense",
+"andurilsoftwareengineerbattlespaceawareness",
+"andurilsoftwareengineerc",
+"andurilsoftwareengineersensorfusion",
+"andurilsoftwareengineertargettracking",
+"andurilsoftwareengineertracking",
 "anthropicanthropicfellowsprogrammlsystemsreinforcementlearning",
 "anthropicappliedaiarchitectbeneficialdeploymentsglobalpublichealth",
 "anthropicappliedaiarchitectbeneficialdeploymentsnonprofits",
@@ -748,8 +754,8 @@
 "DraftKings": 1,
 "Microsoft": 1
 },
-"runs": 39,
-"scanned": 31504,
+"runs": 40,
+"scanned": 31517,
 "sections": {
 "aggregator": 25,
 "big_tech": 4
@@ -6688,7 +6694,18 @@
 "5335023007",
 "5335024007",
 "5335025007",
-"5335034007"
+"5335034007",
+"5335036007",
+"5335042007",
+"5335044007",
+"5335050007",
+"5335051007",
+"5335053007",
+"5335058007",
+"5335061007",
+"5335065007",
+"5335070007",
+"5335073007"
 ],
 "big_tech:Apple": [
 "200671949",
@@ -7745,6 +7762,7 @@
 "8477722",
 "8480111",
 "8485330",
+"8496999",
 "8497265",
 "8498908",
 "8499597",
@@ -9492,6 +9510,7 @@
 "8334997",
 "8337751",
 "8346800",
+"8346902",
 "8347812",
 "8348870",
 "8350225",
@@ -18978,6 +18997,7 @@
 "8996123002",
 "8996132002",
 "8996267002",
+"8996282002",
 "8996299002",
 "8996330002",
 "8996332002",
@@ -20134,7 +20154,8 @@
 "5329515007",
 "5330512007",
 "5331169007",
-"5331186007"
+"5331186007",
+"5334094007"
 ],
 "big_tech:Waymo": [
 "6499165",
@@ -23548,6 +23569,7 @@
 "5515849008",
 "5515865008",
 "5516268008",
+"5517542008",
 "5517700008",
 "5517744008"
 ],
@@ -27317,6 +27339,7 @@
 "0b9e565a-ae5f-40fc-8350-b59f71f76df1",
 "0c190360-7ba6-423d-94da-5ffa33e4ddf3",
 "0c3aa73b-88a5-4d1d-bdab-aea49e214b95",
+"0c82062e-e8d5-44dd-9a32-926b05e437d3",
 "0ca02747-5c97-432b-95c5-4b9099bce992",
 "0caa7bd9-94f8-4d42-bc63-16b3059ad306",
 "0cbc002e-bd6e-4aa3-9dbc-ed7fe59511ea",
@@ -28522,7 +28545,8 @@
 "4417171009",
 "4458342009",
 "4473491009",
-"4563115009"
+"4563115009",
+"4563152009"
 ],
 "startup:PostHog": [
 "1464036f-94d5-4dbd-aef8-fe99246a26d4",
