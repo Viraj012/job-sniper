@@ -13,13 +13,17 @@ Usage:
   python sniper.py --dry-run  # show what WOULD be notified, don't send or save
   python sniper.py --ping     # send a test message to every Discord channel
   python sniper.py --summary  # normal run, then send today's daily report right away
+  python sniper.py --weekly   # normal run, then send this week's report right away
 """
+import hashlib
 import html
 import json
 import os
 import re
 import sys
 import time
+from datetime import timedelta
+from urllib.parse import quote
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
@@ -53,6 +57,14 @@ def _ts(value):
         return datetime.fromisoformat(str(value).replace("Z", "+00:00"))
     except (ValueError, OSError):
         return None
+
+
+def _strip_html(text):
+    text = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", text or "")
+    text = re.sub(r"(?i)<br\s*/?>|</(p|li|div|h\d|ul|ol)>", "\n", text)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", text))
+    text = html.unescape(text)  # some boards double-escape
+    return re.sub(r"[ \t\r\f\v]+", " ", re.sub(r"\n\s*\n+", "\n\n", text)).strip()
 
 
 def _day(text):
@@ -89,6 +101,9 @@ def fetch_lever(slug, **_):
         "url": j["hostedUrl"],
         "posted": _ts(j.get("createdAt")),
         "date_is_created": True,  # Lever only exposes creation time, which can predate going live
+        "desc": "\n\n".join([j.get("descriptionPlain") or ""]
+                            + [f"{x.get('text', '')}\n{_strip_html(x.get('content', ''))}" for x in j.get("lists") or []]
+                            + [j.get("additionalPlain") or ""]),
     } for j in data]
 
 
@@ -104,6 +119,7 @@ def fetch_ashby(slug, **_):
         "posted": _ts(j.get("publishedAt")),
         "pay": ((j.get("compensation") or {}).get("compensationTierSummary")
                 or (j.get("compensation") or {}).get("scrapeableCompensationSalarySummary") or ""),
+        "desc": j.get("descriptionPlain") or "",
     } for j in r.json().get("jobs", []) if j.get("isListed", True)]
 
 
@@ -288,6 +304,8 @@ def fetch_amazon(searches=("software engineer",), **_):
                 "posted": None,
                 "posted_day": _day(j.get("posted_date")),
                 "posted_text": j.get("posted_date", ""),
+                "desc": _strip_html("\n\n".join(j.get(k) or "" for k in
+                                                ("description", "basic_qualifications", "preferred_qualifications"))),
             }
     return list(jobs.values())
 
@@ -433,6 +451,135 @@ def add_pay(job):
         pass
 
 
+def fetch_description(job):
+    """Best-effort full job description for one job we're about to alert on."""
+    if job.get("desc"):
+        return
+    ats, src = job.get("_ats"), job.get("_src") or {}
+    try:
+        if ats == "greenhouse":
+            d = requests.get(job["pay_lookup"], headers=HEADERS, timeout=TIMEOUT).json()
+            job["desc"] = _strip_html(d.get("content", ""))
+        elif ats == "eightfold":
+            pid = job["url"].rstrip("/").rsplit("/", 1)[-1]
+            d = requests.get(f"https://{src['host']}/api/pcsx/position_details",
+                             params={"position_id": pid, "domain": src["domain"], "hl": "en"},
+                             headers={**HEADERS, "Accept": "application/json"}, timeout=TIMEOUT).json()
+            job["desc"] = _strip_html((d.get("data") or {}).get("jobDescription", ""))
+        elif ats == "workday":
+            d = requests.get(f"https://{src['host']}/wday/cxs/{src['tenant']}/{src['site']}{job['id']}",
+                             headers={**HEADERS, "Accept": "application/json"}, timeout=TIMEOUT).json()
+            job["desc"] = _strip_html((d.get("jobPostingInfo") or {}).get("jobDescription", ""))
+        else:  # Apple, Adobe, DraftKings, job-board links: read the posting page itself
+            t = requests.get(job["url"], headers={"User-Agent": BROWSER_UA, "Accept": "text/html"}, timeout=TIMEOUT).text
+            m = re.search(r'__staticRouterHydrationData = JSON\.parse\((".*?")\);', t, re.S)  # Apple
+            if m:
+                found = []
+                def walk(o):
+                    if isinstance(o, dict):
+                        for k, v in o.items():
+                            if k in ("jobSummary", "description", "minimumQualifications", "preferredQualifications",
+                                     "responsibilities", "educationAndExperience", "keyQualifications") \
+                                    and isinstance(v, str) and len(v) > 40:
+                                found.append(v)
+                            else:
+                                walk(v)
+                    elif isinstance(o, list):
+                        for v in o:
+                            walk(v)
+                walk(json.loads(json.loads(m.group(1))))
+                job["desc"] = _strip_html("\n\n".join(found))
+            else:
+                for block in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', t, re.S):
+                    try:
+                        d = json.loads(block)
+                    except ValueError:
+                        continue
+                    d = d[0] if isinstance(d, list) and d else d
+                    if isinstance(d, dict) and d.get("description"):
+                        job["desc"] = _strip_html(d["description"])
+                        break
+                else:
+                    main = re.search(r"(?is)<main[^>]*>(.*)</main>", t)
+                    job["desc"] = _strip_html(main.group(1) if main else t)[:20000]
+    except Exception as e:  # noqa: BLE001  - a missing description must never block an alert
+        print(f"   (no description for {job.get('company')}: {str(e)[:60]})")
+
+
+# Skills/tools we look for in job descriptions. canonical name -> regex
+TECH = {
+    "Python": r"\bpython\b", "Java": r"\bjava\b(?!script)", "Go": r"\bgolang\b|\bgo\b(?= ?(?:,|/|and|or|\)|lang))",
+    "C++": r"c\+\+", "C#": r"c#|\.net\b", ".NET": r"\.net\b|asp\.net", "TypeScript": r"typescript",
+    "JavaScript": r"javascript|\bnode(?:\.?js)?\b", "Rust": r"\brust\b", "Kotlin": r"\bkotlin\b", "Swift": r"\bswift\b",
+    "Scala": r"\bscala\b", "Ruby": r"\bruby\b|\brails\b", "SQL": r"\bsql\b", "React": r"\breact\b",
+    "Spring": r"\bspring\b", "gRPC": r"\bgrpc\b", "REST APIs": r"\brest(?:ful)?\b", "GraphQL": r"graphql",
+    "Microservices": r"micro-?services", "Distributed systems": r"distributed systems?",
+    "Kafka": r"\bkafka\b", "Event-driven": r"event[- ]driven|message queues?|pub/?sub",
+    "PostgreSQL": r"postgres", "MySQL": r"mysql", "MongoDB": r"mongo", "Redis": r"\bredis\b",
+    "NoSQL": r"nosql|dynamodb|cassandra|cosmos", "BigQuery": r"bigquery", "Snowflake": r"\bsnowflake\b",
+    "Databricks": r"databricks", "Spark": r"\bspark\b", "Airflow": r"airflow", "ETL / data pipelines": r"\betl\b|data pipelines?",
+    "AWS": r"\baws\b|amazon web services", "Azure": r"\bazure\b", "GCP": r"\bgcp\b|google cloud",
+    "Docker": r"docker|containers?\b", "Kubernetes": r"kubernetes|\bk8s\b|\baks\b|\beks\b|\bgke\b",
+    "Terraform": r"terraform|infrastructure as code", "CI/CD": r"ci/cd|continuous (integration|delivery|deployment)",
+    "Linux": r"\blinux\b|\bunix\b", "Git": r"\bgit\b", "Testing": r"unit test|integration test|test[- ]driven|\btdd\b",
+    "Machine learning": r"machine learning|\bml\b", "LLMs": r"\bllms?\b|large language model|genai|generative ai",
+    "PyTorch": r"pytorch", "TensorFlow": r"tensorflow", "MLOps": r"mlops|model deployment",
+    "eBPF": r"ebpf", "Security": r"\bsecurity\b", "Observability": r"observability|monitoring|prometheus|grafana|datadog",
+    "System design": r"system design|scalab", "Concurrency": r"concurren|multi-?thread",
+}
+TECH_RX = {k: re.compile(v, re.I) for k, v in TECH.items()}
+
+
+def analyze(job, my_skills):
+    """Adds match % / missing skills / required years from the job description."""
+    desc = job.get("desc") or ""
+    if not desc:
+        return
+    wanted = [k for k, rx in TECH_RX.items() if rx.search(desc)]
+    if my_skills and len(wanted) >= 3:
+        have = [k for k in wanted if k.lower() in my_skills]
+        job["match"] = round(100 * len(have) / len(wanted))
+        job["missing"] = [k for k in wanted if k.lower() not in my_skills][:6]
+    years = [int(a) for a in re.findall(r"(\d{1,2})\s*\+?\s*(?:(?:-|–|to)\s*\d{1,2}\s*)?\+?\s*years?(?:[^.\n]{0,60})experience",
+                                           desc, re.I) if 0 < int(a) <= 15]
+    if years:
+        job["years"] = min(years)
+
+
+def job_key(job):
+    return hashlib.sha1(f"{job['company']}|{job['id']}".encode()).hexdigest()[:12]
+
+
+def tracker_post(jobs):
+    """Log alerted jobs to the Google Sheet tracker."""
+    url, key = os.getenv("TRACKER_URL"), os.getenv("TRACKER_KEY")
+    if not (url and key and jobs):
+        return
+    rows = [{
+        "id": job_key(j), "found": datetime.now(LOCAL_TZ).strftime("%Y-%m-%d %H:%M"), "company": j["company"],
+        "title": j["title"], "location": (j.get("location") or "")[:200], "pay": j.get("pay", ""),
+        "match": j.get("match", ""), "missing": ", ".join(j.get("missing", [])),
+        "years": f"{j['years']}+ yrs" if j.get("years") else "", "section": j.get("_section", ""),
+        "url": j["url"],
+    } for j in jobs]
+    try:
+        r = requests.post(url, json={"key": key, "jobs": rows}, timeout=60)
+        r.raise_for_status()
+        print(f"  📒 logged {len(rows)} job(s) to the tracker")
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! tracker update failed: {str(e)[:80]}")
+
+
+def tracker_stats():
+    url, key = os.getenv("TRACKER_URL"), os.getenv("TRACKER_KEY")
+    if not (url and key):
+        return None
+    try:
+        return requests.get(url, params={"a": "stats", "k": key}, timeout=60).json()
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def is_hot(job):
     age = age_hours(job)
     return age is not None and age < 1 and job.get("posted") is not None
@@ -445,6 +592,11 @@ def discord_send(webhook, job, section, mention=False):
     ]
     if job.get("pay"):
         fields.append({"name": "💰 Pay", "value": job["pay"][:200], "inline": True})
+    if job.get("match") is not None:
+        miss = f"\nMissing: {', '.join(job['missing'])}" if job.get("missing") else ""
+        fields.append({"name": "🎯 Resume match", "value": f"**{job['match']}%**{miss}"[:1000], "inline": True})
+    if job.get("years"):
+        fields.append({"name": "📅 Experience", "value": f"{job['years']}+ years", "inline": True})
     fields.append({"name": "🔗 Source", "value": job["source_label"], "inline": True})
     embed = {
         "title": (("🔥 " if is_hot(job) else "") + job["title"])[:250],
@@ -455,6 +607,16 @@ def discord_send(webhook, job, section, mention=False):
         "footer": {"text": "Apply fast 🏃"},
     }
     payload = {"embeds": [embed]}
+    buttons = [{"type": 2, "style": 5, "label": "Apply", "emoji": {"name": "🚀"}, "url": job["url"][:512]}]
+    turl, tkey = os.getenv("TRACKER_URL"), os.getenv("TRACKER_KEY")
+    if turl and tkey:
+        k = job_key(job)
+        buttons += [
+            {"type": 2, "style": 5, "label": "Applied", "emoji": {"name": "✅"},
+             "url": f"{turl}?a=applied&id={k}&k={quote(tkey)}"},
+        ]
+    payload["components"] = [{"type": 1, "components": buttons}]
+    webhook = webhook + ("&" if "?" in webhook else "?") + "with_components=true"
     if mention:  # early-career roles: @everyone forces a phone notification even in a muted channel
         payload["content"] = "@everyone 🎓 Early-career role"
         payload["allowed_mentions"] = {"parse": ["everyone"]}
@@ -494,6 +656,33 @@ def notify(job, sections, mention=False):
             print(f"  ! notify failed ({section}): {str(e).split(' for url')[0]}")
         time.sleep(0.4)
     return ok
+
+
+def send_weekly(wk, tstats):
+    hook = (os.getenv("DISCORD_WEBHOOK_SUMMARY") or os.getenv("DISCORD_WEBHOOK_DEFAULT")
+            or os.getenv("DISCORD_WEBHOOK_AGGREGATOR"))
+    if not hook:
+        return
+    total = sum(wk["alerts"].values())
+    lines = [f"**{total} new job{'s' if total != 1 else ''}** this week"]
+    if total:
+        lines.append(" · ".join(f"{SECTION_NAMES[k]} {v}" for k, v in wk["sections"].items() if k in SECTION_NAMES))
+        top = sorted(wk["alerts"].items(), key=lambda kv: -kv[1])[:8]
+        lines.append("**Most hiring:** " + ", ".join(f"{c} {n}" for c, n in top))
+    if wk["best"]:
+        lines.append("\n**Best matches for your resume:**")
+        lines += [f"• {m}%  [{c}: {t}]({u})" for m, c, t, u in wk["best"][:5]]
+    if tstats:
+        lines.append(f"\n**Your applications:** {tstats.get('applied_week', 0)} this week · "
+                     f"{tstats.get('applied_total', 0)} total")
+        pipeline = " · ".join(f"{k} {v}" for k, v in (tstats.get("by_status") or {}).items()
+                              if k not in ("New", "Applied") and v)
+        if pipeline:
+            lines.append(f"**Pipeline:** {pipeline}")
+    embed = {"title": f"🗓️ Weekly report · week of {wk['start']}", "description": "\n".join(lines)[:4000],
+             "color": 0x8B5CF6}
+    requests.post(hook, json={"embeds": [embed]}, timeout=TIMEOUT).raise_for_status()
+    print("  🗓️ weekly report sent")
 
 
 def send_summary(st):
@@ -587,6 +776,8 @@ def main():
             print(f"✗ {name:<22} ERROR {str(err)[:90]}")
             continue
         relevant = [j for j in jobs if passes(j, flt)]
+        for j in relevant:
+            j["_src"], j["_ats"] = src, ats
         ok_sources += src["category"] != "aggregator"
         scanned += len(jobs)
         print(f"✓ {name:<22} {ats:<10} {len(jobs):>5} jobs, {len(relevant):>4} match filters")
@@ -632,13 +823,26 @@ def main():
     # Oldest first, freshest last: the newest message in each channel is always the freshest job.
     all_alerts.sort(key=lambda a: -(age_hours(a[0]) or 0))
     failed, sent = set(), []
+    my_skills = {x.strip().lower() for x in os.getenv("RESUME_SKILLS", "").split(",") if x.strip()}
+    if mode != "--test" and all_alerts:
+        def prep(a):
+            j = a[0]
+            j["_section"] = a[1][0]
+            fetch_description(j)
+            add_pay(j)
+            analyze(j, my_skills)
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            list(pool.map(prep, all_alerts))
+        if mode != "--dry-run":
+            tracker_post([a[0] for a in all_alerts])  # log first, so the Applied button works right away
     if mode != "--test":
         for j, sections, key in all_alerts:
             total_new += 1
-            add_pay(j)
             mention = bool(flt["priority"] and flt["priority"].search(j["title"]))
             print(f"   🆕 [{'/'.join(sections)}] {j['company']}: {j['title']} ({age_text(j)})"
-                  f"{'  💰 ' + j['pay'] if j.get('pay') else ''}{'  🎓' if mention else ''}")
+                  f"{'  💰 ' + j['pay'] if j.get('pay') else ''}"
+                  f"{'  🎯 ' + str(j['match']) + '%' if j.get('match') is not None else ''}"
+                  f"{'  📅 ' + str(j['years']) + '+ yrs' if j.get('years') else ''}{'  🎓' if mention else ''}")
             if mode == "--dry-run":
                 continue
             if notify(j, sections, mention):
@@ -672,6 +876,28 @@ def main():
             except Exception as e:  # noqa: BLE001
                 print(f"  ! daily summary failed: {str(e).split(' for url')[0]}")
         state["_stats"] = st
+
+        # weekly report: counts per ISO week (Mon-Sun), sent once on Sunday after weekly_report_hour
+        wk_id = now_local.strftime("%G-W%V")
+        wk = state.get("_week") or {}
+        if wk.get("week") != wk_id:
+            wk = {"week": wk_id, "start": (now_local - timedelta(days=now_local.weekday())).strftime("%b %d"),
+                  "alerts": {}, "sections": {}, "best": []}
+        for j, sections in sent:
+            wk["alerts"][j["company"]] = wk["alerts"].get(j["company"], 0) + 1
+            wk["sections"][sections[0]] = wk["sections"].get(sections[0], 0) + 1
+            if j.get("match") is not None:
+                wk["best"].append([j["match"], j["company"], j["title"][:80], j["url"][:300]])
+        wk["best"] = sorted(wk["best"], key=lambda b: -b[0])[:10]
+        due = (now_local.weekday() == 6 and now_local.hour >= cfg.get("weekly_report_hour", 18)
+               and not wk.get("sent"))
+        if mode == "--weekly" or due:
+            try:
+                send_weekly(wk, tracker_stats())
+                wk["sent"] = wk.get("sent") or due
+            except Exception as e:  # noqa: BLE001
+                print(f"  ! weekly report failed: {str(e)[:80]}")
+        state["_week"] = wk
         state["_caught"] = sorted(caught)[-20000:]
         os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
         with open(STATE_PATH, "w") as f:
