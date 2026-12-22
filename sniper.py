@@ -323,10 +323,36 @@ def fetch_simplify(url, **_):
     } for j in r.json() if j.get("active") and j.get("is_visible", True)]
 
 
+def fetch_speedyapply(url, **_):
+    """speedyapply's GitHub new-grad tables (links go straight to company career sites)."""
+    r = requests.get(url, headers=HEADERS, timeout=60)
+    r.raise_for_status()
+    today = datetime.now(timezone.utc)
+    out = []
+    for line in r.text.splitlines():
+        if not line.startswith("| <a"):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) not in (5, 6):  # FAANG/Quant tables have a salary column, "Other" doesn't
+            continue
+        pay = cells[3] if len(cells) == 6 else ""
+        link = re.search(r'href="([^"]+)"', cells[-2])
+        age = re.match(r"(\d+)\s*([dhw])", cells[-1])
+        if not (link and age):
+            continue
+        age_days = int(age.group(1)) * {"h": 0, "d": 1, "w": 7}[age.group(2)]
+        url = html.unescape(link.group(1))
+        out.append({"id": url, "company": _strip_html(cells[0]), "title": _strip_html(cells[1]),
+                    "location": _strip_html(cells[2]), "url": url, "pay": pay if "$" in pay else "",
+                    "posted": None, "posted_day": _midnight(today - timedelta(days=age_days)),
+                    "posted_text": f"{age.group(0)} ago"})
+    return out
+
+
 FETCHERS = {
     "greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
     "workday": fetch_workday, "eightfold": fetch_eightfold, "amazon": fetch_amazon,
-    "apple": fetch_apple, "adobe": fetch_adobe, "draftkings": fetch_draftkings, "simplify": fetch_simplify,
+    "apple": fetch_apple, "adobe": fetch_adobe, "draftkings": fetch_draftkings, "speedyapply": fetch_speedyapply, "simplify": fetch_simplify,
 }
 
 
@@ -747,7 +773,7 @@ def main():
     for category, companies in cfg.get("companies", {}).items():
         for c in companies or []:
             sources.append({**c, "category": category})
-    aggregators = [{**a, "category": "aggregator", "ats": "simplify"} for a in cfg.get("aggregators", [])]
+    aggregators = [{"ats": "simplify", **a, "category": "aggregator"} for a in cfg.get("aggregators", [])]
 
     def run(src):
         try:

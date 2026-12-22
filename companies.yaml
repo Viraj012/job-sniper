@@ -131,6 +131,31 @@ companies:
     - { name: Waymo, ats: greenhouse, slug: waymo }
     - { name: Samsara, ats: greenhouse, slug: samsara }
     - { name: Anduril, ats: greenhouse, slug: andurilindustries }
+    - { name: SpaceX, ats: greenhouse, slug: spacex }
+    - { name: Roblox, ats: greenhouse, slug: roblox }
+    - { name: Discord, ats: greenhouse, slug: discord }
+    - { name: Twitch, ats: greenhouse, slug: twitch }
+    - { name: Affirm, ats: greenhouse, slug: affirm }
+    - { name: Chime, ats: greenhouse, slug: chime }
+    - { name: SoFi, ats: greenhouse, slug: sofi }
+    - { name: Asana, ats: greenhouse, slug: asana }
+    - { name: Gusto, ats: greenhouse, slug: gusto }
+    - { name: Carta, ats: greenhouse, slug: carta }
+    - { name: Flexport, ats: greenhouse, slug: flexport }
+    - { name: Navan, ats: greenhouse, slug: tripactions }
+    - { name: Lucid Motors, ats: greenhouse, slug: lucidmotors }
+    - { name: Zoox, ats: lever, slug: zoox }
+    - { name: Nuro, ats: greenhouse, slug: nuro }
+    - { name: Verkada, ats: greenhouse, slug: verkada }
+    - { name: CoreWeave, ats: greenhouse, slug: coreweave }
+    - { name: Oscar Health, ats: greenhouse, slug: oscar }
+    - { name: Grafana Labs, ats: greenhouse, slug: grafanalabs }
+    - { name: Fivetran, ats: greenhouse, slug: fivetran }
+    - { name: Wiz, ats: greenhouse, slug: wizinc }
+    - { name: Faire, ats: greenhouse, slug: faire }
+    - { name: Nextdoor, ats: greenhouse, slug: nextdoor }
+    - { name: Gopuff, ats: lever, slug: gopuff }
+    - { name: Relativity Space, ats: greenhouse, slug: relativity }
 
   startup:
     - { name: OpenAI, ats: ashby, slug: openai }
@@ -158,6 +183,53 @@ companies:
     - { name: Modal, ats: ashby, slug: modal }
     - { name: Together AI, ats: greenhouse, slug: togetherai }
     - { name: ElevenLabs, ats: ashby, slug: elevenlabs }
+    - { name: Cognition, ats: ashby, slug: cognition }
+    - { name: LangChain, ats: ashby, slug: langchain }
+    - { name: Lambda, ats: ashby, slug: lambda }
+    - { name: Crusoe, ats: ashby, slug: crusoe }
+    - { name: Cerebras, ats: ashby, slug: cerebras }
+    - { name: SambaNova, ats: greenhouse, slug: sambanovasystems }
+    - { name: Baseten, ats: ashby, slug: baseten }
+    - { name: Fireworks AI, ats: ashby, slug: fireworks }
+    - { name: Anyscale, ats: ashby, slug: anyscale }
+    - { name: ClickHouse, ats: ashby, slug: clickhouse }
+    - { name: Supabase, ats: ashby, slug: supabase }
+    - { name: Temporal, ats: ashby, slug: temporal }
+    - { name: Tailscale, ats: greenhouse, slug: tailscale }
+    - { name: Chainguard, ats: greenhouse, slug: chainguard }
+    - { name: Snyk, ats: ashby, slug: snyk }
+    - { name: Vanta, ats: ashby, slug: vanta }
+    - { name: Sigma Computing, ats: greenhouse, slug: sigmacomputing }
+    - { name: Hex, ats: ashby, slug: hex }
+    - { name: Astronomer, ats: ashby, slug: astronomer }
+    - { name: Airbyte, ats: ashby, slug: airbyte }
+    - { name: Cockroach Labs, ats: greenhouse, slug: cockroachlabs }
+    - { name: PlanetScale, ats: greenhouse, slug: planetscale }
+    - { name: Sentry, ats: ashby, slug: sentry }
+    - { name: Resend, ats: ashby, slug: resend }
+    - { name: PostHog, ats: ashby, slug: posthog }
+    - { name: Webflow, ats: ashby, slug: webflow }
+    - { name: Writer, ats: ashby, slug: writer }
+    - { name: Deepgram, ats: ashby, slug: deepgram }
+    - { name: AssemblyAI, ats: greenhouse, slug: assemblyai }
+    - { name: Abridge, ats: ashby, slug: abridge }
+    - { name: Ambience Healthcare, ats: ashby, slug: ambiencehealthcare }
+    - { name: Suno, ats: ashby, slug: suno }
+    - { name: Pika, ats: ashby, slug: pika }
+    - { name: Luma AI, ats: ashby, slug: lumaai }
+    - { name: Granola, ats: ashby, slug: granola }
+    - { name: Physical Intelligence, ats: ashby, slug: physicalintelligence }
+    - { name: Figure AI, ats: greenhouse, slug: figureai }
+    - { name: Agility Robotics, ats: greenhouse, slug: agilityrobotics }
+    - { name: Saronic, ats: ashby, slug: saronic }
+    - { name: Zip, ats: ashby, slug: zip }
+    - { name: Wealthsimple, ats: ashby, slug: wealthsimple }
+    - { name: Headway, ats: ashby, slug: headway }
+    - { name: Ro, ats: lever, slug: ro }
+    - { name: Arcadia, ats: lever, slug: arcadia }
+    - { name: Benchling, ats: ashby, slug: benchling }
+    - { name: Quora, ats: ashby, slug: quora }
+    - { name: Atom Computing, ats: lever, slug: atomcomputing }
 
   boston:   # Boston-area companies
     - { name: HubSpot, ats: greenhouse, slug: hubspotjobs }
@@ -173,6 +245,16 @@ companies:
     - { name: Motional, ats: greenhouse, slug: motional }
     - { name: Ginkgo Bioworks, ats: greenhouse, slug: ginkgobioworks }
     - { name: Cambridge Mobile Telematics, ats: greenhouse, slug: cmt }
+    - { name: CarGurus, ats: greenhouse, slug: cargurus }
+    - { name: Hopper, ats: ashby, slug: hopper }
+    - { name: Tulip, ats: greenhouse, slug: tulip }
+    - { name: Salsify, ats: greenhouse, slug: salsify }
+    - { name: Locus Robotics, ats: greenhouse, slug: locusrobotics }
+    - { name: Cohere Health, ats: greenhouse, slug: coherehealth }
+    - { name: Commonwealth Fusion, ats: lever, slug: cfsenergy }
+    - { name: Form Energy, ats: ashby, slug: formenergy }
+    - { name: Lightmatter, ats: greenhouse, slug: lightmatter }
+    - { name: Generate Biomedicines, ats: greenhouse, slug: generatebiomedicines }
 
 # Google and Meta: not scraped (Google's robots.txt and Meta's terms forbid automated collection).
 #   Use their official job-alert emails instead.
@@ -183,3 +265,5 @@ companies:
 # Anything already caught from an official site is skipped automatically.
 aggregators:
   - { name: Simplify New Grad, url: "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json" }
+  - { name: Vansh New Grad, url: "https://raw.githubusercontent.com/vanshb03/New-Grad-2027/dev/.github/scripts/listings.json" }
+  - { name: SpeedyApply New Grad, ats: speedyapply, url: "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md" }
