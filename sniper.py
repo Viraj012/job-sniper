@@ -15,7 +15,6 @@ Usage:
   python sniper.py --summary  # normal run, then send today's daily report right away
   python sniper.py --weekly   # normal run, then send this week's report right away
 """
-import hashlib
 import html
 import json
 import os
@@ -23,7 +22,6 @@ import re
 import sys
 import time
 from datetime import timedelta
-from urllib.parse import quote
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
@@ -578,40 +576,6 @@ def analyze(job, my_skills):
         job["years"] = min(years)
 
 
-def job_key(job):
-    return hashlib.sha1(f"{job['company']}|{job['id']}".encode()).hexdigest()[:12]
-
-
-def tracker_post(jobs):
-    """Log alerted jobs to the Google Sheet tracker."""
-    url, key = os.getenv("TRACKER_URL"), os.getenv("TRACKER_KEY")
-    if not (url and key and jobs):
-        return
-    rows = [{
-        "id": job_key(j), "found": datetime.now(LOCAL_TZ).strftime("%Y-%m-%d %H:%M"), "company": j["company"],
-        "title": j["title"], "location": (j.get("location") or "")[:200], "pay": j.get("pay", ""),
-        "match": j.get("match", ""), "missing": ", ".join(j.get("missing", [])),
-        "years": f"{j['years']}+ yrs" if j.get("years") else "", "section": j.get("_section", ""),
-        "url": j["url"],
-    } for j in jobs]
-    try:
-        r = requests.post(url, json={"key": key, "jobs": rows}, timeout=60)
-        r.raise_for_status()
-        print(f"  📒 logged {len(rows)} job(s) to the tracker")
-    except Exception as e:  # noqa: BLE001
-        print(f"  ! tracker update failed: {str(e)[:80]}")
-
-
-def tracker_stats():
-    url, key = os.getenv("TRACKER_URL"), os.getenv("TRACKER_KEY")
-    if not (url and key):
-        return None
-    try:
-        return requests.get(url, params={"a": "stats", "k": key}, timeout=60).json()
-    except Exception:  # noqa: BLE001
-        return None
-
-
 def is_hot(job):
     age = age_hours(job)
     return age is not None and age < 1 and job.get("posted") is not None
@@ -640,13 +604,6 @@ def discord_send(webhook, job, section, mention=False):
     }
     payload = {"embeds": [embed]}
     buttons = [{"type": 2, "style": 5, "label": "Apply", "emoji": {"name": "🚀"}, "url": job["url"][:512]}]
-    turl, tkey = os.getenv("TRACKER_URL"), os.getenv("TRACKER_KEY")
-    if turl and tkey:
-        k = job_key(job)
-        buttons += [
-            {"type": 2, "style": 5, "label": "Applied", "emoji": {"name": "✅"},
-             "url": f"{turl}?a=applied&id={k}&k={quote(tkey)}"},
-        ]
     payload["components"] = [{"type": 1, "components": buttons}]
     webhook = webhook + ("&" if "?" in webhook else "?") + "with_components=true"
     if mention:  # early-career roles: @everyone forces a phone notification even in a muted channel
@@ -690,7 +647,7 @@ def notify(job, sections, mention=False):
     return ok
 
 
-def send_weekly(wk, tstats):
+def send_weekly(wk):
     hook = (os.getenv("DISCORD_WEBHOOK_SUMMARY") or os.getenv("DISCORD_WEBHOOK_DEFAULT")
             or os.getenv("DISCORD_WEBHOOK_AGGREGATOR"))
     if not hook:
@@ -704,13 +661,6 @@ def send_weekly(wk, tstats):
     if wk["best"]:
         lines.append("\n**Best matches for your resume:**")
         lines += [f"• {m}%  [{c}: {t}]({u})" for m, c, t, u in wk["best"][:5]]
-    if tstats:
-        lines.append(f"\n**Your applications:** {tstats.get('applied_week', 0)} this week · "
-                     f"{tstats.get('applied_total', 0)} total")
-        pipeline = " · ".join(f"{k} {v}" for k, v in (tstats.get("by_status") or {}).items()
-                              if k not in ("New", "Applied") and v)
-        if pipeline:
-            lines.append(f"**Pipeline:** {pipeline}")
     embed = {"title": f"🗓️ Weekly report · week of {wk['start']}", "description": "\n".join(lines)[:4000],
              "color": 0x8B5CF6}
     requests.post(hook, json={"embeds": [embed]}, timeout=TIMEOUT).raise_for_status()
@@ -875,8 +825,6 @@ def main():
             analyze(j, my_skills)
         with ThreadPoolExecutor(max_workers=6) as pool:
             list(pool.map(prep, all_alerts))
-        if mode != "--dry-run":
-            tracker_post([a[0] for a in all_alerts])  # log first, so the Applied button works right away
     if mode != "--test":
         for j, sections, key in all_alerts:
             total_new += 1
@@ -935,7 +883,7 @@ def main():
                and not wk.get("sent"))
         if mode == "--weekly" or due:
             try:
-                send_weekly(wk, tracker_stats())
+                send_weekly(wk)
                 wk["sent"] = wk.get("sent") or due
             except Exception as e:  # noqa: BLE001
                 print(f"  ! weekly report failed: {str(e)[:80]}")

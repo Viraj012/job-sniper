@@ -46,8 +46,6 @@ jobs:
           DISCORD_WEBHOOK_AGGREGATOR: ${{ secrets.DISCORD_WEBHOOK_AGGREGATOR }}
           DISCORD_WEBHOOK_DEFAULT:    ${{ secrets.DISCORD_WEBHOOK_DEFAULT }}
           DISCORD_WEBHOOK_SUMMARY:    ${{ secrets.DISCORD_WEBHOOK_SUMMARY }}
-          TRACKER_URL:                ${{ secrets.TRACKER_URL }}
-          TRACKER_KEY:                ${{ secrets.TRACKER_KEY }}
           RESUME_SKILLS:              ${{ secrets.RESUME_SKILLS }}
           TELEGRAM_BOT_TOKEN:         ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID:           ${{ secrets.TELEGRAM_CHAT_ID }}
