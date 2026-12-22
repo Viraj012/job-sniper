@@ -712,14 +712,15 @@
 ],
 "_stats": {
 "alerts": {},
-"companies": 63,
+"companies": 62,
 "date": "2026-12-22",
 "errors": {
+"Anduril": 1,
 "DraftKings": 1,
 "Microsoft": 1
 },
-"runs": 6,
-"scanned": 17516,
+"runs": 7,
+"scanned": 14871,
 "sections": {}
 },
 "aggregator:Simplify New Grad": [
@@ -13070,6 +13071,7 @@
 "0a177813-45f4-4c72-82f5-50ffe69af39d",
 "0bc4957d-5504-417f-89d3-65cd3c843ac1",
 "0cf19dbd-bfa9-425f-a357-e2bd874bb489",
+"0ec580d5-8964-4b45-a3a9-56e55d294034",
 "0ef0a9f8-33ac-4360-a833-f8ce8e108a31",
 "10306789-4fd5-4f1d-90aa-8132c2df2848",
 "14aef6d9-763e-4f56-a498-206fb31dd0c6",
