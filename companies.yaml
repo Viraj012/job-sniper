@@ -57,6 +57,7 @@ filters:
     - '\bfellow\b'
     - '\bhead of\b'
     - '\barchitect\b'
+    - \bsales\b|account executive|business development|marketing|recruit|customer success|people partner|counsel|paralegal|accountant   # non-engineering roles that say "New Grad"
   # USA only. A job passes if ANY of its locations is in the US.
   location_include:
     - united states
