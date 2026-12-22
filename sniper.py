@@ -271,8 +271,30 @@ def notify(job, sections):
 
 # ───────────────────────── main ─────────────────────────
 
+def ping():
+    """Send one test alert to every configured Discord channel (run via the Actions 'ping' option)."""
+    failed = 0
+    for section in COLORS:
+        hook = os.getenv(f"DISCORD_WEBHOOK_{section.upper()}")
+        if not hook:
+            print(f"- {section:<11} no webhook secret set")
+            continue
+        test = {"company": "Job Sniper", "title": f"✅ Test alert: {SECTION_NAMES[section]} channel is connected",
+                "url": "https://github.com", "location": "Your phone", "posted": datetime.now(timezone.utc),
+                "source_label": "Test"}
+        try:
+            discord_send(hook, test, section)
+            print(f"✓ {section:<11} sent")
+        except Exception as e:  # noqa: BLE001
+            failed += 1
+            print(f"✗ {section:<11} FAILED: {str(e).split(' for url')[0]}")  # never print the webhook URL
+    sys.exit(1 if failed else 0)
+
+
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else ""
+    if mode == "--ping":
+        return ping()
     cfg = yaml.safe_load(open(CONFIG_PATH))
     flt = compile_filters(cfg)
     state = json.load(open(STATE_PATH)) if os.path.exists(STATE_PATH) else {}

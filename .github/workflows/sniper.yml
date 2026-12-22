@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "*/5 * * * *"   # every 5 min (GitHub's minimum; runs can drift a few minutes under load)
   workflow_dispatch:         # "Run workflow" button for manual runs
+    inputs:
+      ping:
+        description: "Only send a test message to each Discord channel"
+        type: boolean
+        default: false
 
 permissions:
   contents: write            # lets the bot save state/seen.json back to the repo
@@ -32,8 +37,9 @@ jobs:
           DISCORD_WEBHOOK_DEFAULT:    ${{ secrets.DISCORD_WEBHOOK_DEFAULT }}
           TELEGRAM_BOT_TOKEN:         ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID:           ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python sniper.py
+        run: python sniper.py ${{ inputs.ping && '--ping' || '' }}
       - name: Save what we've seen
+        if: ${{ !inputs.ping }}
         run: |
           git config user.name  "job-sniper-bot"
           git config user.email "job-sniper-bot@users.noreply.github.com"
