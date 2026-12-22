@@ -31,6 +31,8 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main          # latest state, not the commit from when this run was queued
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -56,4 +58,10 @@ jobs:
           git config user.name  "job-sniper-bot"
           git config user.email "job-sniper-bot@users.noreply.github.com"
           git add state/seen.json
-          git diff --cached --quiet || (git commit -m "state: $(date -u +%FT%TZ)" -q && git pull --rebase -q && git push -q)
+          git diff --cached --quiet && exit 0
+          git commit -m "state: $(date -u +%FT%TZ)" -q
+          for i in 1 2 3; do
+            git pull --rebase -X theirs -q && git push -q && exit 0   # on a clash, keep this run's newer state
+            git rebase --abort 2>/dev/null; sleep $((i * 5))
+          done
+          exit 1
