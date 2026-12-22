@@ -121,6 +121,33 @@ def fetch_workday(host, tenant, site, pages=3, **_):
     return list(jobs.values())
 
 
+def fetch_eightfold(host, domain, pages=6, **_):
+    """Eightfold career sites (e.g. jobs.nvidia.com). Newest first, 10 per page."""
+    jobs = {}
+    for page in range(pages):
+        r = requests.get(
+            f"https://{host}/api/pcsx/search",
+            params={"domain": domain, "query": "", "location": "", "start": page * 10, "sort_by": "timestamp"},
+            headers={**HEADERS, "Accept": "application/json"}, timeout=TIMEOUT,
+        )
+        r.raise_for_status()
+        positions = (r.json().get("data") or {}).get("positions") or []
+        for j in positions:
+            jid = str(j.get("atsJobId") or j["id"])
+            posted = _ts(j.get("postedTs"))
+            jobs[jid] = {
+                "id": jid,
+                "title": j.get("name", ""),
+                "location": "; ".join(j.get("locations") or []),
+                "url": f"https://{host}{j.get('positionUrl', '')}",
+                "posted": None,  # postedTs is only a date, so show it as text
+                "posted_text": posted.strftime("%b %d") if posted else "",
+            }
+        if len(positions) < 10:
+            break
+    return list(jobs.values())
+
+
 def fetch_amazon(searches=("software engineer",), **_):
     jobs = {}
     for term in searches:
@@ -158,7 +185,7 @@ def fetch_simplify(url, **_):
 
 FETCHERS = {
     "greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
-    "workday": fetch_workday, "amazon": fetch_amazon, "simplify": fetch_simplify,
+    "workday": fetch_workday, "eightfold": fetch_eightfold, "amazon": fetch_amazon, "simplify": fetch_simplify,
 }
 
 

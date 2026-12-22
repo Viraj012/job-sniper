@@ -7,6 +7,7 @@
 #   ashby       → jobs.ashbyhq.com/<slug>
 #   lever       → jobs.lever.co/<slug>
 #   workday     → <tenant>.wdN.myworkdayjobs.com/<site>   (needs host/tenant/site)
+#   eightfold   → Eightfold career sites, e.g. jobs.nvidia.com      (needs host/domain)
 #   amazon      → amazon.jobs search
 # Find a company's slug: open their careers page, click a job, look at the URL.
 # ─────────────────────────────────────────────────────────────
@@ -84,7 +85,7 @@ boston_locations:
 companies:
   big_tech:
     - { name: Amazon, ats: amazon, searches: ["software development engineer", "machine learning", "solutions architect"] }
-    - { name: Nvidia, ats: workday, host: nvidia.wd5.myworkdayjobs.com, tenant: nvidia, site: NVIDIAExternalCareerSite }
+    - { name: Nvidia, ats: eightfold, host: jobs.nvidia.com, domain: nvidia.com }   # official site jobs.nvidia.com
     - { name: Salesforce, ats: workday, host: salesforce.wd12.myworkdayjobs.com, tenant: salesforce, site: External_Career_Site }
     - { name: Adobe, ats: workday, host: adobe.wd5.myworkdayjobs.com, tenant: adobe, site: external_experienced }
     - { name: Palantir, ats: lever, slug: palantir }
