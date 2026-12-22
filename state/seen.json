@@ -658,6 +658,7 @@
 "salesforcesoftwareengineeringlmtsbackenddistributedsystems",
 "salesforcesoftwareengineeringpmts",
 "salesforcesoftwareengineersmts",
+"saronicroboticssoftwareengineerguidancecontrols",
 "scaleaiforwarddeployedsoftwareengineerpublicsector",
 "scaleaifrontieragentsengineerappliedai",
 "scaleaifrontieragentsengineerforwarddeployedengineering",
@@ -1074,8 +1075,8 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 85,
-"scanned": 37134,
+"runs": 86,
+"scanned": 37132,
 "sections": {
 "aggregator": 27,
 "big_tech": 18
@@ -8107,6 +8108,8 @@
 "6000000001662814"
 ],
 "big_tech:Capital One": [
+"/job/Chicago-IL/Assistant-Relationship-Manager_R1008152-2",
+"/job/Chicago-IL/Relationship-Manager_R1008153-1",
 "/job/London-Eng/Senior-Audit-Manager_R1007885",
 "/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1",
 "/job/McLean-VA/Associate--Specialty-Underwriter---Portfolio-Manager---CRE_R1008104-1",
@@ -17328,6 +17331,7 @@
 "8991854002",
 "8991945002",
 "8994212002",
+"8994215002",
 "8994260002",
 "8995729002",
 "8997933002"
@@ -36277,6 +36281,7 @@
 "98d46630-23f6-42bf-b5cd-34eb639c63fa",
 "9907ad3f-ee6f-4f40-b446-133b88b1ad60",
 "9ab5de80-aa66-4ad9-b2b9-fa35c533747b",
+"9b77f584-bca7-4349-bd25-c050e1244df9",
 "9c3baa1f-ae9f-44b0-a74a-31440fa556a2",
 "9c4ba841-ed4b-461a-a748-1126eb159b6c",
 "9ca498e6-510d-4485-a8f3-d09fb81af7a7",
