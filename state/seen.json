@@ -1027,6 +1027,7 @@
 "Amentum": 3,
 "Apple": 6,
 "Boeing": 2,
+"Cisco": 1,
 "Early Warning": 1,
 "Fortinet": 1,
 "GDIT": 4,
@@ -1067,11 +1068,11 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 66,
-"scanned": 37155,
+"runs": 67,
+"scanned": 37157,
 "sections": {
 "aggregator": 26,
-"big_tech": 11
+"big_tech": 12
 }
 },
 "_week": {
@@ -1080,6 +1081,7 @@
 "Amentum": 3,
 "Apple": 5,
 "Boeing": 2,
+"Cisco": 1,
 "Early Warning": 1,
 "Fortinet": 1,
 "GDIT": 4,
@@ -1124,6 +1126,12 @@
 "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR372718"
 ],
 [
+100,
+"Cisco",
+"Software Engineer",
+"https://careers.cisco.com/global/en/job/2033185"
+],
+[
 89,
 "GDIT",
 "Full-Stack Software Developer - TS/SCI with Polygraph",
@@ -1152,17 +1160,11 @@
 "January",
 "Software Engineer",
 "https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f"
-],
-[
-80,
-"Apple",
-" Software Development Engineer in Test - Energy Technologies",
-"https://jobs.apple.com/en-us/details/200700248/software-development-engineer-in-test-energy-technologies?team=SFTWR"
 ]
 ],
 "sections": {
 "aggregator": 26,
-"big_tech": 8
+"big_tech": 9
 },
 "start": "Dec 21",
 "week": "2026-W52"
@@ -8562,6 +8564,7 @@
 "2032969",
 "2032970",
 "2032972",
+"2033185",
 "2033293",
 "2033447",
 "2033552",
@@ -17765,6 +17768,7 @@
 "/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387",
 "/job/Australia---Sydney/Enterprise-Account-Executive_JR313065",
 "/job/Australia---Sydney/SMB---Growth-Account-Executive_JR360034",
+"/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Agentic-Voice_JR349580",
 "/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Public-Sector--Nonprofit---Education_JR373344",
 "/job/California---Irvine/Small--Medium-and-Growth-Business---Account-Executive---Irvine_JR364153",
 "/job/California---San-Francisco-Metro---Remote/Program-Manager_JR371683",
@@ -22381,7 +22385,8 @@
 "8997577002",
 "8997665002",
 "8997862002",
-"8997885002"
+"8997885002",
+"8997981002"
 ],
 "big_tech:Spotify": [],
 "big_tech:Squarespace": [
