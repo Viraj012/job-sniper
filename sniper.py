@@ -94,11 +94,16 @@ def fetch_workday(host, tenant, site, pages=3, **_):
     newest postings with an empty search instead and let the title filters do the work."""
     jobs = {}
     for page in range(pages):
-        r = requests.post(
-            f"https://{host}/wday/cxs/{tenant}/{site}/jobs",
-            json={"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": ""},
-            headers={**HEADERS, "Content-Type": "application/json"}, timeout=TIMEOUT,
-        )
+        for wait in (3, 8, 15, None):  # Workday rate-limits shared cloud IPs (GitHub runners); back off and retry
+            r = requests.post(
+                f"https://{host}/wday/cxs/{tenant}/{site}/jobs",
+                json={"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": ""},
+                headers={**HEADERS, "Content-Type": "application/json", "Accept": "application/json"},
+                timeout=TIMEOUT,
+            )
+            if r.status_code != 429 or wait is None:
+                break
+            time.sleep(wait)
         r.raise_for_status()
         postings = r.json().get("jobPostings", [])
         for j in postings:
