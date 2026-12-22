@@ -146,7 +146,7 @@ def fetch_eightfold(host, domain, pages=6, location="", filters=None, **_):
     for page in range(pages):
         params = {"domain": domain, "query": "", "location": location, "start": page * 10,
                   "sort_by": "timestamp", **(filters or {})}
-        for wait in (2, 5, 10, None):  # Eightfold sometimes answers 429 "try again later"
+        for wait in (3, 8, 15, 30, None):  # Eightfold sometimes answers 429 "try again later"
             r = requests.get(f"https://{host}/api/pcsx/search", params=params,
                              headers={**HEADERS, "Accept": "application/json"}, timeout=TIMEOUT)
             if r.status_code != 429 or wait is None:

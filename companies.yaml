@@ -108,7 +108,7 @@ companies:
     - { name: Nvidia, ats: eightfold, host: jobs.nvidia.com, domain: nvidia.com }   # official site jobs.nvidia.com
     - { name: Salesforce, ats: workday, host: salesforce.wd12.myworkdayjobs.com, tenant: salesforce, site: External_Career_Site }
     - { name: Adobe, ats: adobe }        # official site careers.adobe.com
-    - { name: Microsoft, ats: eightfold, host: apply.careers.microsoft.com, domain: microsoft.com, location: United States, pages: 2,
+    - { name: Microsoft, ats: eightfold, host: apply.careers.microsoft.com, domain: microsoft.com, location: United States, pages: 1,
         filters: { filter_profession: ["software engineering", "research, applied, & data sciences"] } }
     - { name: Apple, ats: apple }        # official site jobs.apple.com (Software + ML/AI teams, USA)
     - { name: Palantir, ats: lever, slug: palantir }
