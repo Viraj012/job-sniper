@@ -14,7 +14,10 @@
 
 # Only alert on jobs the company posted within this many hours.
 # Older jobs that newly show up (reposts, board reshuffles, slow job-board copies) are ignored.
-max_age_hours: 48
+max_age_hours: 24
+
+# Daily report in Discord ("today: N new jobs ...") after this hour, Boston time (0-23)
+daily_summary_hour: 21
 
 filters:
   # A job must match at least one of these (case-insensitive regex)
@@ -35,7 +38,7 @@ filters:
     - new grad
     - early career
     - university grad
-  # ...and none of these
+  # ...and none of these. Levels kept: new grad, I / 1, II / 2 (roughly 0-3 years of experience)
   title_exclude:
     - '(?<!technical )\bstaff\b'   # blocks "Staff Engineer" but keeps "Member of Technical Staff"
     - principal
@@ -43,38 +46,50 @@ filters:
     - '\bvp\b'
     - manager
     - '\bintern\b'
+    - internship
     - '\bsr\.?\b'
     - senior
     - '\blead\b'
-  # Location must match one of these (jobs with no location always pass)
+    - '\b(iii|iv)\b'                          # Engineer III / IV
+    - '(engineer|developer|sde)\s*,?\s*[3-6]\b' # "Software Development Engineer 3"
+    - '\bdistinguished\b'
+    - '\bfellow\b'
+    - '\bhead of\b'
+    - '\barchitect\b'
+  # USA only. A job passes if ANY of its locations is in the US.
   location_include:
     - united states
-    - '\bUS\b'
-    - '\bUSA\b'
-    - remote
-    - boston
-    - new york
-    - '\bnyc\b'
-    - '\bsf\b'
-    - san francisco
-    - seattle
-    - san jose
-    - santa clara
-    - sunnyvale
-    - mountain view
-    - palo alto
-    - austin
-    - denver
-    - chicago
-    - los angeles
-    - atlanta
-    - lehi
-    - california
-    - washington
-    - texas
-    - massachusetts
+    - '(?-i:\bUSA?\b|\bU\.S\.)'
     - '\d+ locations'   # Workday shows multi-location jobs as "3 Locations"
-    - '\b(CA|NY|MA|WA|TX|IL|CO|VA|NJ|GA|NC|PA)\b'
+    - '(?-i:\b(AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b)'
+    - alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|wisconsin|wyoming
+    - boston|cambridge, ma|somerville|waltham|\bnyc\b|\bsf\b
+    - san francisco|bay area|seattle|bellevue|redmond|kirkland|san jose|santa clara|sunnyvale|mountain view|palo alto|menlo park|san mateo|redwood city|foster city|san diego|irvine|los angeles
+    - austin|dallas|houston|denver|boulder|chicago|atlanta|miami|pittsburgh|philadelphia|raleigh|durham|portland|salt lake|lehi|phoenix|detroit|minneapolis|nashville|arlington|reston|herndon|mclean|jersey city
+  # A location matching any of these is NOT in the US (so "Remote - Canada" or "Bangalore, IN" is dropped)
+  location_exclude:
+    - canada|toronto|vancouver|montreal|ontario|quebec|british columbia
+    - india|bangalore|bengaluru|hyderabad|pune|mumbai|delhi|gurgaon|gurugram|noida|chennai
+    - united kingdom|(?-i:\bUK\b)|england|london|manchester|edinburgh|scotland|ireland
+    - germany|berlin|munich|france|paris|netherlands|amsterdam|spain|madrid|barcelona|portugal|lisbon|italy|milan
+    - switzerland|zurich|sweden|stockholm|denmark|copenhagen|norway|oslo|finland|poland|warsaw|krakow|czech|prague|romania|ukraine
+    - israel|tel aviv|japan|tokyo|china|beijing|shanghai|shenzhen|hong kong|taiwan|taipei|korea|seoul|singapore
+    - australia|sydney|melbourne|new zealand|brazil|s[aã]o paulo|(?<!new )mexico|argentina|colombia|chile|costa rica
+    - philippines|vietnam|indonesia|malaysia|thailand|uae|dubai|saudi|south africa|nigeria|kenya|egypt
+    - emea|apac|latam|europe|asia|international
+
+# Early-career titles get an @everyone ping, so your phone buzzes even if the channel is muted
+priority_titles:
+  - new grad
+  - early career
+  - university
+  - graduate
+  - entry[- ]level
+  - college
+  - '\bjunior\b'
+  - '\bjr\.?\b'
+  - '(engineer|developer|sde)\s*,?\s*(i|1)\b'   # Software Engineer I, SDE 1
+  - '\bsde\s*(i|1)\b'
 
 # Any job (from any section) in these locations ALSO gets posted to the Boston section
 boston_locations:
@@ -83,7 +98,7 @@ boston_locations:
   - somerville
   - waltham
   - burlington, ma
-  - '\bMA\b'
+  - '(?-i:\bMA\b)'
   - massachusetts
 
 companies:
@@ -98,6 +113,19 @@ companies:
     - { name: Airbnb, ats: greenhouse, slug: airbnb }
     - { name: Pinterest, ats: greenhouse, slug: pinterest }
     - { name: Reddit, ats: greenhouse, slug: reddit }
+    - { name: Snowflake, ats: ashby, slug: snowflake }
+    - { name: Cloudflare, ats: greenhouse, slug: cloudflare }
+    - { name: Datadog, ats: greenhouse, slug: datadog }
+    - { name: MongoDB, ats: greenhouse, slug: mongodb }
+    - { name: Coinbase, ats: greenhouse, slug: coinbase }
+    - { name: Robinhood, ats: greenhouse, slug: robinhood }
+    - { name: DoorDash, ats: greenhouse, slug: doordashusa }
+    - { name: Instacart, ats: greenhouse, slug: instacart }
+    - { name: Lyft, ats: greenhouse, slug: lyft }
+    - { name: Dropbox, ats: greenhouse, slug: dropbox }
+    - { name: Waymo, ats: greenhouse, slug: waymo }
+    - { name: Samsara, ats: greenhouse, slug: samsara }
+    - { name: Anduril, ats: greenhouse, slug: andurilindustries }
 
   startup:
     - { name: OpenAI, ats: ashby, slug: openai }
@@ -115,8 +143,18 @@ companies:
     - { name: Hebbia, ats: ashby, slug: hebbia-ai }
     - { name: Harvey, ats: ashby, slug: harvey }
     - { name: Mistral, ats: ashby, slug: mistral.ai }
+    - { name: Figma, ats: greenhouse, slug: figma }
+    - { name: Plaid, ats: ashby, slug: plaid }
+    - { name: Brex, ats: greenhouse, slug: brex }
+    - { name: Mercury, ats: greenhouse, slug: mercury }
+    - { name: Airtable, ats: greenhouse, slug: airtable }
+    - { name: Duolingo, ats: greenhouse, slug: duolingo }
+    - { name: Replit, ats: ashby, slug: replit }
+    - { name: Modal, ats: ashby, slug: modal }
+    - { name: Together AI, ats: greenhouse, slug: togetherai }
+    - { name: ElevenLabs, ats: ashby, slug: elevenlabs }
 
-  boston:   # Boston-headquartered companies
+  boston:   # Boston-area companies
     - { name: HubSpot, ats: greenhouse, slug: hubspotjobs }
     - { name: Toast, ats: greenhouse, slug: toast }
     - { name: Klaviyo, ats: greenhouse, slug: klaviyo }
@@ -125,8 +163,14 @@ companies:
     - { name: Formlabs, ats: greenhouse, slug: formlabs }
     - { name: Liquid AI, ats: ashby, slug: liquid-ai }
     - { name: Lila Sciences, ats: greenhouse, slug: lilasciences }
+    - { name: PathAI, ats: greenhouse, slug: pathai }
+    - { name: Recorded Future, ats: greenhouse, slug: recordedfuture }
+    - { name: Motional, ats: greenhouse, slug: motional }
+    - { name: Ginkgo Bioworks, ats: greenhouse, slug: ginkgobioworks }
+    - { name: Cambridge Mobile Telematics, ats: greenhouse, slug: cmt }
 
-# Removed (custom careers sites, no supported job board found): Cursor, Rapid7
+# Not included (no public job feed, or Workday blocks GitHub's servers):
+#   Cursor, Rapid7, Wayfair, Rippling, Retool, MathWorks, Boston Dynamics, Flywire, Akamai
 
 # Backup layer: slower, but catches companies you didn't list.
 # Anything already caught from an official site is skipped automatically.

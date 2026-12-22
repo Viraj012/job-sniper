@@ -11,6 +11,8 @@ Usage:
   python sniper.py            # normal run: detect new jobs, notify, save state
   python sniper.py --test     # check every source works, no notifications, no saving
   python sniper.py --dry-run  # show what WOULD be notified, don't send or save
+  python sniper.py --ping     # send a test message to every Discord channel
+  python sniper.py --summary  # normal run, then send today's daily report right away
 """
 import json
 import os
@@ -19,6 +21,7 @@ import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 
 import requests
 import yaml
@@ -29,6 +32,8 @@ STATE_PATH = os.path.join(ROOT, "state", "seen.json")
 HEADERS = {"User-Agent": "Mozilla/5.0 (personal job alert bot)"}
 TIMEOUT = 25
 MAX_ALERTS_PER_SOURCE = 25  # protects you from a 300-message spam storm if a board reshuffles IDs
+LOCAL_TZ = ZoneInfo("America/New_York")
+REMOTE = re.compile(r"remote|anywhere|distributed", re.I)
 
 COLORS = {"big_tech": 0x4285F4, "startup": 0x22C55E, "boston": 0xC8102E, "aggregator": 0x9CA3AF}
 SECTION_NAMES = {"big_tech": "🏢 Big Tech", "startup": "🚀 Startups", "boston": "🦞 Boston", "aggregator": "📰 Job Boards"}
@@ -66,6 +71,7 @@ def fetch_greenhouse(slug, **_):
         "location": (j.get("location") or {}).get("name", ""),
         "url": j["absolute_url"],
         "posted": _ts(j.get("first_published") or j.get("updated_at")),
+        "pay_lookup": f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs/{j['id']}?pay_transparency=true",
     } for j in r.json().get("jobs", [])]
 
 
@@ -86,7 +92,8 @@ def fetch_lever(slug, **_):
 
 
 def fetch_ashby(slug, **_):
-    r = requests.get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}", headers=HEADERS, timeout=TIMEOUT)
+    r = requests.get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true",
+                     headers=HEADERS, timeout=TIMEOUT)
     r.raise_for_status()
     return [{
         "id": j["id"],
@@ -94,6 +101,8 @@ def fetch_ashby(slug, **_):
         "location": j.get("location", ""),
         "url": j.get("jobUrl") or f"https://jobs.ashbyhq.com/{slug}/{j['id']}",
         "posted": _ts(j.get("publishedAt")),
+        "pay": ((j.get("compensation") or {}).get("compensationTierSummary")
+                or (j.get("compensation") or {}).get("scrapeableCompensationSalarySummary") or ""),
     } for j in r.json().get("jobs", []) if j.get("isListed", True)]
 
 
@@ -188,7 +197,7 @@ def fetch_simplify(url, **_):
         "id": j["id"],
         "title": j["title"],
         "company": j.get("company_name", "?"),
-        "location": ", ".join(j.get("locations") or []),
+        "location": "; ".join(j.get("locations") or []),
         "url": j["url"],
         "posted": _ts(j.get("date_posted")),
     } for j in r.json() if j.get("active") and j.get("is_visible", True)]
@@ -227,8 +236,24 @@ def compile_filters(cfg):
         "include": rx(f.get("title_include", [])),
         "exclude": rx(f.get("title_exclude", [])),
         "location": rx(f.get("location_include", [])),
+        "foreign": rx(f.get("location_exclude", [])),
+        "priority": rx(cfg.get("priority_titles", [])),
         "boston": rx(cfg.get("boston_locations", [])),
     }
+
+
+def in_usa(loc, flt):
+    """True if any of the job's locations is in the US. 'Remote' counts only if no other country is named."""
+    for part in re.split(r";|\||\s/\s|\n", loc):
+        part = part.strip()
+        if not part:
+            continue
+        foreign = bool(flt["foreign"] and flt["foreign"].search(part))
+        if foreign:
+            continue
+        if (flt["location"] and flt["location"].search(part)) or REMOTE.search(part):
+            return True
+    return False
 
 
 def passes(job, flt):
@@ -237,7 +262,7 @@ def passes(job, flt):
         return False
     if flt["exclude"] and flt["exclude"].search(t):
         return False
-    if flt["location"] and loc and not flt["location"].search(loc):
+    if loc and not in_usa(loc, flt):
         return False
     return True
 
@@ -283,26 +308,61 @@ def age_text(job):
     return job.get("posted_text") or "unknown"
 
 
-def discord_send(webhook, job, section):
+def add_pay(job):
+    """Fill job['pay'] from Greenhouse's pay-transparency data (one request, only for jobs we alert on)."""
+    if job.get("pay") or not job.get("pay_lookup"):
+        return
+    try:
+        d = requests.get(job["pay_lookup"], headers=HEADERS, timeout=TIMEOUT).json()
+        for p in d.get("pay_input_ranges") or []:
+            lo, hi, cur = p.get("min_cents", 0) // 100, p.get("max_cents", 0) // 100, p.get("currency_type", "USD")
+            if lo or hi:
+                sym = "$" if cur == "USD" else f"{cur} "
+                job["pay"] = f"{sym}{lo // 1000}K – {sym}{hi // 1000}K" if lo >= 1000 else f"{sym}{lo:,} – {sym}{hi:,}"
+                return
+        for m in d.get("metadata") or []:  # some companies (e.g. Datadog) put it in a custom field
+            if re.search(r"pay|salary|compensation", m.get("name", ""), re.I) and m.get("value"):
+                v = m["value"]
+                job["pay"] = (" – ".join(f"${int(float(x)):,}" for x in (v.get("min_value"), v.get("max_value")) if x)
+                              if isinstance(v, dict) else str(v))[:100]
+                return
+    except Exception:  # noqa: BLE001  - pay is a nice-to-have, never block an alert on it
+        pass
+
+
+def is_hot(job):
+    age = age_hours(job)
+    return age is not None and age < 1 and job.get("posted") is not None
+
+
+def discord_send(webhook, job, section, mention=False):
+    fields = [
+        {"name": "📍 Location", "value": (job.get("location") or "—")[:1000], "inline": True},
+        {"name": "🕒 Posted", "value": age_text(job), "inline": True},
+    ]
+    if job.get("pay"):
+        fields.append({"name": "💰 Pay", "value": job["pay"][:200], "inline": True})
+    fields.append({"name": "🔗 Source", "value": job["source_label"], "inline": True})
     embed = {
-        "title": job["title"][:250],
+        "title": (("🔥 " if is_hot(job) else "") + job["title"])[:250],
         "url": job["url"],
         "color": COLORS.get(section, 0x888888),
         "author": {"name": f"{job['company']}  •  {SECTION_NAMES.get(section, section)}"},
-        "fields": [
-            {"name": "📍 Location", "value": (job.get("location") or "—")[:1000], "inline": True},
-            {"name": "🕒 Posted", "value": age_text(job), "inline": True},
-            {"name": "🔗 Source", "value": job["source_label"], "inline": True},
-        ],
+        "fields": fields,
         "footer": {"text": "Apply fast 🏃"},
     }
-    for _ in range(3):
-        r = requests.post(webhook, json={"embeds": [embed]}, timeout=TIMEOUT)
+    payload = {"embeds": [embed]}
+    if mention:  # early-career roles: @everyone forces a phone notification even in a muted channel
+        payload["content"] = "@everyone 🎓 Early-career role"
+        payload["allowed_mentions"] = {"parse": ["everyone"]}
+    for _ in range(4):
+        r = requests.post(webhook, json=payload, timeout=TIMEOUT)
         if r.status_code == 429:  # Discord rate limit
             time.sleep(float(r.json().get("retry_after", 2)) + 0.25)
             continue
         r.raise_for_status()
         return
+    raise RuntimeError("Discord kept rate-limiting")
 
 
 def telegram_send(token, chat_id, job, section):
@@ -315,18 +375,49 @@ def telegram_send(token, chat_id, job, section):
                         "disable_web_page_preview": True}, timeout=TIMEOUT).raise_for_status()
 
 
-def notify(job, sections):
+def notify(job, sections, mention=False):
+    """Send to every section's channel. Returns False if any send failed (the job is then retried next run)."""
+    ok = True
     tg_token, tg_chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
-    for section in sections:
+    for i, section in enumerate(sections):
         hook = os.getenv(f"DISCORD_WEBHOOK_{section.upper()}") or os.getenv("DISCORD_WEBHOOK_DEFAULT")
         try:
             if hook:
-                discord_send(hook, job, section)
+                discord_send(hook, job, section, mention=mention and i == 0)  # ping once, not per channel
             if tg_token and tg_chat:
                 telegram_send(tg_token, tg_chat, job, section)
         except Exception as e:  # noqa: BLE001
-            print(f"  ! notify failed ({section}): {e}")
+            ok = False
+            print(f"  ! notify failed ({section}): {str(e).split(' for url')[0]}")
         time.sleep(0.4)
+    return ok
+
+
+def send_summary(st):
+    hook = (os.getenv("DISCORD_WEBHOOK_SUMMARY") or os.getenv("DISCORD_WEBHOOK_DEFAULT")
+            or os.getenv("DISCORD_WEBHOOK_AGGREGATOR"))
+    if not hook:
+        print("  (no webhook for the daily summary)")
+        return
+    total = sum(st["alerts"].values())
+    day = datetime.strptime(st["date"], "%Y-%m-%d").strftime("%a %b %d")
+    lines = []
+    if total:
+        lines.append(f"**{total} new job{'s' if total != 1 else ''}** sent to you today")
+        lines.append(" · ".join(f"{SECTION_NAMES[k]} {v}" for k, v in st["sections"].items() if k in SECTION_NAMES))
+        top = sorted(st["alerts"].items(), key=lambda kv: -kv[1])[:10]
+        lines.append("**By company:** " + ", ".join(f"{c} {n}" for c, n in top))
+    else:
+        lines.append("**No new matching jobs today.** The bot is running fine; companies just didn't post any.")
+    lines.append(f"\nChecked **{st.get('companies', 0)} companies** ({st.get('scanned', 0):,} open postings) "
+                 f"· {st['runs']} checks today")
+    if st["errors"]:
+        bad = [n for n, c in st["errors"].items() if c >= max(1, st["runs"] // 2)]
+        if bad:
+            lines.append("⚠️ Couldn't reach today: " + ", ".join(sorted(bad)))
+    embed = {"title": f"📊 Daily report · {day}", "description": "\n".join(lines)[:4000], "color": 0xF59E0B}
+    requests.post(hook, json={"embeds": [embed]}, timeout=TIMEOUT).raise_for_status()
+    print("  📊 daily summary sent")
 
 
 # ───────────────────────── main ─────────────────────────
@@ -357,7 +448,7 @@ def main():
         return ping()
     cfg = yaml.safe_load(open(CONFIG_PATH))
     flt = compile_filters(cfg)
-    max_age = cfg.get("max_age_hours", 48)
+    max_age = cfg.get("max_age_hours", 24)
     state = json.load(open(STATE_PATH)) if os.path.exists(STATE_PATH) else {}
 
     sources = []
@@ -383,14 +474,18 @@ def main():
     for key in state.get("_caught", []):
         caught.add(key)
 
-    total_new, errors = 0, []
+    total_new, errors, failed_names = 0, [], []
+    all_alerts, pending, scanned, ok_sources = [], [], 0, 0
     for src, jobs, ats, err in results:
         name = src["name"]
         if err:
             errors.append(f"{name}: {err}")
+            failed_names.append(name)
             print(f"✗ {name:<22} ERROR {str(err)[:90]}")
             continue
         relevant = [j for j in jobs if passes(j, flt)]
+        ok_sources += src["category"] != "aggregator"
+        scanned += len(jobs)
         print(f"✓ {name:<22} {ats:<10} {len(jobs):>5} jobs, {len(relevant):>4} match filters")
         if mode == "--test":
             continue
@@ -426,19 +521,54 @@ def main():
             alerts = alerts[:MAX_ALERTS_PER_SOURCE]
 
         if not first_run:
-            for j, sections in alerts:
-                total_new += 1
-                print(f"   🆕 [{'/'.join(sections)}] {j['company']}: {j['title']} ({age_text(j)})")
-                if mode != "--dry-run":
-                    notify(j, sections)
+            all_alerts += [(j, sections, key) for j, sections in alerts]
 
         keep = relevant if src["category"] == "aggregator" else jobs  # keep the big feed's state small
-        state[key] = sorted(seen | {j["id"] for j in keep})
+        pending.append((key, seen, {j["id"] for j in keep}))
+
+    # Oldest first, freshest last: the newest message in each channel is always the freshest job.
+    all_alerts.sort(key=lambda a: -(age_hours(a[0]) or 0))
+    failed, sent = set(), []
+    if mode != "--test":
+        for j, sections, key in all_alerts:
+            total_new += 1
+            add_pay(j)
+            mention = bool(flt["priority"] and flt["priority"].search(j["title"]))
+            print(f"   🆕 [{'/'.join(sections)}] {j['company']}: {j['title']} ({age_text(j)})"
+                  f"{'  💰 ' + j['pay'] if j.get('pay') else ''}{'  🎓' if mention else ''}")
+            if mode == "--dry-run":
+                continue
+            if notify(j, sections, mention):
+                sent.append((j, sections))
+            else:
+                failed.add((key, j["id"]))  # not marked seen, so the next run tries again
+        for key, seen, ids in pending:
+            state[key] = sorted(seen | {i for i in ids if (key, i) not in failed})
 
     if mode == "--test":
         print(f"\n{len(errors)} source(s) failed." if errors else "\nAll sources OK.")
         return
     if mode != "--dry-run":
+        # daily report: counts reset at midnight Boston time, sent once after daily_summary_hour
+        now_local = datetime.now(LOCAL_TZ)
+        st = state.get("_stats") or {}
+        if st.get("date") != now_local.strftime("%Y-%m-%d"):
+            st = {"date": now_local.strftime("%Y-%m-%d"), "runs": 0, "alerts": {}, "sections": {}, "errors": {}}
+        st["runs"] += 1
+        st["companies"], st["scanned"] = ok_sources, scanned
+        for j, sections in sent:
+            st["alerts"][j["company"]] = st["alerts"].get(j["company"], 0) + 1
+            st["sections"][sections[0]] = st["sections"].get(sections[0], 0) + 1
+        for n in failed_names:
+            st["errors"][n] = st["errors"].get(n, 0) + 1
+        due = now_local.hour >= cfg.get("daily_summary_hour", 21) and not st.get("sent")
+        if mode == "--summary" or due:
+            try:
+                send_summary(st)
+                st["sent"] = st.get("sent") or due
+            except Exception as e:  # noqa: BLE001
+                print(f"  ! daily summary failed: {str(e).split(' for url')[0]}")
+        state["_stats"] = st
         state["_caught"] = sorted(caught)[-20000:]
         os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
         with open(STATE_PATH, "w") as f:

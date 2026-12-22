@@ -9,6 +9,10 @@ on:
         description: "Only send a test message to each Discord channel"
         type: boolean
         default: false
+      summary:
+        description: "Also send today's daily report right now"
+        type: boolean
+        default: false
 
 permissions:
   contents: write            # lets the bot save state/seen.json back to the repo
@@ -35,9 +39,10 @@ jobs:
           DISCORD_WEBHOOK_BOSTON:     ${{ secrets.DISCORD_WEBHOOK_BOSTON }}
           DISCORD_WEBHOOK_AGGREGATOR: ${{ secrets.DISCORD_WEBHOOK_AGGREGATOR }}
           DISCORD_WEBHOOK_DEFAULT:    ${{ secrets.DISCORD_WEBHOOK_DEFAULT }}
+          DISCORD_WEBHOOK_SUMMARY:    ${{ secrets.DISCORD_WEBHOOK_SUMMARY }}
           TELEGRAM_BOT_TOKEN:         ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID:           ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python sniper.py ${{ inputs.ping && '--ping' || '' }}
+        run: python sniper.py ${{ inputs.ping && '--ping' || (inputs.summary && '--summary' || '') }}
       - name: Save what we've seen
         if: ${{ !inputs.ping }}
         run: |
