@@ -652,6 +652,7 @@
 "redditsoftwareengineerinfrastructureengineering",
 "salesforcesoftwareengineer",
 "salesforcesoftwareengineeringlmtsbackenddistributedsystems",
+"salesforcesoftwareengineeringpmts",
 "scaleaiforwarddeployedsoftwareengineerpublicsector",
 "scaleaifrontieragentsengineerappliedai",
 "scaleaifrontieragentsengineerforwarddeployedengineering",
@@ -1038,12 +1039,13 @@
 "Nvidia": 1,
 "Raytheon": 1,
 "SEI": 1,
+"Salesforce": 1,
 "Symbotic": 1,
 "Trimble": 1,
 "tastylive": 1,
 "tastytrade": 1
 },
-"companies": 264,
+"companies": 263,
 "date": "2026-12-22",
 "errors": {
 "Anduril": 2,
@@ -1064,11 +1066,11 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 59,
-"scanned": 37210,
+"runs": 60,
+"scanned": 37149,
 "sections": {
 "aggregator": 26,
-"big_tech": 9
+"big_tech": 10
 }
 },
 "_week": {
@@ -1089,6 +1091,7 @@
 "Meow": 2,
 "Raytheon": 1,
 "SEI": 1,
+"Salesforce": 1,
 "Symbotic": 1,
 "Trimble": 1,
 "tastylive": 1,
@@ -1112,6 +1115,12 @@
 "Amazon",
 "Software Development Engineer II, Amazon Compensation Technology",
 "https://www.amazon.jobs/en/jobs/10635999/software-development-engineer-ii-amazon-compensation-technology"
+],
+[
+100,
+"Salesforce",
+"Software Engineering PMTS",
+"https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR372718"
 ],
 [
 89,
@@ -1148,17 +1157,11 @@
 "Apple",
 "Software Engineer - Device Management & Partners, CoreOS",
 "https://jobs.apple.com/en-us/details/200702580/software-engineer-device-management-partners-coreos?team=SFTWR"
-],
-[
-75,
-"Boeing",
-"Embedded Software Engineer - Entry-Level",
-"https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Hazelwood-MO/Embedded-Software-Engineer---Entry-Level_JR2026522089"
 ]
 ],
 "sections": {
 "aggregator": 26,
-"big_tech": 6
+"big_tech": 7
 },
 "start": "Dec 21",
 "week": "2026-W52"
@@ -17754,6 +17757,7 @@
 "/job/California---San-Francisco/Senior-Motion-Designer_JR370384",
 "/job/California---San-Francisco/Senior-Software-Engineer---Management-Plane-Engineering_JR369964",
 "/job/California---San-Francisco/Small--Medium-and-Growth-Business---Account-Executive---San-Francisco_JR364157",
+"/job/California---San-Francisco/Software-Engineering-PMTS_JR372718",
 "/job/California---San-Francisco/Staff-Software-Engineer--Data-Infrastructure_JR363305-1",
 "/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2",
 "/job/California---San-Francisco/Systems-Engineering-Engineer_JR373283",
