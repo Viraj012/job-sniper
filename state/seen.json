@@ -24,6 +24,7 @@
 "amazonsoftwaredevelopmentengineeramazonquicksuite",
 "amazonsoftwaredevelopmentengineerglacier",
 "amazonsoftwaredevelopmentengineerii",
+"amazonsoftwaredevelopmentengineeriiamazoncompensationtechnology",
 "amazonsoftwaredevelopmentengineeriiamazonfoundationalsecurityservicesmidway",
 "amazonsoftwaredevelopmentengineeriiamazonsecurity",
 "amazonsoftwaredevelopmentengineeriibusinessdatatechnologieshuron",
@@ -730,7 +731,7 @@
 ],
 "_stats": {
 "alerts": {
-"Amazon": 1,
+"Amazon": 2,
 "Amentum": 3,
 "Apple": 6,
 "Boeing": 2,
@@ -759,15 +760,16 @@
 "DraftKings": 1,
 "Microsoft": 1
 },
-"runs": 47,
-"scanned": 31507,
+"runs": 48,
+"scanned": 31508,
 "sections": {
 "aggregator": 26,
-"big_tech": 8
+"big_tech": 9
 }
 },
 "_week": {
 "alerts": {
+"Amazon": 1,
 "Amentum": 3,
 "Apple": 5,
 "Boeing": 2,
@@ -800,6 +802,12 @@
 "Apple",
 "Job Title Software Development Engineer in Test - Charging & Inductive Power",
 "https://jobs.apple.com/en-us/details/200702583/job-title-software-development-engineer-in-test-charging-inductive-power?team=SFTWR"
+],
+[
+100,
+"Amazon",
+"Software Development Engineer II, Amazon Compensation Technology",
+"https://www.amazon.jobs/en/jobs/10635999/software-development-engineer-ii-amazon-compensation-technology"
 ],
 [
 89,
@@ -842,17 +850,11 @@
 "Boeing",
 "Embedded Software Engineer - Entry-Level",
 "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Hazelwood-MO/Embedded-Software-Engineer---Entry-Level_JR2026522089"
-],
-[
-75,
-"Meow",
-"Software Engineer - December 2026 Graduates",
-"https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f"
 ]
 ],
 "sections": {
 "aggregator": 26,
-"big_tech": 5
+"big_tech": 6
 },
 "start": "Dec 21",
 "week": "2026-W52"
@@ -4034,7 +4036,8 @@
 "10635311",
 "10635341",
 "10635413",
-"10635474"
+"10635474",
+"10635999"
 ],
 "big_tech:Anduril": [
 "4159543007",
@@ -6728,7 +6731,9 @@
 "5335110007",
 "5335111007",
 "5335114007",
-"5335115007"
+"5335115007",
+"5335120007",
+"5335162007"
 ],
 "big_tech:Apple": [
 "200671949",
@@ -11794,6 +11799,7 @@
 "5312321007",
 "5312870007",
 "5313572007",
+"5313576007",
 "5313688007",
 "5313727007",
 "5313728007",
@@ -14622,6 +14628,7 @@
 "/job/Taiwan---Remote/Account-Executive--Agentforce-Marketing_JR372873",
 "/job/Texas---Austin/Strategic-Account-Executive_JR367484-1",
 "/job/United-Kingdom---London/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732",
+"/job/Washington---Bellevue/Industry-Security-Executive--Healthcare---Life-Sciences--Office-of-the-CISO_JR372565-1",
 "/job/Washington---Bellevue/Network-Engineer--Multiple-Levels-_JR372299",
 "/job/Washington---Bellevue/Security-GRC-Senior-Analyst_JR370176",
 "/job/Washington---Bellevue/Senior-Member-of-Technical-Staff--Autonomous-AI-Security_JR369641",
@@ -19045,7 +19052,8 @@
 "8997532002",
 "8997546002",
 "8997665002",
-"8997862002"
+"8997862002",
+"8997885002"
 ],
 "big_tech:Stripe": [
 "5416444",
