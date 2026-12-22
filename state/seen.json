@@ -113,6 +113,7 @@
 "anthropicsoftwareengineerresearchproductivity",
 "anthropicsoftwareengineerresearchtools",
 "anthropicsoftwareengineertokensandpromptstructures",
+"applecomputationalphotographycomputervisionmachinelearningengineer",
 "applecomputeruntimesoftwareengineer",
 "applemachinelearningengineersensingconnectivity",
 "cohereforwarddeployedengineeragenticplatform",
@@ -720,7 +721,7 @@
 "alerts": {
 "Amazon": 1,
 "Amentum": 3,
-"Apple": 1,
+"Apple": 2,
 "Boeing": 2,
 "Early Warning": 1,
 "GDIT": 4,
@@ -746,16 +747,17 @@
 "DraftKings": 1,
 "Microsoft": 1
 },
-"runs": 31,
-"scanned": 31511,
+"runs": 32,
+"scanned": 31514,
 "sections": {
 "aggregator": 25,
-"big_tech": 3
+"big_tech": 4
 }
 },
 "_week": {
 "alerts": {
 "Amentum": 3,
+"Apple": 1,
 "Boeing": 2,
 "Early Warning": 1,
 "GDIT": 4,
@@ -821,10 +823,17 @@
 "Trimble",
 "Software Engineer",
 "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---CO-Westminster/Software-Engineer_R57531"
+],
+[
+60,
+"Apple",
+"Computational Photography/Computer Vision Machine Learning Engineer ",
+"https://jobs.apple.com/en-us/details/200702572/computational-photography-computer-vision-machine-learning-engineer?team=SFTWR"
 ]
 ],
 "sections": {
-"aggregator": 25
+"aggregator": 25,
+"big_tech": 1
 },
 "start": "Dec 21",
 "week": "2026-W52"
@@ -3858,6 +3867,7 @@
 "8506360",
 "8506464",
 "8506861",
+"8507143",
 "8507536"
 ],
 "big_tech:Amazon": [
@@ -6660,7 +6670,8 @@
 "5334905007",
 "5334908007",
 "5334934007",
-"5334944007"
+"5334944007",
+"5334962007"
 ],
 "big_tech:Apple": [
 "200695836",
@@ -6679,7 +6690,8 @@
 "200701920",
 "200702298",
 "200702309",
-"200702418"
+"200702418",
+"200702572"
 ],
 "big_tech:Asana": [
 "5694272",
@@ -30375,6 +30387,7 @@
 "085b36c2-a3c4-47a4-a5cf-2ee3c3715f78",
 "08e5d43c-7bad-4d1f-b37e-561afce9954f",
 "0c1b3417-9ba4-4630-8590-f6b45c40310a",
+"0ddd5881-914f-4fe5-adeb-6b8a4cd66347",
 "10d18405-b79b-4d33-9bfd-cbb47d72820e",
 "1565b338-74a2-4282-b260-4b16eec733fd",
 "1b644985-29fc-4585-aa14-481d074a06cc",
