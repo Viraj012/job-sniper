@@ -240,6 +240,7 @@
 "notionsoftwareengineertrustsafety",
 "notionsoftwareengineeruserdatabaseinfrastructure",
 "notionsoftwareengineerwebinfrastructure",
+"nvidiacloudservicessoftwareengineer",
 "nvidiamlandaiphysicaldesignmethodologyengineer",
 "nvidiasystemsoftwareengineernewcollegegrad2027",
 "openaiandroidengineerappliedfoundations",
@@ -711,17 +712,21 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_stats": {
-"alerts": {},
-"companies": 62,
+"alerts": {
+"Nvidia": 1
+},
+"companies": 63,
 "date": "2026-12-22",
 "errors": {
 "Anduril": 2,
 "DraftKings": 1,
 "Microsoft": 1
 },
-"runs": 8,
-"scanned": 14868,
-"sections": {}
+"runs": 9,
+"scanned": 17514,
+"sections": {
+"big_tech": 1
+}
 },
 "aggregator:Simplify New Grad": [
 "00620949-7bbd-4342-a515-87e57990c860",
@@ -8129,6 +8134,7 @@
 "JR2026956",
 "JR2027645",
 "JR2028122",
+"JR2028162",
 "JR2028777",
 "JR2028906",
 "JR2029216",
@@ -12774,6 +12780,7 @@
 "5515838008",
 "5515849008",
 "5515865008",
+"5516268008",
 "5517700008",
 "5517744008"
 ],
