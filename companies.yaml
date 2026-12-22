@@ -165,6 +165,18 @@ companies:
     - { name: Nextdoor, ats: greenhouse, slug: nextdoor }
     - { name: Gopuff, ats: lever, slug: gopuff }
     - { name: Relativity Space, ats: greenhouse, slug: relativity }
+    - { name: Block, ats: greenhouse, slug: block }
+    - { name: Twilio, ats: greenhouse, slug: twilio }
+    - { name: Okta, ats: greenhouse, slug: okta }
+    - { name: Zscaler, ats: greenhouse, slug: zscaler }
+    - { name: Box, ats: greenhouse, slug: boxinc }
+    - { name: Veeva, ats: lever, slug: veeva }
+    - { name: Squarespace, ats: greenhouse, slug: squarespace }
+    - { name: Peloton, ats: greenhouse, slug: peloton }
+    - { name: Jane Street, ats: greenhouse, slug: janestreet }
+    - { name: Hudson River Trading, ats: greenhouse, slug: wehrtyou }
+    - { name: Jump Trading, ats: greenhouse, slug: jumptrading }
+    - { name: IMC Trading, ats: greenhouse, slug: imc }
 
   startup:
     - { name: OpenAI, ats: ashby, slug: openai }
