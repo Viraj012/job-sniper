@@ -758,8 +758,8 @@
 "DraftKings": 1,
 "Microsoft": 1
 },
-"runs": 44,
-"scanned": 31517,
+"runs": 45,
+"scanned": 31511,
 "sections": {
 "aggregator": 25,
 "big_tech": 8
@@ -14553,6 +14553,7 @@
 "8496858"
 ],
 "big_tech:Salesforce": [
+"",
 "/job/Argentina---Buenos-Aires/Senior-Software-Engineering---Industry---Emerging-Solutions_JR368821",
 "/job/Australia---Sydney/Account-Executive---Commercial_JR242535",
 "/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387",
@@ -28140,6 +28141,7 @@
 "e74c8ec3-3317-4fea-bb66-703dc2d55a51",
 "e7562d50-063b-498e-a834-a8ff067e3b3e",
 "e778df45-93d4-4b29-a994-f7d960af6d5c",
+"e790b9d0-4ce3-4d99-9070-a93a40a8cd72",
 "e808f3eb-f1bc-42ed-bf0c-12e339cabc92",
 "e86c5c00-30b7-4f96-a757-bf85629902b9",
 "e8cb6c67-0b73-4be8-a35c-775c99c1c638",
