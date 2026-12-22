@@ -1025,7 +1025,7 @@
 "_hn_boards_day": "2026-12-22",
 "_stats": {
 "alerts": {
-"Amazon": 4,
+"Amazon": 5,
 "Amentum": 3,
 "Apple": 6,
 "Boeing": 2,
@@ -1071,16 +1071,16 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 71,
-"scanned": 37141,
+"runs": 72,
+"scanned": 37135,
 "sections": {
 "aggregator": 26,
-"big_tech": 14
+"big_tech": 15
 }
 },
 "_week": {
 "alerts": {
-"Amazon": 3,
+"Amazon": 4,
 "Amentum": 3,
 "Apple": 5,
 "Boeing": 2,
@@ -1159,15 +1159,15 @@
 "https://www.amazon.jobs/en/jobs/10634063/software-development-engineer-server-platform-software-trainium-systems"
 ],
 [
-82,
-"GDIT",
-"Software Engineer-Jr",
-"https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-FL-Tampa/Software-Engineer-Jr_RQ234379"
+86,
+"Amazon",
+"Software Development Engineer, Server Platform Software, Trainium Systems",
+"https://www.amazon.jobs/en/jobs/10634061/software-development-engineer-server-platform-software-trainium-systems"
 ]
 ],
 "sections": {
 "aggregator": 26,
-"big_tech": 11
+"big_tech": 12
 },
 "start": "Dec 21",
 "week": "2026-W52"
@@ -4384,6 +4384,7 @@
 "10633910",
 "10633939",
 "10633990",
+"10634061",
 "10634062",
 "10634063",
 "10634115",
@@ -5224,6 +5225,7 @@
 "5208801007",
 "5208877007",
 "5209006007",
+"5209037007",
 "5209039007",
 "5209455007",
 "5209471007",
@@ -8500,6 +8502,7 @@
 "2030531",
 "2030536",
 "2030538",
+"2030555",
 "2030595",
 "2030608",
 "2030611",
@@ -9145,6 +9148,7 @@
 "8497560",
 "8497756",
 "8497989",
+"8498826",
 "8499831",
 "8499944",
 "8502280",
@@ -15512,12 +15516,15 @@
 "JR2030917",
 "JR2030930",
 "JR2030987",
+"JR2031156",
 "JR2031280",
 "JR2031509",
 "JR2031553",
 "JR2031573",
 "JR2031589",
 "JR2031675",
+"JR2031686",
+"JR2031687",
 "JR2031721",
 "JR2031750",
 "JR2031823",
@@ -15527,6 +15534,7 @@
 "JR2032036",
 "JR2032045",
 "JR2032089",
+"JR2032107",
 "JR2032112",
 "JR2032127",
 "JR2032146",
@@ -30397,6 +30405,7 @@
 "66f18f41-3317-4199-b574-c94a1caba1cf",
 "679035bb-1787-4f1e-a942-b3a28a23626e",
 "67eaa7de-ccf9-42fc-8dcc-a054bf3090b0",
+"6b09f8e4-c350-4f74-853a-b8466b78462f",
 "6c7fe08a-5340-4d7b-a799-90fd40e995d0",
 "6d1f8bc2-7ce2-4368-ac59-7b797418d20a",
 "6de709da-633b-4900-947b-aa39d83a47cf",
