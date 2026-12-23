@@ -811,7 +811,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21056,23 +21059,23 @@
 "Starbucks": 1,
 "Western Digital": 1
 },
-"companies": 525,
+"companies": 523,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
 "Arize": 1,
-"Hugging Face": 7,
+"Hugging Face": 8,
 "IBM": 2,
 "Included Health": 1,
 "Microsoft": 9,
 "Multiply Labs": 1,
 "Nvidia": 1,
-"Palona AI": 9,
+"Palona AI": 10,
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 169,
-"scanned": 39951,
+"runs": 170,
+"scanned": 39939,
 "sections": {
 "aggregator": 3,
 "big_tech": 16,
@@ -29589,7 +29592,8 @@
 "/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
 "/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
 "/job/Toronto-ON/Senior-Manager--Compliance-Advisory_R1007000-1",
-"/job/Toronto-ON/Staff-Software-Engineer_R1007843"
+"/job/Toronto-ON/Staff-Software-Engineer_R1007843",
+"/job/Valley-Stream-NY/Full-Time-Branch-Ambassador---Southwest-Nassau_R1007385-1"
 ],
 "big_tech:Carta": [
 "6359143003",
@@ -32958,7 +32962,8 @@
 "8511303",
 "8511307",
 "8511311",
-"8511867"
+"8511867",
+"8511923"
 ],
 "big_tech:Dropbox": [
 "6330333",
@@ -35327,7 +35332,6 @@
 "8192093",
 "8193619",
 "8203030",
-"8232302",
 "8241804",
 "8244949",
 "8244953",
@@ -36214,6 +36218,7 @@
 "210818868",
 "210819046",
 "210819477",
+"210819622",
 "210819654"
 ],
 "big_tech:Jane Street": [
@@ -48110,7 +48115,8 @@
 "8501550",
 "8502393",
 "8505825",
-"8506653"
+"8506653",
+"8509491"
 ],
 "big_tech:Substack": [
 "0d0bd189-21ab-4d8b-b6af-5350e5ac1f84",
@@ -51386,6 +51392,7 @@
 "JR15562",
 "JR15572",
 "JR15575",
+"JR15576",
 "JR15577",
 "JR15585"
 ],
@@ -52269,7 +52276,6 @@
 "5478834008",
 "5478918008",
 "5478937008",
-"5479611008",
 "5479814008",
 "5481668008",
 "5485386008",
