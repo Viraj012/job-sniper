@@ -136,6 +136,7 @@
 "atlassianinfrastructureengineerdx",
 "atlassianmachinelearningengineer2027graduateus",
 "atlassiansoftwareengineer2027graduateus",
+"chimesoftwareengineermembershipexperience",
 "ciscosdksoftwareengineer",
 "ciscosoftwareengineer",
 "ciscosoftwareengineeringtechnicalleader",
@@ -1040,6 +1041,7 @@
 "Apple": 6,
 "Boeing": 2,
 "Catholic Charities Brooklyn and Queens": 1,
+"Chime": 1,
 "Cisco": 2,
 "Early Warning": 1,
 "Fortinet": 1,
@@ -1094,11 +1096,11 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 133,
+"runs": 134,
 "scanned": 43346,
 "sections": {
 "aggregator": 36,
-"big_tech": 22,
+"big_tech": 23,
 "startup": 1
 },
 "sent": true
@@ -1112,6 +1114,7 @@
 "Apple": 5,
 "Boeing": 2,
 "Catholic Charities Brooklyn and Queens": 1,
+"Chime": 1,
 "Cisco": 2,
 "Early Warning": 1,
 "Fortinet": 1,
@@ -1206,10 +1209,10 @@
 ],
 "sections": {
 "aggregator": 36,
-"big_tech": 19,
+"big_tech": 20,
 "startup": 1
 },
-"skill_jobs": 6,
+"skill_jobs": 7,
 "skills": {
 "Azure": 1,
 "Git": 1,
@@ -1217,10 +1220,13 @@
 "LLMs": 2,
 "Observability": 1,
 "Python": 1,
+"React": 1,
+"Ruby": 1,
 "Security": 3,
 "Snowflake": 1,
 "Spring": 1,
-"System design": 1
+"System design": 1,
+"TypeScript": 1
 },
 "start": "Dec 21",
 "week": "2026-W52"
@@ -9177,6 +9183,7 @@
 "8627466002",
 "8656937002",
 "8657011002",
+"8662237002",
 "8692366002",
 "8724243002",
 "8765680002",
@@ -15081,7 +15088,6 @@
 "4861099101",
 "4868794101",
 "4871352101",
-"4871364101",
 "4872624101",
 "4874399101",
 "4880741101",
@@ -26503,6 +26509,7 @@
 "8996123002",
 "8996132002",
 "8996216002",
+"8996256002",
 "8996267002",
 "8996282002",
 "8996299002",
@@ -30055,6 +30062,7 @@
 "638920",
 "638931",
 "639081",
+"639244",
 "639319",
 "639373",
 "639374",
@@ -30102,7 +30110,8 @@
 "639791",
 "639795",
 "639803",
-"639811"
+"639811",
+"639821"
 ],
 "boston:Cambridge Mobile Telematics": [
 "6300371",
