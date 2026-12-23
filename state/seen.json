@@ -812,7 +812,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21058,23 +21061,23 @@
 "Starbucks": 1,
 "Western Digital": 1
 },
-"companies": 525,
+"companies": 523,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
 "Arize": 1,
-"Hugging Face": 8,
+"Hugging Face": 9,
 "IBM": 2,
 "Included Health": 1,
 "Microsoft": 10,
 "Multiply Labs": 1,
 "Nvidia": 1,
-"Palona AI": 10,
+"Palona AI": 11,
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 173,
-"scanned": 39954,
+"runs": 174,
+"scanned": 39933,
 "sections": {
 "aggregator": 3,
 "big_tech": 16,
@@ -28825,7 +28828,6 @@
 ],
 "big_tech:Bill.com": [
 "6019000004",
-"6113507004",
 "6119084004",
 "6122663004",
 "6179436004",
@@ -34356,6 +34358,7 @@
 "8992489002",
 "8992693002",
 "8993011002",
+"8993033002",
 "8993229002",
 "8994161002",
 "8994171002",
@@ -36248,6 +36251,7 @@
 "210818868",
 "210819046",
 "210819477",
+"210819587",
 "210819622",
 "210819654"
 ],
@@ -40308,7 +40312,8 @@
 "8499629",
 "8499705",
 "8509026",
-"8509803"
+"8509803",
+"8511962"
 ],
 "big_tech:Pinterest": [
 "5572858",
@@ -43106,6 +43111,7 @@
 "33c0656f-c0af-413b-a54c-45034be3350a",
 "36ffd361-4a36-4366-a7ba-a955badf0290",
 "386f306c-05fb-4232-85c1-a4bbf5a20997",
+"3a8f0813-3771-410a-9048-bd2f7c52f4bf",
 "3e3239d0-7816-437e-bfe4-dcf41ca300e2",
 "3f5d85c0-816a-4173-96e7-4ee200b3b20e",
 "42cccdf8-95a2-4fd1-bfb1-7205b277b9c8",
@@ -43181,6 +43187,7 @@
 "d5966831-e925-4bdf-b381-1fb626c3f6ad",
 "d6bd5347-c156-4fa4-bb99-3bf5b43e93d7",
 "da3bc74a-5222-4295-a3f5-4cb025b2fb1f",
+"db901610-8c95-4a59-a030-48d11d8324f9",
 "db9432e7-637b-442b-b5c6-8068be623426",
 "dc27a28f-1b37-4b9b-af7e-8f3231f412cf",
 "e2023a34-4496-41d1-a93d-9a6fb095573b",
@@ -60032,7 +60039,6 @@
 "373a16fe-81e1-4cf9-8966-43bc16d921fa",
 "39709441-cf76-4c98-b43b-7249b29abf09",
 "3af42bb9-fade-4153-b11e-503b3c972e0f",
-"3e71f549-4318-48ff-9be6-57ffc5f3aece",
 "4d64abd7-9736-4757-a1e5-c6dc6e04afd2",
 "516ba197-2faa-4240-9dd6-c607da8e601c",
 "53e52a51-bd2f-4885-9b9a-1bdf5dddd01d",
@@ -60089,7 +60095,6 @@
 "ed6fa8ec-32e7-422d-bc79-325e1d78243b",
 "edea3700-6c69-4e63-bd9f-b05147734e80",
 "edff975c-9ede-4db6-afe6-5213aeafee8e",
-"f436b4ca-0425-4571-bf22-536cdaa44c8e",
 "f6ebbd61-5836-4321-b41d-7dc0ec58532a",
 "f7794bf8-8f23-41e2-b044-b38bedb0a97a",
 "f8d4f38f-c192-4fdb-9480-4115328861cf",
@@ -61827,14 +61832,12 @@
 "ba8a41d2-4198-481a-a7f4-e09c5364ff7f",
 "c0abc97e-b4d7-4ad7-bd13-bc40f4023227",
 "c3457e89-9ac2-4017-93d5-d1a7935782a0",
-"c97e034e-19a8-4ec7-89a5-c81987451da8",
 "cb8e77a6-4316-45c6-ac8d-7ade980cd65e",
 "cd5ae036-0223-427a-b038-ba16ef9dcb32",
 "d062065e-05bb-42ce-a430-ec205695cc2e",
 "d3bc1ced-3ce4-4086-a050-555055dbb1ff",
 "d8890a6d-ce76-4c3d-aacc-34c1ed150d91",
 "eac7f181-d658-4943-9430-51bae2bcd110",
-"f16dd5e9-ed10-4b8e-b5d7-1b8b5e3f002f",
 "fd11f7df-e689-466b-ba02-4634075b3db8"
 ],
 "startup:Lithic": [
@@ -64245,7 +64248,6 @@
 "ecfe655c-1369-4bcd-aae0-4a3b75fdf61b",
 "ed5d4832-dced-4293-b9aa-1c2e0a543728",
 "ed9255f0-981f-49e9-8b01-9fd203141929",
-"eda0d516-94bd-4257-9679-aded0d709fba",
 "eda4a2d1-682f-418e-8055-222eaf7c9abd",
 "ede45956-201e-4f46-b149-9952753cae25",
 "edfaa3d2-3434-4e51-af74-3945d63ad871",
@@ -65461,7 +65463,6 @@
 "30323399-3039-499d-a0b6-a891ced89e1e",
 "31bd9e9e-102f-4051-abc1-22cdd7d9617a",
 "34413f8d-26bf-4bbc-8ade-eb309a0e2245",
-"390f4cd0-e0e4-451c-ae28-e6b19861dda9",
 "398a73d4-e10f-491f-884e-4ab0b5560bc6",
 "3c43dea1-3cd7-45ab-96f1-4054cfa875ff",
 "3cfbf693-58e3-423f-87a8-a93dbd0839b0",
@@ -65564,7 +65565,6 @@
 "b39ceb08-a0a7-4f8b-a760-2fb88e209956",
 "b4cbb19e-8249-4339-8eac-20e3806d7999",
 "b55447c0-4adc-42eb-9ca2-f88fd44e0e5b",
-"b599c5a9-9c9d-4826-b67a-ca5e012faaad",
 "b5bd9c30-4bc3-435e-aec1-43405474d317",
 "b6132946-62e7-4ed4-9b93-f7cbe0e2c1fe",
 "b614563f-3ce6-4dca-b5ba-0e5a6c8bda27",
