@@ -796,7 +796,12 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Included Health": 1,
+"Nvidia": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21025,17 +21030,19 @@
 "Mirendil": 1,
 "Salesforce": 1
 },
-"companies": 525,
+"companies": 521,
 "date": "2026-12-23",
 "errors": {
-"Hugging Face": 2,
+"Hugging Face": 3,
 "IBM": 1,
+"Included Health": 1,
 "Microsoft": 4,
-"Palona AI": 3,
+"Nvidia": 1,
+"Palona AI": 4,
 "Veeva": 1
 },
-"runs": 73,
-"scanned": 39997,
+"runs": 74,
+"scanned": 39905,
 "sections": {
 "big_tech": 2,
 "startup": 1
@@ -29372,6 +29379,7 @@
 ],
 "big_tech:Capital One": [
 "/job/Bangalore-In/Accounting--Audit-and-Tax-Manager_R247703",
+"/job/Bangalore-In/Director---HR-Operations-and-Risk_R249605",
 "/job/Chicago-IL/Assistant-Relationship-Manager_R1008152-2",
 "/job/Chicago-IL/Inside-Sales-Manager_R1008154-1",
 "/job/Chicago-IL/Relationship-Manager_R1008153-1",
@@ -35629,7 +35637,6 @@
 "4986762101",
 "4986772101",
 "4987201101",
-"4987654101",
 "4987745101",
 "4987748101",
 "4987753101",
@@ -42343,6 +42350,7 @@
 "/job/France---Paris/Customer-Success-Manager--Marketing-cloud_JR365359",
 "/job/France---Paris/Senior-Success-Architect---Marketing-cloud_JR369850",
 "/job/France---Paris/Senior-Success-Architect---Marketing-cloud_JR370366",
+"/job/France---Paris/Specialist-Solution-Engineer---Agentforce-Operations_JR370447",
 "/job/Georgia---Remote/Named-Account-Executive--Higher-Education_JR361787",
 "/job/Illinois---Chicago/Business-Consultant-7_JR373261",
 "/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
@@ -42355,6 +42363,7 @@
 "/job/India---Gurgaon/Territory-Account-Executive---Travel--Transportation---Hospitality_JR371844",
 "/job/India---Hyderabad/Customer-Success-Manager--Mulesoft-exp-mandatory_JR351592",
 "/job/India---Hyderabad/Salesforce-Project-Manager_JR373440-1",
+"/job/India---Hyderabad/Senior-Salesforce-Developer--SMTS_JR373781",
 "/job/India---Hyderabad/Senior-Salesforce-Project-Manager--Salesforce-Implementation-Experience-Mandatory-_JR355896",
 "/job/India---Hyderabad/Technical-Support-Engineer_JR358037",
 "/job/India---Mumbai/Enterprise-Account-Executive---IT-ITES_JR371840",
@@ -43395,6 +43404,7 @@
 "ba8e32e5-7771-4910-a30e-ded8fef91948",
 "bb25fd01-e979-492a-89c0-ed99cc008e36",
 "bc74e54d-04d7-4946-9a2c-e2e48f67a251",
+"bc8d96ce-77fe-43df-8a40-312dd9de0300",
 "bd570db9-73d3-4aa9-a238-307407677cc5",
 "bdfa43b2-c989-4e7b-a0f6-7481ae9271ba",
 "be406932-652d-4967-aa7d-47e74cf583dd",
@@ -56955,7 +56965,9 @@
 "f7415c71-457e-4ec2-a2e9-83af0e4796df",
 "fd08d6b7-ffe5-456a-a2bd-8ee248734f0f"
 ],
-"startup:ControlPlane (via HN)": [],
+"startup:ControlPlane (via HN)": [
+"5087839101"
+],
 "startup:Convex": [
 "25c60b55-9184-43de-b7fc-9fb085d07fb1",
 "3904f6b1-30f4-4e6d-a77b-4c97c2d2e005",
