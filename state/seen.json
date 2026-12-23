@@ -804,9 +804,7 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"IBM": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21047,7 +21045,7 @@
 "Salesforce": 2,
 "Starbucks": 1
 },
-"companies": 524,
+"companies": 525,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21062,8 +21060,8 @@
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 152,
-"scanned": 39876,
+"runs": 153,
+"scanned": 39974,
 "sections": {
 "aggregator": 3,
 "big_tech": 10,
@@ -32391,7 +32389,6 @@
 "8365206",
 "8366583",
 "8368886",
-"8369424",
 "8377133",
 "8377430",
 "8378768",
@@ -41147,7 +41144,6 @@
 "8197614",
 "8198187",
 "8202183",
-"8202858",
 "8202863",
 "8204521",
 "8205579",
@@ -42538,6 +42534,7 @@
 "/job/United-Kingdom---London/RVP-Sales--Service-Cloud_JR370049",
 "/job/United-Kingdom---London/Software-Engineering-LMTS_JR373268",
 "/job/Virginia---Mclean/AVP--Sales--Digital--Global-Public-Sector_JR371944",
+"/job/Virginia---Mclean/AVP-Sales--Data-Foundations----US-Federal_JR371884",
 "/job/Virginia---Mclean/Analyst--Central-Strategy---GPS_JR372169",
 "/job/Virginia---Mclean/Analyst--Sales-Strategy--AMER-_JR372166",
 "/job/Virginia---Mclean/RVP--Sales---Service-Cloud_JR370035",
@@ -52313,7 +52310,6 @@
 "4423498009",
 "4423500009",
 "4423502009",
-"4423504009",
 "4429015009",
 "4429017009",
 "4455692009",
@@ -52846,6 +52842,7 @@
 "8494814",
 "8494903",
 "8494905",
+"8495179",
 "8495470",
 "8496338",
 "8496440",
