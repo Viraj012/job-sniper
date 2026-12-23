@@ -804,7 +804,9 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"IBM": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21045,13 +21047,13 @@
 "Salesforce": 2,
 "Starbucks": 1
 },
-"companies": 525,
+"companies": 524,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
 "Arize": 1,
 "Hugging Face": 7,
-"IBM": 1,
+"IBM": 2,
 "Included Health": 1,
 "Microsoft": 9,
 "Multiply Labs": 1,
@@ -21060,8 +21062,8 @@
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 151,
-"scanned": 39978,
+"runs": 152,
+"scanned": 39876,
 "sections": {
 "aggregator": 3,
 "big_tech": 10,
@@ -36454,6 +36456,7 @@
 "8418628",
 "8429873",
 "8437001",
+"8477761",
 "8497519",
 "8499282",
 "8505849"
@@ -42500,6 +42503,7 @@
 "/job/Japan---Tokyo---Remote/Technical-Architect---MuleSoft_JR373209",
 "/job/Japan---Tokyo/Industry-Advisor_JR373434",
 "/job/Japan---Tokyo/Senior-Employee-Recruiter_JR372327",
+"/job/Mexico---Mexico-City/Cloud-Account-Executive_JR371420",
 "/job/Mexico---Mexico-City/Customer-Success-Manager_JR372522",
 "/job/Mexico---Mexico-City/Experimentation-Developer--Lead_JR370401",
 "/job/Mexico---Mexico-City/Named-Account-Executive---Non-profit_JR368256",
@@ -51061,6 +51065,7 @@
 "639789",
 "639791",
 "639795",
+"639801",
 "639803",
 "639811",
 "639821",
@@ -52615,7 +52620,6 @@
 "8067483",
 "8068781",
 "8094879",
-"8122630",
 "8131117",
 "8140231",
 "8162337",
@@ -61929,7 +61933,6 @@
 "9effcee2-fa5f-4e15-b1c4-df61459f4cf0",
 "a0ff5040-7acb-4c3e-b32a-191dee540617",
 "a1e49a18-7533-450f-b760-cef337f2f9e3",
-"a3984ab8-067f-45c4-a644-a2f60c9ed697",
 "a4e39bdc-b143-43ea-8077-a113445edbd2",
 "a5bfe338-39a2-4ef5-835a-599665f2db9c",
 "a719893a-f960-402f-9930-09ba580bb732",
@@ -61952,7 +61955,6 @@
 "e826f9a8-e380-4c6b-a869-4b92e42d3f5a",
 "e8897c7e-53bd-43f8-94bb-02237f4459bb",
 "ef383f78-4d6b-4226-8902-8d4dab2f6a47",
-"f16a20b6-d3a2-4507-944c-86becd975766",
 "f4dc556c-820c-42e4-9f8f-d68dc8178ecb",
 "fdd4c0a3-8b9f-45c4-82b9-865b444d5d8c",
 "ffe8e432-6166-4ccd-851d-185bd720eefb"
@@ -69097,8 +69099,7 @@
 "6288853004",
 "6293501004",
 "6297106004",
-"6298893004",
-"6306075004"
+"6298893004"
 ],
 "startup:Vestwell": [
 "6212756003",
