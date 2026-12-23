@@ -794,7 +794,8 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Zoox": 1
+"Hugging Face": 1,
+"Palona AI": 1
 },
 "_hn_boards": [
 [
@@ -1634,7 +1635,7 @@
 "tastylive": 1,
 "tastytrade": 1
 },
-"companies": 531,
+"companies": 530,
 "date": "2026-12-22",
 "errors": {
 "Albert Invent": 1,
@@ -1646,13 +1647,13 @@
 "Delightree": 1,
 "DraftKings": 1,
 "Fidelity Investments": 2,
-"Hugging Face": 4,
+"Hugging Face": 5,
 "Intel": 2,
 "Microsoft": 8,
 "Moderna": 2,
 "Netflix": 1,
 "North.cloud": 1,
-"Palona AI": 2,
+"Palona AI": 3,
 "Rapid7": 2,
 "Rippling": 2,
 "Snap": 2,
@@ -1665,8 +1666,8 @@
 "Zillow": 2,
 "Zoox": 1
 },
-"runs": 154,
-"scanned": 47332,
+"runs": 155,
+"scanned": 47603,
 "sections": {
 "aggregator": 36,
 "big_tech": 30,
@@ -8998,8 +8999,8 @@
 "7586914",
 "7586966",
 "7587002",
-"7776446",
 "7821585",
+"7895699",
 "7962306",
 "7962412",
 "7964157",
