@@ -796,7 +796,9 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Veeva": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21025,15 +21027,16 @@
 "Mirendil": 1,
 "Salesforce": 1
 },
-"companies": 525,
+"companies": 524,
 "date": "2026-12-23",
 "errors": {
 "IBM": 1,
 "Microsoft": 1,
-"Palona AI": 1
+"Palona AI": 1,
+"Veeva": 1
 },
-"runs": 31,
-"scanned": 40026,
+"runs": 32,
+"scanned": 39164,
 "sections": {
 "big_tech": 2,
 "startup": 1
@@ -42663,7 +42666,6 @@
 "8387002",
 "8387609",
 "8392893",
-"8392903",
 "8392962",
 "8392968",
 "8393354",
