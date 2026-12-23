@@ -797,7 +797,11 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1,
+"Spotify": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21028,21 +21032,22 @@
 "Mirendil": 1,
 "Salesforce": 1
 },
-"companies": 525,
+"companies": 522,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
 "Arize": 1,
-"Hugging Face": 4,
+"Hugging Face": 5,
 "IBM": 1,
 "Included Health": 1,
 "Microsoft": 5,
 "Nvidia": 1,
-"Palona AI": 5,
+"Palona AI": 6,
+"Spotify": 1,
 "Veeva": 1
 },
-"runs": 103,
-"scanned": 39989,
+"runs": 104,
+"scanned": 39979,
 "sections": {
 "aggregator": 1,
 "big_tech": 3,
@@ -29447,6 +29452,7 @@
 "/job/McLean-VA/Sr-Data-Analyst---Retail-Bank_R1008007-1",
 "/job/McLean-VA/Sr-Director--Product-Management---Capital-Markets---Analytics_R1007969-1",
 "/job/McLean-VA/Sr-Manager--Consumer-Risk-Advisory---Retail-Bank_R1007806",
+"/job/McLean-VA/Sr-Manager--Sr-Counsel---US-Commercial---Product--ATMs-_R1008128",
 "/job/McLean-VA/Sr-Manager--Tech---Cyber-Risk---Retail-Bank_R1007990-1",
 "/job/McLean-VA/Sr-Staff-Data-Engineer--Remote--Eligible-_R1002715-1",
 "/job/McLean-VA/Staff-Engineer--Director--IC-_R1007874-2",
@@ -29557,7 +29563,8 @@
 "8236395003",
 "8236397003",
 "8238288003",
-"8239269003"
+"8239269003",
+"8242399003"
 ],
 "big_tech:Chainalysis": [
 "029027c0-4e2f-427d-9700-7e24a13fc508",
@@ -32678,7 +32685,6 @@
 "8259455",
 "8261627",
 "8261844",
-"8262183",
 "8262815",
 "8263362",
 "8263774",
@@ -37086,7 +37092,6 @@
 "5301286007",
 "5302195007",
 "5302760007",
-"5303003007",
 "5303307007",
 "5304275007",
 "5304294007",
@@ -38334,6 +38339,7 @@
 "8500534",
 "8500971",
 "8501248",
+"8507425",
 "8511228",
 "8511249"
 ],
@@ -42299,6 +42305,7 @@
 "8485356",
 "8486849",
 "8486852",
+"8486855",
 "8486960",
 "8487158",
 "8487202",
@@ -42914,6 +42921,7 @@
 "5515114008",
 "5515935008",
 "5516421008",
+"5517242008",
 "5519127008",
 "5519128008"
 ],
@@ -60589,7 +60597,6 @@
 "e1f46ed3-7938-49da-9486-5bd1ec99d6e1",
 "e28c6e08-79ca-442b-aae8-adb02ee56076",
 "e2b9ddd2-53f9-4a08-b7fe-ebe8904283d3",
-"e358575f-01c4-40ce-aac5-68f7255fce67",
 "e4352b9f-b2e4-461f-a486-9073f0fe889f",
 "e4d89d32-5bee-4090-8bd0-5634803b6d3f",
 "e52eedf8-f847-4fb5-91c6-2c7521fb99cc",
