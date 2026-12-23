@@ -191,6 +191,7 @@
 "formlabssoftwareengineerprintpipeline",
 "gauntletquantdeveloperearlycareer",
 "gauntletsoftwareengineerearlycareer",
+"gitlabengineeringproductenablementpartner",
 "gleanaiengineerdataandevals",
 "gleanaiengineerqualityandposttraining",
 "gleanenterprisesolutionsengineereast",
@@ -814,9 +815,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Zoox": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -8031,7 +8030,7 @@
 "d": [
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -8053,7 +8052,7 @@
 0,
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -21051,6 +21050,7 @@
 "Cognitiv": 1,
 "Consumer Direct Care Network": 1,
 "Databricks": 1,
+"GitLab": 1,
 "Harvey": 1,
 "IBM": 1,
 "IMC Trading": 1,
@@ -21066,7 +21066,7 @@
 "Western Digital": 1,
 "neurohire.ai": 1
 },
-"companies": 524,
+"companies": 525,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21084,11 +21084,11 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 188,
-"scanned": 39679,
+"runs": 189,
+"scanned": 39968,
 "sections": {
 "aggregator": 5,
-"big_tech": 18,
+"big_tech": 19,
 "startup": 3
 }
 },
@@ -21111,6 +21111,7 @@
 "Early Warning": 1,
 "Fortinet": 1,
 "GDIT": 4,
+"GitLab": 1,
 "Goldman Sachs": 2,
 "Harvey": 1,
 "Highmark Health": 1,
@@ -21228,6 +21229,7 @@
 "cognitiv:7-4778-87fd-0e91c41303a1",
 "consumerdirect:a-4ce0-96bb-cba68396ff4b",
 "databricks:8975456002",
+"gitlab:8998998002",
 "harvey:7-4c47-8e17-056e214b3bf3",
 "harvey:8-4391-a517-1790530e6ad4",
 "harvey:8-4f2a-a542-dc9501daf1a0",
@@ -21252,10 +21254,10 @@
 ],
 "sections": {
 "aggregator": 41,
-"big_tech": 45,
+"big_tech": 46,
 "startup": 4
 },
-"skill_jobs": 45,
+"skill_jobs": 46,
 "skills": {
 ".NET": 1,
 "AWS": 10,
@@ -21295,7 +21297,7 @@
 "Rust": 1,
 "SQL": 10,
 "Scala": 1,
-"Security": 12,
+"Security": 13,
 "Snowflake": 6,
 "Spark": 2,
 "Spring": 2,
@@ -29967,6 +29969,7 @@
 "2027076",
 "2027087",
 "2027092",
+"2027106",
 "2027138",
 "2027153",
 "2027291",
@@ -30747,7 +30750,6 @@
 "8175447",
 "8175453",
 "8175510",
-"8175517",
 "8175556",
 "8175569",
 "8177619",
@@ -34403,7 +34405,8 @@
 "8995165002",
 "8995507002",
 "8995512002",
-"8995871002"
+"8995871002",
+"8998998002"
 ],
 "big_tech:Goldman Sachs": [
 "119977",
@@ -56030,7 +56033,8 @@
 "8998896002",
 "8999214002",
 "8999222002",
-"8999224002"
+"8999224002",
+"8999285002"
 ],
 "startup:BrightAI": [
 "6238806004"
@@ -63447,6 +63451,7 @@
 "ebe445f7-c6cd-4433-be7b-4f5d955382d7"
 ],
 "startup:Oneleet": [
+"5d191625-862d-471c-b44e-396def2f53bb",
 "61208670-918f-4b8e-b70a-6d86da715f48",
 "6a1aaa76-cc49-4f74-8cf6-1b57685c3eb4",
 "6d865ca7-1b9a-404a-b974-7c8a408a92bd",
@@ -65867,6 +65872,7 @@
 "a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
 "a3f88090-5e37-43a7-b392-04b02056db6d",
 "ab540c88-9eab-4d4b-8f14-8c566b87a186",
+"ad5caf83-3d16-4b15-9248-07c98070409b",
 "ae9d8f47-ecaf-40a3-9487-94049a61cb91",
 "af5b6699-2e4a-47de-99f7-664baa738190",
 "b011a0c1-eed8-4afd-ab8b-3b4f974df199",
@@ -66196,7 +66202,8 @@
 "8498692",
 "8498696",
 "8498860",
-"8512112"
+"8512112",
+"8512148"
 ],
 "startup:River (via HN)": [
 "0dff47b9-8677-4334-bf57-82461a6313b8",
