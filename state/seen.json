@@ -816,7 +816,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Atlassian": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21067,11 +21069,12 @@
 "Western Digital": 1,
 "neurohire.ai": 1
 },
-"companies": 525,
+"companies": 524,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
 "Arize": 1,
+"Atlassian": 1,
 "Duranta": 1,
 "Hugging Face": 10,
 "IBM": 2,
@@ -21085,8 +21088,8 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 196,
-"scanned": 39964,
+"runs": 197,
+"scanned": 39762,
 "sections": {
 "aggregator": 5,
 "big_tech": 20,
@@ -25412,6 +25415,7 @@
 "10627261",
 "10627506",
 "10628239",
+"10628291",
 "10628343",
 "10628371",
 "10628418",
@@ -51390,7 +51394,6 @@
 "8d11bb9c-7e89-4da3-a6e1-f3fd6912a9a4",
 "9048a7ae-bfef-4fa3-bf1b-ae5ed4ff30cd",
 "924a82d5-3c04-479c-84d1-7473c0e898e5",
-"92954bde-4aa5-4685-9c57-346d60c3fb38",
 "971e78d1-ecf2-4ad7-973a-3b1e52c418af",
 "9901cb0f-d3df-450e-8708-ac4c2b51fdbb",
 "9b596d62-b672-4252-9fba-6d0dab31cb2f",
@@ -57113,7 +57116,6 @@
 "597e18f5-c33c-4350-8bcd-05a751cece3a",
 "5a61f4d2-5a52-4c98-a8a9-71fbfd67e485",
 "5c02747e-95fb-4e8e-923c-fd3135edc3e7",
-"5cfb3495-e33f-4cf2-a54d-fa9a5ca3cc3e",
 "5e266221-fe38-47c8-a239-ba173774143a",
 "5e344658-f721-4f4a-b4df-b4052b6a0393",
 "5fbbddd8-3eb1-484e-8bf5-9c2a3f42606d",
@@ -65897,6 +65899,7 @@
 "e961f970-1962-4609-9a4c-fc7a95ce3781",
 "f1340905-8a0b-459b-8047-6f678cb78ff2",
 "f1ed029b-9119-4c3d-bd3c-2ce0b9717ee8",
+"f2558d17-b06e-449b-8204-bdbb87e78f8f",
 "f26084f3-992a-4fd3-8065-40cd51a8688f",
 "f4883b3d-ada1-4859-931b-61881f7f9c00"
 ],
