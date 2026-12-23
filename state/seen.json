@@ -1054,7 +1054,7 @@
 "tastylive": 1,
 "tastytrade": 1
 },
-"companies": 263,
+"companies": 262,
 "date": "2026-12-22",
 "errors": {
 "Anduril": 2,
@@ -1064,7 +1064,7 @@
 "DraftKings": 1,
 "Fidelity Investments": 2,
 "Intel": 2,
-"Microsoft": 3,
+"Microsoft": 4,
 "Moderna": 2,
 "Netflix": 1,
 "Rapid7": 2,
@@ -1076,8 +1076,8 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 89,
-"scanned": 37137,
+"runs": 90,
+"scanned": 37111,
 "sections": {
 "aggregator": 28,
 "big_tech": 18
@@ -18477,6 +18477,7 @@
 "4f3d0a5c-54b9-408a-8252-fc7fddcf7b8a",
 "4f5cafd6-c780-424b-8d69-acd683b3c1fd",
 "4f97d4c5-3a6a-4e67-8ef1-be26e36e473c",
+"4ffb5b40-44ea-4a69-80c9-bf015d61c8b9",
 "5007110a-cc07-475f-ad81-8c1e5f4fee94",
 "5008c8de-ee9b-48d0-bede-b0ed77c67af3",
 "50618cb1-bd34-4b5b-99b1-dd51a4a3c457",
