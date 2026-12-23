@@ -814,9 +814,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21063,7 +21061,7 @@
 "Starbucks": 1,
 "Western Digital": 1
 },
-"companies": 524,
+"companies": 525,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21079,8 +21077,8 @@
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 178,
-"scanned": 39920,
+"runs": 179,
+"scanned": 39949,
 "sections": {
 "aggregator": 3,
 "big_tech": 17,
@@ -31178,7 +31176,6 @@
 "4723484006",
 "4723551006",
 "4723558006",
-"4723568006",
 "4724129006",
 "4724187006",
 "4725069006",
@@ -48177,7 +48174,6 @@
 "64738c2b-f929-4f4e-b9c4-4adc1dc14097",
 "6c70c3bb-e722-4689-bc9d-cc44136358b5",
 "85ccb19d-f46b-46b1-9bdb-ec88cc7df1f0",
-"9d457a8f-971a-4d85-9b6a-f73f85d9ffe4",
 "ab2556b7-375d-48fe-9e5b-e2721bdef75f",
 "ac10efc1-db13-4207-9e87-63b0284a312f",
 "b19f24b4-16e4-4842-bbe4-75fa7a572d20",
@@ -48702,7 +48698,6 @@
 "19c75828-57e2-46aa-bbdc-6e7d9f9b75e1",
 "1a098010-e13d-4bf7-8d51-5e63fe4e6869",
 "1a47e053-2782-4dd1-b24d-0c2da50645ad",
-"1a9458fe-3930-4e69-94e5-04964f68549e",
 "1aa9474a-2f91-4145-b610-1196b1c75da5",
 "1b01b3b2-7089-4e0a-98d9-65beab211b10",
 "1b991cb3-9df2-4489-a017-97a0a8c97565",
@@ -48921,6 +48916,7 @@
 "588b293c-ab4e-41d5-8f01-2127df851853",
 "58aecbb6-133b-4b68-a556-6b9f71adefe5",
 "58d761c5-a879-41b9-bb80-b499fcdee304",
+"5926d3ed-c24b-41ce-a918-2df4759dc7f2",
 "593dd7a0-f4d6-4ea9-b709-3dbc76651c26",
 "59f80255-dbe9-4f08-a23c-ca2c2100ce5a",
 "5a3973c0-b19a-4b9a-9cbb-52f43ea82252",
@@ -50032,7 +50028,6 @@
 "8250120",
 "8256331",
 "8256797",
-"8257006",
 "8257145",
 "8257205",
 "8257801",
@@ -51074,6 +51069,7 @@
 ],
 "boston:Boston Scientific": [
 "633704",
+"635565",
 "635965",
 "636102",
 "636276",
@@ -63449,6 +63445,7 @@
 "05a8cae8-81bd-4f7b-bc48-41ef1bd67e5d",
 "063d1957-23f0-4976-b8bd-93a0d4a31cfb",
 "067788c8-505b-4296-bc05-d5699cb87a1f",
+"0681fa01-76c2-47da-9ebd-b4677521e049",
 "07153f7c-7e8b-4283-a879-cb07a224e083",
 "071802bc-4af9-467b-8c64-b111db58eb12",
 "08e8d03a-df94-46af-8664-cd9aab1af445",
@@ -65844,6 +65841,7 @@
 "af5b6699-2e4a-47de-99f7-664baa738190",
 "b011a0c1-eed8-4afd-ab8b-3b4f974df199",
 "b847e042-6be5-4f8b-b36e-fe6a462cbb63",
+"b8f242d7-8043-4d2f-a38e-748c0b6f8613",
 "c7d896f2-20a9-4b44-9f7d-13929a0fe453",
 "cbc4cf2e-9263-4ca5-a033-427d3aae82b3",
 "d0860ea9-fdbd-4a66-82bc-1d75228cf594",
