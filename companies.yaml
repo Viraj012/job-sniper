@@ -89,6 +89,9 @@ filters:
 # set this to false if you have a green card.
 block_us_person_only: true
 
+# Skip jobs whose description asks for more than this many years of experience ("5+ years" is skipped)
+max_years_required: 4
+
 # Early-career titles get an @everyone ping, so your phone buzzes even if the channel is muted
 priority_titles:
   - new grad

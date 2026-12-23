@@ -1346,6 +1346,10 @@ def main():
             work_auth_check(j, cfg.get("block_us_person_only", True))
         with ThreadPoolExecutor(max_workers=6) as pool:
             list(pool.map(prep, all_alerts))
+        max_years = cfg.get("max_years_required", 4)
+        for j, _, _ in all_alerts:
+            if not j.get("citizen_only") and max_years and (j.get("years") or 0) > max_years:
+                j["citizen_only"] = f"asks for {j['years']}+ years"  # reuse the skip path below
         blocked = [a for a in all_alerts if a[0].get("citizen_only")]
         for j, _, _ in blocked:  # still marked as seen, so they never come back
             print(f"   ⛔ skipped {j['company']}: {j['title']} ({j['citizen_only']})")
