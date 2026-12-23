@@ -797,9 +797,7 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Veeva": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21032,7 +21030,7 @@
 "Mirendil": 1,
 "Salesforce": 1
 },
-"companies": 524,
+"companies": 525,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21046,8 +21044,8 @@
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 111,
-"scanned": 39120,
+"runs": 112,
+"scanned": 39974,
 "sections": {
 "aggregator": 1,
 "big_tech": 3,
@@ -29400,6 +29398,7 @@
 "big_tech:Capital One": [
 "/job/Bangalore-In/Accounting--Audit-and-Tax-Manager_R247703",
 "/job/Bangalore-In/Director---HR-Operations-and-Risk_R249605",
+"/job/Cambridge-MA/Full-Stack-Engineer-4--Python--React--AWS-_R1003263",
 "/job/Chicago-IL/Assistant-Relationship-Manager_R1008152-2",
 "/job/Chicago-IL/Inside-Sales-Manager_R1008154-1",
 "/job/Chicago-IL/Relationship-Manager_R1008153-1",
@@ -42952,7 +42951,6 @@
 "33c0656f-c0af-413b-a54c-45034be3350a",
 "36ffd361-4a36-4366-a7ba-a955badf0290",
 "386f306c-05fb-4232-85c1-a4bbf5a20997",
-"3a8f0813-3771-410a-9048-bd2f7c52f4bf",
 "3e3239d0-7816-437e-bfe4-dcf41ca300e2",
 "3f5d85c0-816a-4173-96e7-4ee200b3b20e",
 "42cccdf8-95a2-4fd1-bfb1-7205b277b9c8",
@@ -43028,7 +43026,6 @@
 "d5966831-e925-4bdf-b381-1fb626c3f6ad",
 "d6bd5347-c156-4fa4-bb99-3bf5b43e93d7",
 "da3bc74a-5222-4295-a3f5-4cb025b2fb1f",
-"db901610-8c95-4a59-a030-48d11d8324f9",
 "db9432e7-637b-442b-b5c6-8068be623426",
 "dc27a28f-1b37-4b9b-af7e-8f3231f412cf",
 "e2023a34-4496-41d1-a93d-9a6fb095573b",
@@ -51107,7 +51104,6 @@
 "31ca6bde-dfd0-41f4-8b1c-22dcfa49a346",
 "32241dc3-e8ed-4110-b752-cbedc2651409",
 "32987ab7-59ed-4364-a012-91cbece8877a",
-"32e62a79-eff5-4a58-83fd-51a60eb57707",
 "34cd9f38-791b-4687-9a51-9b068d103cae",
 "3e88978c-ff6e-461a-997a-2a7a6ffb3fea",
 "40529bae-3d12-42ff-b74c-9df85e1c8d27",
@@ -68093,8 +68089,7 @@
 "ed6cedb1-b9bf-4609-ac5c-c75c33b31bf3",
 "f035bda1-b5d3-4c5b-8736-b9c335fe1c3b",
 "f18b1173-51c3-4ff6-bcda-89f8111931f4",
-"fab1525f-3d89-4d1c-9094-84d21647415e",
-"fb0b563a-e541-43fd-8555-9eb6473aaa11"
+"fab1525f-3d89-4d1c-9094-84d21647415e"
 ],
 "startup:Super.com": [
 "1009d35e-1c80-4b0a-ae7c-6dc5023aaa06",
