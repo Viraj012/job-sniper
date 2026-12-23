@@ -797,7 +797,9 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21030,7 +21032,7 @@
 "Mirendil": 1,
 "Salesforce": 1
 },
-"companies": 525,
+"companies": 524,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21038,14 +21040,14 @@
 "Hugging Face": 5,
 "IBM": 1,
 "Included Health": 1,
-"Microsoft": 5,
+"Microsoft": 6,
 "Nvidia": 1,
 "Palona AI": 6,
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 119,
-"scanned": 39963,
+"runs": 120,
+"scanned": 39935,
 "sections": {
 "aggregator": 1,
 "big_tech": 3,
@@ -24786,7 +24788,6 @@
 "8233606003",
 "8233608003",
 "8234753003",
-"8234910003",
 "8235893003",
 "8237191003",
 "8237469003",
@@ -29401,6 +29402,7 @@
 "/job/Chicago-IL/Assistant-Relationship-Manager_R1008152-2",
 "/job/Chicago-IL/Inside-Sales-Manager_R1008154-1",
 "/job/Chicago-IL/Relationship-Manager_R1008153-1",
+"/job/Chicago-IL/Senior-Manager--Full-stack-Engineer---Card-Tech_R1007826-1",
 "/job/Chicago-IL/Underwriting-Investment-Research-Analyst---FIG-Investment-Research-Group_R1008144-1",
 "/job/Cincinnati-OH/Area-Sales-Manager---Cincinnati--OH-_R1007361-1",
 "/job/London-Eng/Senior-Audit-Manager_R1007885",
@@ -29480,6 +29482,7 @@
 "/job/Nottingham--Eng/Senior-Payments-Lawyer---Manager_R1005644",
 "/job/Nottingham--Eng/Senior-Talent-Acquisition-Partner---Software-Engineering_R1007992-2",
 "/job/Phoenix-AZ/Dealer-Success-Manager---Revenue--California--Arizona--Nevada--Washington--Oregon-_R1008076-2",
+"/job/Plano-TX/Compliance-Advisor-Sr-Manager--Auto-Finance_R1008080-1",
 "/job/Plano-TX/Full-stack-Engineer-4--Java---Go-_R1005413-1",
 "/job/Plano-TX/Full-stack-Engineer-4_R1001705-1",
 "/job/Plano-TX/Full-stack-Engineer-4_R1004594",
@@ -38880,6 +38883,7 @@
 "JR2032252",
 "JR2032264",
 "JR2032305",
+"JR2032317",
 "JR2032324",
 "JR2032329",
 "JR2032340",
@@ -49180,6 +49184,7 @@
 "d2fad4ba-3fbd-4b80-a9d7-a7522c43b43c",
 "d300046e-4bb8-482f-98e6-45b78c61cfa2",
 "d34bdd00-7cbd-426c-955b-76d4d500636c",
+"d3e8dbc3-3c46-4f09-a82b-f4c8d726c607",
 "d403972d-cec8-4772-9197-c44024bc5cc3",
 "d42a14b0-3ca4-4086-83f3-57450758aa5d",
 "d4d7af13-0e85-4b4b-b27e-1d2c95fb0fc8",
@@ -50923,6 +50928,7 @@
 "639081",
 "639244",
 "639319",
+"639350",
 "639373",
 "639374",
 "639382",
@@ -52694,7 +52700,6 @@
 "8485445",
 "8486239",
 "8486242",
-"8486316",
 "8486426",
 "8486737",
 "8486745",
@@ -66141,6 +66146,7 @@
 "8bf8c23a-7138-4fef-91a7-8ade53b3af75",
 "902fbf79-091f-49a5-896d-2624dbfbfc0c",
 "91b2ceda-c980-4dda-b26e-ab060d62d6b0",
+"92002da8-46dd-4ab5-aebb-95af6222961e",
 "92c32bce-b734-4129-98da-b27d3649756d",
 "9511d633-c02d-40be-b5bb-219db61ef6f7",
 "97ef7e4a-03eb-4fe8-92bb-1bc438927d89",
