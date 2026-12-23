@@ -814,7 +814,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21061,7 +21063,7 @@
 "Starbucks": 1,
 "Western Digital": 1
 },
-"companies": 525,
+"companies": 524,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21070,15 +21072,15 @@
 "Hugging Face": 9,
 "IBM": 2,
 "Included Health": 1,
-"Microsoft": 10,
+"Microsoft": 11,
 "Multiply Labs": 1,
 "Nvidia": 1,
 "Palona AI": 11,
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 177,
-"scanned": 39944,
+"runs": 178,
+"scanned": 39920,
 "sections": {
 "aggregator": 3,
 "big_tech": 17,
@@ -28563,6 +28565,7 @@
 "8293698",
 "8293752",
 "8303385",
+"8304422",
 "8304535",
 "8304591",
 "8304597",
@@ -29577,6 +29580,7 @@
 "/job/McLean-VA/Sr-Staff-Data-Engineer--Remote--Eligible-_R1002715-1",
 "/job/McLean-VA/Staff-Engineer--Director--IC-_R1007874-2",
 "/job/Mexico-City-Mexico/Senior-Software-Engineer---Full-Stack_R243129",
+"/job/Nanuet-NY/Part-Time-Branch-Ambassador---Nanuet_R1006921-1",
 "/job/New-York-NY/Business-Manager---Digital-Product-Strategy_R249574-2",
 "/job/New-York-NY/Content-Designer--Senior-Manager---Core-Card-Experiences_R1008107-1",
 "/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004242",
@@ -34131,7 +34135,8 @@
 "8505990",
 "8506052",
 "8506410",
-"8511217"
+"8511217",
+"8512086"
 ],
 "big_tech:GitLab": [
 "8478405002",
@@ -36948,7 +36953,6 @@
 "5254772007",
 "5254774007",
 "5254784007",
-"5255037007",
 "5255100007",
 "5256095007",
 "5256419007",
@@ -42539,6 +42543,7 @@
 "/job/France---Paris/Senior-Success-Architect---Marketing-cloud_JR370366",
 "/job/France---Paris/Specialist-Solution-Engineer---Agentforce-Operations_JR370447",
 "/job/Georgia---Atlanta/Partner-Marketing-Sr-Lead---A-C-Co-Marketing_JR371861",
+"/job/Georgia---Atlanta/Product-Marketing-Senior-Manager_JR370459",
 "/job/Georgia---Remote/Named-Account-Executive--Higher-Education_JR361787",
 "/job/Germany---Berlin/Senior-Recruiter_JR373437",
 "/job/Germany---Frankfurt/Account-Executive---Mid-Market---Germany_JR373789",
@@ -48244,7 +48249,8 @@
 "8505587",
 "8507413",
 "8508759",
-"8510069"
+"8510069",
+"8511871"
 ],
 "big_tech:Thumbtack": [
 "0b760f61-107f-4464-9913-30752fde85a9",
@@ -55995,7 +56001,10 @@
 "8997326002",
 "8997957002",
 "8997961002",
-"8998896002"
+"8998896002",
+"8999214002",
+"8999222002",
+"8999224002"
 ],
 "startup:BrightAI": [
 "6238806004"
@@ -57464,6 +57473,7 @@
 "a8e77cd0-0652-4045-9fa3-083b0fa3db97",
 "a8ec0fc2-d32c-46d7-9bd7-da01ea8f17fe",
 "a977aa96-1c7e-48e8-883b-19a1f59e9b2d",
+"ace18f53-5eb1-4701-8d94-08d0bdd6bc80",
 "ae9cb957-cbc2-4c1a-93e8-2d01ff0a2247",
 "b1b99030-d393-4329-80fe-5bc2e4c93b03",
 "b231b95f-75dd-46c2-9766-a59afea9e087",
