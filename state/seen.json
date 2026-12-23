@@ -802,6 +802,7 @@
 "vercelsoftwareengineervercelagent",
 "vercelsoftwareengineerwebsite",
 "waymosoftwareengineermotioncontrol",
+"westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {},
@@ -19748,7 +19749,7 @@
 "d": [
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -19767,7 +19768,7 @@
 0,
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -21043,7 +21044,8 @@
 "Mirendil": 1,
 "Oracle": 1,
 "Salesforce": 2,
-"Starbucks": 1
+"Starbucks": 1,
+"Western Digital": 1
 },
 "companies": 525,
 "date": "2026-12-23",
@@ -21060,11 +21062,11 @@
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 153,
-"scanned": 39974,
+"runs": 154,
+"scanned": 39976,
 "sections": {
 "aggregator": 3,
-"big_tech": 10,
+"big_tech": 11,
 "startup": 1
 }
 },
@@ -21113,6 +21115,7 @@
 "Trimble": 1,
 "Twilio": 1,
 "UMRF Ventures": 1,
+"Western Digital": 1,
 "Zendrop": 1,
 "tastylive": 1,
 "tastytrade": 1
@@ -21200,14 +21203,15 @@
 "oracle:354594",
 "salesforce:e-AI-Research_JR365307-1",
 "salesforce:upport-Engineer_JR358037",
-"starbucks:1-43fa-bbe8-8856ce9d0c60"
+"starbucks:1-43fa-bbe8-8856ce9d0c60",
+"westerndigital:744000168792269"
 ],
 "sections": {
 "aggregator": 39,
-"big_tech": 37,
+"big_tech": 38,
 "startup": 2
 },
-"skill_jobs": 28,
+"skill_jobs": 29,
 "skills": {
 "AWS": 6,
 "Azure": 7,
@@ -25262,7 +25266,6 @@
 "8966791002",
 "8966810002",
 "8967996002",
-"8968059002",
 "8968297002",
 "8969370002",
 "8970428002",
@@ -33302,12 +33305,10 @@
 "8487248",
 "8487262",
 "8487295",
-"8488753",
 "8493938",
 "8493942",
 "8494028",
 "8494462",
-"8494540",
 "8495038",
 "8495042",
 "8495047",
@@ -33535,6 +33536,7 @@
 "/job/Washington---Seattle-Campus/Senior-Manager--Finance_R-110597",
 "/job/Washington---Seattle-Campus/Senior-Manager--Machine-Learning-Science_R-112125-1",
 "/job/Washington---Seattle-Campus/Senior-Manager--Payment-Strategy---Planning_R-111496",
+"/job/Washington---Seattle-Campus/Senior-Marketing-Finance-Manager_R-111499",
 "/job/Washington---Seattle-Campus/Senior-Mobile-Engineer--Flutter--iOS---Android----Layla-AI_R-111609-1",
 "/job/Washington---Seattle-Campus/Senior-Oracle-Cloud-EPM-Engineer_R-111030",
 "/job/Washington---Seattle-Campus/Senior-Product-Designer---Supply_R-111936",
@@ -40370,6 +40372,7 @@
 "8499452",
 "8505947",
 "8510403",
+"8510409",
 "8510415",
 "8510427",
 "8510429"
@@ -50175,7 +50178,8 @@
 "744000168314144",
 "744000168319469",
 "744000168325689",
-"744000168625309"
+"744000168625309",
+"744000168792269"
 ],
 "big_tech:Wiz": [
 "4004237006",
@@ -51181,6 +51185,7 @@
 "0806612a-e462-4f06-856a-482c664a7cf5",
 "0a815dd0-9020-496b-ba30-1c018d04ff62",
 "0d234770-5bf8-4bbe-a69c-87dacd85a49d",
+"0fc2b719-f1c7-4897-8942-7c81f9d969ee",
 "127fb7b0-e1d6-4602-841c-f0948cc259d5",
 "14d9487c-5213-4b5a-aca0-032c31ca73f9",
 "1532a0ad-e220-4fe7-b1c6-edca3c6f19a3",
@@ -52450,7 +52455,8 @@
 "8240616003",
 "8240655003",
 "8240747003",
-"8241034003"
+"8241034003",
+"8241996003"
 ],
 "boston:PathAI": [
 "8696752002",
@@ -64551,6 +64557,7 @@
 "0449ca60-747a-4791-8c9b-75cd372c5938",
 "04d73be4-8a69-4e62-9b0d-e9b7968cf860",
 "06dcd116-2b07-4f40-869e-06ed540f7614",
+"073ac241-0218-40c6-a250-bb03394236e5",
 "0807f77b-4499-498a-b2bf-3cd44d965138",
 "08f1a218-bdff-4cdd-aefe-0d55529b1ece",
 "0c5d5a82-bfed-4786-b411-79073979af07",
@@ -66266,7 +66273,6 @@
 "e649fb92-5803-431a-ac34-78e83f7a3a3e",
 "e7f8cd1c-6dad-433a-b3fe-0b59a8d3a4f5",
 "f21020de-ff72-4b92-b233-1c7d1e87d226",
-"fc90706c-ff98-40b3-9805-643310a54940",
 "fd7cecdb-5ae4-494f-a2e1-fd310398efaf",
 "fd7d1775-9fa3-470d-8cc1-b2c91e19a31b",
 "fdad59a2-40cd-4686-8497-30e12423e3d2",
@@ -67924,6 +67930,7 @@
 "1f01f764-f049-425b-8048-49c4bf41ea84",
 "2c9dcca5-ca27-45c9-a26b-7ebea84dbf36",
 "44253bc7-3e4c-4ec3-9806-49ab9e8bc08e",
+"4d44e5b1-ed77-491b-a5b0-546484f2544f",
 "54731bf2-1d12-4faa-a57f-97c6c8c7fff0",
 "66658c21-da30-443c-aa7e-e7feb3ea7825",
 "68681d5f-66e9-447b-9fac-2d783ba62fd0",
