@@ -1070,13 +1070,13 @@
 "tastylive": 1,
 "tastytrade": 1
 },
-"companies": 366,
+"companies": 365,
 "date": "2026-12-22",
 "errors": {
 "Anduril": 2,
 "Boston Dynamics": 2,
 "Chewy": 2,
-"Comcast": 3,
+"Comcast": 4,
 "CrowdStrike": 2,
 "DraftKings": 1,
 "Fidelity Investments": 2,
@@ -1094,8 +1094,8 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 121,
-"scanned": 43406,
+"runs": 122,
+"scanned": 43347,
 "sections": {
 "aggregator": 36,
 "big_tech": 22,
@@ -26703,6 +26703,7 @@
 "8997908002",
 "8997915002",
 "8997923002",
+"8997940002",
 "8997943002",
 "8997981002",
 "8998126002",
