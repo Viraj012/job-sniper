@@ -796,12 +796,7 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Hugging Face": 1,
-"Included Health": 1,
-"Nvidia": 1,
-"Palona AI": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21030,7 +21025,7 @@
 "Mirendil": 1,
 "Salesforce": 1
 },
-"companies": 521,
+"companies": 525,
 "date": "2026-12-23",
 "errors": {
 "Hugging Face": 3,
@@ -21041,8 +21036,8 @@
 "Palona AI": 4,
 "Veeva": 1
 },
-"runs": 74,
-"scanned": 39905,
+"runs": 75,
+"scanned": 39999,
 "sections": {
 "big_tech": 2,
 "startup": 1
