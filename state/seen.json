@@ -1051,6 +1051,7 @@
 "Symbotic": 1,
 "Tangram Flex": 1,
 "Trimble": 1,
+"Zendrop": 1,
 "tastylive": 1,
 "tastytrade": 1
 },
@@ -1077,10 +1078,10 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 94,
-"scanned": 37139,
+"runs": 95,
+"scanned": 37136,
 "sections": {
-"aggregator": 28,
+"aggregator": 29,
 "big_tech": 18
 }
 },
@@ -1109,6 +1110,7 @@
 "Symbotic": 1,
 "Tangram Flex": 1,
 "Trimble": 1,
+"Zendrop": 1,
 "tastylive": 1,
 "tastytrade": 1
 },
@@ -1175,7 +1177,7 @@
 ]
 ],
 "sections": {
-"aggregator": 28,
+"aggregator": 29,
 "big_tech": 15
 },
 "start": "Dec 21",
@@ -1305,6 +1307,7 @@
 "189c9730-b01a-4cbf-86ce-7ddc5aee5fea",
 "18a4d979-0dfb-4e04-b57b-34966be64717",
 "18aa6242-cd69-4aa2-999b-e8a7f5daa34f",
+"18acb3ba-d391-4e79-9cb3-69d162301d5a",
 "191c8efe-2180-4233-88f6-7be916d9f4cf",
 "1945c4fb-7c66-4e18-8f44-a04eebc1742f",
 "19cab4c6-8cb4-4890-8917-5ee1650aaea3",
@@ -2244,6 +2247,7 @@
 "d61930a1-1ecb-4cb4-960e-26321be4a0e2",
 "d646fa49-0aa2-44ac-a3d7-10eac3c7f286",
 "d652a6ec-f5ba-492d-8d33-a78eec19f57a",
+"d66cd60d-b39a-4db1-a633-63220427b693",
 "d679fa04-c74e-4987-a9aa-2e381ad6fa52",
 "d6849abb-e865-4cce-a9b9-a23021fc49f7",
 "d6a904fe-4b85-4702-8737-ec6fa3ad4552",
@@ -2381,6 +2385,7 @@
 "f611ea58-154b-46b4-b432-75ce50130362",
 "f627f494-cb19-49c8-95a9-5a0332d378cf",
 "f633b964-2b4e-4cc9-909b-0de4e42c4cc6",
+"f65657ff-9f42-4256-ac69-c3a4b36628ea",
 "f65facdb-07b5-489d-bda0-a527041c6dd5",
 "f67c0acf-97b3-4183-90bb-1cae790e81e3",
 "f6f83b45-cf4c-4a3e-8f32-4c64672610a1",
@@ -22485,7 +22490,8 @@
 "8997873002",
 "8997885002",
 "8997981002",
-"8998126002"
+"8998126002",
+"8998133002"
 ],
 "big_tech:Spotify": [],
 "big_tech:Squarespace": [
