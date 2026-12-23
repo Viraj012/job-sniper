@@ -138,6 +138,7 @@
 "applesoftwareengineercommerceengineering",
 "applesoftwareengineerdevicemanagementpartnerscoreos",
 "applewirelesssoftwaredevelopmentengineerwirelesstechnologiesecosystems",
+"assemblyaiitoperationsengineer",
 "atlassiandataengineer2027graduateus",
 "atlassianinfrastructureengineerdx",
 "atlassianmachinelearningengineer2027graduateus",
@@ -2633,7 +2634,7 @@
 "d": [
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -2658,7 +2659,7 @@
 0,
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -21051,6 +21052,7 @@
 "Aflac": 1,
 "Amazon": 3,
 "Apple": 3,
+"AssemblyAI": 1,
 "Cisco": 1,
 "Cognitiv": 1,
 "Consumer Direct Care Network": 1,
@@ -21094,12 +21096,12 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 222,
-"scanned": 39957,
+"runs": 223,
+"scanned": 39956,
 "sections": {
 "aggregator": 5,
 "big_tech": 22,
-"startup": 5
+"startup": 6
 }
 },
 "_week": {
@@ -21110,6 +21112,7 @@
 "Amazon": 10,
 "Amentum": 3,
 "Apple": 8,
+"AssemblyAI": 1,
 "Bloomberg": 7,
 "Boeing": 2,
 "Catholic Charities Brooklyn and Queens": 1,
@@ -21231,6 +21234,7 @@
 "apple:200702797",
 "apple:200702834",
 "apple:200702844",
+"assemblyai:4766950005",
 "baseten:8-40e7-a5fe-fe1b738379c5",
 "bloomberg:20466",
 "bloomberg:22326",
@@ -21272,9 +21276,9 @@
 "sections": {
 "aggregator": 41,
 "big_tech": 49,
-"startup": 6
+"startup": 7
 },
-"skill_jobs": 51,
+"skill_jobs": 52,
 "skills": {
 ".NET": 1,
 "AWS": 10,
@@ -21296,7 +21300,7 @@
 "JavaScript": 8,
 "Kafka": 4,
 "Kubernetes": 6,
-"LLMs": 5,
+"LLMs": 6,
 "Linux": 7,
 "MLOps": 1,
 "Machine learning": 9,
@@ -21306,7 +21310,7 @@
 "Observability": 13,
 "PostgreSQL": 2,
 "PyTorch": 3,
-"Python": 25,
+"Python": 26,
 "REST APIs": 5,
 "React": 3,
 "Redis": 1,
@@ -21314,7 +21318,7 @@
 "Rust": 2,
 "SQL": 10,
 "Scala": 1,
-"Security": 14,
+"Security": 15,
 "Snowflake": 6,
 "Spark": 2,
 "Spring": 2,
@@ -43195,7 +43199,6 @@
 "33c0656f-c0af-413b-a54c-45034be3350a",
 "36ffd361-4a36-4366-a7ba-a955badf0290",
 "386f306c-05fb-4232-85c1-a4bbf5a20997",
-"3a8f0813-3771-410a-9048-bd2f7c52f4bf",
 "3e3239d0-7816-437e-bfe4-dcf41ca300e2",
 "3f5d85c0-816a-4173-96e7-4ee200b3b20e",
 "42cccdf8-95a2-4fd1-bfb1-7205b277b9c8",
@@ -43271,7 +43274,6 @@
 "d5966831-e925-4bdf-b381-1fb626c3f6ad",
 "d6bd5347-c156-4fa4-bb99-3bf5b43e93d7",
 "da3bc74a-5222-4295-a3f5-4cb025b2fb1f",
-"db901610-8c95-4a59-a030-48d11d8324f9",
 "db9432e7-637b-442b-b5c6-8068be623426",
 "dc27a28f-1b37-4b9b-af7e-8f3231f412cf",
 "e2023a34-4496-41d1-a93d-9a6fb095573b",
@@ -55149,7 +55151,8 @@
 "4765046005",
 "4765275005",
 "4766170005",
-"4766325005"
+"4766325005",
+"4766950005"
 ],
 "startup:Astranis": [
 "4004153006",
