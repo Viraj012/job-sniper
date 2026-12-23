@@ -39,8 +39,9 @@ LOCAL_TZ = ZoneInfo("America/New_York")
 US_PACIFIC = ZoneInfo("America/Los_Angeles")  # last US time zone to change date, so "today" never ends early
 REMOTE = re.compile(r"remote|anywhere|distributed", re.I)
 
-COLORS = {"big_tech": 0x4285F4, "startup": 0x22C55E, "boston": 0xC8102E, "aggregator": 0x9CA3AF}
-SECTION_NAMES = {"big_tech": "🏢 Big Tech", "startup": "🚀 Startups", "boston": "🦞 Boston", "aggregator": "📰 Job Boards"}
+COLORS = {"big_tech": 0x4285F4, "startup": 0x22C55E, "boston": 0xC8102E, "aggregator": 0x9CA3AF, "late": 0xA855F7}
+SECTION_NAMES = {"big_tech": "🏢 Big Tech", "startup": "🚀 Startups", "boston": "🦞 Boston", "aggregator": "📰 Job Boards",
+                 "late": "🕐 Posted 1-3h ago"}
 
 
 # ───────────────────────── fetchers ─────────────────────────
@@ -122,7 +123,7 @@ def fetch_ashby(slug, **_):
     } for j in r.json().get("jobs", []) if j.get("isListed", True)]
 
 
-def fetch_workday(host, tenant, site, pages=3, **_):
+def fetch_workday(host, tenant, site, pages=5, **_):
     """Workday's public career-site JSON API (used by Nvidia, Salesforce, Adobe, etc.).
     Searching with a keyword sorts by relevance (new jobs get buried), so we fetch the
     newest postings with an empty search instead and let the title filters do the work."""
@@ -195,7 +196,7 @@ def _midnight(d):
     return datetime(d.year, d.month, d.day, tzinfo=timezone.utc)
 
 
-def fetch_apple(teams=("SFTWR", "MLAI"), location="postLocation-USA", pages=2, **_):
+def fetch_apple(teams=("SFTWR", "MLAI"), location="postLocation-USA", pages=4, **_):
     """jobs.apple.com search API (needs a CSRF token from the same session). Newest first, 20 per page."""
     s = requests.Session()
     s.headers["User-Agent"] = BROWSER_UA
@@ -516,7 +517,7 @@ def fetch_goldman(pages=2, functions=("Software Engineering", "Quantitative Engi
     return list(out.values())
 
 
-def fetch_oracle(host, site, job_url="", locations=(), location_id=None, categories=(), pages=2, **_):
+def fetch_oracle(host, site, job_url="", locations=(), location_id=None, categories=(), pages=4, **_):
     """Oracle Recruiting Cloud public REST (JPMorgan, Oracle, Uber, Akamai). 25 per page, newest first, date-only.
     locations / categories are facet ids (see locationsFacet / categoriesFacet in any response)."""
     out = {}
@@ -1008,6 +1009,7 @@ def analyze(job, my_skills):
     if my_skills and len(wanted) >= 3:
         have = [k for k in wanted if k.lower() in my_skills]
         job["match"] = round(100 * len(have) / len(wanted))
+        job["have_n"], job["want_n"] = len(have), len(wanted)
         job["missing"] = [k for k in wanted if k.lower() not in my_skills][:6]
     years = [int(a) for a in re.findall(r"(\d{1,2})\s*\+?\s*(?:(?:-|–|to)\s*\d{1,2}\s*)?\+?\s*years?(?:[^.\n]{0,60}?)experience",
                                            desc, re.I) if 0 < int(a) <= 15]
@@ -1069,9 +1071,8 @@ def discord_send(webhook, job, section, mention=False):
     ]
     if job.get("pay"):
         fields.append({"name": "💰 Pay", "value": job["pay"][:200], "inline": True})
-    if job.get("match") is not None:
-        miss = f"\nMissing: {', '.join(job['missing'])}" if job.get("missing") else ""
-        fields.append({"name": "🎯 Resume match", "value": f"**{job['match']}%**{miss}"[:1000], "inline": True})
+    if job.get("missing"):
+        fields.append({"name": "🧰 Skills you don't list", "value": ", ".join(job["missing"])[:1000], "inline": True})
     if job.get("years"):
         fields.append({"name": "📅 Experience", "value": f"{job['years']}+ years", "inline": True})
     if job.get("no_sponsor"):
@@ -1114,20 +1115,34 @@ def telegram_send(token, chat_id, job, section):
 
 def notify(job, sections, mention=False):
     """Send to every section's channel. Returns False if any send failed (the job is then retried next run)."""
-    ok = True
+    ok, delivered = True, False
     tg_token, tg_chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
     for i, section in enumerate(sections):
         hook = os.getenv(f"DISCORD_WEBHOOK_{section.upper()}") or os.getenv("DISCORD_WEBHOOK_DEFAULT")
         try:
             if hook:
                 discord_send(hook, job, section, mention=mention and i == 0)  # ping once, not per channel
+                delivered = True
+            elif i == 0:
+                print(f"  ! no webhook configured for {section}")
             if tg_token and tg_chat:
                 telegram_send(tg_token, tg_chat, job, section)
+                delivered = True
         except Exception as e:  # noqa: BLE001
             ok = False
             print(f"  ! notify failed ({section}): {str(e).split(' for url')[0]}")
         time.sleep(0.4)
-    return ok
+    return ok and delivered  # nothing delivered (e.g. missing webhook) → not marked seen, retried later
+
+
+def send_notice(text):
+    """One-off status message (e.g. a company's site failing) to the reports channel."""
+    hook = os.getenv("DISCORD_WEBHOOK_SUMMARY") or os.getenv("DISCORD_WEBHOOK_DEFAULT")
+    if hook:
+        try:
+            requests.post(hook, json={"content": text[:1900]}, timeout=TIMEOUT).raise_for_status()
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! notice failed: {str(e).split(' for url')[0]}")
 
 
 def send_weekly(wk):
@@ -1148,8 +1163,8 @@ def send_weekly(wk):
         lines.append(f"\n**Most-asked skills** (from {n} new matching jobs):")
         lines.append("  ".join(f"{'✓' if k.lower() in mine else '✗'} {k} {100 * v // n}%" for k, v in top))
     if wk["best"]:
-        lines.append("\n**Best matches for your resume:**")
-        lines += [f"• {m}%  [{c}: {t}]({u})" for m, c, t, u in wk["best"][:5]]
+        lines.append("\n**Top picks for your skills:**")
+        lines += [f"• [{c}: {t}]({u})" for m, c, t, u in wk["best"][:5]]
     embed = {"title": f"🗓️ Weekly report · week of {wk['start']}", "description": "\n".join(lines)[:4000],
              "color": 0x8B5CF6}
     requests.post(hook, json={"embeds": [embed]}, timeout=TIMEOUT).raise_for_status()
@@ -1212,6 +1227,7 @@ def main():
     cfg = yaml.safe_load(open(CONFIG_PATH))
     flt = compile_filters(cfg)
     max_age = cfg.get("max_age_hours", 1)
+    late_age = cfg.get("late_max_age_hours", 3)  # official jobs 1-3h old go to the "late" channel
     max_age_lists = cfg.get("job_list_max_age_hours", 12)
     state = json.load(open(STATE_PATH)) if os.path.exists(STATE_PATH) else {}
 
@@ -1278,6 +1294,7 @@ def main():
 
     total_new, errors, failed_names = 0, [], []
     skill_pool = {}  # new matching jobs this run → "most-asked skills" in the weekly report
+    deferred = set()  # (key, job id) held back by the per-company burst cap; sent on later runs
     all_alerts, pending, scanned, ok_sources = [], [], 0, 0
     for src, jobs, ats, err in results:
         name = src["name"]
@@ -1307,9 +1324,13 @@ def main():
         alerts, stale = [], 0
         for j in new:
             limit = src.get("max_age_hours") or (max_age_lists if src["category"] == "aggregator" else max_age)
+            late = False
             if not is_fresh(j, limit):
-                stale += 1  # newly visible but posted long ago (repost, reshuffle, slow aggregator)
-                continue
+                if src["category"] != "aggregator" and late_age and is_fresh(j, late_age):
+                    late = True  # 1-3h old (e.g. caught up after an outage): goes to the "late" channel
+                else:
+                    stale += 1  # newly visible but posted long ago (repost, reshuffle, slow aggregator)
+                    continue
             j.setdefault("company", name)
             j["source_label"] = "Official site" if src["category"] != "aggregator" else name
             ck = norm(j["company"]) + norm(j["title"])
@@ -1320,6 +1341,8 @@ def main():
             sections = [src.get("channel") or src["category"]]
             if src["category"] != "boston" and flt["boston"] and flt["boston"].search(j.get("location") or ""):
                 sections.append("boston")
+            if late:
+                sections = ["late"]
             alerts.append((j, sections))
 
         if stale and not first_run:
@@ -1327,7 +1350,8 @@ def main():
         if first_run:
             print(f"   ↳ first run for {name}: remembered {len(relevant)} existing jobs silently")
         elif len(alerts) > MAX_ALERTS_PER_SOURCE:
-            print(f"   ↳ {len(alerts)} new at once - probably a board reshuffle, sending top {MAX_ALERTS_PER_SOURCE}")
+            print(f"   ↳ {len(alerts)} new at once: sending {MAX_ALERTS_PER_SOURCE} now, the rest on the next runs")
+            deferred.update((key, j["id"]) for j, _ in alerts[MAX_ALERTS_PER_SOURCE:])  # not marked seen → retried
             alerts = alerts[:MAX_ALERTS_PER_SOURCE]
 
         if not first_run and src.get("alert", True):
@@ -1337,15 +1361,25 @@ def main():
         pending.append((key, seen, {j["id"] for j in keep}, ats))
 
     # Oldest first, freshest last: the newest message in each channel is always the freshest job.
-    merged = {}
-    for j, secs, key in all_alerts:  # same job listed once per location → one alert with all locations
-        k = norm(j["company"]) + norm(j["title"])
-        if k not in merged:
-            merged[k] = (j, secs, key)
-        elif j.get("location") and j["location"] not in (merged[k][0].get("location") or ""):
-            m = merged[k][0]
-            m["location"] = f"{m.get('location') or ''}; {j['location']}".strip("; ")
-    all_alerts = list(merged.values())
+    merged = []
+    for j, secs, key in all_alerts:
+        # Merge only true duplicates: the same job listed once per location (same title, posted within
+        # 10 minutes) or job-list copies. Two openings with the same title on different teams stay separate.
+        tgt = None
+        for m in merged:
+            mj = m[0]
+            if norm(mj["company"]) + norm(mj["title"]) != norm(j["company"]) + norm(j["title"]):
+                continue
+            same_time = (mj.get("posted") and j.get("posted")
+                         and abs((mj["posted"] - j["posted"]).total_seconds()) <= 600)
+            if same_time or (key.startswith("aggregator:") and m[2].startswith("aggregator:")):
+                tgt = m
+                break
+        if tgt is None:
+            merged.append((j, secs, key))
+        elif j.get("location") and j["location"] not in (tgt[0].get("location") or ""):
+            tgt[0]["location"] = f"{tgt[0].get('location') or ''}; {j['location']}".strip("; ")
+    all_alerts = merged
     all_alerts.sort(key=lambda a: -(age_hours(a[0]) or 0))
     failed, sent = set(), []
     my_skills = {x.strip().lower() for x in os.getenv("RESUME_SKILLS", "").split(",") if x.strip()}
@@ -1373,7 +1407,7 @@ def main():
             mention = bool(flt["priority"] and flt["priority"].search(j["title"]))
             print(f"   🆕 [{'/'.join(sections)}] {j['company']}: {j['title']} ({age_text(j)})"
                   f"{'  💰 ' + j['pay'] if j.get('pay') else ''}"
-                  f"{'  🎯 ' + str(j['match']) + '%' if j.get('match') is not None else ''}"
+                  f"{'  🧰 missing ' + ', '.join(j['missing']) if j.get('missing') else ''}"
                   f"{'  📅 ' + str(j['years']) + '+ yrs' if j.get('years') else ''}{'  🎓' if mention else ''}")
             if mode == "--dry-run":
                 continue
@@ -1382,7 +1416,7 @@ def main():
             else:
                 failed.add((key, j["id"]))  # not marked seen, so the next run tries again
         for key, seen, ids, ats in pending:
-            ids = {i for i in ids if (key, i) not in failed}
+            ids = {i for i in ids if (key, i) not in failed and (key, i) not in deferred}
             # Boards that always return their full job list can forget closed jobs (keeps state small).
             # Newest-only sources (Workday, Eightfold, Amazon, Avature...) keep history so old jobs can't look new.
             state[key] = sorted(ids if ats in FULL_LIST_ATS else seen | ids)
@@ -1390,6 +1424,19 @@ def main():
     if mode == "--test":
         print(f"\n{len(errors)} source(s) failed." if errors else "\nAll sources OK.")
         return
+    if mode != "--dry-run":
+        streak = state.setdefault("_fail_streak", {})
+        alert_after = cfg.get("failure_alert_runs", 12)  # 12 runs × 5 min ≈ 1 hour
+        failing = {e.split(":", 1)[0]: e.split(":", 1)[1].strip() for e in errors}
+        for nm in list(streak):
+            if nm not in failing:
+                if streak.pop(nm) >= alert_after:
+                    send_notice(f"✅ **{nm}** is reachable again; alerts from it have resumed.")
+        for nm, why in failing.items():
+            streak[nm] = streak.get(nm, 0) + 1
+            if streak[nm] == alert_after:
+                send_notice(f"⚠️ **{nm}**'s job site has failed for about an hour ({why[:120]}). "
+                            "New jobs there may be delayed until it recovers.")
     if mode != "--dry-run" and runner != "github":
         os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
         with open(STATE_PATH, "w") as f:  # Mac runner: just save what it has seen; reports come from GitHub
@@ -1426,7 +1473,12 @@ def main():
             if j.get("desc"):
                 skill_pool[(j["company"], j["id"])] = j
         sk = wk.setdefault("skills", {})
-        for j in skill_pool.values():
+        counted = set(wk.get("counted", []))
+        for (src_name, jid), j in skill_pool.items():
+            tag = f"{norm(src_name)[:14]}:{str(jid)[-24:]}"
+            if tag in counted:
+                continue  # each job counts once per week, even if it shows up again
+            counted.add(tag)
             wk["skill_jobs"] = wk.get("skill_jobs", 0) + 1
             for k, rx in TECH_RX.items():
                 if rx.search(j["desc"]):
@@ -1437,6 +1489,7 @@ def main():
             if j.get("match") is not None:
                 wk["best"].append([j["match"], j["company"], j["title"][:80], j["url"][:300]])
         wk["best"] = sorted(wk["best"], key=lambda b: -b[0])[:10]
+        wk["counted"] = sorted(counted)
         due = (now_local.weekday() == 6 and now_local.hour >= cfg.get("weekly_report_hour", 18)
                and not wk.get("sent"))
         if mode == "--weekly" or due:
