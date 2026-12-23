@@ -256,6 +256,7 @@
 "loftorbitalbackendengineerexecutioninsights",
 "microsoftsoftwareengineeridna",
 "microsoftsoftwareengineeriiaiinfrastructure",
+"mirendilmemberoftechnicalstaffdesigner",
 "mistralappliedaiengineerprototypingnewyork",
 "mistralappliedaiforwarddeployedmachinelearningengineer",
 "mistralresearchengineercodeagentsinfra",
@@ -11784,7 +11785,7 @@
 "d": [
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -11792,7 +11793,7 @@
 ],
 "h": [
 0,
-0,
+1,
 0,
 0,
 0,
@@ -21021,6 +21022,7 @@
 "_stats": {
 "alerts": {
 "Cisco": 1,
+"Mirendil": 1,
 "Salesforce": 1
 },
 "companies": 525,
@@ -21028,10 +21030,11 @@
 "errors": {
 "Microsoft": 1
 },
-"runs": 23,
-"scanned": 40025,
+"runs": 24,
+"scanned": 40024,
 "sections": {
-"big_tech": 2
+"big_tech": 2,
+"startup": 1
 }
 },
 "_week": {
@@ -21057,6 +21060,7 @@
 "Marvell": 1,
 "Meow": 2,
 "Microsoft": 1,
+"Mirendil": 1,
 "Nutrafol": 1,
 "Nvidia": 1,
 "Oracle": 1,
@@ -21146,14 +21150,15 @@
 "bloomberg:46147",
 "bloomberg:46235",
 "cisco:2030728",
+"mirendil:6-4059-94d1-a11df1c4b103",
 "salesforce:upport-Engineer_JR358037"
 ],
 "sections": {
 "aggregator": 36,
 "big_tech": 29,
-"startup": 1
+"startup": 2
 },
-"skill_jobs": 16,
+"skill_jobs": 17,
 "skills": {
 "AWS": 3,
 "Azure": 3,
@@ -21162,7 +21167,7 @@
 "Docker": 1,
 "GCP": 2,
 "Git": 2,
-"Go": 1,
+"Go": 2,
 "Java": 1,
 "JavaScript": 4,
 "Kafka": 1,
@@ -42065,7 +42070,6 @@
 "7779045",
 "7918690",
 "7939330",
-"7942501",
 "7956918",
 "7976001",
 "7980440",
@@ -62061,6 +62065,7 @@
 "8cc02441-3d2e-451c-b39e-3b95ef8b20f3",
 "9c23413b-a0be-4b65-a2cf-7db9e2bae8d3",
 "9fd66ea3-817c-481a-b5c5-357dc993e18c",
+"a23a1cad-ecc6-4059-94d1-a11df1c4b103",
 "b15b1e15-aa73-4bed-8977-7e72e2443221",
 "b56ba195-8baa-4f32-9891-20ef0cf6b18e",
 "d1ca71be-65e3-4400-977d-e486318b81b9",
