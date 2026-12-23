@@ -820,9 +820,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Palantir": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21075,7 +21073,7 @@
 "Western Digital": 1,
 "neurohire.ai": 1
 },
-"companies": 524,
+"companies": 525,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21096,8 +21094,8 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 221,
-"scanned": 39645,
+"runs": 222,
+"scanned": 39957,
 "sections": {
 "aggregator": 5,
 "big_tech": 22,
@@ -28932,7 +28930,8 @@
 "6290845004",
 "6292044004",
 "6301352004",
-"6301448004"
+"6301448004",
+"6301481004"
 ],
 "big_tech:Block": [
 "4901418008",
@@ -33801,7 +33800,6 @@
 "8026985003",
 "8034211003",
 "8034213003",
-"8034257003",
 "8036626003",
 "8037292003",
 "8039971003",
@@ -35492,7 +35490,8 @@
 "8499067",
 "8512289",
 "8512366",
-"8512421"
+"8512421",
+"8512441"
 ],
 "big_tech:Hudson River Trading": [
 "1229082",
@@ -43328,7 +43327,6 @@
 "8233818",
 "8242234",
 "8247701",
-"8250247",
 "8250268",
 "8258836",
 "8262162",
