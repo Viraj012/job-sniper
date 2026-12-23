@@ -1,5 +1,6 @@
 {
 "_caught": [
+"abridgememberoftechnicalstaffmachinelearningplatform",
 "airbnbmachinelearningengineerassistanceengineering",
 "amazonembeddedsoftwaredevelopmentengineerhardwarecomputegrouphardwarecomputegroup",
 "amazonembeddedsoftwareengineerleoautopilot",
@@ -1028,6 +1029,7 @@
 "_hn_boards_day": "2026-12-22",
 "_stats": {
 "alerts": {
+"Abridge": 1,
 "Amazon": 6,
 "Amentum": 3,
 "Apple": 6,
@@ -1078,15 +1080,17 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 96,
-"scanned": 37136,
+"runs": 97,
+"scanned": 37144,
 "sections": {
 "aggregator": 29,
-"big_tech": 18
+"big_tech": 18,
+"startup": 1
 }
 },
 "_week": {
 "alerts": {
+"Abridge": 1,
 "Amazon": 5,
 "Amentum": 3,
 "Apple": 5,
@@ -1178,7 +1182,8 @@
 ],
 "sections": {
 "aggregator": 29,
-"big_tech": 15
+"big_tech": 15,
+"startup": 1
 },
 "start": "Dec 21",
 "week": "2026-W52"
@@ -11028,6 +11033,7 @@
 "8731898002",
 "8771034002",
 "8802354002",
+"8856460002",
 "8865033002",
 "8871293002",
 "8907804002",
@@ -15583,6 +15589,7 @@
 "JR2031823",
 "JR2031858",
 "JR2031905",
+"JR2031957",
 "JR2031960",
 "JR2032020",
 "JR2032036",
@@ -15605,6 +15612,7 @@
 "JR2032238",
 "JR2032252",
 "JR2032264",
+"JR2032305",
 "JR2032324",
 "JR2032329",
 "JR2032340",
@@ -22492,7 +22500,8 @@
 "8997885002",
 "8997981002",
 "8998126002",
-"8998133002"
+"8998133002",
+"8998143002"
 ],
 "big_tech:Spotify": [],
 "big_tech:Squarespace": [
@@ -27942,6 +27951,7 @@
 "bdbe64c1-cb3e-4ba6-a0fe-0bf76372a673",
 "c3837e7e-2d59-49b6-95dc-0f670494fb31",
 "c709786d-5d36-4c8a-b973-e4cd0c2a16cd",
+"c7f09dee-07ca-444f-803d-961e7f88056b",
 "d2433946-9f2e-46d7-8a8e-28158c6c9dcf",
 "d48553c1-a360-4509-a1e0-9df6d8b480f6"
 ],
@@ -30075,6 +30085,7 @@
 "4bf50602-b880-40d2-9c8c-18d4372a8b02",
 "4c0acd88-223f-4659-accd-d67728be096b",
 "4dcb8a43-8c02-4107-883b-0f1cf959d4cc",
+"4e6c9e3e-4c18-4bcd-98bd-79d61db0eb98",
 "4fdc11eb-38fa-41c1-851c-73df55cc7152",
 "5081e3b3-e606-4299-bd26-34ac6cdc5f0a",
 "50ac048c-a597-49dc-9da9-cd072a540ed4",
@@ -30120,6 +30131,7 @@
 "7e89aab6-3d43-436b-8c7c-2d7cb6515636",
 "7f8a400c-a897-4e94-8d1e-f1868fb6c7d3",
 "7f9c081a-2a98-43a1-933e-af67d42ffcb1",
+"80a530f2-2117-42a3-9f8a-132ec6042c4c",
 "80f239cc-7d3f-4764-959b-990aa6c11d0b",
 "8139c589-494a-449a-b608-b11a689e7b2e",
 "8167bba0-0e5b-4532-8c42-8138b49e74a4",
