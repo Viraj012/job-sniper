@@ -674,6 +674,7 @@
 "redditsoftwareengineerads",
 "redditsoftwareengineerconsumerengineering",
 "redditsoftwareengineerinfrastructureengineering",
+"salesforceresearchscientistsalesforceairesearch",
 "salesforcesoftwareengineer",
 "salesforcesoftwareengineeringlmtsbackenddistributedsystems",
 "salesforcesoftwareengineeringpmts",
@@ -21030,7 +21031,7 @@
 "IBM": 1,
 "JPMorgan Chase": 1,
 "Mirendil": 1,
-"Salesforce": 1
+"Salesforce": 2
 },
 "companies": 525,
 "date": "2026-12-23",
@@ -21046,11 +21047,11 @@
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 123,
+"runs": 124,
 "scanned": 39975,
 "sections": {
 "aggregator": 1,
-"big_tech": 4,
+"big_tech": 5,
 "startup": 1
 }
 },
@@ -21088,7 +21089,7 @@
 "Raytheon": 1,
 "SEI": 1,
 "SQLI": 1,
-"Salesforce": 3,
+"Salesforce": 4,
 "Symbotic": 1,
 "TAMU - Texas A&M University": 1,
 "Tangram Flex": 1,
@@ -21174,14 +21175,15 @@
 "ibm:146407",
 "jpmorganchase:210819477",
 "mirendil:6-4059-94d1-a11df1c4b103",
+"salesforce:e-AI-Research_JR365307-1",
 "salesforce:upport-Engineer_JR358037"
 ],
 "sections": {
 "aggregator": 37,
-"big_tech": 31,
+"big_tech": 32,
 "startup": 2
 },
-"skill_jobs": 20,
+"skill_jobs": 21,
 "skills": {
 "AWS": 4,
 "Azure": 4,
@@ -21196,14 +21198,15 @@
 "JavaScript": 5,
 "Kafka": 1,
 "Kubernetes": 2,
-"LLMs": 3,
+"LLMs": 4,
 "Linux": 4,
+"Machine learning": 1,
 "MongoDB": 2,
 "NoSQL": 2,
 "Observability": 4,
 "PostgreSQL": 2,
-"PyTorch": 1,
-"Python": 8,
+"PyTorch": 2,
+"Python": 9,
 "REST APIs": 2,
 "React": 1,
 "Redis": 1,
@@ -35944,7 +35947,8 @@
 "8511089",
 "8511092",
 "8511095",
-"8511122"
+"8511122",
+"8511423"
 ],
 "big_tech:JFrog": [
 "7275887",
@@ -42354,6 +42358,7 @@
 "/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Agentic-Voice_JR349580",
 "/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Public-Sector--Nonprofit---Education_JR373344",
 "/job/California---Irvine/Small--Medium-and-Growth-Business---Account-Executive---Irvine_JR364153",
+"/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR365307-1",
 "/job/California---San-Francisco-Metro---Remote/Program-Manager_JR371683",
 "/job/California---San-Francisco-Metro---Remote/Senior-Director--Content-Design---Slack_JR366375-2",
 "/job/California---San-Francisco/Agentic-Customer-Success-Manager-Senior-Manager_JR373330-1",
@@ -49254,7 +49259,6 @@
 "e91100ea-a47e-436c-be31-c26503d0fa29",
 "e99740a6-f5ee-4ddf-976b-ec15864aaf1c",
 "e9ce0011-8df8-4d86-aeaf-658ba48122be",
-"ea6c9d8b-4e7b-4203-943e-b73e33aebf33",
 "ea8703b6-7502-4a68-b674-a92da1cb12eb",
 "ea970c9f-0c11-4039-be8c-bee3e11aaaa0",
 "eacb9b39-37ec-4eea-bd1a-06d13b3a9729",
