@@ -820,10 +820,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21076,7 +21073,7 @@
 "Western Digital": 1,
 "neurohire.ai": 1
 },
-"companies": 523,
+"companies": 525,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21096,8 +21093,8 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 216,
-"scanned": 39943,
+"runs": 217,
+"scanned": 39959,
 "sections": {
 "aggregator": 5,
 "big_tech": 22,
@@ -34426,6 +34423,7 @@
 "8993229002",
 "8994161002",
 "8994171002",
+"8995010002",
 "8995056002",
 "8995165002",
 "8995507002",
@@ -43194,7 +43192,6 @@
 "33c0656f-c0af-413b-a54c-45034be3350a",
 "36ffd361-4a36-4366-a7ba-a955badf0290",
 "386f306c-05fb-4232-85c1-a4bbf5a20997",
-"3a8f0813-3771-410a-9048-bd2f7c52f4bf",
 "3e3239d0-7816-437e-bfe4-dcf41ca300e2",
 "3f5d85c0-816a-4173-96e7-4ee200b3b20e",
 "42cccdf8-95a2-4fd1-bfb1-7205b277b9c8",
@@ -43270,7 +43267,6 @@
 "d5966831-e925-4bdf-b381-1fb626c3f6ad",
 "d6bd5347-c156-4fa4-bb99-3bf5b43e93d7",
 "da3bc74a-5222-4295-a3f5-4cb025b2fb1f",
-"db901610-8c95-4a59-a030-48d11d8324f9",
 "db9432e7-637b-442b-b5c6-8068be623426",
 "dc27a28f-1b37-4b9b-af7e-8f3231f412cf",
 "e2023a34-4496-41d1-a93d-9a6fb095573b",
@@ -59885,6 +59881,7 @@
 "5c9f4afc-2758-4852-88dd-698485c23618",
 "5f11f3f5-1437-446d-a4b7-d91d40e5adb8",
 "5fc18ede-0043-496c-a928-41acf9fedb51",
+"5ff0f7ba-fb2c-4a8d-9ffc-8fd6b4d18cde",
 "613a1bee-fe4f-493b-9afd-6a119155faa7",
 "633df5f6-fd69-4066-96c8-7c5c06d9ba33",
 "637d5f7d-759d-40f3-868d-f3a45d37ff10",
@@ -59906,6 +59903,7 @@
 "6cb0809d-923f-4119-a0d1-babb0c9289c4",
 "6eac1a4e-6143-4b38-ad7e-b3f2d8c0a629",
 "6ede5e0d-4aef-42bc-b087-7b93b5aeb8c2",
+"6fb67b02-45ad-4645-9eeb-0b5894289654",
 "7046c0a2-6fd0-47e1-a6b3-e340a2db8885",
 "7103fd26-a5c9-4619-9ecf-e1fca89c0d6b",
 "710bcb7e-c80d-4f38-99e9-5e9704a54aaf",
@@ -60025,6 +60023,7 @@
 "c9432042-1f8c-4de0-82c0-9a4ecce71cf6",
 "cb89e7ec-6643-4cfa-b4d6-ce34b345f46a",
 "cc1fb7e1-f950-4117-951a-e2631b63e07b",
+"cc8f74a2-19aa-4a30-b117-122c8404bc60",
 "cd4f3be2-97e1-4968-9b75-f342006be5a5",
 "cd88164d-613a-4e99-9f73-edeedcf2cc3a",
 "cf7b6b62-44c6-40ae-ac94-7f903370dcd5",
@@ -60037,7 +60036,9 @@
 "d2aaaa58-eb59-42ba-9a62-ca6ce4cdf206",
 "d2ae7e11-ca56-4101-ad8e-af786fe19faf",
 "d2e38589-72f0-46b4-8258-539683eb7fbc",
+"d2f08b9c-8610-4f4d-91b3-bf464dcc0571",
 "d417b205-a4f2-40f7-bbb4-9e032ea912fd",
+"d41d17e9-729f-4c85-9b8f-75179f88c6b7",
 "d527a336-24e3-46ef-8d05-1da557c7bff4",
 "d6b3e03b-1b9d-453a-a5d9-7e47ef749218",
 "d6ceb665-d5a2-483e-82ee-8b6f1445d29c",
@@ -62244,7 +62245,6 @@
 "6183014004",
 "6184992004",
 "6187759004",
-"6187763004",
 "6194248004",
 "6212437004",
 "6216179004",
