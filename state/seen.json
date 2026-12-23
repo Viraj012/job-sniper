@@ -21036,8 +21036,8 @@
 "Palona AI": 4,
 "Veeva": 1
 },
-"runs": 75,
-"scanned": 39999,
+"runs": 76,
+"scanned": 40001,
 "sections": {
 "big_tech": 2,
 "startup": 1
@@ -56961,7 +56961,9 @@
 "fd08d6b7-ffe5-456a-a2bd-8ee248734f0f"
 ],
 "startup:ControlPlane (via HN)": [
-"5087839101"
+"5087839101",
+"5087847101",
+"5087859101"
 ],
 "startup:Convex": [
 "25c60b55-9184-43de-b7fc-9fb085d07fb1",
