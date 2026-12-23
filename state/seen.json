@@ -21047,8 +21047,8 @@
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 125,
-"scanned": 39973,
+"runs": 126,
+"scanned": 39975,
 "sections": {
 "aggregator": 1,
 "big_tech": 5,
@@ -25419,7 +25419,8 @@
 "10636048",
 "10636215",
 "10636462",
-"10636566"
+"10636566",
+"10636576"
 ],
 "big_tech:Amplitude": [
 "0104b973-7037-48c8-a263-2131e186a561",
@@ -33298,6 +33299,7 @@
 "8507443",
 "8507445",
 "8507448",
+"8509488",
 "8509511",
 "8510272"
 ],
@@ -38656,6 +38658,7 @@
 "5508878008",
 "5509646008",
 "5513890008",
+"5515245008",
 "5517239008",
 "5517686008"
 ],
@@ -42432,6 +42435,7 @@
 "/job/Japan---Tokyo/Industry-Advisor_JR373434",
 "/job/Japan---Tokyo/Senior-Employee-Recruiter_JR372327",
 "/job/Mexico---Mexico-City/Customer-Success-Manager_JR372522",
+"/job/Mexico---Mexico-City/Named-Account-Executive_JR368258",
 "/job/Mexico---Mexico-City/Senior-Data-Engineer_JR336657",
 "/job/Mexico---Mexico-City/Senior-Technical-Architect_JR366697",
 "/job/Mexico---Mexico-City/Software-Engineer---Junior---SSR---Automation---Reliability_JR364275",
@@ -66185,6 +66189,7 @@
 "ae8d4022-c02f-450c-acfe-c1fc20e5b11f",
 "b225a39a-c899-4b77-b501-634c7b61b67a",
 "b574c77d-981b-47fc-bf4f-17aa7bde1603",
+"b8c7d980-d4cb-48c6-b675-c48e9a91f296",
 "b9d8e9b6-ce5d-4ae0-9b97-1f67c620f72e",
 "baa15280-2db5-4371-b5e7-a5d60bdcc14b",
 "bae7053e-80de-4cd7-966f-06abe55426c1",
@@ -68341,6 +68346,7 @@
 "30600762-62fe-4ffb-9b6e-98f145329ea3",
 "351a4688-4edf-4156-ac3f-53eb61cb1148",
 "372eafe1-5e1d-414b-8e71-56c8b30a78dc",
+"40ec7dd8-4b94-43da-b0aa-03af1fc7751c",
 "41c539a1-6ba5-41ad-925d-f2f2579b2acf",
 "44c87933-77b8-4f8b-af31-85fadd2bd611",
 "48072bf7-9536-4fc6-903a-706cc15be276",
