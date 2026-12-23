@@ -21034,8 +21034,8 @@
 "Palona AI": 3,
 "Veeva": 1
 },
-"runs": 69,
-"scanned": 40002,
+"runs": 70,
+"scanned": 40000,
 "sections": {
 "big_tech": 2,
 "startup": 1
@@ -38578,7 +38578,6 @@
 "JR44237"
 ],
 "big_tech:New Relic": [
-"5121001008",
 "5178523008",
 "5183911008",
 "5187670008",
