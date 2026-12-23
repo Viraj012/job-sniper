@@ -793,7 +793,9 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Zoox": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -1632,7 +1634,7 @@
 "tastylive": 1,
 "tastytrade": 1
 },
-"companies": 532,
+"companies": 531,
 "date": "2026-12-22",
 "errors": {
 "Albert Invent": 1,
@@ -1660,10 +1662,11 @@
 "Walden Robotics": 1,
 "Wealthfront": 1,
 "Workday": 2,
-"Zillow": 2
+"Zillow": 2,
+"Zoox": 1
 },
-"runs": 153,
-"scanned": 47615,
+"runs": 154,
+"scanned": 47332,
 "sections": {
 "aggregator": 36,
 "big_tech": 30,
@@ -31117,7 +31120,6 @@
 "5261047007",
 "5262092007",
 "5263575007",
-"5263582007",
 "5263590007",
 "5263596007",
 "5263598007",
