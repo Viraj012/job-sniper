@@ -226,6 +226,7 @@
 "hebbiafrontendengineeragents",
 "hebbiaplatformengineerdocumentintelligence",
 "hebbiasolutionsengineer",
+"ibmentrylevelsoftwareengineer2027",
 "jpmorganchaseappliedaimlpythoncloudsoftwareengineerii",
 "klaviyosoftwareengineerconversationalproductsagentworkflows",
 "klaviyosoftwareengineeriiflowsexperience",
@@ -797,7 +798,10 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21026,29 +21030,30 @@
 "alerts": {
 "Aflac": 1,
 "Cisco": 1,
+"IBM": 1,
 "JPMorgan Chase": 1,
 "Mirendil": 1,
 "Salesforce": 1
 },
-"companies": 525,
+"companies": 523,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
 "Arize": 1,
-"Hugging Face": 5,
+"Hugging Face": 6,
 "IBM": 1,
 "Included Health": 1,
 "Microsoft": 6,
 "Nvidia": 1,
-"Palona AI": 6,
+"Palona AI": 7,
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 121,
-"scanned": 39971,
+"runs": 122,
+"scanned": 39965,
 "sections": {
 "aggregator": 1,
-"big_tech": 3,
+"big_tech": 4,
 "startup": 1
 }
 },
@@ -21071,6 +21076,7 @@
 "Goldman Sachs": 2,
 "Highmark Health": 1,
 "Honeywell Aerospace": 1,
+"IBM": 1,
 "IXOPAY": 1,
 "JPMorgan Chase": 1,
 "January": 1,
@@ -21168,16 +21174,17 @@
 "bloomberg:46147",
 "bloomberg:46235",
 "cisco:2030728",
+"ibm:146407",
 "jpmorganchase:210819477",
 "mirendil:6-4059-94d1-a11df1c4b103",
 "salesforce:upport-Engineer_JR358037"
 ],
 "sections": {
 "aggregator": 37,
-"big_tech": 30,
+"big_tech": 31,
 "startup": 2
 },
-"skill_jobs": 19,
+"skill_jobs": 20,
 "skills": {
 "AWS": 4,
 "Azure": 4,
@@ -21189,7 +21196,7 @@
 "Git": 2,
 "Go": 3,
 "Java": 2,
-"JavaScript": 4,
+"JavaScript": 5,
 "Kafka": 1,
 "Kubernetes": 2,
 "LLMs": 3,
@@ -31153,6 +31160,7 @@
 "4734109006",
 "4734112006",
 "4734118006",
+"4734457006",
 "4734487006",
 "4734524006",
 "4734692006",
@@ -35534,6 +35542,7 @@
 "145804",
 "145816",
 "146201",
+"146407",
 "146472",
 "146932",
 "146933",
@@ -40164,7 +40173,8 @@
 "8499224",
 "8499629",
 "8499705",
-"8509026"
+"8509026",
+"8509803"
 ],
 "big_tech:Pinterest": [
 "5572858",
@@ -42337,6 +42347,7 @@
 "big_tech:Salesforce": [
 "",
 "/job/Argentina---Buenos-Aires/Named-Account-Executive_JR372982",
+"/job/Argentina---Buenos-Aires/Named-Account-Executive_JR373733",
 "/job/Argentina---Buenos-Aires/Senior-Software-Engineering---Industry---Emerging-Solutions_JR368821",
 "/job/Australia---Sydney/Account-Executive---Commercial_JR242535",
 "/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387",
@@ -47264,6 +47275,7 @@
 "8494016",
 "8498112",
 "8501956",
+"8506912",
 "8507394",
 "8507419",
 "8507436",
@@ -49995,6 +50007,7 @@
 "8474462",
 "8485548",
 "8487535",
+"8489731",
 "8495382",
 "8495497",
 "8501906",
@@ -52987,6 +53000,7 @@
 "0d265daf-4c5e-49f1-a1bd-fb1843481394",
 "3120de34-a03f-4e5f-8ed5-788fd7ec3f73",
 "35a90a1b-7435-42dc-8e54-3dea0874ea3e",
+"f30863cd-b9bc-4fe6-8fd8-7cbfc11c25d8",
 "f65b2828-30ff-44fd-a13d-38fd04b0032f"
 ],
 "boston:Whoop": [
