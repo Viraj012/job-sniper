@@ -1070,7 +1070,7 @@
 "tastylive": 1,
 "tastytrade": 1
 },
-"companies": 365,
+"companies": 366,
 "date": "2026-12-22",
 "errors": {
 "Anduril": 2,
@@ -1094,8 +1094,8 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 119,
-"scanned": 43348,
+"runs": 120,
+"scanned": 43407,
 "sections": {
 "aggregator": 36,
 "big_tech": 22,
