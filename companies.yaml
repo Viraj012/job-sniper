@@ -205,6 +205,35 @@ companies:
     - { name: Applied Intuition, ats: ashby, slug: applied }
     - { name: Kraken, ats: ashby, slug: kraken.com }
     - { name: Chainalysis, ats: ashby, slug: chainalysis-careers }
+    - { name: "Amplitude", ats: ashby, slug: "amplitude" }
+    - { name: "Mixpanel", ats: greenhouse, slug: "mixpanel" }
+    - { name: "LaunchDarkly", ats: greenhouse, slug: "launchdarkly" }
+    - { name: "New Relic", ats: greenhouse, slug: "newrelic" }
+    - { name: "PagerDuty", ats: greenhouse, slug: "pagerduty" }
+    - { name: "Huntress", ats: greenhouse, slug: "huntress" }
+    - { name: "Rubrik", ats: greenhouse, slug: "rubrik" }
+    - { name: "Flatiron Health", ats: greenhouse, slug: "flatironhealth" }
+    - { name: "Lyra Health", ats: lever, slug: "lyrahealth" }
+    - { name: "Rocket Lab", ats: greenhouse, slug: "rocketlab" }
+    - { name: "Epic Games", ats: greenhouse, slug: "epicgames" }
+    - { name: "Riot Games", ats: greenhouse, slug: "riotgames" }
+    - { name: "Compass", ats: greenhouse, slug: "urbancompass" }
+    - { name: "Checkr", ats: greenhouse, slug: "checkr" }
+    - { name: "Smartsheet", ats: greenhouse, slug: "smartsheet" }
+    - { name: "Scopely", ats: greenhouse, slug: "scopely" }
+    - { name: "Bill.com", ats: greenhouse, slug: "billcom" }
+    - { name: "Elastic", ats: greenhouse, slug: "elastic" }
+    - { name: "GitLab", ats: greenhouse, slug: "gitlab" }
+    - { name: "JFrog", ats: greenhouse, slug: "jfrog" }
+    - { name: "Kong", ats: ashby, slug: "kong" }
+    - { name: "Thumbtack", ats: ashby, slug: "thumbtack" }
+    - { name: "Substack", ats: ashby, slug: "substack" }
+    - { name: "Intercom", ats: greenhouse, slug: "intercom" }
+    - { name: "Gong", ats: greenhouse, slug: "gongio" }
+    - { name: "Zocdoc", ats: greenhouse, slug: "zocdoc" }
+    - { name: "Oura", ats: greenhouse, slug: "oura" }
+    - { name: "Sweetgreen", ats: greenhouse, slug: "sweetgreen" }
+    - { name: "AlphaSense", ats: greenhouse, slug: "alphasense" }
     # Workday sites. "runner: home" = blocked from GitHub's servers, checked from your Mac instead
     - { name: Intel, ats: workday, host: intel.wd1.myworkdayjobs.com, tenant: intel, site: External, runner: home }
     - { name: Capital One, ats: workday, host: capitalone.wd12.myworkdayjobs.com, tenant: capitalone, site: Capital_One }
@@ -295,6 +324,57 @@ companies:
     - { name: Hippocratic AI, ats: ashby, slug: "Hippocratic AI" }
     - { name: Skild AI, ats: greenhouse, slug: skildai-careers }
     - { name: Character.AI, ats: ashby, slug: character }
+    - { name: "Cresta", ats: greenhouse, slug: "cresta" }
+    - { name: "Synthesia", ats: ashby, slug: "synthesia" }
+    - { name: "Render", ats: ashby, slug: "render" }
+    - { name: "Betterment", ats: greenhouse, slug: "betterment" }
+    - { name: "Fireblocks", ats: greenhouse, slug: "fireblocks" }
+    - { name: "Alchemy", ats: ashby, slug: "alchemy" }
+    - { name: "Ripple", ats: greenhouse, slug: "ripple" }
+    - { name: "Snorkel AI", ats: greenhouse, slug: "snorkelai" }
+    - { name: "Labelbox", ats: greenhouse, slug: "labelbox" }
+    - { name: "Honeycomb", ats: greenhouse, slug: "honeycomb" }
+    - { name: "1Password", ats: ashby, slug: "1password" }
+    - { name: "Komodo Health", ats: greenhouse, slug: "komodohealth" }
+    - { name: "Wayve", ats: ashby, slug: "wayve" }
+    - { name: "Kodiak", ats: greenhouse, slug: "kodiak" }
+    - { name: "Astranis", ats: greenhouse, slug: "astranis" }
+    - { name: "Instawork", ats: greenhouse, slug: "instawork" }
+    - { name: "ClickUp", ats: ashby, slug: "clickup" }
+    - { name: "Yugabyte", ats: greenhouse, slug: "yugabyte" }
+    - { name: "SingleStore", ats: greenhouse, slug: "singlestore" }
+    - { name: "Neo4j", ats: greenhouse, slug: "neo4j" }
+    - { name: "Redis", ats: ashby, slug: "redis" }
+    - { name: "MotherDuck", ats: ashby, slug: "motherduck" }
+    - { name: "Starburst", ats: greenhouse, slug: "starburst" }
+    - { name: "Etched", ats: ashby, slug: "etched" }
+    - { name: "Tenstorrent", ats: greenhouse, slug: "tenstorrent" }
+    - { name: "d-Matrix", ats: ashby, slug: "d-matrix" }
+    - { name: "Vestwell", ats: greenhouse, slug: "vestwell" }
+    - { name: "Strava", ats: ashby, slug: "strava" }
+    - { name: "Outreach", ats: lever, slug: "outreach" }
+    - { name: "Apollo.io", ats: ashby, slug: "apollo" }
+    - { name: "Ironclad", ats: ashby, slug: "ironcladhq" }
+    - { name: "Modern Treasury", ats: ashby, slug: "moderntreasury" }
+    - { name: "Lithic", ats: greenhouse, slug: "lithic" }
+    - { name: "Persona", ats: ashby, slug: "persona" }
+    - { name: "Alloy", ats: greenhouse, slug: "alloy" }
+    - { name: "Sardine", ats: ashby, slug: "sardine" }
+    - { name: "Socure", ats: ashby, slug: "socure" }
+    - { name: "Included Health", ats: lever, slug: "includedhealth" }
+    - { name: "HeyGen", ats: greenhouse, slug: "heygen" }
+    - { name: "Descript", ats: greenhouse, slug: "descript" }
+    - { name: "Speak", ats: ashby, slug: "speak" }
+    - { name: "Rogo", ats: ashby, slug: "rogo" }
+    - { name: "Pigment", ats: lever, slug: "pigment" }
+    - { name: "Factory", ats: ashby, slug: "factory" }
+    - { name: "WorkOS", ats: ashby, slug: "workos" }
+    - { name: "Inngest", ats: ashby, slug: "inngest" }
+    - { name: "Convex", ats: ashby, slug: "convex-dev" }
+    - { name: "LanceDB", ats: ashby, slug: "lancedb" }
+    - { name: "Arize", ats: greenhouse, slug: "arizeai" }
+    - { name: "Handshake", ats: ashby, slug: "handshake" }
+    - { name: "Ashby", ats: ashby, slug: "ashby" }
     # Small startups discovered through HN "Who is hiring?" (more are auto-discovered daily)
     - { name: "9 Mothers", ats: ashby, slug: "9-mothers" }
     - { name: "Ai2 (Allen Institute)", ats: greenhouse, slug: "thealleninstitute" }
