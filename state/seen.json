@@ -270,6 +270,7 @@
 "liquidaimemberoftechnicalstaffresearchengineerliquidlabs",
 "liquidaimemberoftechnicalstaffresearchengineeromni",
 "loftorbitalbackendengineerexecutioninsights",
+"loftorbitalcustomerdeliveryengineer",
 "lyftdatascientistcausalinferencelyftgo",
 "microsoftsoftwareengineeridna",
 "microsoftsoftwareengineerii",
@@ -819,9 +820,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Duranta": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21062,6 +21061,7 @@
 "IMC Trading": 1,
 "JPMorgan Chase": 2,
 "Lambda": 1,
+"Loft Orbital": 1,
 "Lyft": 1,
 "Microsoft": 1,
 "Mirendil": 1,
@@ -21073,7 +21073,7 @@
 "Western Digital": 1,
 "neurohire.ai": 1
 },
-"companies": 524,
+"companies": 525,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21093,12 +21093,12 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 211,
-"scanned": 39962,
+"runs": 212,
+"scanned": 39966,
 "sections": {
 "aggregator": 5,
 "big_tech": 22,
-"startup": 4
+"startup": 5
 }
 },
 "_week": {
@@ -21131,6 +21131,7 @@
 "JPMorgan Chase": 2,
 "January": 1,
 "Lambda": 1,
+"Loft Orbital": 1,
 "Lyft": 1,
 "Marvell": 1,
 "Meow": 2,
@@ -21253,6 +21254,7 @@
 "jpmorganchase:210815992",
 "jpmorganchase:210819477",
 "lambda:b-4bf9-bbac-2b253395b681",
+"loftorbital:5-4563-ba45-2edaff2d9bde",
 "lyft:8995781002",
 "microsoft:200071853",
 "mirendil:6-4059-94d1-a11df1c4b103",
@@ -21269,9 +21271,9 @@
 "sections": {
 "aggregator": 41,
 "big_tech": 49,
-"startup": 5
+"startup": 6
 },
-"skill_jobs": 50,
+"skill_jobs": 51,
 "skills": {
 ".NET": 1,
 "AWS": 10,
@@ -21283,7 +21285,7 @@
 "Concurrency": 3,
 "Databricks": 3,
 "Distributed systems": 5,
-"Docker": 3,
+"Docker": 4,
 "ETL / data pipelines": 10,
 "GCP": 3,
 "Git": 9,
@@ -21303,7 +21305,7 @@
 "Observability": 13,
 "PostgreSQL": 2,
 "PyTorch": 3,
-"Python": 24,
+"Python": 25,
 "REST APIs": 5,
 "React": 3,
 "Redis": 1,
@@ -21311,12 +21313,12 @@
 "Rust": 2,
 "SQL": 10,
 "Scala": 1,
-"Security": 13,
+"Security": 14,
 "Snowflake": 6,
 "Spark": 2,
 "Spring": 2,
 "Swift": 2,
-"System design": 7,
+"System design": 8,
 "TensorFlow": 1,
 "Terraform": 4,
 "Testing": 1,
@@ -33273,7 +33275,6 @@
 "8346174",
 "8346198",
 "8346244",
-"8346463",
 "8347901",
 "8348532",
 "8350342",
@@ -33427,6 +33428,7 @@
 "8495038",
 "8495042",
 "8495047",
+"8495283",
 "8495395",
 "8496979",
 "8496981",
@@ -41463,7 +41465,6 @@
 "8506240",
 "8506828",
 "8507819",
-"8508137",
 "8508139",
 "8508235"
 ],
@@ -57780,7 +57781,6 @@
 "6e3344f4-48c7-4127-871c-3f1dada45323",
 "75ea6241-dbf0-42f2-a271-20d5d141316b",
 "77d4c84e-e1e6-444b-8cbd-0d34a7235639",
-"7cf277bc-a192-4007-a77a-fafbf8276a5e",
 "7fe7bd7d-b337-4337-b459-a892be80789e",
 "8e80b2ec-a88d-4b70-8ddd-0f7021f1554b",
 "91ea80f4-cc54-4c52-8ef5-d2c2b2764640",
@@ -61689,6 +61689,7 @@
 "bfab13db-5bf0-4712-a495-7538e3c8af20",
 "c0116ab6-9ec2-4189-9f07-e9dd284222b6",
 "c349334c-6329-4399-a034-93a68a51c925",
+"c39d72f8-a42b-4852-8a3d-e929c99208f1",
 "c3a27ecc-924b-4960-8547-eb920542cb2d",
 "c5f5ab3e-f7c9-48b2-b8f0-3d71e5fc18d8",
 "c9b27265-ffb4-482a-b778-2c572796b325",
@@ -61713,7 +61714,6 @@
 "efe606d6-eaa2-4e0a-a204-38002ae68818",
 "f0618d06-8659-4f87-b1f2-a6a3926b467f",
 "f181b886-961a-4b38-afa4-ffb71acafe9f",
-"f349200b-3a76-4721-9b16-2b469ee5d5f5",
 "f6c6a1f1-e4df-4c57-9257-a9b14b26f806",
 "f7b9f214-b395-4fd3-8fc7-934da0106064",
 "f8d3b3ea-c230-4294-83e2-49bc20f4a5fa",
@@ -62017,6 +62017,7 @@
 "8f6c6aa1-7985-45d9-8d9f-c0fac704de43",
 "9182f41f-2d8c-48ff-b914-49a408426e9e",
 "a1a4fb23-bf7d-4eda-9a27-82130e8ead99",
+"a4ff84cb-1ca5-4563-ba45-2edaff2d9bde",
 "acbc4011-ec39-46e1-97d6-5bf0fb1dfbba",
 "b32ca611-ba12-4b0b-ac7f-0585e7d1f620",
 "b663af87-4bd1-4312-a5f9-aaee816abf6e",
