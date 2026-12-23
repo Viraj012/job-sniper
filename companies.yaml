@@ -368,7 +368,7 @@ companies:
     - { name: "NetBox Labs", ats: ashby, slug: "netboxlabs" }
     - { name: "Niural", ats: ashby, slug: "niural" }
     - { name: "Norm AI", ats: ashby, slug: "norm" }
-    - { name: "North.cloud", ats: rippling, slug: "north-cloud" }
+    - { name: "North.cloud", ats: rippling, slug: "north-cloud", runner: home }
     - { name: "Nous Research", ats: ashby, slug: "nousresearch" }
     - { name: "Obin AI", ats: gem, slug: "obin-ai" }
     - { name: "Pearl Health", ats: ashby, slug: "pearlhealth" }
@@ -394,7 +394,7 @@ companies:
     - { name: "Ema", ats: ashby, slug: "ema" }
     - { name: "GMI Cloud", ats: ashby, slug: "gmi-cloud" }
     - { name: "Reliable Robotics", ats: ashby, slug: "reliable-robotics" }
-    - { name: "Albert Invent", ats: rippling, slug: "albert-invent-corp" }
+    - { name: "Albert Invent", ats: rippling, slug: "albert-invent-corp", runner: home }
     - { name: "Armadin", ats: ashby, slug: "armadin" }
     - { name: "Astrocade", ats: ashby, slug: "astrocade" }
     - { name: "BrightAI", ats: greenhouse, slug: "brightai" }
@@ -431,7 +431,7 @@ companies:
     - { name: "CodeRabbit", ats: ashby, slug: "coderabbit" }
     - { name: "Coframe", ats: ashby, slug: "coframe" }
     - { name: "Curium", ats: ashby, slug: "Curium AI" }
-    - { name: "Delightree", ats: rippling, slug: "delightree" }
+    - { name: "Delightree", ats: rippling, slug: "delightree", runner: home }
     - { name: "Delphina", ats: ashby, slug: "delphina" }
     - { name: "Ellipsis Health", ats: ashby, slug: "ellipsis-health" }
     - { name: "Exa", ats: ashby, slug: "exa" }
@@ -648,7 +648,7 @@ companies:
     - { name: "VibeIQ", ats: ashby, slug: "vibeiq" }
     - { name: "Eka Robotics", ats: ashby, slug: "ekarobotics" }
     - { name: "Physical Superintelligence", ats: ashby, slug: "psi" }
-    - { name: "Walden Robotics", ats: rippling, slug: "walden-robotics" }
+    - { name: "Walden Robotics", ats: rippling, slug: "walden-robotics", runner: home }
     - { name: "Tutor Intelligence", ats: ashby, slug: "tutor-intelligence" }
     - { name: Boston Scientific, ats: eightfold, host: bostonscientific.eightfold.ai, domain: bostonscientific.com }
     - { name: Fidelity Investments, ats: workday, host: fmr.wd1.myworkdayjobs.com, tenant: fmr, site: FidelityCareers, runner: home }
