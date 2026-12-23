@@ -1070,7 +1070,7 @@
 "tastylive": 1,
 "tastytrade": 1
 },
-"companies": 365,
+"companies": 364,
 "date": "2026-12-22",
 "errors": {
 "Anduril": 2,
@@ -1082,7 +1082,7 @@
 "Fidelity Investments": 2,
 "Hugging Face": 2,
 "Intel": 2,
-"Microsoft": 6,
+"Microsoft": 7,
 "Moderna": 2,
 "Netflix": 1,
 "Rapid7": 2,
@@ -1094,8 +1094,8 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 127,
-"scanned": 43345,
+"runs": 128,
+"scanned": 43336,
 "sections": {
 "aggregator": 36,
 "big_tech": 22,
@@ -17767,6 +17767,7 @@
 "8431899",
 "8431904",
 "8431995",
+"8432479",
 "8432647",
 "8432658",
 "8433369",
