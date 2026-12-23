@@ -1075,8 +1075,8 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 87,
-"scanned": 37132,
+"runs": 88,
+"scanned": 37134,
 "sections": {
 "aggregator": 27,
 "big_tech": 18
@@ -8109,6 +8109,7 @@
 ],
 "big_tech:Capital One": [
 "/job/Chicago-IL/Assistant-Relationship-Manager_R1008152-2",
+"/job/Chicago-IL/Inside-Sales-Manager_R1008154-1",
 "/job/Chicago-IL/Relationship-Manager_R1008153-1",
 "/job/London-Eng/Senior-Audit-Manager_R1007885",
 "/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1",
@@ -22454,7 +22455,9 @@
 "8997801002",
 "8997825002",
 "8997849002",
+"8997853002",
 "8997862002",
+"8997873002",
 "8997885002",
 "8997981002"
 ],
@@ -28785,7 +28788,9 @@
 "5517744008",
 "5517985008",
 "5518005008",
-"5518008008"
+"5518008008",
+"5518016008",
+"5518018008"
 ],
 "startup:Anyscale": [
 "01aef589-e268-4b22-b513-d1f9f076210f",
