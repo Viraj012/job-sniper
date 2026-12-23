@@ -818,7 +818,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Lyra Health": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21070,7 +21072,7 @@
 "Western Digital": 1,
 "neurohire.ai": 1
 },
-"companies": 525,
+"companies": 524,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21080,7 +21082,7 @@
 "Hugging Face": 11,
 "IBM": 2,
 "Included Health": 1,
-"Lyra Health": 1,
+"Lyra Health": 2,
 "Microsoft": 11,
 "Multiply Labs": 1,
 "Nvidia": 1,
@@ -21090,8 +21092,8 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 204,
-"scanned": 39967,
+"runs": 205,
+"scanned": 39551,
 "sections": {
 "aggregator": 5,
 "big_tech": 21,
@@ -50578,6 +50580,7 @@
 "5c4c99c4-087a-4e19-8ae3-d9c25d10dc98",
 "5de4079e-3365-479b-99ca-4bc0371cb63c",
 "614f35d6-a415-4f44-be38-cb38877df1db",
+"62099f6a-134c-416c-805f-ba37e47c24a8",
 "62ba74a7-862e-4561-904b-075f3b4c8a7b",
 "631d12c7-b8fb-403d-9f5b-c2690a1c6a01",
 "6320b978-abf4-483b-a09f-bfba0c44c485",
@@ -61420,6 +61423,7 @@
 "6253932004",
 "6279479004",
 "6279480004",
+"6279808004",
 "6296091004",
 "6296097004",
 "6296273004",
@@ -61848,6 +61852,7 @@
 "8973064002",
 "8977334002",
 "8979936002",
+"8984077002",
 "8984081002",
 "8987615002",
 "8989553002"
@@ -62416,6 +62421,7 @@
 "24ebf260-3b53-4f2e-9ed2-1d1864cd3729",
 "25944723-62e2-498e-8149-a588907c39d6",
 "25de1f2a-391f-4de6-9d48-a7d21131b475",
+"276bfc3a-8954-4158-843a-5cd38d35ec32",
 "2ab8ce8d-0110-4c54-bce1-044b0fa97e0e",
 "2af5f199-b49f-4832-bb79-356b3159aae5",
 "2b8a5eb0-1a52-4c42-a1a4-8281f8ecb38f",
@@ -65875,6 +65881,7 @@
 "startup:Render": [
 "06377f8a-a255-412a-8032-18ace1d005a5",
 "0ed7bac4-72f1-4d73-ab0c-e231af4ec06e",
+"239a1561-ed38-41e5-ad21-75fff43b1d58",
 "31c30b8e-7e2a-49e8-ad7c-359201ee27b3",
 "3ec7433c-efbc-42f2-8f28-b8eca42f384c",
 "40378b18-ad46-4040-9514-121ec5eb047f",
@@ -65992,6 +65999,7 @@
 "am9icG9zdDpxDHP8uLzW4_jKsKWs626D",
 "am9icG9zdDqB619NbNGVLZOTW61pgpax",
 "am9icG9zdDqOPpSvRgJh71-Tgn_9Ng-5",
+"am9icG9zdDqSbdTh7EaMG9X03iGPEMIy",
 "am9icG9zdDqk4ZpKCO0ylsdFNggW0Qv_",
 "am9icG9zdDrGJg9-7Wu3s47C9Q9GYcdP",
 "am9icG9zdDrJmQowKgEisfeXgYghl68A",
