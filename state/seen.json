@@ -1064,18 +1064,19 @@
 "tastylive": 1,
 "tastytrade": 1
 },
-"companies": 366,
+"companies": 364,
 "date": "2026-12-22",
 "errors": {
 "Anduril": 2,
 "Boston Dynamics": 2,
 "Chewy": 2,
+"Comcast": 1,
 "CrowdStrike": 2,
 "DraftKings": 1,
 "Fidelity Investments": 2,
 "Hugging Face": 1,
 "Intel": 2,
-"Microsoft": 5,
+"Microsoft": 6,
 "Moderna": 2,
 "Netflix": 1,
 "Rapid7": 2,
@@ -1087,13 +1088,14 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 113,
-"scanned": 43398,
+"runs": 114,
+"scanned": 43329,
 "sections": {
 "aggregator": 29,
 "big_tech": 22,
 "startup": 1
-}
+},
+"sent": true
 },
 "_week": {
 "alerts": {
