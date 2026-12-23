@@ -814,7 +814,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Duranta": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21061,11 +21063,12 @@
 "Starbucks": 1,
 "Western Digital": 1
 },
-"companies": 525,
+"companies": 524,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
 "Arize": 1,
+"Duranta": 1,
 "Hugging Face": 9,
 "IBM": 2,
 "Included Health": 1,
@@ -21076,8 +21079,8 @@
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 175,
-"scanned": 39948,
+"runs": 176,
+"scanned": 39943,
 "sections": {
 "aggregator": 3,
 "big_tech": 17,
@@ -34363,6 +34366,7 @@
 "8992693002",
 "8993011002",
 "8993033002",
+"8993055002",
 "8993229002",
 "8994161002",
 "8994171002",
@@ -49282,6 +49286,7 @@
 "c31123c6-5943-4c31-acdf-6d1dfee02062",
 "c352ea3b-8c68-451f-b984-35e586e5827c",
 "c36c9d3b-fa88-4f43-87f9-ec32d53fc5f9",
+"c43cad70-834c-4f2b-aa0a-a3949c682df2",
 "c442c0ba-07b0-44fe-b2c0-d9f9438d7eed",
 "c4522ee0-7a51-4083-97ab-07ba55304434",
 "c4cb9084-9ca4-4785-bb4c-249acdd167d0",
@@ -49461,6 +49466,7 @@
 "f792925e-aefc-418c-8bf8-a1bdb6250a25",
 "f7cea665-3f74-4f37-8e49-80e4d0805c3a",
 "f83f352e-06ca-40be-a5d2-65589ac1c7f3",
+"f86015bc-18f6-4081-8245-96b16c3f7e83",
 "f8c43073-a36c-4815-a850-063ad0d3d5fc",
 "f8c5bcbb-f769-4659-9358-bc559ab0cdb7",
 "f8e50d05-d8fc-49e8-a686-22ad219bce9a",
@@ -49977,7 +49983,6 @@
 "8172377",
 "8173977",
 "8178551",
-"8180692",
 "8187386",
 "8188973",
 "8191840",
@@ -59429,7 +59434,6 @@
 "4761944005",
 "4762047005",
 "4762637005",
-"4762674005",
 "4764837005",
 "4765525005",
 "4765701005",
@@ -61615,7 +61619,6 @@
 "b6667f81-cf89-47b0-9ec1-6c9e795b15ed",
 "b6f0ccae-3627-480d-a5ab-34737f687132",
 "b8e2ee33-2a7c-4fce-9908-688bfb05b297",
-"b9f8ecef-5877-48a0-8e9b-fd8c7d65800b",
 "bb47e828-8b60-42dd-8d4e-d2692c87cdc8",
 "bc0591ec-06a9-41d8-8646-23ae3dd52e2a",
 "bfab13db-5bf0-4712-a495-7538e3c8af20",
