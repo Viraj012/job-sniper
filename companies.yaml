@@ -26,22 +26,12 @@ daily_summary_hour: 21
 filters:
   # A job must match at least one of these (case-insensitive regex)
   title_include:
-    - forward deployed
-    - deployed engineer
-    - solutions engineer
-    - applied ai
-    - ai engineer
-    - machine learning
-    - '\bml\b'
-    - software engineer
-    - software (development|dev) engineer
-    - '\bsde\b'
-    - member of technical staff
-    - '(backend|back-end|frontend|front-end|full[- ]?stack|platform|infrastructure|research|product|founding|data|mobile|ios|android) engineer'
-    - software developer
-    - new grad
-    - early career
-    - university grad
+    # Any software / tech role: engineer, developer, programmer, SDE/SWE/SRE/MTS, DevOps, data/ML/AI scientists...
+    - '\b(engineer|engineering|developer|programmer|sde|swe|sre|devops|devsecops|mlops|sdet)\b'
+    - member of technical staff|\bmts\b|forward deployed|deployed engineer|solutions engineer|site reliability
+    - '(data|applied|research|machine learning|ml|ai|computational|decision) scientist'
+    - '\b(ai|ml|llm|machine learning|deep learning|research)\b.{0,30}\b(researcher|engineer|scientist)\b'
+    - new grad|early career|university grad
   # ...and none of these. Levels kept: new grad, I / 1, II / 2 (roughly 0-3 years of experience)
   title_exclude:
     - '(?<!technical )\bstaff\b'   # blocks "Staff Engineer" but keeps "Member of Technical Staff"
@@ -62,6 +52,15 @@ filters:
     - '\barchitect\b'
     - clearance|ts/sci|polygraph|\bsecret\b   # cleared roles need US citizenship
     - \bsales\b|account executive|business development|marketing|recruit|customer success|people partner|counsel|paralegal|accountant   # non-engineering roles that say "New Grad"
+    # Non-software engineering disciplines and lab science
+    - mechanical|electrical|civil|structural|chemical|industrial|manufacturing|process engineer|propulsion|materials engineer
+    - optical|\brf\b|analog|mixed[- ]signal|\bpcb\b|thermal|hvac|facilities|construction|technician|field service
+    - hardware engineer|\basic\b|\bfpga\b|design verification|(?<!software )validation engineer|(?<!software )(quality|test) engineer
+    - clinical|biolog|chemist|assay|formulation|toxicolog|pharmac|laborator|wet lab|immunolog|manufacturing science
+    - fluid|structures|supplier|sourcing|procurement|\bbom\b|harness|factory|\bchief\b|legal|nuclear|shielding|\bfuel\b|reactor
+    - optic|biomedical|physical design|formal verification|\brtl\b|\bdft\b|silicon|layout|controls engineer|\bplc\b|additive|3d print
+    - \bgtm\b|aerodynamic|hydraulic|piping|weld|composite|power generation|battery|cell engineer|packaging engineer
+    - environmental|safety engineer|\behs\b|launch|mission|payload|foundry|scada|marketer|writer|documentation|copywriter
   # USA only. A job passes if ANY of its locations is in the US.
   location_include:
     - united states
