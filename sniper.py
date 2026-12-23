@@ -772,6 +772,8 @@ def fetch_gem(slug, **_):
     } for j in r.json()]
 
 
+FULL_LIST_ATS = {"greenhouse", "ashby", "lever", "workable", "gem", "rippling", "atlassian", "shopify"}
+
 FETCHERS = {
     "greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
     "workday": fetch_workday, "eightfold": fetch_eightfold, "amazon": fetch_amazon,
@@ -1247,7 +1249,7 @@ def main():
             return src, [], None, e
 
     # 1) Official company sites first, in parallel
-    with ThreadPoolExecutor(max_workers=12) as pool:
+    with ThreadPoolExecutor(max_workers=20) as pool:
         results = list(pool.map(run, sources))
     # 2) Aggregators after, so they can be deduped against company hits
     agg = [run(a) for a in aggregators]
@@ -1330,7 +1332,7 @@ def main():
             all_alerts += [(j, sections, key) for j, sections in alerts]
 
         keep = relevant if src["category"] == "aggregator" else jobs  # keep the big feed's state small
-        pending.append((key, seen, {j["id"] for j in keep}))
+        pending.append((key, seen, {j["id"] for j in keep}, ats))
 
     # Oldest first, freshest last: the newest message in each channel is always the freshest job.
     merged = {}
@@ -1377,8 +1379,11 @@ def main():
                 sent.append((j, sections))
             else:
                 failed.add((key, j["id"]))  # not marked seen, so the next run tries again
-        for key, seen, ids in pending:
-            state[key] = sorted(seen | {i for i in ids if (key, i) not in failed})
+        for key, seen, ids, ats in pending:
+            ids = {i for i in ids if (key, i) not in failed}
+            # Boards that always return their full job list can forget closed jobs (keeps state small).
+            # Newest-only sources (Workday, Eightfold, Amazon, Avature...) keep history so old jobs can't look new.
+            state[key] = sorted(ids if ats in FULL_LIST_ATS else seen | ids)
 
     if mode == "--test":
         print(f"\n{len(errors)} source(s) failed." if errors else "\nAll sources OK.")
