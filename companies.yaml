@@ -211,6 +211,7 @@ companies:
     - { name: Akamai, ats: oracle, host: fa-extu-saasfaprod1.fa.ocs.oraclecloud.com, site: CX_1 }
     - { name: Spotify, ats: lever, slug: spotify }   # 0 open jobs right now; picks them up when they post
     - { name: Canva, ats: smartrecruiters, company_id: Canva }
+    - { name: Western Digital, ats: smartrecruiters, company_id: WesternDigital, country: us }
     - { name: Rippling, ats: rippling, slug: rippling, runner: home }
     - { name: Applied Intuition, ats: ashby, slug: applied }
     - { name: Kraken, ats: ashby, slug: kraken.com }
