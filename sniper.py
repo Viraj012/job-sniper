@@ -824,6 +824,8 @@ def in_usa(loc, flt):
         part = part.strip()
         if not part:
             continue
+        if part.lower().strip(" .") in ("na", "n/a", "tbd", "various", "multiple", "multiple locations", "unspecified"):
+            return True  # location not stated: let it through (same as a blank location)
         foreign = bool(flt["foreign"] and flt["foreign"].search(part))
         if foreign:
             continue
