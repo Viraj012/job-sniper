@@ -820,10 +820,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1,
-"Nvidia": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21076,7 +21073,7 @@
 "Western Digital": 1,
 "neurohire.ai": 1
 },
-"companies": 523,
+"companies": 525,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21096,8 +21093,8 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 213,
-"scanned": 39873,
+"runs": 214,
+"scanned": 39960,
 "sections": {
 "aggregator": 5,
 "big_tech": 22,
@@ -31926,7 +31923,6 @@
 "8801844002",
 "8802708002",
 "8805655002",
-"8806815002",
 "8807797002",
 "8811265002",
 "8811713002",
@@ -35489,7 +35485,8 @@
 "8499063",
 "8499067",
 "8512289",
-"8512366"
+"8512366",
+"8512421"
 ],
 "big_tech:Hudson River Trading": [
 "1229082",
@@ -56747,7 +56744,6 @@
 "3dddfea4-7c61-4a98-85a7-c9ea230791ca",
 "4542d69e-89d1-485f-bd8d-dd1ca0d3a615",
 "483c2e2f-0e7d-4628-bf91-29f8f2cfd10a",
-"59255f27-853c-4f09-a6fc-aea4588845a7",
 "69e49934-bde7-46c7-a183-841e63dae0b4",
 "6e0ac570-85a9-4ff4-b986-f8cf44168e31",
 "78bc2ccc-f3f0-4e56-8778-56d2ef9bcc23",
@@ -57284,7 +57280,6 @@
 "2bdb8b17-dfa8-499d-8024-067a4aebd931",
 "2eae4a83-b3d6-4ccc-aad2-ec78eb1533f4",
 "488f6840-0b1d-4fc1-b204-2ae73cfdc989",
-"5a971035-0bde-469f-80ce-18af4086cbba",
 "5d8b66c3-9c1c-4eb1-a1f3-fda2d5334938",
 "795942c9-50fc-4fcd-bdfd-7c0c46488beb",
 "af1dc909-8b53-46d9-aee1-c59d57c8596d",
@@ -63834,7 +63829,6 @@
 "5f0c6579-0bfb-4a06-8a43-1dd371499e10",
 "5f3a3325-bc3c-4f92-8456-f22add6fe52b",
 "5fe183f5-e5cc-45e3-940f-b7ad4b207c18",
-"60089c12-762c-4369-9a7c-94f8959343a3",
 "60573bf4-13ad-4933-aba7-729f428e9f69",
 "607078a7-0b16-4615-8d5b-55c89853d3ff",
 "60b4b0f0-c5f1-48af-ad9b-716f2b5ce040",
