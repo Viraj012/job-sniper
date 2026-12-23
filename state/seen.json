@@ -1046,13 +1046,10 @@
 "United Risk"
 ]
 ],
-"_hn_boards_day": "2026-12-22",
+"_hn_boards_day": "2026-12-23",
 "_reminders": {
-"date": "2026-12-22",
-"sent": [
-9,
-15
-]
+"date": "2026-12-23",
+"sent": []
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -1592,85 +1589,13 @@
 "startup:dili": "{\"ats\": \"ashby\", \"category\": \"startup\", \"name\": \"dili\", \"slug\": \"dili\"}"
 },
 "_stats": {
-"alerts": {
-"Abridge": 1,
-"Ally Bank": 1,
-"Amazon": 8,
-"Amentum": 3,
-"Apple": 6,
-"Bloomberg": 7,
-"Boeing": 2,
-"Catholic Charities Brooklyn and Queens": 1,
-"Chime": 1,
-"Cisco": 2,
-"Early Warning": 1,
-"Fortinet": 1,
-"GDIT": 4,
-"Goldman Sachs": 2,
-"Highmark Health": 1,
-"Honeywell Aerospace": 1,
-"IXOPAY": 1,
-"January": 1,
-"Marvell": 1,
-"Meow": 2,
-"Microsoft": 1,
-"Nutrafol": 1,
-"Nvidia": 2,
-"Oracle": 1,
-"Qualcomm": 1,
-"Raytheon": 1,
-"SEI": 1,
-"SQLI": 1,
-"Salesforce": 2,
-"Symbotic": 1,
-"TAMU - Texas A&M University": 1,
-"Tangram Flex": 1,
-"Trimble": 1,
-"Twilio": 1,
-"UMRF Ventures": 1,
-"Zendrop": 1,
-"tastylive": 1,
-"tastytrade": 1
-},
-"companies": 532,
-"date": "2026-12-22",
-"errors": {
-"Albert Invent": 1,
-"Anduril": 2,
-"Boston Dynamics": 2,
-"Chewy": 2,
-"Comcast": 4,
-"CrowdStrike": 2,
-"Delightree": 1,
-"DraftKings": 1,
-"Fidelity Investments": 2,
-"Hugging Face": 5,
-"Intel": 2,
-"Microsoft": 8,
-"Moderna": 2,
-"Netflix": 1,
-"North.cloud": 1,
-"Palona AI": 3,
-"Rapid7": 2,
-"Rippling": 2,
-"Snap": 2,
-"State Street": 2,
-"Unity": 2,
-"Vertex Pharmaceuticals": 1,
-"Walden Robotics": 1,
-"Wealthfront": 1,
-"Workday": 2,
-"Zillow": 2,
-"Zoox": 1
-},
-"runs": 157,
-"scanned": 47615,
-"sections": {
-"aggregator": 36,
-"big_tech": 30,
-"startup": 1
-},
-"sent": true
+"alerts": {},
+"companies": 524,
+"date": "2026-12-23",
+"errors": {},
+"runs": 1,
+"scanned": 39945,
+"sections": {}
 },
 "_week": {
 "alerts": {
