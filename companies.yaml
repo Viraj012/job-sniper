@@ -17,8 +17,9 @@
 # Official sites: posted within this many hours. Sites that only publish a date (Amazon, Nvidia,
 # Microsoft, Adobe, Salesforce/Workday) must say "today".
 max_age_hours: 1
-# Job lists (Simplify, SpeedyApply) lag behind companies by nature: same-day jobs only.
-job_list_max_age_hours: 12
+# Job lists lag behind companies: Simplify alerts only if added within this many hours.
+# SpeedyApply only has day-level dates, so it never alerts (alert: false); it's used to date-check the others.
+job_list_max_age_hours: 3
 
 # Daily report in Discord ("today: N new jobs ...") after this hour, Boston time (0-23)
 daily_summary_hour: 21
@@ -61,6 +62,7 @@ filters:
     - optic|biomedical|physical design|formal verification|\brtl\b|\bdft\b|silicon|layout|controls engineer|\bplc\b|additive|3d print
     - \bgtm\b|aerodynamic|hydraulic|piping|weld|composite|power generation|battery|cell engineer|packaging engineer
     - environmental|safety engineer|\behs\b|launch|mission|payload|foundry|scada|marketer|writer|documentation|copywriter
+    - habilitation|\bhab\b|community|skill developer|business developer|email developer|curriculum|instructional|course developer|content developer|program developer|fund developer|real estate
   # USA only. A job passes if ANY of its locations is in the US.
   location_include:
     - united states
@@ -81,6 +83,11 @@ filters:
     - israel|tel aviv|japan|tokyo|china|beijing|shanghai|shenzhen|hong kong|taiwan|taipei|korea|seoul|singapore
     - australia|sydney|melbourne|new zealand|brazil|s[aã]o paulo|(?<!new )mexico|argentina|colombia|chile|costa rica
     - philippines|vietnam|indonesia|malaysia|thailand|uae|dubai|saudi|south africa|nigeria|kenya|egypt
+    - morocco|maroc|rabat|casablanca|marrakech|tunisia|tunis|algeria|cairo|lagos|nairobi|ghana|accra|pakistan|karachi|lahore|islamabad|bangladesh|dhaka|sri lanka|colombo|nepal|turkey|t[uü]rkiye|istanbul|ankara
+    - greece|athens|hungary|budapest|serbia|belgrade|croatia|zagreb|bulgaria|sofia|lithuania|vilnius|latvia|riga|estonia|tallinn|belgium|brussels|luxembourg|austria|vienna|slovakia|bratislava|slovenia|ljubljana|cyprus|malta|iceland
+    - peru|lima|uruguay|montevideo|ecuador|quito|bolivia|venezuela|guatemala|panama|el salvador|honduras|dominican|jamaica(?!, ny)|bogot[aá]|medell[ií]n|buenos aires|santiago|guadalajara|monterrey|tijuana
+    - bengaluru|kolkata|ahmedabad|kochi|jaipur|bucharest|cluj|kyiv|kiev|lviv|minsk|moscow|tbilisi|yerevan|baku|almaty|tashkent|riyadh|jeddah|doha|qatar|abu dhabi|kuwait|bahrain|amman|beirut|manila|cebu|jakarta|kuala lumpur|bangkok|ho chi minh|hanoi|taipei|osaka|auckland|brisbane|perth|adelaide|canberra
+    - \bou\b|\bet\b|\bund\b|remoto|t[eé]l[eé]travail|homeoffice   # 'Rabat ou Casablanca', 'Remoto' etc. are not US
     - emea|apac|latam|europe|asia|international
 
 # Work authorization: jobs requiring US citizenship or a security clearance are always skipped.
@@ -489,6 +496,6 @@ companies:
 # Anything already caught from an official site is skipped automatically.
 aggregators:
   - { name: Simplify New Grad, url: "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json" }
-  - { name: SpeedyApply New Grad, ats: speedyapply, url: "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md" }
+  - { name: SpeedyApply New Grad, ats: speedyapply, alert: false, url: "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md" }
   # Founders post their own openings here (official HN API). Exact timestamps, so treat like an official site.
   - { name: HN Who's Hiring, ats: hn, channel: startup, max_age_hours: 1, lookback_hours: 6 }

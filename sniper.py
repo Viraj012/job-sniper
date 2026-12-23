@@ -328,7 +328,7 @@ def fetch_speedyapply(url, **_):
     """speedyapply's GitHub new-grad tables (links go straight to company career sites)."""
     r = requests.get(url, headers=HEADERS, timeout=60)
     r.raise_for_status()
-    today = datetime.now(timezone.utc)
+    today = datetime.now(US_PACIFIC)  # their "0d / 1d ago" is relative to the US day, not UTC
     out = []
     for line in r.text.splitlines():
         if not line.startswith("| <a"):
@@ -1326,7 +1326,7 @@ def main():
             print(f"   ↳ {len(alerts)} new at once - probably a board reshuffle, sending top {MAX_ALERTS_PER_SOURCE}")
             alerts = alerts[:MAX_ALERTS_PER_SOURCE]
 
-        if not first_run:
+        if not first_run and src.get("alert", True):
             all_alerts += [(j, sections, key) for j, sections in alerts]
 
         keep = relevant if src["category"] == "aggregator" else jobs  # keep the big feed's state small
