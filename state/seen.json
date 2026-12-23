@@ -238,6 +238,7 @@
 "hebbiaplatformengineerdocumentintelligence",
 "hebbiasolutionsengineer",
 "ibmagenticaiengineer",
+"ibmapplicationdevelopersapabaphana",
 "ibmentrylevelsoftwareengineer2027",
 "imctradingoperationsengineer",
 "jpmorganchaseappliedaimlpythoncloudsoftwareengineerii",
@@ -21059,7 +21060,7 @@
 "Databricks": 1,
 "GitLab": 1,
 "Harvey": 1,
-"IBM": 2,
+"IBM": 3,
 "IMC Trading": 1,
 "JPMorgan Chase": 2,
 "Lambda": 1,
@@ -21097,11 +21098,11 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 228,
-"scanned": 39957,
+"runs": 229,
+"scanned": 39959,
 "sections": {
 "aggregator": 5,
-"big_tech": 22,
+"big_tech": 23,
 "startup": 6
 }
 },
@@ -21130,7 +21131,7 @@
 "Harvey": 1,
 "Highmark Health": 1,
 "Honeywell Aerospace": 1,
-"IBM": 2,
+"IBM": 3,
 "IMC Trading": 1,
 "IXOPAY": 1,
 "JPMorgan Chase": 2,
@@ -21256,6 +21257,7 @@
 "harvey:e-4090-ad34-746a7a49387d",
 "ibm:146407",
 "ibm:150971",
+"ibm:151012",
 "imctrading:5087344101",
 "jpmorganchase:210815992",
 "jpmorganchase:210819477",
@@ -21276,10 +21278,10 @@
 ],
 "sections": {
 "aggregator": 41,
-"big_tech": 49,
+"big_tech": 50,
 "startup": 7
 },
-"skill_jobs": 52,
+"skill_jobs": 53,
 "skills": {
 ".NET": 1,
 "AWS": 10,
@@ -21298,7 +21300,7 @@
 "Go": 6,
 "GraphQL": 1,
 "Java": 9,
-"JavaScript": 8,
+"JavaScript": 9,
 "Kafka": 4,
 "Kubernetes": 6,
 "LLMs": 6,
@@ -22451,6 +22453,7 @@
 "9e2a98d3-d831-4cf0-8d19-28dfaf4710f3",
 "9e4418b5-3d5c-4faa-8b51-f702d6dc969e",
 "9e4645b8-cad7-4732-b187-3646d5944df0",
+"9e5ef9f4-bd8a-4306-96d9-b33a23effac7",
 "9e5f2a4a-9ce5-441d-bb41-8f11f28a4fb8",
 "9e6275a1-cf04-4bd1-b477-7016e96a3b06",
 "9e72b9a6-a1e0-451b-a985-64a2ef4d7171",
@@ -22977,6 +22980,7 @@
 "e78d8db1-0336-4670-aa71-5b51a2f8ad60",
 "e794c4ea-160b-4797-b9b5-fb899b4763bc",
 "e79e66fd-9829-4d64-9b2c-4854cdcfccd1",
+"e80e6f22-7750-46f3-b9ac-e060d2647519",
 "e8282411-d4f1-48ee-a297-221c7660b61d",
 "e83ea8a4-83fe-416d-b480-6e3a3a18cac3",
 "e84e1669-7dc9-4f25-a6d1-bbe3b3bda559",
@@ -23161,6 +23165,7 @@
 "fef5772b-caf8-4e02-886a-183a43294ad4",
 "ff3a075b-b45b-4c88-8471-f4a4f79e4257",
 "ff669f83-a6e2-46a9-90ca-5d3dfbad37ae",
+"ff8a0e8f-352d-4cc4-938c-b9973e245bef",
 "ffafde49-ea15-4bd5-bed0-985c986295e7",
 "ffda4fd6-2852-46a5-8a35-2cb01c7e3d8a",
 "ffeca018-6c17-4e6a-8535-e22d9b7ae551"
@@ -25584,7 +25589,8 @@
 "10637015",
 "10637039",
 "10637064",
-"10637092"
+"10637092",
+"10637111"
 ],
 "big_tech:Amplitude": [
 "0104b973-7037-48c8-a263-2131e186a561",
@@ -35758,7 +35764,8 @@
 "149770",
 "150628",
 "150969",
-"150971"
+"150971",
+"151012"
 ],
 "big_tech:IMC Trading": [
 "4283842101",
@@ -37446,7 +37453,8 @@
 "5334737007",
 "5334861007",
 "5334862007",
-"5334867007"
+"5334867007",
+"5336452007"
 ],
 "big_tech:Lyft": [
 "8445493002",
@@ -52737,6 +52745,7 @@
 "8936345002",
 "8949871002",
 "8980856002",
+"8983553002",
 "8983554002",
 "8986237002",
 "8990920002"
