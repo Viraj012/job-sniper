@@ -513,6 +513,7 @@
 "openaisolutionsengineeradssolutionsportuguesespeakingsanfrancisco",
 "openaisystemssoftwareengineerbmcmanagementplane",
 "openaisystemssoftwareengineersecurityfirstpartyhardware",
+"oracleoraclenetsuitecashtreasuryapplicationsoftwareengineer2",
 "oracleplatformsoftwareengineer2",
 "oraclesoftwaredeveloper2",
 "palantirbackendsoftwareengineerapplicationdevelopment",
@@ -803,9 +804,7 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21042,10 +21041,11 @@
 "Lyft": 1,
 "Microsoft": 1,
 "Mirendil": 1,
+"Oracle": 1,
 "Salesforce": 2,
 "Starbucks": 1
 },
-"companies": 524,
+"companies": 525,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21060,11 +21060,11 @@
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 148,
-"scanned": 39951,
+"runs": 149,
+"scanned": 39981,
 "sections": {
 "aggregator": 3,
-"big_tech": 9,
+"big_tech": 10,
 "startup": 1
 }
 },
@@ -21100,7 +21100,7 @@
 "Mirendil": 1,
 "Nutrafol": 1,
 "Nvidia": 1,
-"Oracle": 1,
+"Oracle": 2,
 "Qualcomm": 1,
 "Raytheon": 1,
 "SEI": 1,
@@ -21197,16 +21197,17 @@
 "lyft:8995781002",
 "microsoft:200071853",
 "mirendil:6-4059-94d1-a11df1c4b103",
+"oracle:354594",
 "salesforce:e-AI-Research_JR365307-1",
 "salesforce:upport-Engineer_JR358037",
 "starbucks:1-43fa-bbe8-8856ce9d0c60"
 ],
 "sections": {
 "aggregator": 39,
-"big_tech": 36,
+"big_tech": 37,
 "startup": 2
 },
-"skill_jobs": 27,
+"skill_jobs": 28,
 "skills": {
 "AWS": 6,
 "Azure": 7,
@@ -36804,7 +36805,6 @@
 "5232347007",
 "5233897007",
 "5234671007",
-"5235199007",
 "5235241007",
 "5236199007",
 "5237640007",
@@ -39506,6 +39506,7 @@
 "354525",
 "354580",
 "354593",
+"354594",
 "354595",
 "354596",
 "354634",
@@ -51256,6 +51257,7 @@
 "8ba43a6b-fb33-4124-be1d-d8771fd0cbe5",
 "8d11bb9c-7e89-4da3-a6e1-f3fd6912a9a4",
 "9048a7ae-bfef-4fa3-bf1b-ae5ed4ff30cd",
+"924a82d5-3c04-479c-84d1-7473c0e898e5",
 "92954bde-4aa5-4685-9c57-346d60c3fb38",
 "971e78d1-ecf2-4ad7-973a-3b1e52c418af",
 "9901cb0f-d3df-450e-8708-ac4c2b51fdbb",
@@ -52725,6 +52727,7 @@
 "8406536",
 "8406780",
 "8406848",
+"8410928",
 "8411824",
 "8412192",
 "8428702",
@@ -61888,7 +61891,6 @@
 "13c2f37b-a60c-4601-993b-88baac9cbdfc",
 "22169279-acc3-4133-96ab-6f525b16fc8e",
 "282cea94-a525-43a6-a18e-8b92900d03f8",
-"2bad82d6-3fd0-42a2-afbf-f1e9511057d4",
 "3496c512-9612-446a-bbed-152457fa2389",
 "3636e123-2f93-4605-adce-a89af78ed4fd",
 "379953a7-bd23-44cc-a64e-5901cf9b4eaa",
