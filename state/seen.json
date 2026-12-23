@@ -21034,8 +21034,8 @@
 "Palona AI": 3,
 "Veeva": 1
 },
-"runs": 67,
-"scanned": 40005,
+"runs": 68,
+"scanned": 40007,
 "sections": {
 "big_tech": 2,
 "startup": 1
@@ -25430,6 +25430,7 @@
 "c488d5fb-bb1e-4783-ad9a-3412324d4807",
 "c8f2694b-06f7-4e8b-863c-90c96d197aae",
 "cc52ed40-7eb9-426d-8684-9c124140aab2",
+"ce0bab5a-3b03-49b4-b290-55a1d38fa910",
 "d091ec08-5882-4819-9232-358965ba7f7c",
 "d1521d56-d101-4738-b74a-cec551ecf309",
 "d3edbb3e-b622-4898-b27c-364324744ffd",
@@ -59282,6 +59283,7 @@
 "b1878739-5d11-4d4c-8792-956f6997b469",
 "bcbf9372-124e-42d6-8100-bddc2de8a169",
 "beb98f7b-a6c8-4949-a0c1-1ac963dfa449",
+"dcd79d77-95fd-477d-a59c-7ffe2326ba08",
 "eb94079a-d109-49be-92fa-e1f2ebb6acfd",
 "ed52eb55-cb81-4ed8-b97b-92b477876f9e",
 "f0879239-98c4-41db-b450-49578f72cdd2",
