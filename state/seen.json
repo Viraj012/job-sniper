@@ -145,6 +145,7 @@
 "bloomberglogisticsfinanceanalystfinancecontrols",
 "bloombergnetworktriageengineer",
 "chimesoftwareengineermembershipexperience",
+"ciscodatabasereliabilityengineerelasticsearchopensearch",
 "ciscosdksoftwareengineer",
 "ciscosoftwareengineer",
 "ciscosoftwareengineeringtechnicalleader",
@@ -20979,13 +20980,17 @@
 "startup:dili": "{\"ats\": \"ashby\", \"category\": \"startup\", \"name\": \"dili\", \"slug\": \"dili\"}"
 },
 "_stats": {
-"alerts": {},
+"alerts": {
+"Cisco": 1
+},
 "companies": 524,
 "date": "2026-12-23",
 "errors": {},
-"runs": 4,
-"scanned": 39944,
-"sections": {}
+"runs": 5,
+"scanned": 39946,
+"sections": {
+"big_tech": 1
+}
 },
 "_week": {
 "alerts": {
@@ -20998,7 +21003,7 @@
 "Boeing": 2,
 "Catholic Charities Brooklyn and Queens": 1,
 "Chime": 1,
-"Cisco": 2,
+"Cisco": 3,
 "Early Warning": 1,
 "Fortinet": 1,
 "GDIT": 4,
@@ -21084,10 +21089,10 @@
 "https://bloomberg.avature.net/careers/JobDetail/IT-Security-Analyst-Threat-and-Vulnerability-Management-Team/46111"
 ],
 [
-91,
-"Twilio",
-"Software Engineer (L3)",
-"https://job-boards.greenhouse.io/twilio/jobs/8476928"
+92,
+"Cisco",
+"Database Reliability Engineer (ElasticSearch/OpenSearch)",
+"https://careers.cisco.com/global/en/job/2030728"
 ]
 ],
 "counted": [
@@ -21097,32 +21102,40 @@
 "bloomberg:45743",
 "bloomberg:46111",
 "bloomberg:46147",
-"bloomberg:46235"
+"bloomberg:46235",
+"cisco:2030728"
 ],
 "sections": {
 "aggregator": 36,
-"big_tech": 27,
+"big_tech": 28,
 "startup": 1
 },
-"skill_jobs": 14,
+"skill_jobs": 15,
 "skills": {
-"AWS": 2,
+"AWS": 3,
 "Azure": 3,
+"CI/CD": 1,
 "GCP": 2,
-"Git": 1,
+"Git": 2,
+"Go": 1,
 "JavaScript": 3,
+"Kafka": 1,
+"Kubernetes": 1,
 "LLMs": 2,
-"Linux": 2,
+"Linux": 3,
+"NoSQL": 1,
 "Observability": 3,
-"Python": 5,
+"PostgreSQL": 1,
+"Python": 6,
 "REST APIs": 1,
 "React": 1,
 "Ruby": 1,
 "SQL": 1,
-"Security": 4,
+"Security": 5,
 "Snowflake": 1,
 "Spring": 1,
 "System design": 1,
+"Terraform": 1,
 "TypeScript": 1
 },
 "start": "Dec 21",
@@ -29781,6 +29794,7 @@
 "2030612",
 "2030617",
 "2030641",
+"2030728",
 "2030752",
 "2030823",
 "2030901",
