@@ -324,6 +324,29 @@ companies:
     - { name: Hippocratic AI, ats: ashby, slug: "Hippocratic AI" }
     - { name: Skild AI, ats: greenhouse, slug: skildai-careers }
     - { name: Character.AI, ats: ashby, slug: character }
+    # More SF / Bay Area
+    - { name: "Miro", ats: ashby, slug: "miro" }
+    - { name: "Warp", ats: ashby, slug: "warp" }
+    - { name: "Drata", ats: ashby, slug: "drata" }
+    - { name: "Gamma", ats: ashby, slug: "gamma" }
+    - { name: "Circle", ats: ashby, slug: "circle" }
+    - { name: "Zapier", ats: ashby, slug: "zapier" }
+    - { name: "Gemini (crypto)", ats: greenhouse, slug: "gemini" }
+    - { name: "Public.com", ats: greenhouse, slug: "public" }
+    - { name: "Lovable", ats: ashby, slug: "lovable" }
+    - { name: "Lattice", ats: greenhouse, slug: "lattice" }
+    - { name: "Mintlify", ats: ashby, slug: "mintlify" }
+    - { name: "Pinecone", ats: ashby, slug: "pinecone" }
+    - { name: "Calendly", ats: greenhouse, slug: "calendly" }
+    - { name: "Hims & Hers", ats: ashby, slug: "hims-and-hers" }
+    - { name: "Khan Academy", ats: greenhouse, slug: "khanacademy" }
+    - { name: "Flock Safety", ats: ashby, slug: "flock" }
+    - { name: "Sourcegraph", ats: greenhouse, slug: "sourcegraph91" }
+    - { name: "Patreon", ats: ashby, slug: "patreon" }
+    - { name: "Wealthfront", ats: lever, slug: "wealthfront" }
+    - { name: "Anchorage Digital", ats: lever, slug: "anchorage" }
+    - { name: "Expensify", ats: ashby, slug: "expensify" }
+    - { name: "Observe.AI", ats: greenhouse, slug: "observeai" }
     - { name: "Cresta", ats: greenhouse, slug: "cresta" }
     - { name: "Synthesia", ats: ashby, slug: "synthesia" }
     - { name: "Render", ats: ashby, slug: "render" }
