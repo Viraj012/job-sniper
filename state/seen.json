@@ -1074,7 +1074,7 @@
 "CrowdStrike": 2,
 "DraftKings": 1,
 "Fidelity Investments": 2,
-"Hugging Face": 1,
+"Hugging Face": 2,
 "Intel": 2,
 "Microsoft": 6,
 "Moderna": 2,
@@ -1088,8 +1088,8 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 115,
-"scanned": 43340,
+"runs": 116,
+"scanned": 43390,
 "sections": {
 "aggregator": 29,
 "big_tech": 22,
@@ -1197,6 +1197,7 @@
 "big_tech": 19,
 "startup": 1
 },
+"skills": {},
 "start": "Dec 21",
 "week": "2026-W52"
 },
