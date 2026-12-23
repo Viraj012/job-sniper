@@ -21054,7 +21054,7 @@
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 137,
+"runs": 138,
 "scanned": 39976,
 "sections": {
 "aggregator": 3,
@@ -29530,6 +29530,7 @@
 "/job/Plano-TX/Senior-Staff-Full-Stack-Engineer---Real-Time-Systems---Cloud-Architecture_R1008041-2",
 "/job/Plano-TX/Sr-Manager--Sr-Counsel---Navigator-Platform_R1008092",
 "/job/Richmond-VA/Area-Sales-Manager---Richmond--VA-_R1007824-1",
+"/job/Richmond-VA/Cloud-Engineer-4--Managing-Individual-Contributor----Core-Technologies---AWS--Python--Gen-AI-Tooling_R1007707-1",
 "/job/Richmond-VA/Full-Stack-Engineer-4--AWS--Java--Python--Go-_R1006765-2",
 "/job/Richmond-VA/Full-Stack-Engineer-4--Full-Stack-Engineer-4--Angular--React--AI-tools-_R1006964-1",
 "/job/Richmond-VA/Full-stack-Engineer-4--Python-AWS-_R1003312",
@@ -40345,7 +40346,8 @@
 "8495523",
 "8499452",
 "8505947",
-"8510415"
+"8510415",
+"8510427"
 ],
 "big_tech:Qualcomm": [
 "3067862",
@@ -47728,7 +47730,6 @@
 "8284978",
 "8284983",
 "8286680",
-"8286685",
 "8287912",
 "8287918",
 "8287920",
