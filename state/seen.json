@@ -811,10 +811,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21059,7 +21056,7 @@
 "Starbucks": 1,
 "Western Digital": 1
 },
-"companies": 523,
+"companies": 525,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21074,8 +21071,8 @@
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 170,
-"scanned": 39939,
+"runs": 171,
+"scanned": 39956,
 "sections": {
 "aggregator": 3,
 "big_tech": 16,
@@ -28989,6 +28986,7 @@
 "5505298008",
 "5505322008",
 "5505326008",
+"5505502008",
 "5506113008",
 "5508143008",
 "5508144008",
@@ -38260,7 +38258,6 @@
 "8381870",
 "8381890",
 "8381898",
-"8381910",
 "8381920",
 "8381944",
 "8383136",
@@ -42496,6 +42493,7 @@
 "/job/France---Paris/Senior-Success-Architect---Marketing-cloud_JR369850",
 "/job/France---Paris/Senior-Success-Architect---Marketing-cloud_JR370366",
 "/job/France---Paris/Specialist-Solution-Engineer---Agentforce-Operations_JR370447",
+"/job/Georgia---Atlanta/Partner-Marketing-Sr-Lead---A-C-Co-Marketing_JR371861",
 "/job/Georgia---Remote/Named-Account-Executive--Higher-Education_JR361787",
 "/job/Germany---Berlin/Senior-Recruiter_JR373437",
 "/job/Germany---Frankfurt/Account-Executive---Mid-Market---Germany_JR373789",
@@ -60163,6 +60161,7 @@
 "b3921203-d928-40ac-9675-a58a9cdbaafa",
 "bcd46902-43ff-4e40-ab1e-78acfedde639",
 "c0a7687c-6d22-4a6e-bdf8-d09cca4c032c",
+"c93230cb-de86-4346-b170-dd78520604a6",
 "d385e430-6ae6-4cd9-9d10-675387fb5634",
 "e251f514-6602-4ee8-ba58-eb8e6b1f9a0d",
 "ec7b16d7-3385-4675-9b75-86f38616a09b",
@@ -62519,6 +62518,7 @@
 "e2e589b9-2e66-420a-b091-2582759bf48c",
 "e3849558-a056-4077-822c-3fdaeca8a897",
 "e663da6d-b70e-40e3-a4e9-551ba3d1ca4c",
+"e86002ed-ce29-4623-adb1-35854d06b36f",
 "e8c11635-0cdc-40f9-94f7-3ca43344f3c9",
 "e8ea6de2-5eb0-4abc-bad6-724da592c6c8",
 "e91d8785-a4a1-4fc5-b214-21d285005cd0",
@@ -68311,6 +68311,8 @@
 "4751952005",
 "4752037005",
 "4752040005",
+"4754039005",
+"4754055005",
 "4754059005",
 "4754084005",
 "4754085005",
