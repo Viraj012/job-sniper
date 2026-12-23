@@ -241,6 +241,7 @@
 "liquidaimemberoftechnicalstaffresearchengineerliquidlabs",
 "liquidaimemberoftechnicalstaffresearchengineeromni",
 "loftorbitalbackendengineerexecutioninsights",
+"microsoftsoftwareengineeridna",
 "microsoftsoftwareengineeriiaiinfrastructure",
 "mistralappliedaiengineerprototypingnewyork",
 "mistralappliedaiforwarddeployedmachinelearningengineer",
@@ -1045,6 +1046,7 @@
 "January": 1,
 "Marvell": 1,
 "Meow": 2,
+"Microsoft": 1,
 "Nvidia": 2,
 "Oracle": 1,
 "Raytheon": 1,
@@ -1080,11 +1082,11 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 97,
-"scanned": 37144,
+"runs": 98,
+"scanned": 37140,
 "sections": {
 "aggregator": 29,
-"big_tech": 18,
+"big_tech": 19,
 "startup": 1
 }
 },
@@ -1106,6 +1108,7 @@
 "January": 1,
 "Marvell": 1,
 "Meow": 2,
+"Microsoft": 1,
 "Nvidia": 1,
 "Oracle": 1,
 "Raytheon": 1,
@@ -1182,7 +1185,7 @@
 ],
 "sections": {
 "aggregator": 29,
-"big_tech": 15,
+"big_tech": 16,
 "startup": 1
 },
 "start": "Dec 21",
@@ -14662,6 +14665,7 @@
 "8996937002"
 ],
 "big_tech:Microsoft": [
+"200043430",
 "200048292",
 "200053606",
 "200056276",
@@ -15575,6 +15579,7 @@
 "JR2030987",
 "JR2031156",
 "JR2031280",
+"JR2031425",
 "JR2031509",
 "JR2031553",
 "JR2031572",
@@ -15589,6 +15594,7 @@
 "JR2031823",
 "JR2031858",
 "JR2031905",
+"JR2031915",
 "JR2031957",
 "JR2031960",
 "JR2032020",
