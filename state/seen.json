@@ -1064,13 +1064,13 @@
 "tastylive": 1,
 "tastytrade": 1
 },
-"companies": 364,
+"companies": 365,
 "date": "2026-12-22",
 "errors": {
 "Anduril": 2,
 "Boston Dynamics": 2,
 "Chewy": 2,
-"Comcast": 1,
+"Comcast": 2,
 "CrowdStrike": 2,
 "DraftKings": 1,
 "Fidelity Investments": 2,
@@ -1088,8 +1088,8 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 114,
-"scanned": 43329,
+"runs": 115,
+"scanned": 43340,
 "sections": {
 "aggregator": 29,
 "big_tech": 22,
@@ -33314,6 +33314,7 @@
 "929b808c-06b6-4967-9d2b-91a4daf8392d",
 "96370d1b-d35e-446b-8e26-dce088860099",
 "9f8ae677-37a6-4bbc-898d-8fee032b6de1",
+"a030973a-2296-4314-9ea7-950e14aea89a",
 "a58b35e9-0fc2-4d1e-80be-07890335405b",
 "abe73c19-9dd9-46b9-8e6b-e0d5331f76ff",
 "ac6d50a7-8a73-43ab-98ac-591bcca1742b",
