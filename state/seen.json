@@ -795,9 +795,7 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21025,13 +21023,13 @@
 "Cisco": 1,
 "Salesforce": 1
 },
-"companies": 524,
+"companies": 525,
 "date": "2026-12-23",
 "errors": {
 "Microsoft": 1
 },
-"runs": 18,
-"scanned": 40002,
+"runs": 19,
+"scanned": 40031,
 "sections": {
 "big_tech": 2
 }
@@ -25024,6 +25022,7 @@
 "4706",
 "4710",
 "4712",
+"4718",
 "4725",
 "4729",
 "4731",
@@ -30048,7 +30047,6 @@
 "8131833",
 "8140310",
 "8140643",
-"8140704",
 "8143252",
 "8147174",
 "8153015",
