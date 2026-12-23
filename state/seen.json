@@ -799,7 +799,9 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21033,7 +21035,7 @@
 "Mirendil": 1,
 "Salesforce": 2
 },
-"companies": 525,
+"companies": 524,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21041,14 +21043,14 @@
 "Hugging Face": 6,
 "IBM": 1,
 "Included Health": 1,
-"Microsoft": 6,
+"Microsoft": 7,
 "Nvidia": 1,
 "Palona AI": 7,
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 127,
-"scanned": 39977,
+"runs": 128,
+"scanned": 39946,
 "sections": {
 "aggregator": 1,
 "big_tech": 5,
@@ -35954,7 +35956,6 @@
 "8511423"
 ],
 "big_tech:JFrog": [
-"7275887",
 "7480202",
 "7813281",
 "7946125",
@@ -39192,6 +39193,7 @@
 "8469071",
 "8469232",
 "8469682",
+"8472418",
 "8472498",
 "8474229",
 "8474696",
@@ -39381,6 +39383,7 @@
 "349727",
 "350052",
 "350090",
+"350946",
 "351322",
 "351325",
 "351326",
@@ -42435,6 +42438,7 @@
 "/job/Japan---Tokyo/Industry-Advisor_JR373434",
 "/job/Japan---Tokyo/Senior-Employee-Recruiter_JR372327",
 "/job/Mexico---Mexico-City/Customer-Success-Manager_JR372522",
+"/job/Mexico---Mexico-City/Named-Account-Executive---Non-profit_JR368256",
 "/job/Mexico---Mexico-City/Named-Account-Executive_JR368258",
 "/job/Mexico---Mexico-City/Senior-Data-Engineer_JR336657",
 "/job/Mexico---Mexico-City/Senior-Technical-Architect_JR366697",
@@ -60211,7 +60215,6 @@
 "1a7cce58-7be4-4069-93e6-e9cbfe57e0a3",
 "1d155b91-f16a-4f05-a5a0-a32906a0905b",
 "202f80c1-b5e2-49af-9f18-e37f4ac9a608",
-"226964e1-8f68-4eb8-b5be-6c6ba11d6e4a",
 "24bcc45b-5503-424c-a8e8-6404ee585f2c",
 "28178348-f8b4-4a59-8c1e-448bfb743fa8",
 "2a2c7a92-a91f-4a1a-8fb3-f08861c7be1a",
