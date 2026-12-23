@@ -335,6 +335,170 @@ companies:
     - { name: Skild AI, ats: greenhouse, slug: skildai-careers }
     - { name: Character.AI, ats: ashby, slug: character }
     # More SF / Bay Area
+    # Recently funded (Jun-Dec 2026): SF / Bay Area and NYC
+    - { name: "Blee", ats: ashby, slug: "blee" }
+    - { name: "Gauntlet", ats: lever, slug: "gauntlet" }
+    - { name: "Pangram Labs", ats: ashby, slug: "pangramlabs" }
+    - { name: "Whop", ats: ashby, slug: "whop" }
+    - { name: "Adaptive", ats: ashby, slug: "adaptive" }
+    - { name: "Allara", ats: ashby, slug: "allarahealth" }
+    - { name: "Allium", ats: ashby, slug: "allium" }
+    - { name: "CAIS", ats: greenhouse, slug: "cais" }
+    - { name: "Chamelio", ats: ashby, slug: "chamelio" }
+    - { name: "Daylight Security", ats: greenhouse, slug: "daylightsecurity" }
+    - { name: "Digital Asset", ats: greenhouse, slug: "digitalassetcorp" }
+    - { name: "dili", ats: ashby, slug: "dili" }
+    - { name: "Edra", ats: ashby, slug: "edra" }
+    - { name: "EliseAI", ats: ashby, slug: "eliseai" }
+    - { name: "Flagler Health", ats: ashby, slug: "flaglerhealth" }
+    - { name: "Garage", ats: ashby, slug: "garage" }
+    - { name: "General Intuition", ats: ashby, slug: "generalintuition-medal" }
+    - { name: "Hatz AI", ats: ashby, slug: "hatz-ai" }
+    - { name: "Henry", ats: ashby, slug: "henry.ai" }
+    - { name: "HIFI", ats: ashby, slug: "hifi" }
+    - { name: "Imprint", ats: ashby, slug: "imprint" }
+    - { name: "Inspiren", ats: ashby, slug: "inspiren" }
+    - { name: "InstaLILY AI", ats: greenhouse, slug: "instalilyai" }
+    - { name: "K Health", ats: greenhouse, slug: "khealthcareers" }
+    - { name: "Kairon Health", ats: ashby, slug: "kairon-health" }
+    - { name: "Kalepa", ats: greenhouse, slug: "kalepa" }
+    - { name: "Luminary", ats: ashby, slug: "luminary" }
+    - { name: "Melius", ats: ashby, slug: "melius" }
+    - { name: "Mural Pay", ats: ashby, slug: "careers.mural" }
+    - { name: "NetBox Labs", ats: ashby, slug: "netboxlabs" }
+    - { name: "Niural", ats: ashby, slug: "niural" }
+    - { name: "Norm AI", ats: ashby, slug: "norm" }
+    - { name: "North.cloud", ats: rippling, slug: "north-cloud" }
+    - { name: "Nous Research", ats: ashby, slug: "nousresearch" }
+    - { name: "Obin AI", ats: gem, slug: "obin-ai" }
+    - { name: "Pearl Health", ats: ashby, slug: "pearlhealth" }
+    - { name: "Probook", ats: ashby, slug: "probook" }
+    - { name: "Profound", ats: ashby, slug: "profound" }
+    - { name: "Prosper AI", ats: ashby, slug: "prosper-ai" }
+    - { name: "Rightway", ats: greenhouse, slug: "rightwayhealthcare" }
+    - { name: "Runlayer", ats: ashby, slug: "runlayer" }
+    - { name: "Savvy Wealth", ats: ashby, slug: "savvy" }
+    - { name: "Sequen", ats: ashby, slug: "sequen-ai" }
+    - { name: "Stuut", ats: ashby, slug: "stuut-ai" }
+    - { name: "Taktile", ats: ashby, slug: "taktile" }
+    - { name: "Taxwire", ats: ashby, slug: "taxwire" }
+    - { name: "Traversal", ats: ashby, slug: "traversal" }
+    - { name: "Ultra", ats: gem, slug: "ultra" }
+    - { name: "Uniti AI", ats: ashby, slug: "uniti" }
+    - { name: "Valon", ats: ashby, slug: "valon" }
+    - { name: "Vendelux", ats: ashby, slug: "vendelux" }
+    - { name: "Standard Bots", ats: ashby, slug: "standardbots" }
+    - { name: "SuperDial", ats: ashby, slug: "superdial" }
+    - { name: "Bespoke Labs", ats: ashby, slug: "bespokelabs" }
+    - { name: "Discovery Loop", ats: ashby, slug: "Discovery-Loop" }
+    - { name: "Ema", ats: ashby, slug: "ema" }
+    - { name: "GMI Cloud", ats: ashby, slug: "gmi-cloud" }
+    - { name: "Reliable Robotics", ats: ashby, slug: "reliable-robotics" }
+    - { name: "Albert Invent", ats: rippling, slug: "albert-invent-corp" }
+    - { name: "Armadin", ats: ashby, slug: "armadin" }
+    - { name: "Astrocade", ats: ashby, slug: "astrocade" }
+    - { name: "BrightAI", ats: greenhouse, slug: "brightai" }
+    - { name: "Bunkerhill Health", ats: ashby, slug: "bunkerhillhealth" }
+    - { name: "Clockwork Systems", ats: greenhouse, slug: "clockworksystems" }
+    - { name: "Glow Security", ats: ashby, slug: "glow" }
+    - { name: "Kira Learning", ats: ashby, slug: "kira" }
+    - { name: "Noeri", ats: ashby, slug: "noeri" }
+    - { name: "Owner", ats: ashby, slug: "owner" }
+    - { name: "Palona AI", ats: workable, slug: "palona" }
+    - { name: "Reach Security", ats: ashby, slug: "reach" }
+    - { name: "Rillet", ats: ashby, slug: "rillet" }
+    - { name: "River AI", ats: greenhouse, slug: "riverai" }
+    - { name: "Simile", ats: ashby, slug: "simile" }
+    - { name: "Suki", ats: greenhouse, slug: "suki" }
+    - { name: "Abby Care", ats: ashby, slug: "abby-care" }
+    - { name: "Agave", ats: ashby, slug: "agave" }
+    - { name: "Ampersand", ats: ashby, slug: "ampersand" }
+    - { name: "Applied Compute", ats: ashby, slug: "Applied Compute" }
+    - { name: "LMArena", ats: ashby, slug: "arena" }
+    - { name: "Arga Labs", ats: ashby, slug: "arga-labs" }
+    - { name: "Augment (logistics)", ats: ashby, slug: "go-augment" }
+    - { name: "BackOps AI", ats: gem, slug: "backops-ai" }
+    - { name: "Baselayer", ats: greenhouse, slug: "baselayer" }
+    - { name: "Bedrock Robotics", ats: ashby, slug: "bedrock-robotics" }
+    - { name: "Blacksmith", ats: ashby, slug: "blacksmith" }
+    - { name: "Brain Co.", ats: ashby, slug: "brainco" }
+    - { name: "Broccoli", ats: ashby, slug: "broccoli" }
+    - { name: "Candid Health", ats: ashby, slug: "candidhealth" }
+    - { name: "Centralize", ats: ashby, slug: "centralize" }
+    - { name: "Chai Discovery", ats: ashby, slug: "chaidiscovery" }
+    - { name: "Charta Health", ats: ashby, slug: "chartahealth" }
+    - { name: "CivilGrid", ats: ashby, slug: "civilgrid" }
+    - { name: "CodeRabbit", ats: ashby, slug: "coderabbit" }
+    - { name: "Coframe", ats: ashby, slug: "coframe" }
+    - { name: "Curium", ats: ashby, slug: "Curium AI" }
+    - { name: "Delightree", ats: rippling, slug: "delightree" }
+    - { name: "Delphina", ats: ashby, slug: "delphina" }
+    - { name: "Ellipsis Health", ats: ashby, slug: "ellipsis-health" }
+    - { name: "Exa", ats: ashby, slug: "exa" }
+    - { name: "Feathery", ats: ashby, slug: "feathery" }
+    - { name: "Firecrawl", ats: ashby, slug: "firecrawl" }
+    - { name: "Flai", ats: ashby, slug: "flai" }
+    - { name: "Flex", ats: ashby, slug: "flex" }
+    - { name: "Formal", ats: ashby, slug: "formal" }
+    - { name: "Foundry Robotics", ats: ashby, slug: "foundry-robotics" }
+    - { name: "General Compute", ats: ashby, slug: "generalcompute" }
+    - { name: "General Medicine", ats: ashby, slug: "general-medicine" }
+    - { name: "Gimlet Labs", ats: ashby, slug: "gimlet" }
+    - { name: "Goodfire", ats: greenhouse, slug: "goodfire" }
+    - { name: "HappyRobot", ats: ashby, slug: "happyrobot.ai" }
+    - { name: "Harmonic Security", ats: ashby, slug: "harmonic-security-inc" }
+    - { name: "Hercules", ats: ashby, slug: "hercules" }
+    - { name: "Higgsfield", ats: ashby, slug: "higgsfieldai" }
+    - { name: "Hyperbolic", ats: ashby, slug: "hyperbolic" }
+    - { name: "Infisical", ats: ashby, slug: "infisical" }
+    - { name: "Keenable", ats: ashby, slug: "keenable" }
+    - { name: "Kernel", ats: ashby, slug: "usekernel" }
+    - { name: "Knit Health", ats: greenhouse, slug: "knithealth" }
+    - { name: "Larridin", ats: ashby, slug: "larridin" }
+    - { name: "Lightfield", ats: ashby, slug: "lightfield" }
+    - { name: "Luminal", ats: ashby, slug: "luminal" }
+    - { name: "Mach9", ats: ashby, slug: "mach9" }
+    - { name: "Maxinsights", ats: ashby, slug: "maxinsights" }
+    - { name: "Metriport", ats: ashby, slug: "metriport" }
+    - { name: "Mirendil", ats: ashby, slug: "mirendil" }
+    - { name: "Miter", ats: ashby, slug: "miter" }
+    - { name: "Multiply Labs", ats: lever, slug: "multiplylabs" }
+    - { name: "Mundo AI", ats: ashby, slug: "mundo-ai" }
+    - { name: "Namespace Labs", ats: ashby, slug: "namespace" }
+    - { name: "Numeral", ats: ashby, slug: "numeral" }
+    - { name: "Orderful", ats: ashby, slug: "orderful" }
+    - { name: "Outset", ats: ashby, slug: "outset" }
+    - { name: "Parakeet Health", ats: ashby, slug: "parakeet-health" }
+    - { name: "Patronus AI", ats: greenhouse, slug: "patronusaiinc" }
+    - { name: "Rime", ats: ashby, slug: "rime" }
+    - { name: "Roger Healthcare", ats: ashby, slug: "rogerhealthcare" }
+    - { name: "Rox", ats: ashby, slug: "rox-data-corp" }
+    - { name: "Sapiom", ats: ashby, slug: "sapiom" }
+    - { name: "Sequel.io", ats: ashby, slug: "sequel-io" }
+    - { name: "Serval", ats: ashby, slug: "serval" }
+    - { name: "Sirona Medical", ats: greenhouse, slug: "sironamedical" }
+    - { name: "SkyPilot", ats: ashby, slug: "skypilot" }
+    - { name: "Smallest AI", ats: ashby, slug: "smallest" }
+    - { name: "Stand", ats: ashby, slug: "standinsurance" }
+    - { name: "Standard Metrics", ats: greenhouse, slug: "standardmetrics" }
+    - { name: "Super.com", ats: ashby, slug: "super.com" }
+    - { name: "Tera AI", ats: ashby, slug: "tera-ai" }
+    - { name: "Thatch", ats: greenhouse, slug: "thatch" }
+    - { name: "Thunder Compute", ats: ashby, slug: "thundercompute" }
+    - { name: "Trajectory", ats: ashby, slug: "trajectory" }
+    - { name: "Twelve Labs", ats: ashby, slug: "twelve-labs" }
+    - { name: "TypeSafe AI", ats: ashby, slug: "typesafe-ai" }
+    - { name: "Unsiloed AI", ats: gem, slug: "unsiloed-ai" }
+    - { name: "Vitalize", ats: ashby, slug: "vitalize" }
+    - { name: "Wabi", ats: ashby, slug: "wabi" }
+    - { name: "Weave", ats: ashby, slug: "weave-os" }
+    - { name: "Wispr Flow", ats: ashby, slug: "wispr-flow" }
+    - { name: "ZoomLogi", ats: ashby, slug: "zoomlogi" }
+    - { name: "DatologyAI", ats: ashby, slug: "datologyai" }
+    - { name: "Generalist AI", ats: ashby, slug: "generalist" }
+    - { name: "Maven Robotics", ats: greenhouse, slug: "mavenrobotics" }
+    - { name: "Cylake", ats: ashby, slug: "cylake-inc" }
+    - { name: "Meshy AI", ats: ashby, slug: "meshy" }
     - { name: "Miro", ats: ashby, slug: "miro" }
     - { name: "Warp", ats: ashby, slug: "warp" }
     - { name: "Drata", ats: ashby, slug: "drata" }
@@ -476,6 +640,16 @@ companies:
     - { name: Lightmatter, ats: greenhouse, slug: lightmatter }
     - { name: Generate Biomedicines, ats: greenhouse, slug: generatebiomedicines }
     - { name: ezCater, ats: greenhouse, slug: ezcaterinc }
+    # Recently funded (Jun-Dec 2026): Boston area
+    - { name: "Aevius", ats: ashby, slug: "aevius" }
+    - { name: "Atomic", ats: ashby, slug: "atomic-supply" }
+    - { name: "Ayble Health", ats: ashby, slug: "ayblehealth" }
+    - { name: "Lazarus AI", ats: greenhouse, slug: "lazarusenterprises" }
+    - { name: "VibeIQ", ats: ashby, slug: "vibeiq" }
+    - { name: "Eka Robotics", ats: ashby, slug: "ekarobotics" }
+    - { name: "Physical Superintelligence", ats: ashby, slug: "psi" }
+    - { name: "Walden Robotics", ats: rippling, slug: "walden-robotics" }
+    - { name: "Tutor Intelligence", ats: ashby, slug: "tutor-intelligence" }
     - { name: Boston Scientific, ats: eightfold, host: bostonscientific.eightfold.ai, domain: bostonscientific.com }
     - { name: Fidelity Investments, ats: workday, host: fmr.wd1.myworkdayjobs.com, tenant: fmr, site: FidelityCareers, runner: home }
     - { name: State Street, ats: workday, host: statestreet.wd1.myworkdayjobs.com, tenant: statestreet, site: Global, runner: home }
