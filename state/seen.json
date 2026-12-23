@@ -816,7 +816,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21067,26 +21070,26 @@
 "Western Digital": 1,
 "neurohire.ai": 1
 },
-"companies": 525,
+"companies": 523,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
 "Arize": 1,
 "Duranta": 1,
-"Hugging Face": 9,
+"Hugging Face": 10,
 "IBM": 2,
 "Included Health": 1,
 "Microsoft": 11,
 "Multiply Labs": 1,
 "Nvidia": 1,
-"Palona AI": 11,
+"Palona AI": 12,
 "Spotify": 1,
 "Veeva": 2,
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 194,
-"scanned": 39964,
+"runs": 195,
+"scanned": 39952,
 "sections": {
 "aggregator": 5,
 "big_tech": 20,
@@ -36102,7 +36105,8 @@
 "8511092",
 "8511095",
 "8511122",
-"8511423"
+"8511423",
+"8512278"
 ],
 "big_tech:JFrog": [
 "7275887",
@@ -43354,7 +43358,6 @@
 "08614077-49b6-44a4-a659-3bda16b102d4",
 "099d4d54-8964-4180-9c8f-24563d0a77cf",
 "09e10984-192c-4981-b8d9-7b570fdfc7c9",
-"0ac66a7e-ea43-490f-94bd-9fdcfd213c71",
 "0b830c52-5bdc-4149-8937-9a78e011fcbe",
 "0be92cda-a07a-4df5-a8a3-5ca11c3f791d",
 "0d7f4c12-fc1b-481d-b61b-4984ece8606d",
@@ -53594,6 +53597,7 @@
 "startup:Alchemy": [
 "144d4418-ea30-48d1-9ff1-3f8e6e4c6a86",
 "219eea0d-a9f4-4ad4-93b5-8e9fce60275f",
+"24cf23b7-03be-4909-9cce-e711299a35b5",
 "37fa4765-8e1d-4c61-ba52-071e2d6bead0",
 "4c23158a-79f9-4025-a4de-a4d3b5f200e7",
 "58a2980c-01b5-4fed-95db-a51975b57d71",
