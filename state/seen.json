@@ -796,7 +796,9 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21025,17 +21027,17 @@
 "Mirendil": 1,
 "Salesforce": 1
 },
-"companies": 525,
+"companies": 524,
 "date": "2026-12-23",
 "errors": {
 "Hugging Face": 1,
 "IBM": 1,
-"Microsoft": 2,
+"Microsoft": 3,
 "Palona AI": 2,
 "Veeva": 1
 },
-"runs": 50,
-"scanned": 40015,
+"runs": 51,
+"scanned": 39985,
 "sections": {
 "big_tech": 2,
 "startup": 1
@@ -51609,7 +51611,6 @@
 "8336915",
 "8336917",
 "8336919",
-"8337358",
 "8337943",
 "8349743",
 "8349748",
@@ -51776,7 +51777,8 @@
 "8508411",
 "8508412",
 "8508413",
-"8509041"
+"8509041",
+"8511083"
 ],
 "boston:Generate Biomedicines": [
 "4364980006",
