@@ -800,7 +800,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Microsoft": 1
+"Palona AI": 1
 },
 "_hn_boards": [
 [
@@ -21045,12 +21045,12 @@
 "Included Health": 1,
 "Microsoft": 7,
 "Nvidia": 1,
-"Palona AI": 7,
+"Palona AI": 8,
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 128,
-"scanned": 39946,
+"runs": 129,
+"scanned": 39969,
 "sections": {
 "aggregator": 1,
 "big_tech": 5,
@@ -29415,6 +29415,8 @@
 "/job/Chicago-IL/Underwriting-Investment-Research-Analyst---FIG-Investment-Research-Group_R1008144-1",
 "/job/Cincinnati-OH/Area-Sales-Manager---Cincinnati--OH-_R1007361-1",
 "/job/London-Eng/Senior-Audit-Manager_R1007885",
+"/job/McLean-VA/AML-Investigations-Manager--List-Screening-Investigations--LSI-_R1007953-1",
+"/job/McLean-VA/AML-Sr-Investigator-I---Sanctions-Escalations_R1007955-1",
 "/job/McLean-VA/Associate---Students---Grads---Analyst-Development-Program-Delivery_R1008047-2",
 "/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1",
 "/job/McLean-VA/Associate--Specialty-Underwriter---Portfolio-Manager---CRE_R1008104-1",
@@ -38844,6 +38846,7 @@
 "JR2030035",
 "JR2030110",
 "JR2030419",
+"JR2030465",
 "JR2030580",
 "JR2030829",
 "JR2030858",
@@ -53910,7 +53913,6 @@
 "84fab38a-ef1a-48ee-b487-e16b4ff9ee74",
 "9410287b-5dca-4f1b-9003-d16bee42e9bb",
 "9f6d4223-389c-44e3-99b1-50f46c4855da",
-"b0455cc0-8c0d-4dd0-9b1c-17196d92a666",
 "bf04ec46-c232-49fe-85f9-091f915faff4",
 "e5d0f1ac-3126-481e-857f-db6ae8eb67e9",
 "efe55693-ae11-48cb-ac7f-77b52bdd608b"
