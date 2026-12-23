@@ -226,6 +226,7 @@
 "hebbiafrontendengineeragents",
 "hebbiaplatformengineerdocumentintelligence",
 "hebbiasolutionsengineer",
+"jpmorganchaseappliedaimlpythoncloudsoftwareengineerii",
 "klaviyosoftwareengineerconversationalproductsagentworkflows",
 "klaviyosoftwareengineeriiflowsexperience",
 "lambdasoftwareengineer",
@@ -796,7 +797,10 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21023,27 +21027,28 @@
 "alerts": {
 "Aflac": 1,
 "Cisco": 1,
+"JPMorgan Chase": 1,
 "Mirendil": 1,
 "Salesforce": 1
 },
-"companies": 525,
+"companies": 523,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
 "Arize": 1,
-"Hugging Face": 3,
+"Hugging Face": 4,
 "IBM": 1,
 "Included Health": 1,
 "Microsoft": 5,
 "Nvidia": 1,
-"Palona AI": 4,
+"Palona AI": 5,
 "Veeva": 1
 },
-"runs": 100,
-"scanned": 39990,
+"runs": 101,
+"scanned": 39965,
 "sections": {
 "aggregator": 1,
-"big_tech": 2,
+"big_tech": 3,
 "startup": 1
 }
 },
@@ -21067,6 +21072,7 @@
 "Highmark Health": 1,
 "Honeywell Aerospace": 1,
 "IXOPAY": 1,
+"JPMorgan Chase": 1,
 "January": 1,
 "Marvell": 1,
 "Meow": 2,
@@ -21162,15 +21168,16 @@
 "bloomberg:46147",
 "bloomberg:46235",
 "cisco:2030728",
+"jpmorganchase:210819477",
 "mirendil:6-4059-94d1-a11df1c4b103",
 "salesforce:upport-Engineer_JR358037"
 ],
 "sections": {
 "aggregator": 37,
-"big_tech": 29,
+"big_tech": 30,
 "startup": 2
 },
-"skill_jobs": 18,
+"skill_jobs": 19,
 "skills": {
 "AWS": 4,
 "Azure": 4,
@@ -29548,7 +29555,6 @@
 "8230254003",
 "8231365003",
 "8231398003",
-"8234952003",
 "8234954003",
 "8235001003",
 "8236395003",
@@ -36109,6 +36115,7 @@
 "210818865",
 "210818868",
 "210819046",
+"210819477",
 "210819654"
 ],
 "big_tech:Jane Street": [
@@ -50707,7 +50714,6 @@
 "5287177007",
 "5287746007",
 "5288084007",
-"5289579007",
 "5290009007",
 "5290020007",
 "5290470007",
