@@ -4,6 +4,10 @@
 #   DISCORD_WEBHOOK_BIG_TECH=...   DISCORD_WEBHOOK_STARTUP=...   DISCORD_WEBHOOK_BOSTON=...
 #   RESUME_SKILLS=...  (optional)
 cd "$(dirname "$0")" || exit 1
+# Don't run while the lid is closed (e.g. during Power Nap "dark wakes"): only check while the Mac is open.
+if /usr/sbin/ioreg -r -k AppleClamshellState -d 4 | grep -q '"AppleClamshellState" = Yes'; then
+  exit 0
+fi
 mkdir -p logs
 git checkout -q -- state/seen.json 2>/dev/null   # that file belongs to the GitHub runs
 git pull -q --rebase --autostash 2>/dev/null     # pick up config changes (companies, filters) from GitHub
