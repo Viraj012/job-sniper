@@ -252,7 +252,7 @@ companies:
     - { name: Workday, ats: workday, host: workday.wd5.myworkdayjobs.com, tenant: workday, site: Workday, runner: home }
     - { name: Expedia, ats: workday, host: expedia.wd108.myworkdayjobs.com, tenant: expedia, site: search }
     - { name: Unity, ats: workday, host: unitytech.wd1.myworkdayjobs.com, tenant: unitytech, site: Unity, runner: home }
-    - { name: Comcast, ats: workday, host: comcast.wd115.myworkdayjobs.com, tenant: comcast, site: Comcast_Careers }
+    - { name: Comcast, ats: workday, host: comcast.wd115.myworkdayjobs.com, tenant: comcast, site: Comcast_Careers, runner: home }
 
   startup:
     - { name: OpenAI, ats: ashby, slug: openai }
