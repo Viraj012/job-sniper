@@ -12,6 +12,7 @@
 "amazonsoftwaredevelopmentengineer",
 "amazonsoftwaredevelopmentengineeradc2s",
 "amazonsoftwaredevelopmentengineeradsaicoreinfra",
+"amazonsoftwaredevelopmentengineerafxrai",
 "amazonsoftwaredevelopmentengineeragenticaivelocitylabs",
 "amazonsoftwaredevelopmentengineeralexapersonalagents",
 "amazonsoftwaredevelopmentengineeramazonapiinfrastructure",
@@ -1033,7 +1034,7 @@
 "_stats": {
 "alerts": {
 "Abridge": 1,
-"Amazon": 6,
+"Amazon": 7,
 "Amentum": 3,
 "Apple": 6,
 "Boeing": 2,
@@ -1086,18 +1087,18 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 105,
-"scanned": 42962,
+"runs": 106,
+"scanned": 42956,
 "sections": {
 "aggregator": 29,
-"big_tech": 21,
+"big_tech": 22,
 "startup": 1
 }
 },
 "_week": {
 "alerts": {
 "Abridge": 1,
-"Amazon": 5,
+"Amazon": 6,
 "Amentum": 3,
 "Apple": 5,
 "Boeing": 2,
@@ -1171,6 +1172,12 @@
 "https://careers.qualcomm.com/careers/job/446722927736"
 ],
 [
+100,
+"Amazon",
+"Software Development Engineer, AFX RAI",
+"https://www.amazon.jobs/en/jobs/10634487/software-development-engineer-afx-rai"
+],
+[
 91,
 "Twilio",
 "Software Engineer (L3)",
@@ -1181,17 +1188,11 @@
 "GDIT",
 "Full-Stack Software Developer - TS/SCI with Polygraph",
 "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Herndon/Full-Stack-Software-Developer--TS-SCI-with-Polygraph_RQ234047-1"
-],
-[
-86,
-"Amazon",
-"Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
-"https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us"
 ]
 ],
 "sections": {
 "aggregator": 29,
-"big_tech": 18,
+"big_tech": 19,
 "startup": 1
 },
 "start": "Dec 21",
@@ -4591,6 +4592,7 @@
 "10634370",
 "10634417",
 "10634457",
+"10634487",
 "10634670",
 "10634672",
 "10634708",
@@ -11413,7 +11415,8 @@
 "8974495002",
 "8979876002",
 "8987422002",
-"8989106002"
+"8989106002",
+"8992991002"
 ],
 "big_tech:DoorDash": [
 "3547547",
@@ -22684,6 +22687,7 @@
 "8628661002",
 "8628664002",
 "8628799002",
+"8628873002",
 "8629084002",
 "8629130002",
 "8629248002",
