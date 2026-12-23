@@ -134,6 +134,7 @@
 "applemachinelearningengineersensingconnectivity",
 "applemachinelearningresearchengineergraphicscomputeaccel",
 "applesoftwaredevelopmentengineerintestenergytechnologies",
+"applesoftwaredevelopmentengineerwirelesstechnologiesecosystems",
 "applesoftwareengineercommerceengineering",
 "applesoftwareengineerdevicemanagementpartnerscoreos",
 "atlassiandataengineer2027graduateus",
@@ -816,9 +817,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Atlassian": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -2261,7 +2260,7 @@
 "d": [
 0,
 0,
-1,
+2,
 0,
 0,
 0,
@@ -2284,7 +2283,7 @@
 1,
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -21048,7 +21047,7 @@
 "alerts": {
 "Aflac": 1,
 "Amazon": 3,
-"Apple": 1,
+"Apple": 2,
 "Cisco": 1,
 "Cognitiv": 1,
 "Consumer Direct Care Network": 1,
@@ -21069,7 +21068,7 @@
 "Western Digital": 1,
 "neurohire.ai": 1
 },
-"companies": 524,
+"companies": 525,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21088,11 +21087,11 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 197,
-"scanned": 39762,
+"runs": 198,
+"scanned": 39963,
 "sections": {
 "aggregator": 5,
-"big_tech": 20,
+"big_tech": 21,
 "startup": 3
 }
 },
@@ -21103,7 +21102,7 @@
 "Ally Bank": 1,
 "Amazon": 10,
 "Amentum": 3,
-"Apple": 6,
+"Apple": 7,
 "Bloomberg": 7,
 "Boeing": 2,
 "Catholic Charities Brooklyn and Queens": 1,
@@ -21221,6 +21220,7 @@
 "amazon:10636751",
 "amazon:10636899",
 "apple:200702797",
+"apple:200702834",
 "baseten:8-40e7-a5fe-fe1b738379c5",
 "bloomberg:20466",
 "bloomberg:22326",
@@ -21259,19 +21259,19 @@
 ],
 "sections": {
 "aggregator": 41,
-"big_tech": 47,
+"big_tech": 48,
 "startup": 4
 },
-"skill_jobs": 47,
+"skill_jobs": 48,
 "skills": {
 ".NET": 1,
 "AWS": 10,
 "Airflow": 1,
 "Azure": 8,
 "C#": 4,
-"C++": 4,
+"C++": 5,
 "CI/CD": 6,
-"Concurrency": 2,
+"Concurrency": 3,
 "Databricks": 3,
 "Distributed systems": 4,
 "Docker": 3,
@@ -21285,7 +21285,7 @@
 "Kafka": 3,
 "Kubernetes": 5,
 "LLMs": 5,
-"Linux": 5,
+"Linux": 6,
 "MLOps": 1,
 "Machine learning": 8,
 "Microservices": 1,
@@ -21294,7 +21294,7 @@
 "Observability": 12,
 "PostgreSQL": 2,
 "PyTorch": 3,
-"Python": 21,
+"Python": 22,
 "REST APIs": 5,
 "React": 3,
 "Redis": 1,
@@ -21306,7 +21306,7 @@
 "Snowflake": 6,
 "Spark": 2,
 "Spring": 2,
-"Swift": 1,
+"Swift": 2,
 "System design": 7,
 "TensorFlow": 1,
 "Terraform": 3,
@@ -28308,7 +28308,8 @@
 "200702580",
 "200702583",
 "200702588",
-"200702797"
+"200702797",
+"200702834"
 ],
 "big_tech:Applied Intuition": [
 "0101ab30-af4e-44b3-8242-ae465936cc68",
@@ -37123,7 +37124,6 @@
 "5287204007",
 "5287206007",
 "5287381007",
-"5287860007",
 "5287942007",
 "5290639007",
 "5290756007",
@@ -39654,7 +39654,8 @@
 "355304",
 "355321",
 "355370",
-"355374"
+"355374",
+"355380"
 ],
 "big_tech:Oscar Health": [
 "3083308",
@@ -41374,7 +41375,6 @@
 "8430344",
 "8435003",
 "8435401",
-"8435532",
 "8436046",
 "8436120",
 "8438502",
@@ -59681,6 +59681,7 @@
 "e268b973-f9b3-46b8-afe8-31254a430451",
 "e9002936-cb1e-48d6-a2b3-29f415d82b1f",
 "e9507060-81b9-44e2-b98e-c6dcf4c4c77b",
+"eb3b47f7-7277-41e2-a73f-bddcd14fbbaf",
 "ecfa0ef0-1ea9-48c9-a2c5-792f1187e620",
 "f2ed7bba-e887-474d-9bf2-894a47f0082f",
 "f632f0c3-0b9c-49a7-984b-de92e18e6d0b",
@@ -62709,6 +62710,7 @@
 "a5d0e0e2-8d15-491d-9169-64be23f62034",
 "a65dfb39-8d01-477f-88b6-738395a4f878",
 "aa4c345a-66e1-45b7-8c75-b7b4a0662eaa",
+"ac089ee9-8db7-4b42-91cc-f5529feeceba",
 "af17da5e-23ca-4802-854d-5f0546e1ed32",
 "af5561ec-4641-4e9f-9edb-6074dc4ca2fc",
 "b16126e4-cf92-4db9-955e-0da6eec0574d",
