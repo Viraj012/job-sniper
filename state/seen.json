@@ -1054,7 +1054,7 @@
 "tastylive": 1,
 "tastytrade": 1
 },
-"companies": 263,
+"companies": 261,
 "date": "2026-12-22",
 "errors": {
 "Anduril": 2,
@@ -1063,8 +1063,9 @@
 "CrowdStrike": 2,
 "DraftKings": 1,
 "Fidelity Investments": 2,
+"Hugging Face": 1,
 "Intel": 2,
-"Microsoft": 4,
+"Microsoft": 5,
 "Moderna": 2,
 "Netflix": 1,
 "Rapid7": 2,
@@ -1076,8 +1077,8 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 92,
-"scanned": 37135,
+"runs": 93,
+"scanned": 37123,
 "sections": {
 "aggregator": 28,
 "big_tech": 18
@@ -6922,6 +6923,7 @@
 "5327752007",
 "5327842007",
 "5327894007",
+"5327905007",
 "5327912007",
 "5327926007",
 "5328043007",
@@ -13494,6 +13496,7 @@
 "210767166",
 "210769872",
 "210775950",
+"210776096",
 "210779937",
 "210781634",
 "210785146",
@@ -15471,6 +15474,7 @@
 "8163218",
 "8164473",
 "8167599",
+"8172372",
 "8172396",
 "8175271",
 "8180475",
@@ -15564,6 +15568,7 @@
 "JR2031572",
 "JR2031573",
 "JR2031589",
+"JR2031625",
 "JR2031675",
 "JR2031686",
 "JR2031687",
@@ -15584,6 +15589,8 @@
 "JR2032146",
 "JR2032150",
 "JR2032151",
+"JR2032164",
+"JR2032183",
 "JR2032191",
 "JR2032204",
 "JR2032216",
@@ -16814,6 +16821,7 @@
 "3096846",
 "3098259",
 "3098810",
+"3099216",
 "3099303",
 "3099443",
 "3099444",
@@ -17890,6 +17898,7 @@
 "/job/Israel---Tel-Aviv/Senior-Software-Engineer---Recover-Team--Platform-Security_JR372898",
 "/job/Italy---Milan/Account-Executive---Life-Sciences--Italy-_JR353014",
 "/job/Italy---Milan/Solution-Engineer---Regrello_JR363123",
+"/job/Japan---Tokyo---Remote/Technical-Architect---MuleSoft_JR373209",
 "/job/Mexico---Mexico-City/Senior-Data-Engineer_JR336657",
 "/job/Mexico---Mexico-City/Senior-Technical-Architect_JR366697",
 "/job/Mexico---Mexico-City/Software-Engineer---Junior---SSR---Automation---Reliability_JR364275",
@@ -22474,7 +22483,8 @@
 "8997862002",
 "8997873002",
 "8997885002",
-"8997981002"
+"8997981002",
+"8998126002"
 ],
 "big_tech:Spotify": [],
 "big_tech:Squarespace": [
