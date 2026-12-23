@@ -1347,7 +1347,15 @@ def main():
             continue
 
         key = f"{src['category']}:{name}"
-        first_run = key not in state
+        # If how we read this company changed (deeper pages, filters, different site), jobs we never saw
+        # before become visible. Treat that like a first run: remember them silently instead of alerting.
+        fp = json.dumps({k: v for k, v in sorted(src.items()) if not k.startswith("_")}, sort_keys=True, default=str)
+        fp_store = state.setdefault("_source_cfg", {})
+        changed = key in state and fp_store.get(key) not in (None, fp)
+        fp_store[key] = fp
+        first_run = key not in state or changed
+        if changed:
+            print(f"   ↳ settings for {name} changed: re-learning its current jobs silently")
         seen = set(state.get(key, []))
         new = [j for j in relevant if j["id"] not in seen]
         if not first_run:
