@@ -803,7 +803,9 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21043,7 +21045,7 @@
 "Salesforce": 2,
 "Starbucks": 1
 },
-"companies": 525,
+"companies": 524,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21051,15 +21053,15 @@
 "Hugging Face": 7,
 "IBM": 1,
 "Included Health": 1,
-"Microsoft": 8,
+"Microsoft": 9,
 "Multiply Labs": 1,
 "Nvidia": 1,
 "Palona AI": 9,
 "Spotify": 1,
 "Veeva": 2
 },
-"runs": 147,
-"scanned": 39980,
+"runs": 148,
+"scanned": 39951,
 "sections": {
 "aggregator": 3,
 "big_tech": 9,
@@ -25126,6 +25128,7 @@
 "4877",
 "4881",
 "4883",
+"4884",
 "4888",
 "4892",
 "4896",
@@ -37953,7 +37956,8 @@
 "8511719",
 "8511724",
 "8511737",
-"8511739"
+"8511739",
+"8511741"
 ],
 "big_tech:MongoDB": [
 "5607962",
@@ -42506,6 +42510,7 @@
 "/job/Mexico---Mexico-City/Software-Engineer-Junior---Automation---Reliability_JR364628",
 "/job/Mexico---Mexico-City/Success-Architect_JR371364-1",
 "/job/Netherlands---Amsterdam/Enterprise-Service-Cloud-Account-Executive---Public-Sector--ITSM---HR-_JR370047",
+"/job/New-York---New-York/Enterprise-Account-Executive---Listen-Labs_JR373810",
 "/job/New-York---New-York/Industry-Security-Executive--Financial-Services--Office-of-the-CISO_JR372429",
 "/job/New-York---New-York/SMB-Account-Executive---Agentforce---Data-Cloud_JR277567",
 "/job/New-York---New-York/SMB-Account-Executive-Data-Foundations--Informatica---MuleSoft-_JR347097",
@@ -43035,6 +43040,7 @@
 "33c0656f-c0af-413b-a54c-45034be3350a",
 "36ffd361-4a36-4366-a7ba-a955badf0290",
 "386f306c-05fb-4232-85c1-a4bbf5a20997",
+"3a8f0813-3771-410a-9048-bd2f7c52f4bf",
 "3e3239d0-7816-437e-bfe4-dcf41ca300e2",
 "3f5d85c0-816a-4173-96e7-4ee200b3b20e",
 "42cccdf8-95a2-4fd1-bfb1-7205b277b9c8",
@@ -43110,6 +43116,7 @@
 "d5966831-e925-4bdf-b381-1fb626c3f6ad",
 "d6bd5347-c156-4fa4-bb99-3bf5b43e93d7",
 "da3bc74a-5222-4295-a3f5-4cb025b2fb1f",
+"db901610-8c95-4a59-a030-48d11d8324f9",
 "db9432e7-637b-442b-b5c6-8068be623426",
 "dc27a28f-1b37-4b9b-af7e-8f3231f412cf",
 "e2023a34-4496-41d1-a93d-9a6fb095573b",
@@ -51106,7 +51113,6 @@
 "8404163",
 "8404169",
 "8404250",
-"8429498",
 "8433504",
 "8442045",
 "8446935",
@@ -51201,7 +51207,6 @@
 "34cd9f38-791b-4687-9a51-9b068d103cae",
 "3e88978c-ff6e-461a-997a-2a7a6ffb3fea",
 "40529bae-3d12-42ff-b74c-9df85e1c8d27",
-"41725c72-2242-4ae4-815a-21064d7d7d05",
 "418b213b-4924-48fd-a392-2f3c633a7f64",
 "42685769-30a5-4e10-8c1f-7c3abe0fb170",
 "44506939-83f8-4ceb-8a49-7b155b09f1f7",
