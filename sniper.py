@@ -1137,6 +1137,12 @@ def send_weekly(wk):
         lines.append(" · ".join(f"{SECTION_NAMES[k]} {v}" for k, v in wk["sections"].items() if k in SECTION_NAMES))
         top = sorted(wk["alerts"].items(), key=lambda kv: -kv[1])[:8]
         lines.append("**Most hiring:** " + ", ".join(f"{c} {n}" for c, n in top))
+    if wk.get("skill_jobs", 0) >= 10:
+        mine = {x.strip().lower() for x in os.getenv("RESUME_SKILLS", "").split(",") if x.strip()}
+        n = wk["skill_jobs"]
+        top = sorted(wk["skills"].items(), key=lambda kv: -kv[1])[:10]
+        lines.append(f"\n**Most-asked skills** (from {n} new matching jobs):")
+        lines.append("  ".join(f"{'✓' if k.lower() in mine else '✗'} {k} {100 * v // n}%" for k, v in top))
     if wk["best"]:
         lines.append("\n**Best matches for your resume:**")
         lines += [f"• {m}%  [{c}: {t}]({u})" for m, c, t, u in wk["best"][:5]]
@@ -1267,6 +1273,7 @@ def main():
         caught.add(key)
 
     total_new, errors, failed_names = 0, [], []
+    skill_pool = {}  # new matching jobs this run → "most-asked skills" in the weekly report
     all_alerts, pending, scanned, ok_sources = [], [], 0, 0
     for src, jobs, ats, err in results:
         name = src["name"]
@@ -1290,6 +1297,8 @@ def main():
         first_run = key not in state
         seen = set(state.get(key, []))
         new = [j for j in relevant if j["id"] not in seen]
+        if not first_run:
+            skill_pool.update({(name, j["id"]): j for j in new if j.get("desc")})
 
         alerts, stale = [], 0
         for j in new:
@@ -1406,6 +1415,15 @@ def main():
         if wk.get("week") != wk_id:
             wk = {"week": wk_id, "start": (now_local - timedelta(days=now_local.weekday())).strftime("%b %d"),
                   "alerts": {}, "sections": {}, "best": []}
+        for j, _, _ in all_alerts:
+            if j.get("desc"):
+                skill_pool[(j["company"], j["id"])] = j
+        sk = wk.setdefault("skills", {})
+        for j in skill_pool.values():
+            wk["skill_jobs"] = wk.get("skill_jobs", 0) + 1
+            for k, rx in TECH_RX.items():
+                if rx.search(j["desc"]):
+                    sk[k] = sk.get(k, 0) + 1
         for j, sections in sent:
             wk["alerts"][j["company"]] = wk["alerts"].get(j["company"], 0) + 1
             wk["sections"][sections[0]] = wk["sections"].get(sections[0], 0) + 1
