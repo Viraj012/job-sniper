@@ -820,7 +820,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1,
+"Nvidia": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21073,7 +21076,7 @@
 "Western Digital": 1,
 "neurohire.ai": 1
 },
-"companies": 525,
+"companies": 523,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21084,17 +21087,17 @@
 "IBM": 2,
 "Included Health": 1,
 "Lyra Health": 2,
-"Microsoft": 12,
+"Microsoft": 13,
 "Multiply Labs": 1,
-"Nvidia": 1,
+"Nvidia": 2,
 "Palona AI": 13,
 "Spotify": 1,
 "Veeva": 2,
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 212,
-"scanned": 39966,
+"runs": 213,
+"scanned": 39873,
 "sections": {
 "aggregator": 5,
 "big_tech": 22,
@@ -36289,6 +36292,8 @@
 "210815279",
 "210815281",
 "210815289",
+"210815530",
+"210815558",
 "210815992",
 "210816028",
 "210816070",
@@ -51226,8 +51231,7 @@
 "639871"
 ],
 "boston:Cambridge Mobile Telematics": [
-"6300371",
-"8353881"
+"6300371"
 ],
 "boston:CarGurus": [
 "4826018",
@@ -53591,9 +53595,7 @@
 ],
 "startup:Airbyte": [
 "0fc50764-b7a2-45ab-84a2-80898531f810",
-"3a2a2849-d19c-4344-bcf1-f795ffc90a34",
 "49a74b79-7c2a-455c-b714-84e74121403d",
-"4fd1cde7-b8c1-4d83-9d62-2c12af216ba5",
 "5930fed9-c4f6-43c3-87be-3402c2c46489",
 "5e394a39-58d4-43a6-9ce3-3c009a7362c8",
 "735d5deb-ba6e-49b2-88ba-5ebdf8d315a0",
@@ -58523,8 +58525,8 @@
 "35bb14fe-7829-45c8-aab7-bc254c889f76",
 "654afee1-04a5-40d1-99ff-c6d4b4af15d1",
 "6c1efce9-476b-4d9e-b65e-d54352208a7e",
-"877c82ba-932a-4f1a-a339-ac1344a41019",
 "8902f146-8f51-4459-b3ed-1124ea33face",
+"a90a53f1-3492-4d46-b3c4-d215674ae8b3",
 "bb2b90ee-a942-469e-980d-f9910ad5fc54",
 "bbd10520-545f-4d56-95c8-ebb6d89fe440",
 "d783ea74-34f5-4cb6-aedb-c6b87c617131",
