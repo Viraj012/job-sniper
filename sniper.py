@@ -921,6 +921,38 @@ def add_pay(job):
         pass
 
 
+def resolve_date(job, src, ats):
+    """Find a posting date for a job whose list entry had none (Workday detail API, or the job page's JSON-LD)."""
+    try:
+        if ats == "workday":
+            d = requests.get(f"https://{src['host']}/wday/cxs/{src['tenant']}/{src['site']}{job['id']}",
+                             headers={**HEADERS, "Accept": "application/json"}, timeout=TIMEOUT).json()
+            info = d.get("jobPostingInfo") or {}
+            job["posted_text"] = info.get("postedOn") or ""
+            if info.get("startDate"):
+                job["posted_day"] = _date_only(info["startDate"])
+            if info.get("jobDescription"):
+                job["desc"] = _strip_html(info["jobDescription"])
+            return
+        ua = HEADERS["User-Agent"] if ats == "rippling" else BROWSER_UA
+        t = requests.get(job["url"], headers={"User-Agent": ua, "Accept": "text/html"}, timeout=TIMEOUT).text
+        for block in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', t, re.S):
+            try:
+                d = json.loads(block)
+            except ValueError:
+                continue
+            for x in d if isinstance(d, list) else [d]:
+                if isinstance(x, dict) and x.get("datePosted"):
+                    ts = _ts(x["datePosted"])
+                    if ts and len(str(x["datePosted"])) > 10:
+                        job["posted"] = ts
+                    elif ts:
+                        job["posted_day"] = _midnight(ts)
+                    return
+    except Exception as e:  # noqa: BLE001
+        print(f"   (couldn't look up a date for {job.get('title', '')[:40]}: {str(e)[:50]})")
+
+
 def fetch_description(job):
     """Best-effort full job description for one job we're about to alert on."""
     if job.get("desc"):
@@ -1321,8 +1353,26 @@ def main():
         if not first_run:
             skill_pool.update({(name, j["id"]): j for j in new if j.get("desc")})
 
+        # Jobs without a posting date: look the date up on the job's own page. If there's still no date,
+        # only trust "never seen before" when the site gives its complete job list.
+        undated_new = [j for j in new if age_hours(j) is None]
+        full_list = ats in FULL_LIST_ATS or src.get("full_list")
+        if not first_run and undated_new:
+            if len(undated_new) > cfg.get("undated_burst_limit", 5):
+                print(f"   ↳ {len(undated_new)} undated jobs appeared at once: remembering silently (likely older jobs)")
+                for j in undated_new:
+                    j["_no_alert"] = True
+            else:
+                for j in undated_new:
+                    resolve_date(j, src, ats)
+                    if age_hours(j) is None and not full_list:
+                        j["_no_alert"] = True  # can't prove it's new → never alert
+
         alerts, stale = [], 0
         for j in new:
+            if j.get("_no_alert"):
+                stale += 1
+                continue
             limit = src.get("max_age_hours") or (max_age_lists if src["category"] == "aggregator" else max_age)
             late = False
             if not is_fresh(j, limit):
@@ -1345,12 +1395,6 @@ def main():
                 sections = ["late"]
             alerts.append((j, sections))
 
-        undated = [a for a in alerts if age_hours(a[0]) is None]
-        if not first_run and len(undated) > cfg.get("undated_burst_limit", 5):
-            # A site with no posting dates suddenly shows many unseen jobs: that's a reshuffle or a deeper
-            # page, not a hiring burst. Remember them silently instead of alerting on old jobs.
-            print(f"   ↳ {len(undated)} undated jobs appeared at once: remembering silently (likely older jobs)")
-            alerts = [a for a in alerts if age_hours(a[0]) is not None]
         if stale and not first_run:
             print(f"   ↳ ignored {stale} job(s) that appeared now but weren't posted recently")
         if first_run:

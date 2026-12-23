@@ -35,7 +35,6 @@ filters:
     - '(data|applied|research|machine learning|ml|ai|computational|decision) scientist'
     - '\b(ai|ml|llm|machine learning|deep learning|research)\b.{0,30}\b(researcher|engineer|scientist)\b'
     - new grad|early career|university grad
-    - '\banalyst\b'   # analyst roles (data, business, new grad analyst...)
   # ...and none of these. Levels kept: new grad, I / 1, II / 2 (roughly 0-3 years of experience)
   title_exclude:
     - '(?<!technical )\bstaff\b'   # blocks "Staff Engineer" but keeps "Member of Technical Staff"
@@ -65,7 +64,7 @@ filters:
     - optic|biomedical|physical design|formal verification|\brtl\b|\bdft\b|silicon|layout|controls engineer|\bplc\b|additive|3d print
     - \bgtm\b|aerodynamic|hydraulic|piping|weld|composite|power generation|battery|cell engineer|packaging engineer
     - environmental|safety engineer|\behs\b|launch|mission|payload|foundry|scada|marketer|writer|documentation|copywriter
-    - '\bqa\b|quality assurance|\bsdet\b|test engineer|software test|test automation|\btester\b|firmware|embedded'   # QA/test and firmware/embedded roles
+    - '\bqa\b|quality assurance|\bsdet\b|test engineer|software test|test automation|\btester\b|firmware|embedded|\banalyst\b'   # QA/test, firmware/embedded and analyst roles
     - habilitation|\bhab\b|community|skill developer|business developer|email developer|curriculum|instructional|course developer|content developer|program developer|fund developer|real estate
   # USA only. A job passes if ANY of its locations is in the US.
   location_include:
@@ -195,8 +194,8 @@ companies:
     - { name: Goldman Sachs, ats: goldman }         # official site higher.gs.com
     - { name: JPMorgan Chase, ats: oracle, host: jpmc.fa.oraclecloud.com, site: CX_1001,
         locations: [300000000289738], categories: [300000086152753, 300000086152508] }   # USA; Software Eng + Data Science
-    - { name: Bloomberg, ats: avature, host: bloomberg.avature.net, pages: 10 }
-    - { name: Two Sigma, ats: avature, host: careers.twosigma.com, path: careers/OpenRoles, per_page: 10, pages: 8 }
+    - { name: Bloomberg, ats: avature, host: bloomberg.avature.net, pages: 30, full_list: true }   # no dates: read every page
+    - { name: Two Sigma, ats: avature, host: careers.twosigma.com, path: careers/OpenRoles, per_page: 10, pages: 12, full_list: true }
     - { name: Atlassian, ats: atlassian }
     - { name: Shopify, ats: shopify }
     - { name: Netflix, ats: eightfold_v2, host: explore.jobs.netflix.net, domain: netflix.com, location: United States, teams: [Engineering, "Data & Insights"] }
