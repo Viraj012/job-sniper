@@ -797,7 +797,9 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Veeva": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -20480,7 +20482,9 @@
 },
 "_reminders": {
 "date": "2026-12-23",
-"sent": []
+"sent": [
+9
+]
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21028,7 +21032,7 @@
 "Mirendil": 1,
 "Salesforce": 1
 },
-"companies": 525,
+"companies": 524,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21040,10 +21044,10 @@
 "Nvidia": 1,
 "Palona AI": 6,
 "Spotify": 1,
-"Veeva": 1
+"Veeva": 2
 },
-"runs": 110,
-"scanned": 39976,
+"runs": 111,
+"scanned": 39120,
 "sections": {
 "aggregator": 1,
 "big_tech": 3,
@@ -29163,6 +29167,7 @@
 "46434",
 "46436",
 "46439",
+"46441",
 "46444",
 "46445",
 "46449",
@@ -32875,6 +32880,7 @@
 "8509974",
 "8510190",
 "8511303",
+"8511307",
 "8511311"
 ],
 "big_tech:Dropbox": [
@@ -60811,6 +60817,7 @@
 "7960800",
 "7990773",
 "8008804",
+"8080327",
 "8112394",
 "8179714",
 "8179751",
