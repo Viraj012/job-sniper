@@ -21021,6 +21021,7 @@
 },
 "_stats": {
 "alerts": {
+"Aflac": 1,
 "Cisco": 1,
 "Mirendil": 1,
 "Salesforce": 1
@@ -21036,9 +21037,10 @@
 "Palona AI": 4,
 "Veeva": 1
 },
-"runs": 76,
-"scanned": 40001,
+"runs": 77,
+"scanned": 40000,
 "sections": {
+"aggregator": 1,
 "big_tech": 2,
 "startup": 1
 }
@@ -21046,6 +21048,7 @@
 "_week": {
 "alerts": {
 "Abridge": 1,
+"Aflac": 1,
 "Ally Bank": 1,
 "Amazon": 7,
 "Amentum": 3,
@@ -21148,6 +21151,7 @@
 ]
 ],
 "counted": [
+"aflac:9-44ab-8adb-f47d192cad84",
 "bloomberg:20466",
 "bloomberg:22326",
 "bloomberg:45280",
@@ -21160,40 +21164,43 @@
 "salesforce:upport-Engineer_JR358037"
 ],
 "sections": {
-"aggregator": 36,
+"aggregator": 37,
 "big_tech": 29,
 "startup": 2
 },
-"skill_jobs": 17,
+"skill_jobs": 18,
 "skills": {
-"AWS": 3,
-"Azure": 3,
+"AWS": 4,
+"Azure": 4,
 "CI/CD": 1,
 "Distributed systems": 1,
 "Docker": 1,
+"ETL / data pipelines": 1,
 "GCP": 2,
 "Git": 2,
-"Go": 2,
-"Java": 1,
+"Go": 3,
+"Java": 2,
 "JavaScript": 4,
 "Kafka": 1,
 "Kubernetes": 2,
-"LLMs": 2,
+"LLMs": 3,
 "Linux": 4,
-"MongoDB": 1,
+"MongoDB": 2,
 "NoSQL": 2,
 "Observability": 4,
 "PostgreSQL": 2,
-"Python": 7,
+"PyTorch": 1,
+"Python": 8,
 "REST APIs": 2,
 "React": 1,
 "Redis": 1,
 "Ruby": 1,
-"SQL": 1,
+"SQL": 2,
 "Security": 5,
 "Snowflake": 1,
 "Spring": 1,
-"System design": 1,
+"System design": 2,
+"TensorFlow": 1,
 "Terraform": 1,
 "TypeScript": 1
 },
@@ -21631,6 +21638,7 @@
 "3b272b1f-b74a-4f84-a04c-1beb318cb081",
 "3b526ad3-6e20-4a4a-8cba-275f04112f47",
 "3ba24240-cd53-48ec-bb4d-c4a7d232932b",
+"3bb9d1f0-efc9-44ab-8adb-f47d192cad84",
 "3bbed165-7647-43f2-858a-21ae2d7123f0",
 "3bf4faa5-c7e0-48ae-bb7e-3da108f4ae3d",
 "3c009b4f-77db-4adf-a566-988bc63d5ba6",
@@ -22499,6 +22507,7 @@
 "b84e71f0-da1d-40e1-809e-312f13a0dd2c",
 "b88a3852-64cb-44cf-ad65-71ede8a595e4",
 "b8a8c60e-843f-4e33-88f1-b3c9b63aa1f9",
+"b8aedef3-6ea7-4b2b-a4d3-44a04d7b2974",
 "b8b1c86d-5736-41e7-b40d-b0f22da261a6",
 "b8b5d32f-0c43-4547-a9ec-f624bbd9213e",
 "b8cadc1a-cb85-4ed0-ade2-88bb9969ffb7",
@@ -38539,6 +38548,7 @@
 "8486315",
 "8486549",
 "8488389",
+"8489856",
 "8489859",
 "8489860",
 "8489883",
@@ -42347,6 +42357,7 @@
 "/job/France---Paris/Senior-Success-Architect---Marketing-cloud_JR370366",
 "/job/France---Paris/Specialist-Solution-Engineer---Agentforce-Operations_JR370447",
 "/job/Georgia---Remote/Named-Account-Executive--Higher-Education_JR361787",
+"/job/Germany---Frankfurt/Account-Executive---Mid-Market---Germany_JR373789",
 "/job/Illinois---Chicago/Business-Consultant-7_JR373261",
 "/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
 "/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
@@ -50558,7 +50569,6 @@
 "5234216007",
 "5234918007",
 "5235352007",
-"5235796007",
 "5239089007",
 "5239093007",
 "5239106007",
