@@ -40,7 +40,7 @@ filters:
     - '(?<!technical )\bstaff\b'   # blocks "Staff Engineer" but keeps "Member of Technical Staff"
     - principal
     - director
-    - '\bvp\b'
+    - '\bvp\b|vice president|\bavp\b|\bsvp\b|\bevp\b|managing director|\bmd\b,|executive director'   # bank/finance seniority titles
     - manager
     - '\bintern\b'
     - internship
@@ -70,7 +70,7 @@ filters:
   location_include:
     - united states
     - '(?-i:\bUSA?\b|\bU\.S\.)'
-    - '\d+ locations'   # Workday shows multi-location jobs as "3 Locations"
+    - '\d+ locations'   # Workday "3 Locations": the bot reads the real locations before alerting
     - '(?-i:\b(AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b)'
     - alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|wisconsin|wyoming
     - boston|cambridge, ma|somerville|waltham|\bnyc\b|\bsf\b

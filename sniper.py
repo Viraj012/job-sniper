@@ -1426,6 +1426,23 @@ def main():
                     if age_hours(j) is None and not full_list:
                         j["_no_alert"] = True  # can't prove it's new → never alert
 
+        # Workday often shows only "3 Locations": read the real locations before deciding it's in the US.
+        if not first_run and ats == "workday":
+            for j in new:
+                if re.fullmatch(r"\s*\d+\s+locations\s*", j.get("location") or "", re.I):
+                    try:
+                        d = requests.get(f"https://{src['host']}/wday/cxs/{src['tenant']}/{src['site']}{j['id']}",
+                                         headers={**HEADERS, "Accept": "application/json"}, timeout=TIMEOUT).json()
+                        info = d.get("jobPostingInfo") or {}
+                        locs = [info.get("location") or ""] + list(info.get("additionalLocations") or [])
+                        j["location"] = "; ".join(x for x in locs if x) or j["location"]
+                        if info.get("postedOn"):
+                            j["posted_text"] = info["postedOn"]
+                    except Exception as e:  # noqa: BLE001
+                        print(f"   (couldn't read locations for {j['title'][:40]}: {str(e)[:50]})")
+                    if not in_usa(j["location"], flt):
+                        j["_no_alert"] = True  # all real locations are outside the US
+
         alerts, stale = [], 0
         for j in new:
             if j.get("_no_alert"):
