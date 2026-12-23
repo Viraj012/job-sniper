@@ -1185,8 +1185,11 @@ def send_reminder(cfg, label):
     if not hook or not groups:
         print("  (no reminders webhook or links configured)")
         return False
-    fields = [{"name": g, "value": "\n".join(f"• [{x['name']}]({x['url']})" for x in links)[:1024], "inline": False}
-              for g, links in groups.items()]
+    def line(x):
+        links = x.get("links") or {"Open": x.get("url")}
+        return f"**{x['name']}**: " + " · ".join(f"[{label}]({url})" for label, url in links.items() if url)
+    fields = [{"name": g, "value": "\n".join(line(x) for x in items)[:1024], "inline": False}
+              for g, items in groups.items()]
     embed = {"title": f"👀 {label} check: open these and look for jobs posted today",
              "description": "These sites can't be checked automatically. Takes ~5 minutes; newest jobs first where possible.",
              "color": 0x0EA5E9, "fields": fields[:25]}
