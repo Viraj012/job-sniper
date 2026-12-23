@@ -1215,6 +1215,28 @@ def send_weekly(wk):
         top = sorted(wk["skills"].items(), key=lambda kv: -kv[1])[:10]
         lines.append(f"\n**Most-asked skills** (from {n} new matching jobs):")
         lines.append("  ".join(f"{'✓' if k.lower() in mine else '✗'} {k} {100 * v // n}%" for k, v in top))
+    pt = wk.get("_post_times") or {}
+    total = sum(sum(v["d"]) for v in pt.values())
+    if total >= 30:
+        days = [sum(v["d"][i] for v in pt.values()) for i in range(7)]
+        hours = [sum(v["h"][i] for v in pt.values()) for i in range(24)]
+        names = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+        top_days = sorted(range(7), key=lambda i: -days[i])[:3]
+        blocks = {"6–9am": range(6, 9), "9am–12pm": range(9, 12), "12–3pm": range(12, 15),
+                  "3–6pm": range(15, 18), "6–9pm": range(18, 21), "9pm–6am": list(range(21, 24)) + list(range(0, 6))}
+        top_blocks = sorted(blocks, key=lambda b: -sum(hours[h] for h in blocks[b]))[:2]
+        lines.append(f"\n**⏰ When jobs get posted** ({total} postings tracked, Boston time):")
+        lines.append(f"Busiest days: {', '.join(f'{names[i]} {100 * days[i] // total}%' for i in top_days)} · "
+                     f"busiest times: {', '.join(top_blocks)}")
+        busy = sorted(pt.items(), key=lambda kv: -sum(kv[1]["d"]))[:6]
+        per = []
+        for co, v in busy:
+            if sum(v["d"]) >= 5:
+                d = names[max(range(7), key=lambda i: v["d"][i])]
+                b = max(blocks, key=lambda k: sum(v["h"][h] for h in blocks[k]))
+                per.append(f"{co}: {d}, {b}")
+        if per:
+            lines.append("Peak times: " + " · ".join(per))
     if wk["best"]:
         lines.append("\n**Top picks for your skills:**")
         lines += [f"• [{c}: {t}]({u})" for m, c, t, u in wk["best"][:5]]
@@ -1381,6 +1403,13 @@ def main():
         new = [j for j in relevant if j["id"] not in seen]
         if not first_run:
             skill_pool.update({(name, j["id"]): j for j in new if j.get("desc")})
+            if src["category"] != "aggregator":
+                pt = state.setdefault("_post_times", {}).setdefault(name, {"d": [0] * 7, "h": [0] * 24})
+                for j in new:
+                    if j.get("posted") and (age_hours(j) or 99) <= 3:  # exact, genuinely new posting
+                        t = j["posted"].astimezone(LOCAL_TZ)
+                        pt["d"][t.weekday()] += 1
+                        pt["h"][t.hour] += 1
 
         # Jobs without a posting date: look the date up on the job's own page. If there's still no date,
         # only trust "never seen before" when the site gives its complete job list.
@@ -1537,6 +1566,21 @@ def main():
                     rem["sent"] += due_hours  # one reminder covers any missed earlier slot today
             except Exception as e:  # noqa: BLE001
                 print(f"  ! reminder failed: {str(e).split(' for url')[0]}")
+        for sp in cfg.get("special_reminders", []):
+            tag = f"special:{sp.get('weekday')}:{sp.get('hour')}"
+            if now_local.weekday() == sp.get("weekday") and now_local.hour >= sp.get("hour", 0) \
+                    and tag not in rem["sent"]:
+                hook = os.getenv("DISCORD_WEBHOOK_REMINDERS")
+                if hook:
+                    try:
+                        body = " · ".join(f"[{k}]({u})" for k, u in (sp.get("links") or {}).items())
+                        requests.post(hook, json={"embeds": [{"title": f"⚡ {sp.get('title', 'Reminder')}",
+                                                              "description": body[:4000], "color": 0xEF4444}]},
+                                      timeout=TIMEOUT).raise_for_status()
+                        rem["sent"].append(tag)
+                        print(f"  ⚡ special reminder sent: {sp.get('title', '')[:50]}")
+                    except Exception as e:  # noqa: BLE001
+                        print(f"  ! special reminder failed: {str(e).split(' for url')[0]}")
         state["_reminders"] = rem
         st = state.get("_stats") or {}
         if st.get("date") != now_local.strftime("%Y-%m-%d"):
@@ -1588,7 +1632,7 @@ def main():
                and not wk.get("sent"))
         if mode == "--weekly" or due:
             try:
-                send_weekly(wk)
+                send_weekly({**wk, "_post_times": state.get("_post_times", {})})
                 wk["sent"] = wk.get("sent") or due
             except Exception as e:  # noqa: BLE001
                 print(f"  ! weekly report failed: {str(e)[:80]}")

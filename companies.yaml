@@ -710,3 +710,10 @@ daily_check_links:
     - { name: Handshake, links: { "Newest": "https://app.joinhandshake.com/stu/postings?sort_direction=desc&sort_column=created_at&query=software" } }
     - { name: Wellfound, links: { "Software (US)": "https://wellfound.com/role/l/software-engineer/united-states" } }
     - { name: Dice, links: { "Posted today": "https://www.dice.com/jobs?q=software&location=United%20States&filters.postedDate=ONE" } }
+
+# Extra one-off nudges on specific days (weekday: 0=Mon ... 6=Sun; hour in Boston time)
+special_reminders:
+  - { weekday: 6, hour: 19, title: "Sunday is Tesla's busiest posting day: check Tesla now",
+      links: { "Tesla: Software": "https://www.tesla.com/careers/search/?query=software&site=US",
+               "Tesla: AI/ML": "https://www.tesla.com/careers/search/?query=machine%20learning&site=US",
+               "LinkedIn: Tesla, last 24h": "https://www.linkedin.com/jobs/search/?keywords=software&f_C=15564&location=United%20States&f_TPR=r86400&sortBy=DD" } }
