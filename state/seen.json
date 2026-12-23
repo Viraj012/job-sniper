@@ -1049,6 +1049,7 @@
 "SEI": 1,
 "Salesforce": 2,
 "Symbotic": 1,
+"Tangram Flex": 1,
 "Trimble": 1,
 "tastylive": 1,
 "tastytrade": 1
@@ -1075,10 +1076,10 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 88,
-"scanned": 37134,
+"runs": 89,
+"scanned": 37137,
 "sections": {
-"aggregator": 27,
+"aggregator": 28,
 "big_tech": 18
 }
 },
@@ -1105,6 +1106,7 @@
 "SEI": 1,
 "Salesforce": 2,
 "Symbotic": 1,
+"Tangram Flex": 1,
 "Trimble": 1,
 "tastylive": 1,
 "tastytrade": 1
@@ -1172,7 +1174,7 @@
 ]
 ],
 "sections": {
-"aggregator": 27,
+"aggregator": 28,
 "big_tech": 15
 },
 "start": "Dec 21",
@@ -1714,6 +1716,7 @@
 "6c2fe943-5778-43b7-9845-06428b3eec92",
 "6c4161c2-957e-42b2-b760-2d2ad98ab8b2",
 "6c48d7cb-d59c-4c94-99b5-5a897366072a",
+"6c4b22ee-51ba-421a-9de9-085ca84deb26",
 "6c7f3e00-a634-46ac-9d87-ab5df240dfe2",
 "6cbbd4e9-accd-4d04-9391-4a0c1327dc62",
 "6cca9f29-dddd-40cc-98b3-41798c45a1d2",
@@ -7129,6 +7132,7 @@
 ],
 "big_tech:Apple": [
 "200671949",
+"200684819",
 "200695836",
 "200697607",
 "200697875",
@@ -13492,6 +13496,7 @@
 "210775950",
 "210779937",
 "210781634",
+"210785146",
 "210785529",
 "210787270",
 "210790858",
@@ -28790,7 +28795,8 @@
 "5518005008",
 "5518008008",
 "5518016008",
-"5518018008"
+"5518018008",
+"5518026008"
 ],
 "startup:Anyscale": [
 "01aef589-e268-4b22-b513-d1f9f076210f",
