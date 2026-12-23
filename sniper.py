@@ -1005,7 +1005,7 @@ def analyze(job, my_skills):
         have = [k for k in wanted if k.lower() in my_skills]
         job["match"] = round(100 * len(have) / len(wanted))
         job["missing"] = [k for k in wanted if k.lower() not in my_skills][:6]
-    years = [int(a) for a in re.findall(r"(\d{1,2})\s*\+?\s*(?:(?:-|–|to)\s*\d{1,2}\s*)?\+?\s*years?(?:[^.\n]{0,60})experience",
+    years = [int(a) for a in re.findall(r"(\d{1,2})\s*\+?\s*(?:(?:-|–|to)\s*\d{1,2}\s*)?\+?\s*years?(?:[^.\n]{0,60}?)experience",
                                            desc, re.I) if 0 < int(a) <= 15]
     if years:
         job["years"] = min(years)
