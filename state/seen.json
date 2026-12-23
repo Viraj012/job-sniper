@@ -793,9 +793,7 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -1627,7 +1625,7 @@
 "tastylive": 1,
 "tastytrade": 1
 },
-"companies": 531,
+"companies": 532,
 "date": "2026-12-22",
 "errors": {
 "Albert Invent": 1,
@@ -1657,8 +1655,8 @@
 "Workday": 2,
 "Zillow": 2
 },
-"runs": 150,
-"scanned": 47587,
+"runs": 151,
+"scanned": 47615,
 "sections": {
 "aggregator": 36,
 "big_tech": 30,
@@ -10240,7 +10238,6 @@
 "8612037002",
 "8612045002",
 "8616359002",
-"8625622002",
 "8627466002",
 "8656937002",
 "8657011002",
@@ -30582,7 +30579,6 @@
 "4691241006",
 "4692874006",
 "4693950006",
-"4694454006",
 "4694462006",
 "4700380006",
 "4701311006",
