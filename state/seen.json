@@ -797,10 +797,7 @@
 "waymosoftwareengineermotioncontrol",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21031,7 +21028,7 @@
 "Mirendil": 1,
 "Salesforce": 1
 },
-"companies": 523,
+"companies": 525,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21044,8 +21041,8 @@
 "Palona AI": 5,
 "Veeva": 1
 },
-"runs": 101,
-"scanned": 39965,
+"runs": 102,
+"scanned": 39980,
 "sections": {
 "aggregator": 1,
 "big_tech": 3,
@@ -42302,6 +42299,7 @@
 "8485356",
 "8486849",
 "8486852",
+"8486960",
 "8487158",
 "8487202",
 "8487205",
@@ -50894,6 +50892,7 @@
 "635965",
 "636102",
 "636276",
+"636412",
 "636418",
 "636429",
 "636568",
@@ -60549,6 +60548,7 @@
 "af3f820b-140e-476f-a965-24e07b6f0947",
 "af53e564-a0fd-460f-bb3f-9798795c6acd",
 "b02ffc1c-503a-41e0-a693-b7e4ab9a45f6",
+"b211a282-aff4-4f43-bb86-9c4aa8c454fb",
 "b42d7e40-8956-4c73-b6eb-594f3de7ef74",
 "b4432ff0-6b94-4630-a7f6-833415ae7d63",
 "b4a193de-415e-4320-a95c-17e925ca56f7",
