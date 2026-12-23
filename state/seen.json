@@ -797,7 +797,8 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Microsoft": 1
+"Hugging Face": 1,
+"Palona AI": 1
 },
 "_hn_boards": [
 [
@@ -21027,17 +21028,17 @@
 "Mirendil": 1,
 "Salesforce": 1
 },
-"companies": 524,
+"companies": 523,
 "date": "2026-12-23",
 "errors": {
-"Hugging Face": 1,
+"Hugging Face": 2,
 "IBM": 1,
 "Microsoft": 4,
-"Palona AI": 2,
+"Palona AI": 3,
 "Veeva": 1
 },
-"runs": 57,
-"scanned": 39983,
+"runs": 58,
+"scanned": 40007,
 "sections": {
 "big_tech": 2,
 "startup": 1
@@ -35904,7 +35905,8 @@
 "8510070",
 "8511089",
 "8511092",
-"8511095"
+"8511095",
+"8511122"
 ],
 "big_tech:JFrog": [
 "7275887",
@@ -43466,6 +43468,7 @@
 "e5806abe-d416-4dae-b086-88a519a4bc62",
 "e596a7db-1eea-4fc9-afc8-e495add1a116",
 "e5e35ae2-ecbb-4e6d-bc62-2731381abaaf",
+"e6428257-84ad-46d8-9c20-cf9131c97c91",
 "e649bc05-6cbb-43d8-af72-443b59bcecb8",
 "e65f2ee8-c5a8-48bc-aca7-513fa99d6aef",
 "e722d250-b28e-42df-9187-6c5a4943bd7d",
@@ -51585,7 +51588,6 @@
 "8281472",
 "8281689",
 "8282331",
-"8294496",
 "8302880",
 "8306387",
 "8312364",
@@ -51778,7 +51780,12 @@
 "8508412",
 "8508413",
 "8509041",
-"8511083"
+"8511083",
+"8511109",
+"8511110",
+"8511113",
+"8511118",
+"8511123"
 ],
 "boston:Generate Biomedicines": [
 "4364980006",
