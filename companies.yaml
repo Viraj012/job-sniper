@@ -151,8 +151,6 @@ companies:
     - { name: Dropbox, ats: greenhouse, slug: dropbox }
     - { name: Waymo, ats: greenhouse, slug: waymo }
     - { name: Samsara, ats: greenhouse, slug: samsara }
-    - { name: Anduril, ats: greenhouse, slug: andurilindustries }
-    - { name: SpaceX, ats: greenhouse, slug: spacex }
     - { name: Roblox, ats: greenhouse, slug: roblox }
     - { name: Discord, ats: greenhouse, slug: discord }
     - { name: Twitch, ats: greenhouse, slug: twitch }
@@ -226,7 +224,6 @@ companies:
     - { name: "Rubrik", ats: greenhouse, slug: "rubrik" }
     - { name: "Flatiron Health", ats: greenhouse, slug: "flatironhealth" }
     - { name: "Lyra Health", ats: lever, slug: "lyrahealth" }
-    - { name: "Rocket Lab", ats: greenhouse, slug: "rocketlab" }
     - { name: "Epic Games", ats: greenhouse, slug: "epicgames" }
     - { name: "Riot Games", ats: greenhouse, slug: "riotgames" }
     - { name: "Compass", ats: greenhouse, slug: "urbancompass" }
@@ -321,7 +318,6 @@ companies:
     - { name: Physical Intelligence, ats: ashby, slug: physicalintelligence }
     - { name: Figure AI, ats: greenhouse, slug: figureai }
     - { name: Agility Robotics, ats: greenhouse, slug: agilityrobotics }
-    - { name: Saronic, ats: ashby, slug: saronic }
     - { name: Zip, ats: ashby, slug: zip }
     - { name: Wealthsimple, ats: ashby, slug: wealthsimple }
     - { name: Headway, ats: ashby, slug: headway }
@@ -396,7 +392,6 @@ companies:
     - { name: "Discovery Loop", ats: ashby, slug: "Discovery-Loop" }
     - { name: "Ema", ats: ashby, slug: "ema" }
     - { name: "GMI Cloud", ats: ashby, slug: "gmi-cloud" }
-    - { name: "Reliable Robotics", ats: ashby, slug: "reliable-robotics" }
     - { name: "Albert Invent", ats: rippling, slug: "albert-invent-corp", runner: home }
     - { name: "Armadin", ats: ashby, slug: "armadin" }
     - { name: "Astrocade", ats: ashby, slug: "astrocade" }
@@ -538,7 +533,6 @@ companies:
     - { name: "Komodo Health", ats: greenhouse, slug: "komodohealth" }
     - { name: "Wayve", ats: ashby, slug: "wayve" }
     - { name: "Kodiak", ats: greenhouse, slug: "kodiak" }
-    - { name: "Astranis", ats: greenhouse, slug: "astranis" }
     - { name: "Instawork", ats: greenhouse, slug: "instawork" }
     - { name: "ClickUp", ats: ashby, slug: "clickup" }
     - { name: "Yugabyte", ats: greenhouse, slug: "yugabyte" }
@@ -590,7 +584,6 @@ companies:
     - { name: "Forus", ats: ashby, slug: "forus" }
     - { name: "Gauss Labs", ats: lever, slug: "gausslabs" }
     - { name: "Justworks", ats: greenhouse, slug: "justworks" }
-    - { name: "K2 Space", ats: greenhouse, slug: "k2spacecorporation" }
     - { name: "LiveKit", ats: ashby, slug: "livekit" }
     - { name: "Loft Orbital", ats: lever, slug: "loftorbital" }
     - { name: "Maincode", ats: ashby, slug: "maincode" }
@@ -650,7 +643,6 @@ companies:
     - { name: "Lazarus AI", ats: greenhouse, slug: "lazarusenterprises" }
     - { name: "VibeIQ", ats: ashby, slug: "vibeiq" }
     - { name: "Eka Robotics", ats: ashby, slug: "ekarobotics" }
-    - { name: "Physical Superintelligence", ats: ashby, slug: "psi" }
     - { name: "Walden Robotics", ats: rippling, slug: "walden-robotics", runner: home }
     - { name: "Tutor Intelligence", ats: ashby, slug: "tutor-intelligence" }
     - { name: Boston Scientific, ats: eightfold, host: bostonscientific.eightfold.ai, domain: bostonscientific.com }
@@ -665,6 +657,8 @@ companies:
 
 # Google and Meta: not scraped (Google's robots.txt and Meta's terms forbid automated collection).
 #   Use their official job-alert emails instead.
+# Removed because nearly all their jobs need US citizenship or a green card (export control / clearance):
+#   SpaceX, Anduril, Saronic, Rocket Lab, K2 Space, Astranis, Reliable Robotics, Physical Superintelligence
 # Not included: Citadel, Tesla, Etsy (bot walls); Cursor, Wayfair, MathWorks, Deel, Marqeta, Liberty Mutual,
 #   Rivian, Pegasystems (no allowed public feed); Palo Alto Networks (its robots.txt disallows the job site).
 
