@@ -676,3 +676,33 @@ aggregators:
   - { name: SpeedyApply New Grad, ats: speedyapply, alert: false, url: "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md" }
   # Founders post their own openings here (official HN API). Exact timestamps, so treat like an official site.
   - { name: HN Who's Hiring, ats: hn, channel: startup, max_age_hours: 1, lookback_hours: 6 }
+
+# ── Daily "check these yourself" reminders (sites the bot can't or won't read). Posted to #check-daily.
+reminder_hours: [9, 15]   # Boston time
+daily_check_links:
+  "Big tech (not checked by the bot)":
+    - { name: Google, url: "https://www.google.com/about/careers/applications/jobs/results?q=software%20engineer&location=United%20States&sort_by=date" }
+    - { name: Meta, url: "https://www.metacareers.com/jobs?q=software%20engineer" }
+    - { name: Tesla, url: "https://www.tesla.com/careers/search/?query=software&site=US" }
+    - { name: xAI, url: "https://x.ai/careers" }
+    - { name: AMD, url: "https://careers.amd.com/careers-home/jobs?keywords=software&sortBy=posted_date&descending=true" }
+    - { name: Intuit, url: "https://jobs.intuit.com/search-jobs/software%20engineer" }
+    - { name: Palo Alto Networks, url: "https://jobs.paloaltonetworks.com/en/search-jobs/software%20engineer" }
+  "Finance & quant":
+    - { name: Citadel, url: "https://www.citadel.com/careers/open-opportunities/" }
+    - { name: Citadel Securities, url: "https://www.citadelsecurities.com/careers/open-opportunities/" }
+  "Startups & others":
+    - { name: Cursor, url: "https://cursor.com/careers" }
+    - { name: Deel, url: "https://www.deel.com/careers/open-roles" }
+    - { name: Etsy, url: "https://careers.etsy.com/jobs/search?sort=newest_first&country_codes%5B%5D=US" }
+    - { name: Rivian, url: "https://careers.rivian.com/" }
+  "Boston":
+    - { name: Wayfair, url: "https://www.aboutwayfair.com/careers" }
+    - { name: MathWorks, url: "https://www.mathworks.com/company/jobs/opportunities/search?keywords=software" }
+  "Job boards":
+    - { name: "LinkedIn: US software jobs, last 24h", url: "https://www.linkedin.com/jobs/search/?keywords=software%20engineer&location=United%20States&f_TPR=r86400&sortBy=DD" }
+    - { name: "LinkedIn: Google, Meta, Tesla, last 24h", url: "https://www.linkedin.com/jobs/search/?keywords=software%20engineer&location=United%20States&f_C=1441%2C10667%2C15564&f_TPR=r86400&sortBy=DD" }
+    - { name: "LinkedIn: \"hiring\" posts, last 24h", url: "https://www.linkedin.com/search/results/content/?keywords=%22hiring%22%20%22software%20engineer%22&datePosted=%22past-24h%22&sortBy=%22date_posted%22" }
+    - { name: Handshake, url: "https://app.joinhandshake.com/stu/postings" }
+    - { name: Wellfound, url: "https://wellfound.com/jobs" }
+    - { name: "Dice: posted today", url: "https://www.dice.com/jobs?q=software%20engineer&location=United%20States&filters.postedDate=ONE" }

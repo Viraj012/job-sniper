@@ -17,6 +17,10 @@ on:
         description: "Also send this week's report right now"
         type: boolean
         default: false
+      remind:
+        description: "Also send the 'check these career pages' reminder right now"
+        type: boolean
+        default: false
 
 permissions:
   contents: write            # lets the bot save state/seen.json back to the repo
@@ -47,10 +51,11 @@ jobs:
           DISCORD_WEBHOOK_DEFAULT:    ${{ secrets.DISCORD_WEBHOOK_DEFAULT }}
           DISCORD_WEBHOOK_SUMMARY:    ${{ secrets.DISCORD_WEBHOOK_SUMMARY }}
           DISCORD_WEBHOOK_LATE:       ${{ secrets.DISCORD_WEBHOOK_LATE }}
+          DISCORD_WEBHOOK_REMINDERS:  ${{ secrets.DISCORD_WEBHOOK_REMINDERS }}
           RESUME_SKILLS:              ${{ secrets.RESUME_SKILLS }}
           TELEGRAM_BOT_TOKEN:         ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID:           ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python sniper.py ${{ inputs.ping && '--ping' || (inputs.summary && '--summary' || (inputs.weekly && '--weekly' || '')) }}
+        run: python sniper.py ${{ inputs.ping && '--ping' || (inputs.summary && '--summary' || (inputs.weekly && '--weekly' || (inputs.remind && '--remind' || ''))) }}
       - name: Save what we've seen
         if: ${{ !inputs.ping }}
         run: |

@@ -14,6 +14,7 @@ Usage:
   python sniper.py --ping     # send a test message to every Discord channel
   python sniper.py --summary  # normal run, then send today's daily report right away
   python sniper.py --weekly   # normal run, then send this week's report right away
+  python sniper.py --remind   # normal run, then send the "check these career pages" reminder right away
 """
 import html
 import json
@@ -1177,6 +1178,23 @@ def send_notice(text):
             print(f"  ! notice failed: {str(e).split(' for url')[0]}")
 
 
+def send_reminder(cfg, label):
+    """Daily nudge with direct links to career pages the bot doesn't read (Google, Meta, Tesla, LinkedIn...)."""
+    hook = os.getenv("DISCORD_WEBHOOK_REMINDERS")
+    groups = cfg.get("daily_check_links") or {}
+    if not hook or not groups:
+        print("  (no reminders webhook or links configured)")
+        return False
+    fields = [{"name": g, "value": "\n".join(f"• [{x['name']}]({x['url']})" for x in links)[:1024], "inline": False}
+              for g, links in groups.items()]
+    embed = {"title": f"👀 {label} check: open these and look for jobs posted today",
+             "description": "These sites can't be checked automatically. Takes ~5 minutes; newest jobs first where possible.",
+             "color": 0x0EA5E9, "fields": fields[:25]}
+    requests.post(hook, json={"embeds": [embed]}, timeout=TIMEOUT).raise_for_status()
+    print("  👀 reminder sent")
+    return True
+
+
 def send_weekly(wk):
     hook = (os.getenv("DISCORD_WEBHOOK_SUMMARY") or os.getenv("DISCORD_WEBHOOK_DEFAULT")
             or os.getenv("DISCORD_WEBHOOK_AGGREGATOR"))
@@ -1502,6 +1520,21 @@ def main():
     elif mode != "--dry-run":
         # daily report: counts reset at midnight Boston time, sent once after daily_summary_hour
         now_local = datetime.now(LOCAL_TZ)
+        # "check these yourself" reminders, once per configured hour (Boston time)
+        rem = state.get("_reminders") or {}
+        today_key = now_local.strftime("%Y-%m-%d")
+        if rem.get("date") != today_key:
+            rem = {"date": today_key, "sent": []}
+        due_hours = [h for h in cfg.get("reminder_hours", []) if now_local.hour >= h and h not in rem["sent"]]
+        if due_hours or mode == "--remind":
+            latest = max(due_hours) if due_hours else now_local.hour
+            label = "Test" if mode == "--remind" and not due_hours else ("Morning" if latest < 12 else "Afternoon")
+            try:
+                if send_reminder(cfg, label):
+                    rem["sent"] += due_hours  # one reminder covers any missed earlier slot today
+            except Exception as e:  # noqa: BLE001
+                print(f"  ! reminder failed: {str(e).split(' for url')[0]}")
+        state["_reminders"] = rem
         st = state.get("_stats") or {}
         if st.get("date") != now_local.strftime("%Y-%m-%d"):
             st = {"date": now_local.strftime("%Y-%m-%d"), "runs": 0, "alerts": {}, "sections": {}, "errors": {}}
