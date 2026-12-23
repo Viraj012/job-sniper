@@ -1345,6 +1345,12 @@ def main():
                 sections = ["late"]
             alerts.append((j, sections))
 
+        undated = [a for a in alerts if age_hours(a[0]) is None]
+        if not first_run and len(undated) > cfg.get("undated_burst_limit", 5):
+            # A site with no posting dates suddenly shows many unseen jobs: that's a reshuffle or a deeper
+            # page, not a hiring burst. Remember them silently instead of alerting on old jobs.
+            print(f"   ↳ {len(undated)} undated jobs appeared at once: remembering silently (likely older jobs)")
+            alerts = [a for a in alerts if age_hours(a[0]) is not None]
         if stale and not first_run:
             print(f"   ↳ ignored {stale} job(s) that appeared now but weren't posted recently")
         if first_run:
