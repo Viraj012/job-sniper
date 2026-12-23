@@ -814,7 +814,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Wealthfront": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21064,7 +21066,7 @@
 "Western Digital": 1,
 "neurohire.ai": 1
 },
-"companies": 525,
+"companies": 524,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21078,10 +21080,11 @@
 "Nvidia": 1,
 "Palona AI": 11,
 "Spotify": 1,
-"Veeva": 2
+"Veeva": 2,
+"Wealthfront": 1
 },
-"runs": 185,
-"scanned": 39961,
+"runs": 186,
+"scanned": 39948,
 "sections": {
 "aggregator": 5,
 "big_tech": 18,
@@ -60206,7 +60209,6 @@
 "0117460e-c11e-4435-889f-461714655db7",
 "0b305b41-f094-4a97-9bbd-7e793227de89",
 "1377177b-5b95-4653-8d5b-17de7e14513a",
-"158fc2e0-f3f0-40f0-b120-ec3519646fd2",
 "2a3c925a-fbfd-42d3-8a16-d102fffbb34c",
 "2b2b56f7-1175-4302-a87c-944d7106c29e",
 "30ceaede-a4dd-4cef-ae33-837fd0aba8cd",
