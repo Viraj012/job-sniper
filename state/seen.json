@@ -827,9 +827,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Atom Computing": 1,
-"JPMorgan Chase": 98,
-"Ro": 1
+"JPMorgan Chase": 99
 },
 "_hn_boards": [
 [
@@ -21052,20 +21050,20 @@
 "alerts": {
 "Lilac Solutions": 1
 },
-"companies": 521,
+"companies": 523,
 "date": "2026-12-24",
 "errors": {
 "Atom Computing": 1,
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 75,
+"JPMorgan Chase": 76,
 "Microsoft": 2,
 "Palona AI": 2,
 "Ro": 1,
 "Zoox": 1
 },
-"runs": 75,
-"scanned": 39744,
+"runs": 76,
+"scanned": 39856,
 "sections": {
 "aggregator": 1
 }
@@ -33474,6 +33472,7 @@
 "8501889",
 "8501890",
 "8501891",
+"8502498",
 "8507421",
 "8507430",
 "8507431",
@@ -43045,6 +43044,7 @@
 "8433297",
 "8433321",
 "8433469",
+"8433718",
 "8435201",
 "8435457",
 "8438511",
