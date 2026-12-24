@@ -827,8 +827,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Included Health": 1,
-"JPMorgan Chase": 91
+"JPMorgan Chase": 92
 },
 "_hn_boards": [
 [
@@ -21048,20 +21047,24 @@
 "startup:dili": "{\"ats\": \"ashby\", \"category\": \"startup\", \"name\": \"dili\", \"slug\": \"dili\"}"
 },
 "_stats": {
-"alerts": {},
-"companies": 522,
+"alerts": {
+"Lilac Solutions": 1
+},
+"companies": 523,
 "date": "2026-12-24",
 "errors": {
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 68,
+"JPMorgan Chase": 69,
 "Microsoft": 2,
 "Palona AI": 2,
 "Zoox": 1
 },
-"runs": 68,
-"scanned": 39824,
-"sections": {}
+"runs": 69,
+"scanned": 39850,
+"sections": {
+"aggregator": 1
+}
 },
 "_week": {
 "alerts": {
@@ -21098,6 +21101,7 @@
 "JPMorgan Chase": 2,
 "January": 1,
 "Lambda": 1,
+"Lilac Solutions": 1,
 "Loft Orbital": 1,
 "Lyft": 1,
 "Marvell": 1,
@@ -21237,6 +21241,7 @@
 "jpmorganchase:210815992",
 "jpmorganchase:210819477",
 "lambda:b-4bf9-bbac-2b253395b681",
+"lilacsolutions:6-40f0-be3f-313e9c8c4654",
 "loftorbital:5-4563-ba45-2edaff2d9bde",
 "lyft:8995781002",
 "microsoft:200071853",
@@ -21254,11 +21259,11 @@
 "westerndigital:744000168792269"
 ],
 "sections": {
-"aggregator": 46,
+"aggregator": 47,
 "big_tech": 52,
 "startup": 8
 },
-"skill_jobs": 67,
+"skill_jobs": 68,
 "skills": {
 ".NET": 1,
 "AWS": 19,
@@ -21277,7 +21282,7 @@
 "Go": 8,
 "GraphQL": 1,
 "Java": 14,
-"JavaScript": 10,
+"JavaScript": 11,
 "Kafka": 4,
 "Kubernetes": 8,
 "LLMs": 6,
@@ -21474,6 +21479,7 @@
 "16d15172-a33e-465c-8d23-095d0910da42",
 "1712cac2-b710-4c41-a381-3eb6e3155972",
 "173a8b63-ed46-4aa4-be9f-9519b5d3ebe2",
+"17ab38bf-40f6-40f0-be3f-313e9c8c4654",
 "17c55633-7262-4c24-99b6-90524a31f66c",
 "17caa628-9c18-425c-9388-ad89219fba54",
 "17d69283-da63-4dd6-9a25-7b0b38a6a7f5",
@@ -22090,6 +22096,7 @@
 "6c4161c2-957e-42b2-b760-2d2ad98ab8b2",
 "6c48d7cb-d59c-4c94-99b5-5a897366072a",
 "6c4b22ee-51ba-421a-9de9-085ca84deb26",
+"6c797693-8552-44a6-9b4b-f5c7b9ac34f9",
 "6c7f3e00-a634-46ac-9d87-ab5df240dfe2",
 "6c91c0a6-9b78-4b47-9fec-622c9880789a",
 "6cb7e4b7-e534-4f0c-ad21-b6277cdbde16",
@@ -22417,6 +22424,7 @@
 "9ac8fdf1-ae90-4f20-8e32-7a3f2c0d52e9",
 "9ad96b8f-7cff-412b-8ac0-8cc952fa542f",
 "9b068c53-a919-4d8c-ac6d-90b7524c15e6",
+"9b2f86a1-f316-46c9-a13f-5878390ee0e0",
 "9b3d2be7-1291-4e46-8d88-5212363141cd",
 "9b996926-5344-404a-97c9-7a070220ed40",
 "9bc9d1a9-759f-43c7-ac8f-311f7220b7e7",
@@ -33333,7 +33341,6 @@
 "8378143",
 "8379881",
 "8381827",
-"8382571",
 "8382573",
 "8382575",
 "8382577",
@@ -39663,6 +39670,7 @@
 "354236",
 "354256",
 "354257",
+"354258",
 "354313",
 "354317",
 "354323",
@@ -43212,7 +43220,8 @@
 "5516421008",
 "5517242008",
 "5519127008",
-"5519128008"
+"5519128008",
+"5519200008"
 ],
 "big_tech:Shopify": [
 "00dfb14e-9d30-467a-815b-0727a0353749",
