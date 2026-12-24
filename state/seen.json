@@ -827,14 +827,9 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 23
+"JPMorgan Chase": 24
 },
 "_hn_boards": [
-[
-"ashby",
-"salesjack",
-"SalesJack"
-],
 [
 "ashby",
 "newlantern",
@@ -1081,7 +1076,7 @@
 "United Risk"
 ]
 ],
-"_hn_boards_day": "2026-12-23",
+"_hn_boards_day": "2026-12-24",
 "_post_times": {
 "1Password": {
 "d": [
@@ -20510,11 +20505,8 @@
 }
 },
 "_reminders": {
-"date": "2026-12-23",
-"sent": [
-9,
-15
-]
+"date": "2026-12-24",
+"sent": []
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21055,71 +21047,15 @@
 "startup:dili": "{\"ats\": \"ashby\", \"category\": \"startup\", \"name\": \"dili\", \"slug\": \"dili\"}"
 },
 "_stats": {
-"alerts": {
-"AFL": 1,
-"Aflac": 1,
-"Amazon": 4,
-"Apple": 3,
-"AssemblyAI": 1,
-"CHS": 1,
-"Cisco": 2,
-"Cognitiv": 1,
-"Consumer Direct Care Network": 1,
-"Databricks": 1,
-"Emerson Electric": 1,
-"GitLab": 1,
-"Harvey": 1,
-"IBM": 3,
-"IMC Trading": 1,
-"IST Precision": 1,
-"JPMorgan Chase": 2,
-"Lambda": 1,
-"Loft Orbital": 1,
-"Lyft": 1,
-"Microsoft": 1,
-"Mirendil": 1,
-"MongoDB": 1,
-"Oracle": 2,
-"Pinecone": 1,
-"Salesforce": 2,
-"Soleo Health": 1,
-"Starbucks": 1,
-"Tailscale": 1,
-"Western Digital": 1,
-"neurohire.ai": 1
-},
-"companies": 524,
-"date": "2026-12-23",
+"alerts": {},
+"companies": 523,
+"date": "2026-12-24",
 "errors": {
-"Apple": 2,
-"Arize": 1,
-"Atlassian": 1,
-"Atom Computing": 2,
-"Duranta": 2,
-"Hugging Face": 13,
-"IBM": 2,
-"Included Health": 1,
-"JPMorgan Chase": 23,
-"Lyra Health": 2,
-"Microsoft": 17,
-"Multiply Labs": 1,
-"Nvidia": 2,
-"Oracle": 1,
-"Palantir": 1,
-"Palona AI": 15,
-"Spotify": 1,
-"Veeva": 3,
-"Wealthfront": 1,
-"Zoox": 1
+"JPMorgan Chase": 1
 },
-"runs": 293,
-"scanned": 39866,
-"sections": {
-"aggregator": 10,
-"big_tech": 25,
-"startup": 7
-},
-"sent": true
+"runs": 1,
+"scanned": 39864,
+"sections": {}
 },
 "_week": {
 "alerts": {
@@ -29456,6 +29392,7 @@
 "46675",
 "46684",
 "46689",
+"46692",
 "46709",
 "46714"
 ],
