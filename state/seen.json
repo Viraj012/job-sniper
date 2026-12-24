@@ -828,8 +828,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 169,
-"Provectus": 1
+"JPMorgan Chase": 170
 },
 "_hn_boards": [
 [
@@ -21056,22 +21055,22 @@
 "Lilac Solutions": 1,
 "Oracle": 1
 },
-"companies": 521,
+"companies": 522,
 "date": "2026-12-24",
 "errors": {
 "Atom Computing": 1,
 "Gopuff": 2,
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 146,
+"JPMorgan Chase": 147,
 "Microsoft": 4,
 "Palona AI": 3,
 "Provectus": 1,
 "Ro": 2,
 "Zoox": 1
 },
-"runs": 146,
-"scanned": 39796,
+"runs": 147,
+"scanned": 39830,
 "sections": {
 "aggregator": 1,
 "big_tech": 2
@@ -32862,7 +32861,6 @@
 "8192190",
 "8193574",
 "8193584",
-"8201605",
 "8202736",
 "8204111",
 "8204387",
@@ -43043,7 +43041,6 @@
 "8412863",
 "8414804",
 "8415782",
-"8417333",
 "8417647",
 "8429141",
 "8429945",
@@ -56172,7 +56169,10 @@
 "8999214002",
 "8999222002",
 "8999224002",
-"8999285002"
+"8999285002",
+"8999721002",
+"8999725002",
+"8999726002"
 ],
 "startup:BrightAI": [
 "6238806004"
