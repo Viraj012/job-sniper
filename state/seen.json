@@ -827,7 +827,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 68
+"JPMorgan Chase": 69
 },
 "_hn_boards": [
 [
@@ -21052,12 +21052,12 @@
 "date": "2026-12-24",
 "errors": {
 "Hugging Face": 2,
-"JPMorgan Chase": 45,
+"JPMorgan Chase": 46,
 "Microsoft": 2,
 "Palona AI": 2,
 "Zoox": 1
 },
-"runs": 45,
+"runs": 46,
 "scanned": 39851,
 "sections": {}
 },
@@ -42665,6 +42665,7 @@
 "/job/India---Hyderabad/Salesforce-Project-Manager_JR373440-1",
 "/job/India---Hyderabad/Senior-Salesforce-Developer--SMTS_JR373781",
 "/job/India---Hyderabad/Senior-Salesforce-Project-Manager--Salesforce-Implementation-Experience-Mandatory-_JR355896",
+"/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272",
 "/job/India---Hyderabad/Technical-Support-Engineer_JR358037",
 "/job/India---Mumbai/Enterprise-Account-Executive---IT-ITES_JR371840",
 "/job/India---Mumbai/Named-Account-Executive---Healthcare---Realestate_JR371842",
