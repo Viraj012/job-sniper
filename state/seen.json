@@ -828,7 +828,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 152
+"JPMorgan Chase": 153
 },
 "_hn_boards": [
 [
@@ -21052,7 +21052,8 @@
 "_stats": {
 "alerts": {
 "IBM": 1,
-"Lilac Solutions": 1
+"Lilac Solutions": 1,
+"Oracle": 1
 },
 "companies": 522,
 "date": "2026-12-24",
@@ -21061,17 +21062,17 @@
 "Gopuff": 2,
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 129,
+"JPMorgan Chase": 130,
 "Microsoft": 4,
 "Palona AI": 3,
 "Ro": 1,
 "Zoox": 1
 },
-"runs": 129,
-"scanned": 39826,
+"runs": 130,
+"scanned": 39827,
 "sections": {
 "aggregator": 1,
-"big_tech": 1
+"big_tech": 2
 }
 },
 "_week": {
@@ -21119,7 +21120,7 @@
 "MongoDB": 1,
 "Nutrafol": 1,
 "Nvidia": 1,
-"Oracle": 3,
+"Oracle": 4,
 "Pinecone": 1,
 "Qualcomm": 1,
 "Raytheon": 1,
@@ -21259,6 +21260,7 @@
 "neurohireai:b-4beb-b3cb-036323cd6315",
 "oracle:354594",
 "oracle:355370",
+"oracle:355411",
 "pinecone:3-42d9-9554-a12dcb4ec992",
 "salesforce:e-AI-Research_JR365307-1",
 "salesforce:upport-Engineer_JR358037",
@@ -21269,10 +21271,10 @@
 ],
 "sections": {
 "aggregator": 47,
-"big_tech": 53,
+"big_tech": 54,
 "startup": 8
 },
-"skill_jobs": 69,
+"skill_jobs": 70,
 "skills": {
 ".NET": 1,
 "AWS": 19,
@@ -22825,6 +22827,7 @@
 "cf1e6f61-de4a-4aaf-ade0-09962cc13b33",
 "cf3d79b9-1918-43b5-8ad0-b027987ed266",
 "cf7aed1a-b2ca-4cc5-9d23-d6747ed65eaf",
+"cf7f0af9-72b1-4a8f-92de-4ae2cf082a07",
 "cf904f5a-a670-482c-be58-58e7136a8cc7",
 "cfb9fca3-22b5-49d5-aa22-bdb43af80cbb",
 "cfc6f441-d93a-423b-bf14-b3f6c86a7d95",
@@ -39737,7 +39740,8 @@
 "355370",
 "355374",
 "355380",
-"355385"
+"355385",
+"355411"
 ],
 "big_tech:Oscar Health": [
 "3083308",
