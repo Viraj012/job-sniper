@@ -828,7 +828,8 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 168
+"JPMorgan Chase": 169,
+"Provectus": 1
 },
 "_hn_boards": [
 [
@@ -21055,21 +21056,22 @@
 "Lilac Solutions": 1,
 "Oracle": 1
 },
-"companies": 522,
+"companies": 521,
 "date": "2026-12-24",
 "errors": {
 "Atom Computing": 1,
 "Gopuff": 2,
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 145,
+"JPMorgan Chase": 146,
 "Microsoft": 4,
 "Palona AI": 3,
+"Provectus": 1,
 "Ro": 2,
 "Zoox": 1
 },
-"runs": 145,
-"scanned": 39826,
+"runs": 146,
+"scanned": 39796,
 "sections": {
 "aggregator": 1,
 "big_tech": 2
@@ -40582,11 +40584,13 @@
 "8499452",
 "8505947",
 "8510403",
+"8510405",
 "8510409",
 "8510415",
 "8510417",
 "8510427",
 "8510429",
+"8510433",
 "8510439"
 ],
 "big_tech:Qualcomm": [
@@ -43398,6 +43402,7 @@
 "8258836",
 "8262162",
 "8262170",
+"8280345",
 "8317352",
 "8317565",
 "8317967",
