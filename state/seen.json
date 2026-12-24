@@ -827,7 +827,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 25
+"JPMorgan Chase": 26
 },
 "_hn_boards": [
 [
@@ -21051,10 +21051,10 @@
 "companies": 523,
 "date": "2026-12-24",
 "errors": {
-"JPMorgan Chase": 2
+"JPMorgan Chase": 3
 },
-"runs": 2,
-"scanned": 39862,
+"runs": 3,
+"scanned": 39861,
 "sections": {}
 },
 "_week": {
@@ -68219,7 +68219,6 @@
 "73d14a47-633e-4eb0-b931-facd7e14bd1e",
 "7c6d2c1f-7bc0-4945-b72f-2c58ced33dc7",
 "7f59d483-a23a-478c-bf06-17cad7ba39e1",
-"8d510f3a-80c4-4d1c-bcba-cdd676e1970c",
 "8f4937e3-fe33-4fc2-a97d-4b9e90f77e2f",
 "98620ae5-a584-40fc-bc5b-be04827f8b9d",
 "ad9f046f-a13b-4e54-b312-642a61027d47",
