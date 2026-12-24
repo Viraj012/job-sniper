@@ -828,7 +828,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 143
+"JPMorgan Chase": 144
 },
 "_hn_boards": [
 [
@@ -21061,14 +21061,14 @@
 "Gopuff": 1,
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 120,
+"JPMorgan Chase": 121,
 "Microsoft": 3,
 "Palona AI": 3,
 "Ro": 1,
 "Zoox": 1
 },
-"runs": 120,
-"scanned": 39824,
+"runs": 121,
+"scanned": 39827,
 "sections": {
 "aggregator": 1,
 "big_tech": 1
@@ -34475,7 +34475,8 @@
 "8995512002",
 "8995871002",
 "8998729002",
-"8998998002"
+"8998998002",
+"8999384002"
 ],
 "big_tech:Goldman Sachs": [
 "119977",
@@ -36171,7 +36172,9 @@
 "8502452",
 "8505942",
 "8506949",
+"8508873",
 "8508884",
+"8509526",
 "8509699",
 "8510070",
 "8511089",
@@ -51979,7 +51982,6 @@
 "8312364",
 "8315981",
 "8316018",
-"8319126",
 "8319365",
 "8319490",
 "8319517",
