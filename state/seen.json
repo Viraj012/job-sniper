@@ -828,7 +828,8 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 154
+"JPMorgan Chase": 155,
+"Ro": 1
 },
 "_hn_boards": [
 [
@@ -21055,21 +21056,21 @@
 "Lilac Solutions": 1,
 "Oracle": 1
 },
-"companies": 522,
+"companies": 521,
 "date": "2026-12-24",
 "errors": {
 "Atom Computing": 1,
 "Gopuff": 2,
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 131,
+"JPMorgan Chase": 132,
 "Microsoft": 4,
 "Palona AI": 3,
-"Ro": 1,
+"Ro": 2,
 "Zoox": 1
 },
-"runs": 131,
-"scanned": 39824,
+"runs": 132,
+"scanned": 39775,
 "sections": {
 "aggregator": 1,
 "big_tech": 2
@@ -68235,7 +68236,8 @@
 "5494397008",
 "5507834008",
 "5507848008",
-"5513586008"
+"5513586008",
+"5515597008"
 ],
 "startup:Strava": [
 "0a5d4116-f6af-4c2b-887f-dd5f9e82e8ac",
@@ -68272,6 +68274,7 @@
 "startup:Stream (via HN)": [
 "82b37457-3d54-4f7a-8a0e-ae52c0b67362",
 "950ba8ae-b3c5-4a24-ab0d-756c9012a731",
+"9bde3774-43be-4d55-9b97-83ec6a4d9aaa",
 "a66f6ae6-ca44-45b0-a161-cf2ae459e7a0",
 "b5dda067-19de-4d6e-b543-0d7de19adde4",
 "e7bdd2b3-74df-476b-95ad-3f7678b9f820"
@@ -68885,6 +68888,7 @@
 "5326800007",
 "5327994007",
 "5328011007",
+"5328566007",
 "5328900007"
 ],
 "startup:Tera AI": [
