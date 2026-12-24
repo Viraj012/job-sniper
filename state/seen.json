@@ -828,8 +828,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Gopuff": 1,
-"JPMorgan Chase": 146
+"JPMorgan Chase": 147
 },
 "_hn_boards": [
 [
@@ -21055,21 +21054,21 @@
 "IBM": 1,
 "Lilac Solutions": 1
 },
-"companies": 521,
+"companies": 522,
 "date": "2026-12-24",
 "errors": {
 "Atom Computing": 1,
 "Gopuff": 2,
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 123,
+"JPMorgan Chase": 124,
 "Microsoft": 4,
 "Palona AI": 3,
 "Ro": 1,
 "Zoox": 1
 },
-"runs": 123,
-"scanned": 39069,
+"runs": 124,
+"scanned": 39828,
 "sections": {
 "aggregator": 1,
 "big_tech": 1
@@ -65516,7 +65515,6 @@
 "1cb330ec-16ff-4452-8332-113ac5fa3a67",
 "75141699-0666-4baa-b03f-1f12d5708e05",
 "881f7a72-e377-412f-81c6-d5fa6ff19a97",
-"caee246f-bdee-4706-a3eb-1391e884d177",
 "e9a24262-275d-48a2-b8e3-83a8226e7e3e"
 ],
 "startup:Proxima Fusion (via HN)": [
