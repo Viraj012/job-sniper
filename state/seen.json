@@ -21101,8 +21101,8 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 237,
-"scanned": 39963,
+"runs": 238,
+"scanned": 39952,
 "sections": {
 "aggregator": 8,
 "big_tech": 23,
@@ -51270,8 +51270,11 @@
 "639835",
 "639836",
 "639837",
+"639840",
+"639843",
 "639844",
 "639845",
+"639846",
 "639871"
 ],
 "boston:Cambridge Mobile Telematics": [
