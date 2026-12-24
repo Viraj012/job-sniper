@@ -827,7 +827,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 63
+"JPMorgan Chase": 64
 },
 "_hn_boards": [
 [
@@ -21052,13 +21052,13 @@
 "date": "2026-12-24",
 "errors": {
 "Hugging Face": 2,
-"JPMorgan Chase": 40,
+"JPMorgan Chase": 41,
 "Microsoft": 2,
 "Palona AI": 2,
 "Zoox": 1
 },
-"runs": 40,
-"scanned": 39852,
+"runs": 41,
+"scanned": 39851,
 "sections": {}
 },
 "_week": {
@@ -38459,7 +38459,6 @@
 "8418808",
 "8418896",
 "8418985",
-"8419310",
 "8419313",
 "8419377",
 "8428072",
@@ -56597,7 +56596,6 @@
 "2344ae13-045c-4513-ad01-94189029c46e",
 "24aecf2b-0948-4fd0-94d2-1cb9875a59cd",
 "24c7c129-0bb0-461e-9421-87c200b26e4b",
-"26b657ca-20f4-474a-b832-c567de9fef5a",
 "27ef5c5a-d73d-4320-9ab4-bd86044ff9a3",
 "282e3dc0-77fb-4616-86a0-32038439f3a8",
 "298a4b50-3d69-41f4-98e0-1d8dcdb0ffa2",
