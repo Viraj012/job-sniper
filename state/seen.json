@@ -158,6 +158,7 @@
 "chimesoftwareengineermembershipexperience",
 "ciscodatabasereliabilityengineerelasticsearchopensearch",
 "ciscosdksoftwareengineer",
+"ciscosecurityengineer",
 "ciscosoftwareengineer",
 "ciscosoftwareengineeringtechnicalleader",
 "ciscosoftwareengineeringtechnicalleaderaicanvas",
@@ -829,13 +830,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 74,
-"Groq": 74,
-"JPMorgan Chase": 249,
-"Obin AI": 74,
-"Retool": 74,
-"Ultra": 74,
-"Unsiloed AI": 74
+"BackOps AI": 75,
+"Groq": 75,
+"JPMorgan Chase": 250,
+"Obin AI": 75,
+"Retool": 75,
+"Ultra": 75,
+"Unsiloed AI": 75
 },
 "_hn_boards": [
 [
@@ -21060,6 +21061,7 @@
 "_stats": {
 "alerts": {
 "Amazon": 2,
+"Cisco": 1,
 "Derex Technologies": 1,
 "Gainwell Technologies": 1,
 "IBM": 1,
@@ -21070,28 +21072,28 @@
 "date": "2026-12-24",
 "errors": {
 "Atom Computing": 2,
-"BackOps AI": 75,
+"BackOps AI": 76,
 "Gopuff": 2,
-"Groq": 75,
+"Groq": 76,
 "Hugging Face": 6,
 "Included Health": 1,
-"JPMorgan Chase": 226,
+"JPMorgan Chase": 227,
 "Microsoft": 9,
-"Obin AI": 75,
+"Obin AI": 76,
 "Palona AI": 6,
 "Provectus": 1,
-"Retool": 75,
+"Retool": 76,
 "Ro": 2,
 "Simplify New Grad": 1,
-"Ultra": 75,
-"Unsiloed AI": 75,
+"Ultra": 76,
+"Unsiloed AI": 76,
 "Zoox": 1
 },
-"runs": 226,
-"scanned": 39690,
+"runs": 227,
+"scanned": 39693,
 "sections": {
 "aggregator": 4,
-"big_tech": 3
+"big_tech": 4
 }
 },
 "_week": {
@@ -21109,7 +21111,7 @@
 "CHS": 1,
 "Catholic Charities Brooklyn and Queens": 1,
 "Chime": 1,
-"Cisco": 4,
+"Cisco": 5,
 "Cognitiv": 1,
 "Consumer Direct Care Network": 1,
 "Databricks": 1,
@@ -21255,6 +21257,7 @@
 "chs:3-4939-9fde-e6eeb4302d9a",
 "cisco:2024745",
 "cisco:2030728",
+"cisco:2032901",
 "cognitiv:7-4778-87fd-0e91c41303a1",
 "consumerdirect:a-4ce0-96bb-cba68396ff4b",
 "databricks:8975456002",
@@ -21296,10 +21299,10 @@
 ],
 "sections": {
 "aggregator": 50,
-"big_tech": 55,
+"big_tech": 56,
 "startup": 8
 },
-"skill_jobs": 74,
+"skill_jobs": 75,
 "skills": {
 ".NET": 1,
 "AWS": 20,
@@ -21331,15 +21334,15 @@
 "Observability": 19,
 "PostgreSQL": 2,
 "PyTorch": 4,
-"Python": 30,
-"REST APIs": 5,
+"Python": 31,
+"REST APIs": 6,
 "React": 4,
 "Redis": 1,
 "Ruby": 2,
 "Rust": 3,
-"SQL": 13,
+"SQL": 14,
 "Scala": 1,
-"Security": 23,
+"Security": 24,
 "Snowflake": 7,
 "Spark": 2,
 "Spring": 2,
@@ -21347,7 +21350,7 @@
 "System design": 18,
 "TensorFlow": 1,
 "Terraform": 6,
-"Testing": 3,
+"Testing": 4,
 "TypeScript": 5
 },
 "start": "Dec 21",
@@ -30252,6 +30255,7 @@
 "2032856",
 "2032862",
 "2032863",
+"2032901",
 "2032910",
 "2032917",
 "2032968",
