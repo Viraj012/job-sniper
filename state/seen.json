@@ -825,7 +825,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21083,7 +21085,7 @@
 "Western Digital": 1,
 "neurohire.ai": 1
 },
-"companies": 525,
+"companies": 524,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21095,7 +21097,7 @@
 "IBM": 2,
 "Included Health": 1,
 "Lyra Health": 2,
-"Microsoft": 15,
+"Microsoft": 16,
 "Multiply Labs": 1,
 "Nvidia": 2,
 "Palantir": 1,
@@ -21105,8 +21107,8 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 251,
-"scanned": 39963,
+"runs": 252,
+"scanned": 39932,
 "sections": {
 "aggregator": 8,
 "big_tech": 25,
