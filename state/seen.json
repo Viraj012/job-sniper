@@ -826,7 +826,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Oracle": 1
+"Microsoft": 1
 },
 "_hn_boards": [
 [
@@ -21097,7 +21097,7 @@
 "IBM": 2,
 "Included Health": 1,
 "Lyra Health": 2,
-"Microsoft": 16,
+"Microsoft": 17,
 "Multiply Labs": 1,
 "Nvidia": 2,
 "Oracle": 1,
@@ -21108,8 +21108,8 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 258,
-"scanned": 39861,
+"runs": 259,
+"scanned": 39929,
 "sections": {
 "aggregator": 8,
 "big_tech": 25,
@@ -58350,7 +58350,7 @@
 "47715fdf-5b70-45f5-9f69-431ac868ee5c",
 "494546ec-de37-46a2-b450-692c23b7b0c8",
 "4cd00190-49b5-44a5-b457-e3f4e3d1c2e8",
-"4e770111-c9c1-457d-8530-c3dd28971b3a",
+"5107e1a7-043d-4fa9-820e-84cfa9223a0b",
 "5726311f-4db2-4c95-8628-d9c8f0f9639d",
 "57f67bcc-7913-4ecd-8224-40e560163202",
 "5b2f6036-54ee-4900-942c-bf2e973c455d",
