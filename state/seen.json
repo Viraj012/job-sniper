@@ -828,7 +828,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 153
+"JPMorgan Chase": 154
 },
 "_hn_boards": [
 [
@@ -21062,14 +21062,14 @@
 "Gopuff": 2,
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 130,
+"JPMorgan Chase": 131,
 "Microsoft": 4,
 "Palona AI": 3,
 "Ro": 1,
 "Zoox": 1
 },
-"runs": 130,
-"scanned": 39827,
+"runs": 131,
+"scanned": 39824,
 "sections": {
 "aggregator": 1,
 "big_tech": 2
@@ -29635,6 +29635,7 @@
 "/job/McLean-VA/Full-stack-Engineer-4_R1007831-1",
 "/job/McLean-VA/Full-stack-Engineer-5--Go--AWS-_R1006548",
 "/job/McLean-VA/Full-stack-Engineer-5--Nodejs-Go-Angularjs-_R1001628-1",
+"/job/McLean-VA/Full-stack-Engineer-5_R1002483-2",
 "/job/McLean-VA/Full-stack-Engineer-5_R1002484-1",
 "/job/McLean-VA/KippsDeSanto---Investment-Banking-Associate_R1007784-1",
 "/job/McLean-VA/Machine-Learning-Engineer-4--Risk-Tech-_R1007117",
@@ -39779,7 +39780,6 @@
 "8232510",
 "8233063",
 "8241463",
-"8241543",
 "8245236",
 "8245246",
 "8245271",
@@ -39817,7 +39817,6 @@
 "8356762",
 "8359670",
 "8359727",
-"8375249",
 "8379628",
 "8379636",
 "8379641",
@@ -42580,7 +42579,6 @@
 "8411459",
 "8415394",
 "8419125",
-"8420410",
 "8429427",
 "8429777",
 "8433827",
