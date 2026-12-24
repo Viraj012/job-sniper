@@ -827,7 +827,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 9
+"JPMorgan Chase": 10
 },
 "_hn_boards": [
 [
@@ -21099,7 +21099,7 @@
 "Hugging Face": 13,
 "IBM": 2,
 "Included Health": 1,
-"JPMorgan Chase": 9,
+"JPMorgan Chase": 10,
 "Lyra Health": 2,
 "Microsoft": 17,
 "Multiply Labs": 1,
@@ -21112,7 +21112,7 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 279,
+"runs": 280,
 "scanned": 39863,
 "sections": {
 "aggregator": 10,
@@ -42714,6 +42714,7 @@
 "/job/India---Gurgaon/Named-Account-Executive---Realestate---Healthcare_JR371841-1",
 "/job/India---Gurgaon/Territory-Account-Executive---Travel--Transportation---Hospitality_JR371844",
 "/job/India---Hyderabad/Customer-Success-Manager--Mulesoft-exp-mandatory_JR351592",
+"/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
 "/job/India---Hyderabad/Salesforce-Project-Manager_JR373440-1",
 "/job/India---Hyderabad/Senior-Salesforce-Developer--SMTS_JR373781",
 "/job/India---Hyderabad/Senior-Salesforce-Project-Manager--Salesforce-Implementation-Experience-Mandatory-_JR355896",
@@ -57718,7 +57719,8 @@
 ],
 "startup:Curium": [
 "51b0bdd3-6252-4530-bf7c-56d9267b211d",
-"8f89cc2d-526c-4dde-86f3-1abcd32b8750"
+"8f89cc2d-526c-4dde-86f3-1abcd32b8750",
+"e394f024-5f75-4981-b0f7-5a32d65982ac"
 ],
 "startup:Cylake": [
 "0129b328-c634-4c4f-8d00-a8c20e532047",
