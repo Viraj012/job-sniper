@@ -827,7 +827,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 132
+"JPMorgan Chase": 133
 },
 "_hn_boards": [
 [
@@ -20506,7 +20506,9 @@
 },
 "_reminders": {
 "date": "2026-12-24",
-"sent": []
+"sent": [
+9
+]
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21050,21 +21052,21 @@
 "alerts": {
 "Lilac Solutions": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-24",
 "errors": {
 "Atom Computing": 1,
 "Gopuff": 1,
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 109,
+"JPMorgan Chase": 110,
 "Microsoft": 3,
 "Palona AI": 3,
 "Ro": 1,
 "Zoox": 1
 },
-"runs": 109,
-"scanned": 39845,
+"runs": 110,
+"scanned": 39819,
 "sections": {
 "aggregator": 1
 }
@@ -31943,7 +31945,6 @@
 "8783420002",
 "8783421002",
 "8784103002",
-"8785041002",
 "8785045002",
 "8785055002",
 "8787352002",
@@ -31956,13 +31957,11 @@
 "8798217002",
 "8801844002",
 "8802708002",
-"8805655002",
 "8807797002",
 "8811265002",
 "8811713002",
 "8811715002",
 "8813191002",
-"8813844002",
 "8815669002",
 "8816437002",
 "8816440002",
@@ -32001,7 +32000,6 @@
 "8849858002",
 "8849932002",
 "8854693002",
-"8855171002",
 "8855879002",
 "8857696002",
 "8859538002",
@@ -32151,7 +32149,6 @@
 "8929384002",
 "8929492002",
 "8929498002",
-"8929593002",
 "8929603002",
 "8929894002",
 "8930374002",
