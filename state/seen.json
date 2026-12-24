@@ -827,7 +827,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 5
+"JPMorgan Chase": 6
 },
 "_hn_boards": [
 [
@@ -21099,7 +21099,7 @@
 "Hugging Face": 13,
 "IBM": 2,
 "Included Health": 1,
-"JPMorgan Chase": 5,
+"JPMorgan Chase": 6,
 "Lyra Health": 2,
 "Microsoft": 17,
 "Multiply Labs": 1,
@@ -21112,8 +21112,8 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 275,
-"scanned": 39862,
+"runs": 276,
+"scanned": 39861,
 "sections": {
 "aggregator": 10,
 "big_tech": 25,
@@ -37548,7 +37548,6 @@
 "8817974002",
 "8831430002",
 "8843341002",
-"8852959002",
 "8853037002",
 "8856440002",
 "8856443002",
