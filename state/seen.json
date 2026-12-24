@@ -827,7 +827,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 114
+"JPMorgan Chase": 115
 },
 "_hn_boards": [
 [
@@ -21056,14 +21056,14 @@
 "Atom Computing": 1,
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 91,
+"JPMorgan Chase": 92,
 "Microsoft": 3,
 "Palona AI": 3,
 "Ro": 1,
 "Zoox": 1
 },
-"runs": 91,
-"scanned": 39850,
+"runs": 92,
+"scanned": 39851,
 "sections": {
 "aggregator": 1
 }
@@ -39078,6 +39078,7 @@
 "JR2029580",
 "JR2029767",
 "JR2029769",
+"JR2029837",
 "JR2029980",
 "JR2030035",
 "JR2030110",
