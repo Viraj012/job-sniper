@@ -1339,6 +1339,11 @@ def main():
             jobs, ats = fetch_source(src, state)
             return src, jobs, ats, None
         except Exception as e:  # noqa: BLE001
+            msg = str(e)
+            if "Expecting value" in msg or "JSONDecodeError" in type(e).__name__:
+                e = RuntimeError("the job site returned a web page instead of job data (usually an outage on their side)")
+            elif msg.startswith(("502", "503", "504")) or " 503 " in msg or "Service Unavailable" in msg:
+                e = RuntimeError(f"the job site is down right now ({msg.split(' for url')[0]})")
             return src, [], None, e
 
     # 1) Official company sites first, in parallel
