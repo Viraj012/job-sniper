@@ -243,6 +243,7 @@
 "ibmagenticaiengineer",
 "ibmapplicationdevelopersapabaphana",
 "ibmentrylevelsoftwareengineer2027",
+"ibmsalesforcedeveloper",
 "imctradingoperationsengineer",
 "jpmorganchaseappliedaimlpythoncloudsoftwareengineerii",
 "jpmorganchasesoftwareengineeriiobservabilityengineer",
@@ -827,7 +828,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 142
+"JPMorgan Chase": 143
 },
 "_hn_boards": [
 [
@@ -21050,6 +21051,7 @@
 },
 "_stats": {
 "alerts": {
+"IBM": 1,
 "Lilac Solutions": 1
 },
 "companies": 522,
@@ -21059,16 +21061,17 @@
 "Gopuff": 1,
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 119,
+"JPMorgan Chase": 120,
 "Microsoft": 3,
 "Palona AI": 3,
 "Ro": 1,
 "Zoox": 1
 },
-"runs": 119,
-"scanned": 39825,
+"runs": 120,
+"scanned": 39824,
 "sections": {
-"aggregator": 1
+"aggregator": 1,
+"big_tech": 1
 }
 },
 "_week": {
@@ -21099,7 +21102,7 @@
 "Harvey": 1,
 "Highmark Health": 1,
 "Honeywell Aerospace": 1,
-"IBM": 3,
+"IBM": 4,
 "IMC Trading": 1,
 "IST Precision": 1,
 "IXOPAY": 1,
@@ -21240,6 +21243,7 @@
 "harvey:e-4090-ad34-746a7a49387d",
 "ibm:146407",
 "ibm:150971",
+"ibm:151008",
 "ibm:151012",
 "imctrading:5087344101",
 "istprecision:d-4142-a213-649f4035627b",
@@ -21265,10 +21269,10 @@
 ],
 "sections": {
 "aggregator": 47,
-"big_tech": 52,
+"big_tech": 53,
 "startup": 8
 },
-"skill_jobs": 68,
+"skill_jobs": 69,
 "skills": {
 ".NET": 1,
 "AWS": 19,
@@ -21287,7 +21291,7 @@
 "Go": 8,
 "GraphQL": 1,
 "Java": 14,
-"JavaScript": 11,
+"JavaScript": 12,
 "Kafka": 4,
 "Kubernetes": 8,
 "LLMs": 6,
@@ -35793,6 +35797,7 @@
 "150969",
 "150971",
 "150988",
+"151008",
 "151012"
 ],
 "big_tech:IMC Trading": [
@@ -36166,6 +36171,7 @@
 "8502452",
 "8505942",
 "8506949",
+"8508884",
 "8509699",
 "8510070",
 "8511089",
