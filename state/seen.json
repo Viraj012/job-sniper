@@ -827,7 +827,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 29
+"JPMorgan Chase": 30
 },
 "_hn_boards": [
 [
@@ -21051,9 +21051,9 @@
 "companies": 523,
 "date": "2026-12-24",
 "errors": {
-"JPMorgan Chase": 6
+"JPMorgan Chase": 7
 },
-"runs": 6,
+"runs": 7,
 "scanned": 39859,
 "sections": {}
 },
@@ -39031,6 +39031,7 @@
 "JR2023432",
 "JR2023962",
 "JR2024025",
+"JR2024331",
 "JR2024804",
 "JR2026648",
 "JR2026956",
@@ -42671,6 +42672,7 @@
 "/job/Italy---Milan/Solution-Engineer---Regrello_JR363123",
 "/job/Japan---Fukuoka/Account-Executive--GRB-Sales--Fukuoka-_JR329547",
 "/job/Japan---Tokyo---Remote/Technical-Architect---MuleSoft_JR373209",
+"/job/Japan---Tokyo/Engagement-Manager---Manufacturing_JR371716-1",
 "/job/Japan---Tokyo/Industry-Advisor_JR373434",
 "/job/Japan---Tokyo/Senior-Employee-Recruiter_JR372327",
 "/job/Mexico---Mexico-City/Cloud-Account-Executive_JR371420",
