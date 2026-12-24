@@ -827,7 +827,8 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 126
+"Gopuff": 1,
+"JPMorgan Chase": 127
 },
 "_hn_boards": [
 [
@@ -21050,20 +21051,21 @@
 "alerts": {
 "Lilac Solutions": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-24",
 "errors": {
 "Atom Computing": 1,
+"Gopuff": 1,
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 103,
+"JPMorgan Chase": 104,
 "Microsoft": 3,
 "Palona AI": 3,
 "Ro": 1,
 "Zoox": 1
 },
-"runs": 103,
-"scanned": 39846,
+"runs": 104,
+"scanned": 39086,
 "sections": {
 "aggregator": 1
 }
@@ -29593,6 +29595,7 @@
 "/job/Bangalore-In/Accounting--Audit-and-Tax-Manager_R247703",
 "/job/Bangalore-In/Director---HR-Operations-and-Risk_R249605",
 "/job/Cambridge-MA/Full-Stack-Engineer-4--Python--React--AWS-_R1003263",
+"/job/Cambridge-MA/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004243-1",
 "/job/Chicago-IL/Assistant-Relationship-Manager_R1008152-2",
 "/job/Chicago-IL/Inside-Sales-Manager_R1008154-1",
 "/job/Chicago-IL/Relationship-Manager_R1008153-1",
@@ -34320,7 +34323,6 @@
 "8920912002",
 "8921380002",
 "8921443002",
-"8922013002",
 "8922427002",
 "8922693002",
 "8922862002",
@@ -34577,10 +34579,10 @@
 "4730286006",
 "4730288006",
 "4730840006",
-"4732213006",
 "4732440006",
 "4733618006",
 "4734736006",
+"4737629006",
 "4738126006"
 ],
 "big_tech:Gopuff": [
@@ -47695,7 +47697,6 @@
 "8110261",
 "8110416",
 "8112043",
-"8112448",
 "8114397",
 "8118929",
 "8119498",
