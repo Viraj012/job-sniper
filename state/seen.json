@@ -827,7 +827,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 104
+"JPMorgan Chase": 105
 },
 "_hn_boards": [
 [
@@ -21056,14 +21056,14 @@
 "Atom Computing": 1,
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 81,
+"JPMorgan Chase": 82,
 "Microsoft": 2,
 "Palona AI": 2,
 "Ro": 1,
 "Zoox": 1
 },
-"runs": 81,
-"scanned": 39853,
+"runs": 82,
+"scanned": 39852,
 "sections": {
 "aggregator": 1
 }
@@ -32639,7 +32639,6 @@
 "8473578",
 "8474694",
 "8484543",
-"8484550",
 "8484994",
 "8485455",
 "8485523",
@@ -42715,6 +42714,7 @@
 "/job/Mexico---Mexico-City/Software-Engineer---Junior---SSR---Automation---Reliability_JR364275",
 "/job/Mexico---Mexico-City/Software-Engineer-Junior---Automation---Reliability_JR364628",
 "/job/Mexico---Mexico-City/Success-Architect_JR371364-1",
+"/job/Netherlands---Amsterdam/Enterprise-Account-Executive---Mulesoft---Amsterdam_JR373465",
 "/job/Netherlands---Amsterdam/Enterprise-Service-Cloud-Account-Executive---Public-Sector--ITSM---HR-_JR370047",
 "/job/New-York---New-York/Enterprise-Account-Executive---Listen-Labs_JR373810",
 "/job/New-York---New-York/Industry-Security-Executive--Financial-Services--Office-of-the-CISO_JR372429",
