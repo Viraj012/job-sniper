@@ -827,7 +827,9 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 97
+"Atom Computing": 1,
+"JPMorgan Chase": 98,
+"Ro": 1
 },
 "_hn_boards": [
 [
@@ -21050,18 +21052,20 @@
 "alerts": {
 "Lilac Solutions": 1
 },
-"companies": 523,
+"companies": 521,
 "date": "2026-12-24",
 "errors": {
+"Atom Computing": 1,
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 74,
+"JPMorgan Chase": 75,
 "Microsoft": 2,
 "Palona AI": 2,
+"Ro": 1,
 "Zoox": 1
 },
-"runs": 74,
-"scanned": 39853,
+"runs": 75,
+"scanned": 39744,
 "sections": {
 "aggregator": 1
 }
@@ -22576,6 +22580,7 @@
 "afeb94cf-496d-4745-9e0c-1de13cc40b03",
 "b007b90e-0724-41c0-b320-e77f85ae3baa",
 "b00fa69c-9498-4085-8fff-51ea26c09f35",
+"b0151780-3626-4e59-8346-81bd39748cda",
 "b016d09f-fc02-4100-8d49-a3f02020ed71",
 "b027e384-ef72-4db9-8ff3-c63ea36f4583",
 "b059b2c4-f2e1-4658-a9f6-bb084462f46f",
@@ -34464,6 +34469,7 @@
 "8995507002",
 "8995512002",
 "8995871002",
+"8998729002",
 "8998998002"
 ],
 "big_tech:Goldman Sachs": [
@@ -43039,7 +43045,6 @@
 "8433297",
 "8433321",
 "8433469",
-"8433718",
 "8435201",
 "8435457",
 "8438511",
