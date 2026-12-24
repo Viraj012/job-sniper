@@ -823,9 +823,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 2
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21083,7 +21081,7 @@
 "Western Digital": 1,
 "neurohire.ai": 1
 },
-"companies": 524,
+"companies": 525,
 "date": "2026-12-23",
 "errors": {
 "Apple": 1,
@@ -21105,8 +21103,8 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 240,
-"scanned": 39939,
+"runs": 241,
+"scanned": 39967,
 "sections": {
 "aggregator": 8,
 "big_tech": 23,
@@ -38070,6 +38068,7 @@
 "200057044",
 "200059223",
 "200060075",
+"200063138",
 "200065296",
 "200066503",
 "200066855",
@@ -55625,7 +55624,6 @@
 "e5ea31d5-a61f-4b91-957b-b2ddb1454bfb",
 "e71e97a8-6367-4050-b6a9-42ce62ec78f1",
 "e84d10d4-239e-4024-9ef3-e9a38c452c75",
-"e9febea6-ad9f-4136-b4f2-060ef7bb2323",
 "ed8ab178-e7a4-4524-8714-7ef55d574c7d",
 "ee81ef97-b9b6-480c-ab01-4952150b264e",
 "f160637f-b6bf-4f69-a8bd-862a3a3a8b0d",
@@ -56432,7 +56430,6 @@
 "4729377006",
 "4729544006",
 "4730616006",
-"4730756006",
 "4730875006",
 "4730876006",
 "4730968006",
