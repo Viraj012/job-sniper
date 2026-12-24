@@ -827,7 +827,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 60
+"JPMorgan Chase": 61
 },
 "_hn_boards": [
 [
@@ -21052,13 +21052,13 @@
 "date": "2026-12-24",
 "errors": {
 "Hugging Face": 2,
-"JPMorgan Chase": 37,
+"JPMorgan Chase": 38,
 "Microsoft": 2,
 "Palona AI": 2,
 "Zoox": 1
 },
-"runs": 37,
-"scanned": 39854,
+"runs": 38,
+"scanned": 39853,
 "sections": {}
 },
 "_week": {
@@ -33634,6 +33634,7 @@
 "/job/UK---London/Software-Development-Engineer-III_R-110900",
 "/job/UK---London/Software-Development-Engineer-II_R-111232",
 "/job/USA---California---San-Jose/Lead-Product-Designer---Personalization---AI-Experiences_R-110486-1",
+"/job/USA---California---San-Jose/Principal-Product-Manager--Comms---Intelligence_R-110450",
 "/job/USA---California---San-Jose/Senior-EA_R-112126-2",
 "/job/USA---California---San-Jose/Senior-Product-Manager--Communications-Intelligence_R-111881",
 "/job/USA---California---West-Hollywood/Account-Manager-I_R-111831",
@@ -33657,6 +33658,7 @@
 "/job/Washington---Seattle-Campus/People-Systems---Programs-Specialist--Employee-Relations_R-110832",
 "/job/Washington---Seattle-Campus/Performance-Marketing-Manager--Meta-Ads---Layla-AI_R-111610-1",
 "/job/Washington---Seattle-Campus/Principal-AI-Learning-Engineer_R-111296-1",
+"/job/Washington---Seattle-Campus/Principal-Platform-Solutions-Architect_R-111483-1",
 "/job/Washington---Seattle-Campus/Principal-Software-Development-Engineer---Business-to-Agent_R-106238-2",
 "/job/Washington---Seattle-Campus/Product-Designer-III---Supply_R-111935",
 "/job/Washington---Seattle-Campus/Product-Manager-III--AI-Builder-Experiences_R-111921",
@@ -33676,6 +33678,7 @@
 "/job/Washington---Seattle-Campus/Senior-Product-Manager--Advertising-Measurement_R-111489",
 "/job/Washington---Seattle-Campus/Senior-Product-Marketing-Manager_R-111692-1",
 "/job/Washington---Seattle-Campus/Senior-Product-Marketing-Manager_R-111886-1",
+"/job/Washington---Seattle-Campus/Senior-Product-Strategy-Manager_R-111452",
 "/job/Washington---Seattle-Campus/Senior-Program-Manager--Product-Delivery_R-111733-1",
 "/job/Washington---Seattle-Campus/Senior-Sales-Planning-Manager--Advertising_R-111992",
 "/job/Washington---Seattle-Campus/Senior-Software-Development-Engineer_R-111084-1",
@@ -56429,7 +56432,6 @@
 "4732633006",
 "4732705006",
 "4732715006",
-"4732963006",
 "4733284006",
 "4733549006",
 "4733720006",
