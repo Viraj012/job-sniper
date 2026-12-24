@@ -829,13 +829,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 38,
-"Groq": 38,
-"JPMorgan Chase": 213,
-"Obin AI": 38,
-"Retool": 38,
-"Ultra": 38,
-"Unsiloed AI": 38
+"BackOps AI": 39,
+"Groq": 39,
+"JPMorgan Chase": 214,
+"Obin AI": 39,
+"Retool": 39,
+"Ultra": 39,
+"Unsiloed AI": 39
 },
 "_hn_boards": [
 [
@@ -21060,6 +21060,7 @@
 "_stats": {
 "alerts": {
 "Amazon": 2,
+"Derex Technologies": 1,
 "Gainwell Technologies": 1,
 "IBM": 1,
 "Lilac Solutions": 1,
@@ -21069,26 +21070,26 @@
 "date": "2026-12-24",
 "errors": {
 "Atom Computing": 1,
-"BackOps AI": 39,
+"BackOps AI": 40,
 "Gopuff": 2,
-"Groq": 39,
+"Groq": 40,
 "Hugging Face": 6,
 "Included Health": 1,
-"JPMorgan Chase": 190,
+"JPMorgan Chase": 191,
 "Microsoft": 7,
-"Obin AI": 39,
+"Obin AI": 40,
 "Palona AI": 6,
 "Provectus": 1,
-"Retool": 39,
+"Retool": 40,
 "Ro": 2,
-"Ultra": 39,
-"Unsiloed AI": 39,
+"Ultra": 40,
+"Unsiloed AI": 40,
 "Zoox": 1
 },
-"runs": 190,
-"scanned": 39702,
+"runs": 191,
+"scanned": 39704,
 "sections": {
-"aggregator": 3,
+"aggregator": 4,
 "big_tech": 3
 }
 },
@@ -21111,6 +21112,7 @@
 "Cognitiv": 1,
 "Consumer Direct Care Network": 1,
 "Databricks": 1,
+"Derex Technologies": 1,
 "Early Warning": 1,
 "Emerson Electric": 1,
 "Fortinet": 1,
@@ -21255,6 +21257,7 @@
 "cognitiv:7-4778-87fd-0e91c41303a1",
 "consumerdirect:a-4ce0-96bb-cba68396ff4b",
 "databricks:8975456002",
+"derextechnolog:e-4db2-bf00-bf515d122b99",
 "emersonelectri:e-421c-8438-3b28aa656aa6",
 "gainwelltechno:6-40b0-8e14-39d18fd989ca",
 "gitlab:8998998002",
@@ -21291,17 +21294,17 @@
 "westerndigital:744000168792269"
 ],
 "sections": {
-"aggregator": 49,
+"aggregator": 50,
 "big_tech": 55,
 "startup": 8
 },
-"skill_jobs": 73,
+"skill_jobs": 74,
 "skills": {
 ".NET": 1,
 "AWS": 20,
 "Airflow": 1,
 "Azure": 11,
-"C#": 9,
+"C#": 10,
 "C++": 12,
 "CI/CD": 12,
 "Concurrency": 7,
@@ -21343,7 +21346,7 @@
 "System design": 18,
 "TensorFlow": 1,
 "Terraform": 6,
-"Testing": 2,
+"Testing": 3,
 "TypeScript": 5
 },
 "start": "Dec 21",
@@ -22465,6 +22468,7 @@
 "9b2f86a1-f316-46c9-a13f-5878390ee0e0",
 "9b3d2be7-1291-4e46-8d88-5212363141cd",
 "9b996926-5344-404a-97c9-7a070220ed40",
+"9bb6de6a-b21e-4db2-bf00-bf515d122b99",
 "9bc9d1a9-759f-43c7-ac8f-311f7220b7e7",
 "9bd9bb46-2f64-4736-aa7a-2b2095c05d99",
 "9bdd8995-6afb-43bb-bb7a-b461fddace53",
@@ -40641,6 +40645,7 @@
 "8510405",
 "8510407",
 "8510409",
+"8510413",
 "8510415",
 "8510417",
 "8510427",
