@@ -827,7 +827,9 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 12
+"Apple": 1,
+"Atom Computing": 1,
+"JPMorgan Chase": 13
 },
 "_hn_boards": [
 [
@@ -21088,18 +21090,18 @@
 "Western Digital": 1,
 "neurohire.ai": 1
 },
-"companies": 524,
+"companies": 522,
 "date": "2026-12-23",
 "errors": {
-"Apple": 1,
+"Apple": 2,
 "Arize": 1,
 "Atlassian": 1,
-"Atom Computing": 1,
+"Atom Computing": 2,
 "Duranta": 2,
 "Hugging Face": 13,
 "IBM": 2,
 "Included Health": 1,
-"JPMorgan Chase": 12,
+"JPMorgan Chase": 13,
 "Lyra Health": 2,
 "Microsoft": 17,
 "Multiply Labs": 1,
@@ -21112,8 +21114,8 @@
 "Wealthfront": 1,
 "Zoox": 1
 },
-"runs": 282,
-"scanned": 39865,
+"runs": 283,
+"scanned": 39767,
 "sections": {
 "aggregator": 10,
 "big_tech": 25,
