@@ -828,8 +828,8 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 145,
-"Microsoft": 1
+"Gopuff": 1,
+"JPMorgan Chase": 146
 },
 "_hn_boards": [
 [
@@ -21059,17 +21059,17 @@
 "date": "2026-12-24",
 "errors": {
 "Atom Computing": 1,
-"Gopuff": 1,
+"Gopuff": 2,
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 122,
+"JPMorgan Chase": 123,
 "Microsoft": 4,
 "Palona AI": 3,
 "Ro": 1,
 "Zoox": 1
 },
-"runs": 122,
-"scanned": 39799,
+"runs": 123,
+"scanned": 39069,
 "sections": {
 "aggregator": 1,
 "big_tech": 1
@@ -43040,9 +43040,6 @@
 "8415782",
 "8417005",
 "8417008",
-"8417295",
-"8417297",
-"8417306",
 "8417333",
 "8417647",
 "8429141",
@@ -50539,6 +50536,7 @@
 "8457477",
 "8470090",
 "8495222",
+"8496933",
 "8498208",
 "8502263",
 "8502443",
@@ -53138,6 +53136,7 @@
 "8506657",
 "8506659",
 "8506668",
+"8508589",
 "8509524",
 "8509668"
 ],
