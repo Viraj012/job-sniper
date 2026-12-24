@@ -828,13 +828,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 9,
-"Groq": 9,
-"JPMorgan Chase": 184,
-"Obin AI": 9,
-"Retool": 9,
-"Ultra": 9,
-"Unsiloed AI": 9
+"BackOps AI": 10,
+"Groq": 10,
+"JPMorgan Chase": 185,
+"Obin AI": 10,
+"Retool": 10,
+"Ultra": 10,
+"Unsiloed AI": 10
 },
 "_hn_boards": [
 [
@@ -21065,24 +21065,24 @@
 "date": "2026-12-24",
 "errors": {
 "Atom Computing": 1,
-"BackOps AI": 10,
+"BackOps AI": 11,
 "Gopuff": 2,
-"Groq": 10,
+"Groq": 11,
 "Hugging Face": 3,
 "Included Health": 1,
-"JPMorgan Chase": 161,
+"JPMorgan Chase": 162,
 "Microsoft": 5,
-"Obin AI": 10,
+"Obin AI": 11,
 "Palona AI": 3,
 "Provectus": 1,
-"Retool": 10,
+"Retool": 11,
 "Ro": 2,
-"Ultra": 10,
-"Unsiloed AI": 10,
+"Ultra": 11,
+"Unsiloed AI": 11,
 "Zoox": 1
 },
-"runs": 161,
-"scanned": 39698,
+"runs": 162,
+"scanned": 39695,
 "sections": {
 "aggregator": 1,
 "big_tech": 2
@@ -31957,7 +31957,6 @@
 "8762400002",
 "8766584002",
 "8768956002",
-"8771056002",
 "8779018002",
 "8779026002",
 "8780673002",
@@ -55636,7 +55635,6 @@
 "b1b5ab31-f90c-41f9-b9f2-13408b1c072b",
 "b5dd1c50-c91e-4917-bc8d-232c83eb2248",
 "b6ef1aed-8e71-4b31-9cfe-e95d793c8604",
-"b7fad264-bfe7-4d90-a8c7-493e7896c5c7",
 "b85e4b1d-6531-46b5-bc8a-238f3761a50e",
 "bb927ddf-d648-4c19-b230-9461d137b01a",
 "bbf1b1a9-c90e-438d-8e5c-2bac67cc8df0",
@@ -59166,7 +59164,6 @@
 "77131cd8-25ad-4e70-9f21-ba480a67bfe1",
 "98673631-17f7-48dc-ba35-dda9523d1719",
 "9ee2ccf5-5938-48a2-b4cb-8505cf1625cd",
-"a5257bfd-9e5c-44a9-af18-129443cabc13",
 "aeaeb027-b907-4de8-8819-32b8fc0f001d",
 "c230b1c9-6451-4e62-9943-68fe81e6fb75",
 "d2ad412f-979d-48ca-b453-76900b2aa5c5",
