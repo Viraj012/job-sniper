@@ -830,13 +830,14 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 250,
-"Groq": 250,
-"JPMorgan Chase": 425,
-"Obin AI": 250,
-"Retool": 250,
-"Ultra": 250,
-"Unsiloed AI": 250
+"BackOps AI": 251,
+"Groq": 251,
+"JPMorgan Chase": 426,
+"Obin AI": 251,
+"Retool": 251,
+"Simplify New Grad": 1,
+"Ultra": 251,
+"Unsiloed AI": 251
 },
 "_hn_boards": [
 [
@@ -20515,7 +20516,9 @@
 },
 "_reminders": {
 "date": "2026-12-25",
-"sent": []
+"sent": [
+9
+]
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21063,24 +21066,24 @@
 "Amazon": 1,
 "Anchorage Digital": 1,
 "Atlassian": 1,
-"BackOps AI": 110,
-"Groq": 110,
+"BackOps AI": 111,
+"Groq": 111,
 "Hugging Face": 2,
-"JPMorgan Chase": 110,
+"JPMorgan Chase": 111,
 "Microsoft": 3,
-"Obin AI": 110,
+"Obin AI": 111,
 "Palantir": 1,
 "Palona AI": 2,
 "Pigment": 1,
 "Provectus": 1,
-"Retool": 110,
-"Simplify New Grad": 1,
+"Retool": 111,
+"Simplify New Grad": 2,
 "SpeedyApply New Grad": 2,
-"Ultra": 110,
-"Unsiloed AI": 110
+"Ultra": 111,
+"Unsiloed AI": 111
 },
-"runs": 110,
-"scanned": 39662,
+"runs": 111,
+"scanned": 36627,
 "sections": {}
 },
 "_week": {
@@ -43110,7 +43113,6 @@
 "8414804",
 "8415782",
 "8417647",
-"8429141",
 "8429945",
 "8430045",
 "8430056",
