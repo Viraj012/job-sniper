@@ -830,13 +830,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 268,
-"Groq": 268,
-"JPMorgan Chase": 443,
-"Obin AI": 268,
-"Retool": 268,
-"Ultra": 268,
-"Unsiloed AI": 268
+"BackOps AI": 269,
+"Groq": 269,
+"JPMorgan Chase": 444,
+"Obin AI": 269,
+"Retool": 269,
+"Ultra": 269,
+"Unsiloed AI": 269
 },
 "_hn_boards": [
 [
@@ -21065,24 +21065,24 @@
 "Amazon": 1,
 "Anchorage Digital": 1,
 "Atlassian": 1,
-"BackOps AI": 128,
-"Groq": 128,
+"BackOps AI": 129,
+"Groq": 129,
 "Hugging Face": 3,
-"JPMorgan Chase": 128,
+"JPMorgan Chase": 129,
 "Microsoft": 4,
-"Obin AI": 128,
+"Obin AI": 129,
 "Palantir": 1,
 "Palona AI": 3,
 "Pigment": 1,
 "Provectus": 1,
-"Retool": 128,
+"Retool": 129,
 "Simplify New Grad": 2,
 "SpeedyApply New Grad": 2,
-"Ultra": 128,
-"Unsiloed AI": 128
+"Ultra": 129,
+"Unsiloed AI": 129
 },
-"runs": 128,
-"scanned": 39661,
+"runs": 129,
+"scanned": 39662,
 "sections": {}
 },
 "_week": {
@@ -43110,6 +43110,8 @@
 "8412863",
 "8414804",
 "8415782",
+"8417005",
+"8417008",
 "8417295",
 "8417297",
 "8417306",
@@ -43130,7 +43132,6 @@
 "8439071",
 "8439397",
 "8439709",
-"8443384",
 "8456052",
 "8456509",
 "8464987",
