@@ -830,13 +830,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 255,
-"Groq": 255,
-"JPMorgan Chase": 430,
-"Obin AI": 255,
-"Retool": 255,
-"Ultra": 255,
-"Unsiloed AI": 255
+"BackOps AI": 256,
+"Groq": 256,
+"JPMorgan Chase": 431,
+"Obin AI": 256,
+"Retool": 256,
+"Ultra": 256,
+"Unsiloed AI": 256
 },
 "_hn_boards": [
 [
@@ -21065,23 +21065,23 @@
 "Amazon": 1,
 "Anchorage Digital": 1,
 "Atlassian": 1,
-"BackOps AI": 115,
-"Groq": 115,
+"BackOps AI": 116,
+"Groq": 116,
 "Hugging Face": 2,
-"JPMorgan Chase": 115,
+"JPMorgan Chase": 116,
 "Microsoft": 3,
-"Obin AI": 115,
+"Obin AI": 116,
 "Palantir": 1,
 "Palona AI": 2,
 "Pigment": 1,
 "Provectus": 1,
-"Retool": 115,
+"Retool": 116,
 "Simplify New Grad": 2,
 "SpeedyApply New Grad": 2,
-"Ultra": 115,
-"Unsiloed AI": 115
+"Ultra": 116,
+"Unsiloed AI": 116
 },
-"runs": 115,
+"runs": 116,
 "scanned": 39661,
 "sections": {}
 },
