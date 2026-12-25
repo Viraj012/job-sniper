@@ -830,13 +830,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 80,
-"Groq": 80,
-"JPMorgan Chase": 255,
-"Obin AI": 80,
-"Retool": 80,
-"Ultra": 80,
-"Unsiloed AI": 80
+"BackOps AI": 81,
+"Groq": 81,
+"JPMorgan Chase": 256,
+"Obin AI": 81,
+"Retool": 81,
+"Ultra": 81,
+"Unsiloed AI": 81
 },
 "_hn_boards": [
 [
@@ -21062,6 +21062,7 @@
 "alerts": {
 "Amazon": 2,
 "Cisco": 1,
+"Decision Technologies": 1,
 "Derex Technologies": 1,
 "Gainwell Technologies": 1,
 "IBM": 1,
@@ -21072,27 +21073,27 @@
 "date": "2026-12-24",
 "errors": {
 "Atom Computing": 2,
-"BackOps AI": 81,
+"BackOps AI": 82,
 "Gopuff": 2,
-"Groq": 81,
+"Groq": 82,
 "Hugging Face": 7,
 "Included Health": 1,
-"JPMorgan Chase": 232,
+"JPMorgan Chase": 233,
 "Microsoft": 9,
-"Obin AI": 81,
+"Obin AI": 82,
 "Palona AI": 7,
 "Provectus": 1,
-"Retool": 81,
+"Retool": 82,
 "Ro": 2,
 "Simplify New Grad": 1,
-"Ultra": 81,
-"Unsiloed AI": 81,
+"Ultra": 82,
+"Unsiloed AI": 82,
 "Zoox": 1
 },
-"runs": 232,
-"scanned": 39691,
+"runs": 233,
+"scanned": 39694,
 "sections": {
-"aggregator": 4,
+"aggregator": 5,
 "big_tech": 4
 }
 },
@@ -21115,6 +21116,7 @@
 "Cognitiv": 1,
 "Consumer Direct Care Network": 1,
 "Databricks": 1,
+"Decision Technologies": 1,
 "Derex Technologies": 1,
 "Early Warning": 1,
 "Emerson Electric": 1,
@@ -21261,6 +21263,7 @@
 "cognitiv:7-4778-87fd-0e91c41303a1",
 "consumerdirect:a-4ce0-96bb-cba68396ff4b",
 "databricks:8975456002",
+"decisiontechno:a-4820-98b7-82469a8a1b19",
 "derextechnolog:e-4db2-bf00-bf515d122b99",
 "emersonelectri:e-421c-8438-3b28aa656aa6",
 "gainwelltechno:6-40b0-8e14-39d18fd989ca",
@@ -21298,11 +21301,11 @@
 "westerndigital:744000168792269"
 ],
 "sections": {
-"aggregator": 50,
+"aggregator": 51,
 "big_tech": 56,
 "startup": 8
 },
-"skill_jobs": 75,
+"skill_jobs": 76,
 "skills": {
 ".NET": 1,
 "AWS": 20,
@@ -21321,7 +21324,7 @@
 "Go": 9,
 "GraphQL": 1,
 "Java": 15,
-"JavaScript": 12,
+"JavaScript": 13,
 "Kafka": 4,
 "Kubernetes": 8,
 "LLMs": 8,
@@ -21959,6 +21962,7 @@
 "5066f273-1f89-45e0-9612-67bb58db2976",
 "50699bdf-eacb-419e-8a11-b9803c46092e",
 "507566ea-8c24-4b18-8be3-d7cb703e8c1d",
+"508b2abd-c90b-447f-8804-f3826e073ed2",
 "50d9a250-7c25-4fe5-861d-0c8ad7f9299a",
 "50e54046-7978-470b-a5b3-7f2786a8c4d4",
 "50e97511-4f52-43a6-985d-3fc9ce92d6bb",
@@ -22746,6 +22750,7 @@
 "bfd1c427-89d3-4f8c-bbf9-9989c11db135",
 "bffe4a66-1642-41af-985c-2ef4d0b2da75",
 "c02e9825-8b2c-416f-be37-b45081975537",
+"c09a7d6a-caaa-4820-98b7-82469a8a1b19",
 "c0c23aef-0693-4351-a30c-4e22e8ff165a",
 "c0db1ec2-4bd3-43f3-b7e2-c8a9d3bfab14",
 "c0ece36d-650e-4f45-8e6b-6fafb0c82afd",
@@ -22823,6 +22828,7 @@
 "ca8d4e99-7c1a-43f6-9730-cb0083351686",
 "ca93362f-f11c-4d3b-a867-f3c1417de4e6",
 "caf77277-3e8d-485a-96f4-3169239df38e",
+"cb14e7cf-055b-4eff-9e10-ec0e6f3ef684",
 "cb30cc9c-3523-4b53-a4d8-c04b5d929d76",
 "cb320029-a1ed-49fa-8e9b-a86b9b15208b",
 "cb485390-acac-4351-bbb4-60be1ca27578",
