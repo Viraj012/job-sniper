@@ -831,13 +831,14 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 329,
-"Groq": 329,
-"JPMorgan Chase": 504,
-"Obin AI": 329,
-"Retool": 329,
-"Ultra": 329,
-"Unsiloed AI": 329
+"BackOps AI": 330,
+"Groq": 330,
+"JPMorgan Chase": 505,
+"Microsoft": 1,
+"Obin AI": 330,
+"Retool": 330,
+"Ultra": 330,
+"Unsiloed AI": 330
 },
 "_hn_boards": [
 [
@@ -21074,35 +21075,35 @@
 "Ultium Cells": 1,
 "VSolvit": 3
 },
-"companies": 516,
+"companies": 515,
 "date": "2026-12-25",
 "errors": {
 "Amazon": 1,
 "Anchorage Digital": 1,
 "Atlassian": 1,
-"BackOps AI": 189,
+"BackOps AI": 190,
 "Commonwealth Fusion": 1,
 "DraftKings": 1,
-"Groq": 189,
+"Groq": 190,
 "Hugging Face": 5,
 "IBM": 1,
-"JPMorgan Chase": 189,
+"JPMorgan Chase": 190,
 "Lyra Health": 1,
-"Microsoft": 6,
-"Obin AI": 189,
+"Microsoft": 7,
+"Obin AI": 190,
 "Palantir": 1,
 "Palona AI": 5,
 "Pigment": 1,
 "Provectus": 2,
 "Qualcomm": 1,
-"Retool": 189,
+"Retool": 190,
 "Simplify New Grad": 3,
 "SpeedyApply New Grad": 4,
-"Ultra": 189,
-"Unsiloed AI": 189
+"Ultra": 190,
+"Unsiloed AI": 190
 },
-"runs": 189,
-"scanned": 39760,
+"runs": 190,
+"scanned": 39730,
 "sections": {
 "aggregator": 21,
 "startup": 1
