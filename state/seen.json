@@ -830,13 +830,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 89,
-"Groq": 89,
-"JPMorgan Chase": 264,
-"Obin AI": 89,
-"Retool": 89,
-"Ultra": 89,
-"Unsiloed AI": 89
+"BackOps AI": 90,
+"Groq": 90,
+"JPMorgan Chase": 265,
+"Obin AI": 90,
+"Retool": 90,
+"Ultra": 90,
+"Unsiloed AI": 90
 },
 "_hn_boards": [
 [
@@ -21074,25 +21074,25 @@
 "date": "2026-12-24",
 "errors": {
 "Atom Computing": 2,
-"BackOps AI": 90,
+"BackOps AI": 91,
 "Commonwealth Fusion": 1,
 "Gopuff": 2,
-"Groq": 90,
+"Groq": 91,
 "Hugging Face": 7,
 "Included Health": 1,
-"JPMorgan Chase": 241,
+"JPMorgan Chase": 242,
 "Microsoft": 9,
-"Obin AI": 90,
+"Obin AI": 91,
 "Palona AI": 7,
 "Provectus": 1,
-"Retool": 90,
+"Retool": 91,
 "Ro": 2,
 "Simplify New Grad": 1,
-"Ultra": 90,
-"Unsiloed AI": 90,
+"Ultra": 91,
+"Unsiloed AI": 91,
 "Zoox": 1
 },
-"runs": 241,
+"runs": 242,
 "scanned": 39696,
 "sections": {
 "aggregator": 6,
@@ -42798,6 +42798,7 @@
 "/job/Japan---Tokyo---Remote/Technical-Architect---MuleSoft_JR373209",
 "/job/Japan---Tokyo/Engagement-Manager---Manufacturing_JR371716-1",
 "/job/Japan---Tokyo/Industry-Advisor_JR373434",
+"/job/Japan---Tokyo/Policy-Senior-Lead_JR370467",
 "/job/Japan---Tokyo/Senior-Employee-Recruiter_JR372327",
 "/job/Mexico---Mexico-City/Cloud-Account-Executive_JR371420",
 "/job/Mexico---Mexico-City/Customer-Success-Manager_JR372522",
