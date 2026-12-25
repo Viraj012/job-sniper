@@ -702,6 +702,7 @@
 "redditsoftwareengineerads",
 "redditsoftwareengineerconsumerengineering",
 "redditsoftwareengineerinfrastructureengineering",
+"riveraiinfrastructureengineerhardware",
 "salesforceresearchscientistsalesforceairesearch",
 "salesforcesoftwareengineer",
 "salesforcesoftwareengineeringlmtsbackenddistributedsystems",
@@ -830,14 +831,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 280,
-"Groq": 280,
-"IBM": 1,
-"JPMorgan Chase": 455,
-"Obin AI": 280,
-"Retool": 280,
-"Ultra": 280,
-"Unsiloed AI": 280
+"BackOps AI": 281,
+"Groq": 281,
+"JPMorgan Chase": 456,
+"Obin AI": 281,
+"Retool": 281,
+"Ultra": 281,
+"Unsiloed AI": 281
 },
 "_hn_boards": [
 [
@@ -15709,7 +15709,7 @@
 0,
 0,
 0,
-0,
+1,
 0,
 0
 ],
@@ -15725,7 +15725,7 @@
 0,
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -21062,35 +21062,37 @@
 "alerts": {
 "IBM": 9,
 "PennEngineering": 1,
+"River AI": 1,
 "The Manitowoc Company": 1
 },
-"companies": 515,
+"companies": 516,
 "date": "2026-12-25",
 "errors": {
 "Amazon": 1,
 "Anchorage Digital": 1,
 "Atlassian": 1,
-"BackOps AI": 140,
-"Groq": 140,
+"BackOps AI": 141,
+"Groq": 141,
 "Hugging Face": 3,
 "IBM": 1,
-"JPMorgan Chase": 140,
+"JPMorgan Chase": 141,
 "Microsoft": 4,
-"Obin AI": 140,
+"Obin AI": 141,
 "Palantir": 1,
 "Palona AI": 3,
 "Pigment": 1,
 "Provectus": 2,
-"Retool": 140,
+"Retool": 141,
 "Simplify New Grad": 2,
 "SpeedyApply New Grad": 2,
-"Ultra": 140,
-"Unsiloed AI": 140
+"Ultra": 141,
+"Unsiloed AI": 141
 },
-"runs": 140,
-"scanned": 39606,
+"runs": 141,
+"scanned": 39707,
 "sections": {
-"aggregator": 11
+"aggregator": 11,
+"startup": 1
 }
 },
 "_week": {
@@ -21146,6 +21148,7 @@
 "Pinecone": 1,
 "Qualcomm": 1,
 "Raytheon": 1,
+"River AI": 1,
 "SEI": 1,
 "SQLI": 1,
 "Salesforce": 4,
@@ -21301,6 +21304,7 @@
 "oracle:355370",
 "oracle:355411",
 "pinecone:3-42d9-9554-a12dcb4ec992",
+"riverai:4568832009",
 "salesforce:e-AI-Research_JR365307-1",
 "salesforce:upport-Engineer_JR358037",
 "skyeton:a-4c7d-b1b9-55f9dd376d67",
@@ -21313,9 +21317,9 @@
 "sections": {
 "aggregator": 63,
 "big_tech": 56,
-"startup": 8
+"startup": 9
 },
-"skill_jobs": 87,
+"skill_jobs": 88,
 "skills": {
 ".NET": 1,
 "AWS": 20,
@@ -21323,7 +21327,7 @@
 "Azure": 11,
 "C#": 10,
 "C++": 12,
-"CI/CD": 12,
+"CI/CD": 13,
 "Concurrency": 7,
 "Databricks": 3,
 "Distributed systems": 13,
@@ -21338,13 +21342,13 @@
 "Kafka": 4,
 "Kubernetes": 8,
 "LLMs": 8,
-"Linux": 8,
+"Linux": 9,
 "MLOps": 1,
 "Machine learning": 16,
 "Microservices": 1,
 "MongoDB": 3,
 "NoSQL": 4,
-"Observability": 19,
+"Observability": 20,
 "PostgreSQL": 2,
 "PyTorch": 4,
 "Python": 31,
@@ -66452,7 +66456,8 @@
 "4475229009",
 "4480720009",
 "4480731009",
-"4483321009"
+"4483321009",
+"4568832009"
 ],
 "startup:Ro": [
 "0051c5e2-3ce3-48db-a6ca-3f06322d06c5",
