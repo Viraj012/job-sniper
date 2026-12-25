@@ -830,13 +830,14 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 140,
-"Groq": 140,
-"JPMorgan Chase": 315,
-"Obin AI": 140,
-"Retool": 140,
-"Ultra": 140,
-"Unsiloed AI": 140
+"BackOps AI": 141,
+"Groq": 141,
+"JPMorgan Chase": 316,
+"Obin AI": 141,
+"Retool": 141,
+"Simplify New Grad": 1,
+"Ultra": 141,
+"Unsiloed AI": 141
 },
 "_hn_boards": [
 [
@@ -1085,7 +1086,7 @@
 "United Risk"
 ]
 ],
-"_hn_boards_day": "2026-12-24",
+"_hn_boards_day": "2026-12-25",
 "_post_times": {
 "1Password": {
 "d": [
@@ -20514,11 +20515,8 @@
 }
 },
 "_reminders": {
-"date": "2026-12-24",
-"sent": [
-9,
-15
-]
+"date": "2026-12-25",
+"sent": []
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21059,47 +21057,22 @@
 "startup:dili": "{\"ats\": \"ashby\", \"category\": \"startup\", \"name\": \"dili\", \"slug\": \"dili\"}"
 },
 "_stats": {
-"alerts": {
-"Amazon": 2,
-"Cisco": 1,
-"Decision Technologies": 1,
-"Derex Technologies": 1,
-"Gainwell Technologies": 1,
-"IBM": 1,
-"Lilac Solutions": 1,
-"Oracle": 1,
-"Skyeton": 1
-},
+"alerts": {},
 "companies": 516,
-"date": "2026-12-24",
+"date": "2026-12-25",
 "errors": {
-"Atom Computing": 2,
-"BackOps AI": 141,
-"Commonwealth Fusion": 1,
-"DraftKings": 1,
-"Gopuff": 2,
-"Groq": 141,
-"Hugging Face": 11,
-"Included Health": 1,
-"JPMorgan Chase": 292,
-"Microsoft": 10,
-"Obin AI": 141,
-"Palona AI": 11,
-"Provectus": 1,
-"Retool": 141,
-"Ro": 2,
+"BackOps AI": 1,
+"Groq": 1,
+"JPMorgan Chase": 1,
+"Obin AI": 1,
+"Retool": 1,
 "Simplify New Grad": 1,
-"Ultra": 141,
-"Unsiloed AI": 141,
-"Zoox": 1
+"Ultra": 1,
+"Unsiloed AI": 1
 },
-"runs": 292,
-"scanned": 39689,
-"sections": {
-"aggregator": 6,
-"big_tech": 4
-},
-"sent": true
+"runs": 1,
+"scanned": 36652,
+"sections": {}
 },
 "_week": {
 "alerts": {
