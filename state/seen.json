@@ -830,13 +830,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 168,
-"Groq": 168,
-"JPMorgan Chase": 343,
-"Obin AI": 168,
-"Retool": 168,
-"Ultra": 168,
-"Unsiloed AI": 168
+"BackOps AI": 169,
+"Groq": 169,
+"JPMorgan Chase": 344,
+"Obin AI": 169,
+"Retool": 169,
+"Ultra": 169,
+"Unsiloed AI": 169
 },
 "_hn_boards": [
 [
@@ -21060,20 +21060,20 @@
 "companies": 516,
 "date": "2026-12-25",
 "errors": {
-"BackOps AI": 28,
-"Groq": 28,
+"BackOps AI": 29,
+"Groq": 29,
 "Hugging Face": 1,
-"JPMorgan Chase": 28,
+"JPMorgan Chase": 29,
 "Microsoft": 2,
-"Obin AI": 28,
+"Obin AI": 29,
 "Palona AI": 1,
-"Retool": 28,
+"Retool": 29,
 "Simplify New Grad": 1,
 "SpeedyApply New Grad": 1,
-"Ultra": 28,
-"Unsiloed AI": 28
+"Ultra": 29,
+"Unsiloed AI": 29
 },
-"runs": 28,
+"runs": 29,
 "scanned": 39685,
 "sections": {}
 },
