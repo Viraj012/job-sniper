@@ -830,13 +830,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 164,
-"Groq": 164,
-"JPMorgan Chase": 339,
-"Obin AI": 164,
-"Retool": 164,
-"Ultra": 164,
-"Unsiloed AI": 164
+"BackOps AI": 165,
+"Groq": 165,
+"JPMorgan Chase": 340,
+"Obin AI": 165,
+"Retool": 165,
+"Ultra": 165,
+"Unsiloed AI": 165
 },
 "_hn_boards": [
 [
@@ -21060,19 +21060,19 @@
 "companies": 516,
 "date": "2026-12-25",
 "errors": {
-"BackOps AI": 24,
-"Groq": 24,
+"BackOps AI": 25,
+"Groq": 25,
 "Hugging Face": 1,
-"JPMorgan Chase": 24,
+"JPMorgan Chase": 25,
 "Microsoft": 2,
-"Obin AI": 24,
+"Obin AI": 25,
 "Palona AI": 1,
-"Retool": 24,
+"Retool": 25,
 "Simplify New Grad": 1,
-"Ultra": 24,
-"Unsiloed AI": 24
+"Ultra": 25,
+"Unsiloed AI": 25
 },
-"runs": 24,
+"runs": 25,
 "scanned": 39686,
 "sections": {}
 },
@@ -42803,6 +42803,7 @@
 "/job/Switzerland---Lausanne/Named-Account-Executive_JR363330",
 "/job/Switzerland---Zurich/Sr-Solution-Engineer---Service-Cloud_JR372731",
 "/job/Taiwan---Remote/Account-Executive--Agentforce-Marketing_JR372873",
+"/job/Taiwan---Remote/Manager--Tableau_JR371573-1",
 "/job/Taiwan---Remote/Sales-Development-Representative--Taiwan-Market-_JR368161",
 "/job/Texas---Austin/Strategic-Account-Executive_JR367484-1",
 "/job/United-Kingdom---London/Account-Solution-Engineer_JR371774",
