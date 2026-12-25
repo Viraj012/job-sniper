@@ -830,13 +830,15 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 102,
-"Groq": 102,
-"JPMorgan Chase": 277,
-"Obin AI": 102,
-"Retool": 102,
-"Ultra": 102,
-"Unsiloed AI": 102
+"BackOps AI": 103,
+"Groq": 103,
+"Hugging Face": 1,
+"JPMorgan Chase": 278,
+"Obin AI": 103,
+"Palona AI": 1,
+"Retool": 103,
+"Ultra": 103,
+"Unsiloed AI": 103
 },
 "_hn_boards": [
 [
@@ -21070,30 +21072,30 @@
 "Oracle": 1,
 "Skyeton": 1
 },
-"companies": 516,
+"companies": 514,
 "date": "2026-12-24",
 "errors": {
 "Atom Computing": 2,
-"BackOps AI": 103,
+"BackOps AI": 104,
 "Commonwealth Fusion": 1,
 "Gopuff": 2,
-"Groq": 103,
-"Hugging Face": 8,
+"Groq": 104,
+"Hugging Face": 9,
 "Included Health": 1,
-"JPMorgan Chase": 254,
+"JPMorgan Chase": 255,
 "Microsoft": 9,
-"Obin AI": 103,
-"Palona AI": 8,
+"Obin AI": 104,
+"Palona AI": 9,
 "Provectus": 1,
-"Retool": 103,
+"Retool": 104,
 "Ro": 2,
 "Simplify New Grad": 1,
-"Ultra": 103,
-"Unsiloed AI": 103,
+"Ultra": 104,
+"Unsiloed AI": 104,
 "Zoox": 1
 },
-"runs": 254,
-"scanned": 39693,
+"runs": 255,
+"scanned": 39680,
 "sections": {
 "aggregator": 6,
 "big_tech": 4
