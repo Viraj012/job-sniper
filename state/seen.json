@@ -830,14 +830,14 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 239,
-"Groq": 239,
-"JPMorgan Chase": 414,
-"Obin AI": 239,
-"Provectus": 1,
-"Retool": 239,
-"Ultra": 239,
-"Unsiloed AI": 239
+"BackOps AI": 240,
+"Groq": 240,
+"JPMorgan Chase": 415,
+"Obin AI": 240,
+"Pigment": 1,
+"Retool": 240,
+"Ultra": 240,
+"Unsiloed AI": 240
 },
 "_hn_boards": [
 [
@@ -21064,23 +21064,24 @@
 "Amazon": 1,
 "Anchorage Digital": 1,
 "Atlassian": 1,
-"BackOps AI": 99,
-"Groq": 99,
+"BackOps AI": 100,
+"Groq": 100,
 "Hugging Face": 2,
-"JPMorgan Chase": 99,
+"JPMorgan Chase": 100,
 "Microsoft": 3,
-"Obin AI": 99,
+"Obin AI": 100,
 "Palantir": 1,
 "Palona AI": 2,
+"Pigment": 1,
 "Provectus": 1,
-"Retool": 99,
+"Retool": 100,
 "Simplify New Grad": 1,
 "SpeedyApply New Grad": 1,
-"Ultra": 99,
-"Unsiloed AI": 99
+"Ultra": 100,
+"Unsiloed AI": 100
 },
-"runs": 99,
-"scanned": 39642,
+"runs": 100,
+"scanned": 39548,
 "sections": {}
 },
 "_week": {
@@ -62533,18 +62534,7 @@
 "f27615a1-e382-4d81-8d35-556d6ea4751e",
 "ff6ad813-cf78-46fe-8bea-d8244e9d1042"
 ],
-"startup:Miro": [
-"2185d4ce-4f16-4644-926d-0218f9b48994",
-"25b08eef-eee9-4096-bf4b-ccb2faf584af",
-"2701b589-4c6e-4bcf-97d4-0e86e9e089f3",
-"55a8ad2b-2cf2-42bb-b6e8-8bc704fe70e7",
-"652d9608-66b6-48a2-91a3-8c206347896b",
-"8c97b5a6-7018-445a-8a3b-f1ab356b7cac",
-"9044dc63-bc57-4432-a775-7305e39469b7",
-"d26cbe9b-bc43-4291-8801-a97649fcdf42",
-"d84df504-a5c0-4301-b489-a53eb575422a",
-"efe554c0-d8da-40a1-aff2-89dd28520948"
-],
+"startup:Miro": [],
 "startup:Mistral": [
 "00338181-7584-435c-bb32-deb302ce5446",
 "029a7f5b-cbbf-42b7-bda9-5e29e1a8dcc4",
