@@ -830,13 +830,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 135,
-"Groq": 135,
-"JPMorgan Chase": 310,
-"Obin AI": 135,
-"Retool": 135,
-"Ultra": 135,
-"Unsiloed AI": 135
+"BackOps AI": 136,
+"Groq": 136,
+"JPMorgan Chase": 311,
+"Obin AI": 136,
+"Retool": 136,
+"Ultra": 136,
+"Unsiloed AI": 136
 },
 "_hn_boards": [
 [
@@ -21074,27 +21074,27 @@
 "date": "2026-12-24",
 "errors": {
 "Atom Computing": 2,
-"BackOps AI": 136,
+"BackOps AI": 137,
 "Commonwealth Fusion": 1,
 "DraftKings": 1,
 "Gopuff": 2,
-"Groq": 136,
+"Groq": 137,
 "Hugging Face": 11,
 "Included Health": 1,
-"JPMorgan Chase": 287,
+"JPMorgan Chase": 288,
 "Microsoft": 10,
-"Obin AI": 136,
+"Obin AI": 137,
 "Palona AI": 11,
 "Provectus": 1,
-"Retool": 136,
+"Retool": 137,
 "Ro": 2,
 "Simplify New Grad": 1,
-"Ultra": 136,
-"Unsiloed AI": 136,
+"Ultra": 137,
+"Unsiloed AI": 137,
 "Zoox": 1
 },
-"runs": 287,
-"scanned": 39692,
+"runs": 288,
+"scanned": 39691,
 "sections": {
 "aggregator": 6,
 "big_tech": 4
@@ -39399,7 +39399,6 @@
 "8325962",
 "8329646",
 "8331195",
-"8331368",
 "8332521",
 "8333120",
 "8333990",
