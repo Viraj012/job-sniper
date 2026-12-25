@@ -831,13 +831,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 367,
-"Groq": 367,
-"JPMorgan Chase": 542,
-"Obin AI": 367,
-"Retool": 367,
-"Ultra": 367,
-"Unsiloed AI": 367
+"BackOps AI": 368,
+"Groq": 368,
+"JPMorgan Chase": 543,
+"Obin AI": 368,
+"Retool": 368,
+"Ultra": 368,
+"Unsiloed AI": 368
 },
 "_hn_boards": [
 [
@@ -21063,6 +21063,7 @@
 "alerts": {
 "Aret\u00e9 Associates": 1,
 "Baptist Memorial Health Care": 1,
+"Britebound": 1,
 "IBM": 9,
 "Lockheed Martin": 4,
 "OPEX": 1,
@@ -21082,32 +21083,32 @@
 "Amazon": 1,
 "Anchorage Digital": 1,
 "Atlassian": 1,
-"BackOps AI": 227,
+"BackOps AI": 228,
 "Commonwealth Fusion": 1,
 "DraftKings": 1,
-"Groq": 227,
+"Groq": 228,
 "Hugging Face": 5,
 "IBM": 1,
-"JPMorgan Chase": 227,
+"JPMorgan Chase": 228,
 "Lyra Health": 1,
 "Microsoft": 7,
-"Obin AI": 227,
+"Obin AI": 228,
 "Palantir": 1,
 "Palona AI": 5,
 "Pigment": 1,
 "Provectus": 2,
 "Qualcomm": 1,
-"Retool": 227,
+"Retool": 228,
 "Simplify New Grad": 4,
 "SpeedyApply New Grad": 5,
-"Ultra": 227,
-"Unsiloed AI": 227,
+"Ultra": 228,
+"Unsiloed AI": 228,
 "Veeva": 1
 },
-"runs": 227,
-"scanned": 39780,
+"runs": 228,
+"scanned": 39782,
 "sections": {
-"aggregator": 26,
+"aggregator": 27,
 "startup": 1
 }
 },
@@ -21125,6 +21126,7 @@
 "Baptist Memorial Health Care": 1,
 "Bloomberg": 7,
 "Boeing": 2,
+"Britebound": 1,
 "CHS": 1,
 "Catholic Charities Brooklyn and Queens": 1,
 "Chime": 1,
@@ -21286,6 +21288,7 @@
 "bloomberg:46111",
 "bloomberg:46147",
 "bloomberg:46235",
+"britebound:3-4b01-abb0-cb8369ea8af3",
 "chs:3-4939-9fde-e6eeb4302d9a",
 "cisco:2024745",
 "cisco:2030728",
@@ -21356,11 +21359,11 @@
 "westerndigital:744000168792269"
 ],
 "sections": {
-"aggregator": 78,
+"aggregator": 79,
 "big_tech": 56,
 "startup": 9
 },
-"skill_jobs": 103,
+"skill_jobs": 104,
 "skills": {
 ".NET": 1,
 "AWS": 20,
@@ -22487,6 +22490,7 @@
 "9176ab13-a88c-4083-a4e2-72bf78318423",
 "919e3428-c805-4f21-9770-29a36d2ce524",
 "91d51a5f-1e55-467d-9542-05f5febffb3c",
+"9210cf1f-6213-4b01-abb0-cb8369ea8af3",
 "921178da-4750-4d50-8492-736815e603bf",
 "92117e27-a832-4237-bb1f-c57d3d4939ff",
 "9225dc11-eb16-486f-b337-4b8f8611ef0c",
