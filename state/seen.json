@@ -830,13 +830,14 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 87,
-"Groq": 87,
-"JPMorgan Chase": 262,
-"Obin AI": 87,
-"Retool": 87,
-"Ultra": 87,
-"Unsiloed AI": 87
+"BackOps AI": 88,
+"Commonwealth Fusion": 1,
+"Groq": 88,
+"JPMorgan Chase": 263,
+"Obin AI": 88,
+"Retool": 88,
+"Ultra": 88,
+"Unsiloed AI": 88
 },
 "_hn_boards": [
 [
@@ -21067,33 +21068,35 @@
 "Gainwell Technologies": 1,
 "IBM": 1,
 "Lilac Solutions": 1,
-"Oracle": 1
+"Oracle": 1,
+"Skyeton": 1
 },
-"companies": 516,
+"companies": 515,
 "date": "2026-12-24",
 "errors": {
 "Atom Computing": 2,
-"BackOps AI": 88,
+"BackOps AI": 89,
+"Commonwealth Fusion": 1,
 "Gopuff": 2,
-"Groq": 88,
+"Groq": 89,
 "Hugging Face": 7,
 "Included Health": 1,
-"JPMorgan Chase": 239,
+"JPMorgan Chase": 240,
 "Microsoft": 9,
-"Obin AI": 88,
+"Obin AI": 89,
 "Palona AI": 7,
 "Provectus": 1,
-"Retool": 88,
+"Retool": 89,
 "Ro": 2,
 "Simplify New Grad": 1,
-"Ultra": 88,
-"Unsiloed AI": 88,
+"Ultra": 89,
+"Unsiloed AI": 89,
 "Zoox": 1
 },
-"runs": 239,
-"scanned": 39694,
+"runs": 240,
+"scanned": 39558,
 "sections": {
-"aggregator": 5,
+"aggregator": 6,
 "big_tech": 4
 }
 },
@@ -21152,6 +21155,7 @@
 "SEI": 1,
 "SQLI": 1,
 "Salesforce": 4,
+"Skyeton": 1,
 "Soleo Health": 1,
 "Starbucks": 1,
 "Symbotic": 1,
@@ -21295,17 +21299,18 @@
 "pinecone:3-42d9-9554-a12dcb4ec992",
 "salesforce:e-AI-Research_JR365307-1",
 "salesforce:upport-Engineer_JR358037",
+"skyeton:a-4c7d-b1b9-55f9dd376d67",
 "soleohealth:4-480a-a1f0-38fa811746f4",
 "starbucks:1-43fa-bbe8-8856ce9d0c60",
 "tailscale:4766957005",
 "westerndigital:744000168792269"
 ],
 "sections": {
-"aggregator": 51,
+"aggregator": 52,
 "big_tech": 56,
 "startup": 8
 },
-"skill_jobs": 76,
+"skill_jobs": 77,
 "skills": {
 ".NET": 1,
 "AWS": 20,
@@ -21324,7 +21329,7 @@
 "Go": 9,
 "GraphQL": 1,
 "Java": 15,
-"JavaScript": 13,
+"JavaScript": 14,
 "Kafka": 4,
 "Kubernetes": 8,
 "LLMs": 8,
@@ -22263,6 +22268,7 @@
 "7dbdb832-5f5b-484d-a393-e57c00ed419c",
 "7dbe9685-0792-4856-ab07-9f72967defd3",
 "7ddc7aa1-3dff-410d-99d2-fc276ae93037",
+"7de77e2e-f66a-4c7d-b1b9-55f9dd376d67",
 "7e134007-3fa8-4732-84ca-e7119c8f4116",
 "7e30f1f0-3f18-4694-9629-2b6b8df5ace9",
 "7e5f1121-5fb4-4ef7-a71e-727b0e183363",
