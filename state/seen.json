@@ -831,13 +831,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 319,
-"Groq": 319,
-"JPMorgan Chase": 494,
-"Obin AI": 319,
-"Retool": 319,
-"Ultra": 319,
-"Unsiloed AI": 319
+"BackOps AI": 320,
+"Groq": 320,
+"JPMorgan Chase": 495,
+"Obin AI": 320,
+"Retool": 320,
+"Ultra": 320,
+"Unsiloed AI": 320
 },
 "_hn_boards": [
 [
@@ -21074,29 +21074,29 @@
 "Amazon": 1,
 "Anchorage Digital": 1,
 "Atlassian": 1,
-"BackOps AI": 179,
+"BackOps AI": 180,
 "Commonwealth Fusion": 1,
 "DraftKings": 1,
-"Groq": 179,
+"Groq": 180,
 "Hugging Face": 5,
 "IBM": 1,
-"JPMorgan Chase": 179,
+"JPMorgan Chase": 180,
 "Lyra Health": 1,
 "Microsoft": 5,
-"Obin AI": 179,
+"Obin AI": 180,
 "Palantir": 1,
 "Palona AI": 5,
 "Pigment": 1,
 "Provectus": 2,
 "Qualcomm": 1,
-"Retool": 179,
+"Retool": 180,
 "Simplify New Grad": 2,
 "SpeedyApply New Grad": 4,
-"Ultra": 179,
-"Unsiloed AI": 179
+"Ultra": 180,
+"Unsiloed AI": 180
 },
-"runs": 179,
-"scanned": 39721,
+"runs": 180,
+"scanned": 39722,
 "sections": {
 "aggregator": 14,
 "startup": 1
@@ -39204,7 +39204,9 @@
 "8510389"
 ],
 "big_tech:Nvidia": [
+"JR1997214",
 "JR2003290",
+"JR2007944",
 "JR2011624",
 "JR2013271",
 "JR2014028",
