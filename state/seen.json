@@ -831,13 +831,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 433,
-"Groq": 433,
-"JPMorgan Chase": 608,
-"Obin AI": 433,
-"Retool": 433,
-"Ultra": 433,
-"Unsiloed AI": 433
+"BackOps AI": 434,
+"Groq": 434,
+"JPMorgan Chase": 609,
+"Obin AI": 434,
+"Retool": 434,
+"Ultra": 434,
+"Unsiloed AI": 434
 },
 "_hn_boards": [
 [
@@ -1086,7 +1086,7 @@
 "United Risk"
 ]
 ],
-"_hn_boards_day": "2026-12-25",
+"_hn_boards_day": "2026-12-26",
 "_post_times": {
 "1Password": {
 "d": [
@@ -20515,11 +20515,8 @@
 }
 },
 "_reminders": {
-"date": "2026-12-25",
-"sent": [
-9,
-15
-]
+"date": "2026-12-26",
+"sent": []
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21060,60 +21057,21 @@
 "startup:dili": "{\"ats\": \"ashby\", \"category\": \"startup\", \"name\": \"dili\", \"slug\": \"dili\"}"
 },
 "_stats": {
-"alerts": {
-"Aret\u00e9 Associates": 1,
-"Baptist Memorial Health Care": 1,
-"Britebound": 1,
-"IBM": 9,
-"Lockheed Martin": 4,
-"OPEX": 1,
-"Oceaneering": 1,
-"PennEngineering": 1,
-"River AI": 1,
-"Securitas Technology": 1,
-"Southern Farm Bureau Casualty Insurance Company": 1,
-"Sterling Computers": 1,
-"The Manitowoc Company": 1,
-"Ultium Cells": 1,
-"VSolvit": 3
-},
+"alerts": {},
 "companies": 516,
-"date": "2026-12-25",
+"date": "2026-12-26",
 "errors": {
-"Amazon": 1,
-"Anchorage Digital": 2,
-"Atlassian": 1,
-"BackOps AI": 293,
-"Commonwealth Fusion": 1,
-"DraftKings": 1,
-"Groq": 293,
-"Hugging Face": 7,
-"IBM": 1,
-"JPMorgan Chase": 293,
-"Lyra Health": 2,
-"Microsoft": 10,
-"Multiply Labs": 1,
-"Obin AI": 293,
-"Oracle": 8,
-"Palantir": 1,
-"Palona AI": 7,
-"Pigment": 1,
-"Provectus": 2,
-"Qualcomm": 1,
-"Retool": 293,
-"Simplify New Grad": 4,
-"SpeedyApply New Grad": 7,
-"Ultra": 293,
-"Unsiloed AI": 293,
-"Veeva": 1
+"BackOps AI": 1,
+"Groq": 1,
+"JPMorgan Chase": 1,
+"Obin AI": 1,
+"Retool": 1,
+"Ultra": 1,
+"Unsiloed AI": 1
 },
-"runs": 293,
+"runs": 1,
 "scanned": 39779,
-"sections": {
-"aggregator": 27,
-"startup": 1
-},
-"sent": true
+"sections": {}
 },
 "_week": {
 "alerts": {
