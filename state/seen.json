@@ -833,12 +833,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 726,
-"Groq": 726,
-"Obin AI": 726,
-"Retool": 726,
-"Ultra": 726,
-"Unsiloed AI": 726
+"BackOps AI": 727,
+"Groq": 727,
+"Microsoft": 1,
+"Obin AI": 727,
+"Retool": 727,
+"Ultra": 727,
+"Unsiloed AI": 727
 },
 "_hn_boards": [
 [
@@ -1087,7 +1088,7 @@
 "United Risk"
 ]
 ],
-"_hn_boards_day": "2026-12-26",
+"_hn_boards_day": "2026-12-27",
 "_post_times": {
 "1Password": {
 "d": [
@@ -20516,11 +20517,8 @@
 }
 },
 "_reminders": {
-"date": "2026-12-26",
-"sent": [
-9,
-15
-]
+"date": "2026-12-27",
+"sent": []
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21061,65 +21059,21 @@
 "startup:dili": "{\"ats\": \"ashby\", \"category\": \"startup\", \"name\": \"dili\", \"slug\": \"dili\"}"
 },
 "_stats": {
-"alerts": {
-"Auria": 3,
-"BOOST LLC": 1,
-"Brewer Science": 1,
-"Colas": 1,
-"Domino's": 1,
-"Fairwinds Technologies": 1,
-"Identity Digital": 1,
-"London Computer Systems": 1,
-"Lumen Technologies": 2,
-"MACOM": 3,
-"Microsoft": 2,
-"Mobility Ideal Health": 1,
-"OpenBots": 1,
-"Quevera": 2,
-"SEACORP": 8,
-"Safari Circuits": 1,
-"TSMC": 2,
-"Teradyne": 2,
-"TetraMem": 1,
-"United Wheels": 1
-},
-"companies": 517,
-"date": "2026-12-26",
+"alerts": {},
+"companies": 516,
+"date": "2026-12-27",
 "errors": {
-"Akamai": 5,
-"Apple": 1,
-"Atom Computing": 1,
-"BackOps AI": 293,
-"Commonwealth Fusion": 1,
-"Duranta": 3,
-"Expedia": 1,
-"Flywire": 1,
-"Groq": 293,
-"Hugging Face": 15,
-"IBM": 1,
-"JPMorgan Chase": 276,
-"Microsoft": 15,
-"Netflix": 1,
-"Obin AI": 293,
-"Oracle": 1,
-"Palantir": 1,
-"Palona AI": 15,
-"Retool": 293,
-"Simplify New Grad": 7,
-"SpeedyApply New Grad": 11,
-"Uber": 5,
-"Ultra": 293,
-"Unsiloed AI": 293,
-"Zoox": 1,
-"eBay": 1
+"BackOps AI": 1,
+"Groq": 1,
+"Microsoft": 1,
+"Obin AI": 1,
+"Retool": 1,
+"Ultra": 1,
+"Unsiloed AI": 1
 },
-"runs": 293,
-"scanned": 40126,
-"sections": {
-"aggregator": 34,
-"big_tech": 2
-},
-"sent": true
+"runs": 1,
+"scanned": 40072,
+"sections": {}
 },
 "_week": {
 "alerts": {
@@ -39268,7 +39222,6 @@
 "5509646008",
 "5513890008",
 "5515245008",
-"5517686008",
 "5519497008"
 ],
 "big_tech:Nextdoor": [
@@ -43145,7 +43098,6 @@
 "7292081",
 "7311741",
 "7311761",
-"7423809",
 "7516554",
 "7525300",
 "7536651",
@@ -43154,25 +43106,14 @@
 "7554864",
 "7554866",
 "7555217",
-"7608969",
-"7609057",
-"7609126",
-"7609147",
-"7609156",
 "7612676",
-"7612978",
 "7618028",
 "7624120",
-"7663706",
-"7679053",
 "7679100",
 "7695309",
 "7702368",
 "7752678",
-"7818248",
 "7848363",
-"7848428",
-"7848459",
 "7848486",
 "7848497",
 "7848501",
@@ -43182,7 +43123,6 @@
 "7858719",
 "7892022",
 "7922530",
-"7954575",
 "7960413",
 "7982331",
 "7982336",
@@ -43196,7 +43136,6 @@
 "8029100",
 "8036863",
 "8039914",
-"8042135",
 "8042387",
 "8052685",
 "8053880",
@@ -43209,7 +43148,6 @@
 "8094367",
 "8094371",
 "8094373",
-"8095469",
 "8099250",
 "8109358",
 "8115078",
@@ -43220,21 +43158,13 @@
 "8139054",
 "8141688",
 "8141744",
-"8148274",
-"8148303",
-"8148328",
 "8148638",
 "8152921",
-"8162024",
-"8162025",
-"8162034",
-"8170578",
 "8172413",
 "8175608",
 "8180630",
 "8180693",
 "8186992",
-"8202872",
 "8205118",
 "8205139",
 "8205146",
