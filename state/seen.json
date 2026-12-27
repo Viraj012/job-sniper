@@ -833,14 +833,12 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 736,
-"Groq": 736,
-"Hugging Face": 1,
-"Obin AI": 736,
-"Palona AI": 1,
-"Retool": 736,
-"Ultra": 736,
-"Unsiloed AI": 736
+"BackOps AI": 737,
+"Groq": 737,
+"Obin AI": 737,
+"Retool": 737,
+"Ultra": 737,
+"Unsiloed AI": 737
 },
 "_hn_boards": [
 [
@@ -21061,21 +21059,21 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 515,
+"companies": 517,
 "date": "2026-12-27",
 "errors": {
-"BackOps AI": 10,
-"Groq": 10,
+"BackOps AI": 11,
+"Groq": 11,
 "Hugging Face": 1,
 "Microsoft": 2,
-"Obin AI": 10,
+"Obin AI": 11,
 "Palona AI": 1,
-"Retool": 10,
-"Ultra": 10,
-"Unsiloed AI": 10
+"Retool": 11,
+"Ultra": 11,
+"Unsiloed AI": 11
 },
-"runs": 10,
-"scanned": 40088,
+"runs": 11,
+"scanned": 40101,
 "sections": {}
 },
 "_week": {
