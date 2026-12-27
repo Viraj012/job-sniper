@@ -833,12 +833,12 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 813,
-"Groq": 813,
-"Obin AI": 813,
-"Retool": 813,
-"Ultra": 813,
-"Unsiloed AI": 813
+"BackOps AI": 814,
+"Groq": 814,
+"Obin AI": 814,
+"Retool": 814,
+"Ultra": 814,
+"Unsiloed AI": 814
 },
 "_hn_boards": [
 [
@@ -21066,27 +21066,27 @@
 "errors": {
 "Apple": 2,
 "Atom Computing": 1,
-"BackOps AI": 87,
-"Groq": 87,
+"BackOps AI": 88,
+"Groq": 88,
 "Hugging Face": 5,
 "JPMorgan Chase": 1,
 "Microsoft": 5,
 "Netflix": 1,
-"Obin AI": 87,
+"Obin AI": 88,
 "Palantir": 1,
 "Palona AI": 5,
 "Pigment": 1,
 "Provectus": 1,
-"Retool": 87,
+"Retool": 88,
 "Simplify New Grad": 1,
 "SpeedyApply New Grad": 2,
-"Ultra": 87,
-"Unsiloed AI": 87,
+"Ultra": 88,
+"Unsiloed AI": 88,
 "Wealthfront": 1,
 "Zoox": 2
 },
-"runs": 87,
-"scanned": 40133,
+"runs": 88,
+"scanned": 40132,
 "sections": {
 "aggregator": 1
 }
@@ -62820,9 +62820,7 @@
 "f27615a1-e382-4d81-8d35-556d6ea4751e",
 "ff6ad813-cf78-46fe-8bea-d8244e9d1042"
 ],
-"startup:Miro": [
-"cc4e1aa6-f2d8-4159-bf88-15b6a7012285"
-],
+"startup:Miro": [],
 "startup:Mistral": [
 "00338181-7584-435c-bb32-deb302ce5446",
 "029a7f5b-cbbf-42b7-bda9-5e29e1a8dcc4",
