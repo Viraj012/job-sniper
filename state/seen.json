@@ -833,15 +833,15 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 853,
-"Groq": 853,
-"Hugging Face": 1,
-"JPMorgan Chase": 15,
-"Obin AI": 853,
-"Palona AI": 1,
-"Retool": 853,
-"Ultra": 853,
-"Unsiloed AI": 853
+"BackOps AI": 854,
+"Groq": 854,
+"JPMorgan Chase": 16,
+"Microsoft": 1,
+"Obin AI": 854,
+"Retool": 854,
+"SpeedyApply New Grad": 1,
+"Ultra": 854,
+"Unsiloed AI": 854
 },
 "_hn_boards": [
 [
@@ -21064,36 +21064,37 @@
 },
 "_stats": {
 "alerts": {
-"LG Energy Solution": 1
+"LG Energy Solution": 1,
+"Pioneering Evolution": 1
 },
-"companies": 514,
+"companies": 515,
 "date": "2026-12-27",
 "errors": {
 "Apple": 3,
 "Atom Computing": 1,
-"BackOps AI": 127,
-"Groq": 127,
+"BackOps AI": 128,
+"Groq": 128,
 "Hugging Face": 8,
-"JPMorgan Chase": 16,
-"Microsoft": 10,
+"JPMorgan Chase": 17,
+"Microsoft": 11,
 "Netflix": 1,
-"Obin AI": 127,
+"Obin AI": 128,
 "Palantir": 1,
 "Palona AI": 8,
 "Pigment": 1,
 "Provectus": 1,
-"Retool": 127,
+"Retool": 128,
 "Simplify New Grad": 1,
-"SpeedyApply New Grad": 2,
-"Ultra": 127,
-"Unsiloed AI": 127,
+"SpeedyApply New Grad": 3,
+"Ultra": 128,
+"Unsiloed AI": 128,
 "Wealthfront": 1,
 "Zoox": 2
 },
-"runs": 127,
-"scanned": 40016,
+"runs": 128,
+"scanned": 39161,
 "sections": {
-"aggregator": 1
+"aggregator": 2
 }
 },
 "_week": {
@@ -21166,6 +21167,7 @@
 "Oracle": 4,
 "PennEngineering": 1,
 "Pinecone": 1,
+"Pioneering Evolution": 1,
 "Qualcomm": 1,
 "Quevera": 2,
 "Raytheon": 1,
@@ -21360,6 +21362,7 @@
 "oracle:355370",
 "oracle:355411",
 "pinecone:3-42d9-9554-a12dcb4ec992",
+"pioneeringevol:7-40ff-933f-753f8442c1b9",
 "quevera:7-4a0e-ab04-0f0763e29962",
 "quevera:c-4f6d-89a7-f82d52c302f5",
 "riverai:4568832009",
@@ -21386,11 +21389,11 @@
 "westerndigital:744000168792269"
 ],
 "sections": {
-"aggregator": 114,
+"aggregator": 115,
 "big_tech": 58,
 "startup": 9
 },
-"skill_jobs": 127,
+"skill_jobs": 128,
 "skills": {
 ".NET": 1,
 "AWS": 26,
@@ -21607,6 +21610,7 @@
 "15343a9f-8596-4e85-8334-745e019dad63",
 "1549c0bd-e3a3-4b7a-a02c-2f59cdf16194",
 "158354ff-729f-4923-845b-d4f59eea424f",
+"15f44fe3-53a7-40ff-933f-753f8442c1b9",
 "161eebf9-e3e8-494d-b2d2-2cf568885d77",
 "165def57-d2b8-4820-944f-203575dd7b00",
 "1661ac6f-3138-4aac-8219-cd2fefdde9f7",
