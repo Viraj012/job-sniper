@@ -833,12 +833,12 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1071,
-"Groq": 1071,
-"Obin AI": 1071,
-"Retool": 1071,
-"Ultra": 1071,
-"Unsiloed AI": 1071
+"BackOps AI": 1072,
+"Groq": 1072,
+"Obin AI": 1072,
+"Retool": 1072,
+"Ultra": 1072,
+"Unsiloed AI": 1072
 },
 "_hn_boards": [
 [
@@ -21063,22 +21063,22 @@
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 54,
+"BackOps AI": 55,
 "Gopuff": 1,
-"Groq": 54,
+"Groq": 55,
 "Hugging Face": 1,
 "Microsoft": 4,
-"Obin AI": 54,
+"Obin AI": 55,
 "Palona AI": 1,
-"Retool": 54,
+"Retool": 55,
 "Ro": 1,
 "SpeedyApply New Grad": 1,
-"Ultra": 54,
-"Unsiloed AI": 54,
+"Ultra": 55,
+"Unsiloed AI": 55,
 "Veeva": 2
 },
-"runs": 54,
-"scanned": 40138,
+"runs": 55,
+"scanned": 40137,
 "sections": {}
 },
 "_week": {
@@ -42739,6 +42739,7 @@
 "/job/India---Gurgaon/Named-Account-Executive---Realestate---Healthcare_JR371841-1",
 "/job/India---Gurgaon/Territory-Account-Executive---Travel--Transportation---Hospitality_JR371844",
 "/job/India---Hyderabad/Customer-Success-Manager--Mulesoft-exp-mandatory_JR351592",
+"/job/India---Hyderabad/MTS-SMTS-LMTS--Software-Engineer_JR345413",
 "/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
 "/job/India---Hyderabad/Salesforce-Project-Manager_JR373440-1",
 "/job/India---Hyderabad/Salesforce-Senior-Technical-Manager_JR327146",
