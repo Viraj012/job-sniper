@@ -833,14 +833,14 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 971,
-"Groq": 971,
-"JPMorgan Chase": 133,
-"Microsoft": 1,
-"Obin AI": 971,
-"Retool": 971,
-"Ultra": 971,
-"Unsiloed AI": 971
+"BackOps AI": 972,
+"Groq": 972,
+"JPMorgan Chase": 134,
+"Obin AI": 972,
+"Palantir": 1,
+"Retool": 972,
+"Ultra": 972,
+"Unsiloed AI": 972
 },
 "_hn_boards": [
 [
@@ -21087,7 +21087,7 @@
 "Asana": 1,
 "AssemblyAI": 1,
 "Atom Computing": 1,
-"BackOps AI": 245,
+"BackOps AI": 246,
 "Baselayer": 1,
 "Betterment": 1,
 "Bill.com": 1,
@@ -21140,7 +21140,7 @@
 "Gong": 1,
 "Goodfire": 1,
 "Grafana Labs": 1,
-"Groq": 245,
+"Groq": 246,
 "Gusto": 1,
 "HeyGen": 1,
 "Honeycomb": 1,
@@ -21154,7 +21154,7 @@
 "Instawork": 1,
 "Intercom": 1,
 "JFrog": 1,
-"JPMorgan Chase": 134,
+"JPMorgan Chase": 135,
 "Jane Street": 1,
 "Jump Trading": 1,
 "Justworks": 1,
@@ -21187,7 +21187,7 @@
 "New Relic": 1,
 "Nextdoor": 1,
 "Nuro": 1,
-"Obin AI": 245,
+"Obin AI": 246,
 "Observe.AI": 1,
 "Obsidian Security": 1,
 "Oklo": 1,
@@ -21196,7 +21196,7 @@
 "Oscar Health": 1,
 "Oura": 1,
 "PagerDuty": 1,
-"Palantir": 2,
+"Palantir": 3,
 "Palona AI": 12,
 "PathAI": 1,
 "Patronus AI": 1,
@@ -21209,7 +21209,7 @@
 "Recorded Future": 1,
 "Reddit": 1,
 "Relativity Space": 1,
-"Retool": 245,
+"Retool": 246,
 "Rightway": 1,
 "Riot Games": 1,
 "Ripple": 1,
@@ -21246,8 +21246,8 @@
 "Tulip": 1,
 "Twilio": 1,
 "Twitch": 1,
-"Ultra": 245,
-"Unsiloed AI": 245,
+"Ultra": 246,
+"Unsiloed AI": 246,
 "Veeva": 1,
 "Vercel": 1,
 "Verkada": 1,
@@ -21261,8 +21261,8 @@
 "Zscaler": 1,
 "ezCater": 1
 },
-"runs": 245,
-"scanned": 40014,
+"runs": 246,
+"scanned": 39727,
 "sections": {
 "aggregator": 6
 }
