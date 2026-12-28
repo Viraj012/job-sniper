@@ -833,13 +833,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1115,
-"Groq": 1115,
-"Microsoft": 1,
-"Obin AI": 1115,
-"Retool": 1115,
-"Ultra": 1115,
-"Unsiloed AI": 1115
+"BackOps AI": 1116,
+"Groq": 1116,
+"Obin AI": 1116,
+"Qualcomm": 1,
+"Retool": 1116,
+"Ultra": 1116,
+"Unsiloed AI": 1116
 },
 "_hn_boards": [
 [
@@ -21064,24 +21064,25 @@
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 98,
+"BackOps AI": 99,
 "Gopuff": 1,
-"Groq": 98,
+"Groq": 99,
 "Hugging Face": 1,
 "Microsoft": 9,
-"Obin AI": 98,
+"Obin AI": 99,
 "Palona AI": 1,
-"Retool": 98,
+"Qualcomm": 1,
+"Retool": 99,
 "Ro": 1,
 "Simplify New Grad": 1,
 "SpeedyApply New Grad": 2,
-"Ultra": 98,
-"Unsiloed AI": 98,
+"Ultra": 99,
+"Unsiloed AI": 99,
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 98,
-"scanned": 40111,
+"runs": 99,
+"scanned": 40122,
 "sections": {}
 },
 "_week": {
@@ -36294,6 +36295,7 @@
 "8512731",
 "8512732",
 "8512733",
+"8512737",
 "8512797",
 "8512877"
 ],
@@ -42748,6 +42750,8 @@
 "/job/India---Bangalore/Manager--Technical-Consulting--Slack_JR363642",
 "/job/India---Bangalore/Manager-Senior-Manager---Technical-Consulting--Revenue-Cloud-Comms-Cloud-exp-_JR372187",
 "/job/India---Bangalore/Principal-Member-of-Technical-Staff--PMTS----Core-Metadata-Platform--Informatica-CDGC-_JR339999",
+"/job/India---Bangalore/Salesforce-Health-Cloud---Manager---Senior-Manager_JR372194",
+"/job/India---Bangalore/Senior-Manager--Technical-Consulting---Claudeforce---AIForce_JR372345-1",
 "/job/India---Bangalore/Software-Engineering-LMTS_JR338174",
 "/job/India---Bangalore/Software-Engineering-SMTS-SDET_JR372520",
 "/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932",
