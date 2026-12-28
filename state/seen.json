@@ -835,12 +835,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1152,
-"Groq": 1152,
-"Obin AI": 1152,
-"Retool": 1152,
-"Ultra": 1152,
-"Unsiloed AI": 1152
+"Ultra": 1153
 },
 "_hn_boards": [
 [
@@ -21067,7 +21062,7 @@
 "IBM": 1,
 "JPMorgan Chase": 1
 },
-"companies": 517,
+"companies": 522,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
@@ -21083,13 +21078,13 @@
 "Ro": 1,
 "Simplify New Grad": 2,
 "SpeedyApply New Grad": 2,
-"Ultra": 135,
+"Ultra": 136,
 "Unsiloed AI": 135,
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 135,
-"scanned": 40099,
+"runs": 136,
+"scanned": 40205,
 "sections": {
 "aggregator": 1,
 "big_tech": 2
@@ -36229,7 +36224,8 @@
 "8511122",
 "8511423",
 "8512278",
-"8517194"
+"8517194",
+"8517505"
 ],
 "big_tech:JFrog": [
 "7480202",
@@ -37708,9 +37704,7 @@
 "8996593002",
 "8996620002",
 "8996621002",
-"8996624002",
-"8996924002",
-"8996937002"
+"8996624002"
 ],
 "big_tech:Lyra Health": [
 "00801d32-7c7e-4ae3-a62b-9f560c33db6c",
@@ -41487,7 +41481,6 @@
 "8333757",
 "8333782",
 "8334344",
-"8334663",
 "8346036",
 "8346570",
 "8346575",
@@ -43579,7 +43572,6 @@
 "149bb5c8-3281-4a6e-9924-2218038c9070",
 "152180f5-43c0-40f1-9343-a90395d91460",
 "16d130a1-4014-4458-829f-ea2ba48d366d",
-"180efd2f-72d3-43db-840e-fb80d82695bf",
 "1813e422-505f-4da1-ae78-87142a6fe48c",
 "1965834b-f73d-4aeb-8c82-7338481201e4",
 "19c0ae0a-ac5d-45b1-8857-724c2ab6fa7e",
