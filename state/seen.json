@@ -191,6 +191,7 @@
 "decagonsoftwareengineercloudinfrastructure",
 "decagonsoftwareengineerdeveloperplatform",
 "durantaaidataengineer",
+"ebaymts2aiplatforms",
 "formlabs3dprintoptimizationengineerjune2027newgrads",
 "formlabsembeddedsoftwareengineerentrylevel",
 "formlabssoftwareengineerapiautomation",
@@ -21058,7 +21059,8 @@
 "alerts": {
 "DigiFlight": 1,
 "IBM": 1,
-"JPMorgan Chase": 1
+"JPMorgan Chase": 1,
+"eBay": 1
 },
 "companies": 523,
 "date": "2026-12-28",
@@ -21081,30 +21083,32 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 137,
-"scanned": 40221,
+"runs": 138,
+"scanned": 40224,
 "sections": {
 "aggregator": 1,
-"big_tech": 2
+"big_tech": 3
 }
 },
 "_week": {
 "alerts": {
 "DigiFlight": 1,
 "IBM": 1,
-"JPMorgan Chase": 1
+"JPMorgan Chase": 1,
+"eBay": 1
 },
 "best": [],
 "counted": [
 "digiflight:f-4e15-8ace-7c47804f39d7",
+"ebay:R0077918",
 "ibm:142303",
 "jpmorganchase:210815898"
 ],
 "sections": {
 "aggregator": 1,
-"big_tech": 2
+"big_tech": 3
 },
-"skill_jobs": 3,
+"skill_jobs": 4,
 "skills": {
 "JavaScript": 1
 },
@@ -32883,6 +32887,7 @@
 "8171815",
 "8176863",
 "8180903",
+"8187513",
 "8188161",
 "8191134",
 "8191886",
@@ -51252,6 +51257,7 @@
 "R0077471",
 "R0077474",
 "R0077521",
+"R0077918",
 "R0078077",
 "R0078081",
 "R0078082"
