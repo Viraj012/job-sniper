@@ -227,6 +227,7 @@
 "gleansolutionsengineercanada",
 "gleanstrategicsolutionsengineereast",
 "gleanstrategicsolutionsengineerwest",
+"goldmansachsthecoreengineeringnewyorkassociatequantitativeengineering",
 "harveycreativeaiengineer",
 "harveydataoperationsengineer",
 "harveyforwarddeployedfinanceengineerbuyout",
@@ -836,7 +837,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Qualcomm": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -8155,7 +8158,7 @@
 },
 "Goldman Sachs": {
 "d": [
-0,
+1,
 0,
 0,
 0,
@@ -8176,7 +8179,7 @@
 0,
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -21060,11 +21063,12 @@
 "alerts": {
 "Amazon": 1,
 "DigiFlight": 1,
+"Goldman Sachs": 1,
 "IBM": 1,
 "JPMorgan Chase": 1,
 "eBay": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
@@ -21076,7 +21080,7 @@
 "Microsoft": 13,
 "Obin AI": 135,
 "Palona AI": 6,
-"Qualcomm": 1,
+"Qualcomm": 2,
 "Retool": 135,
 "Ro": 1,
 "Simplify New Grad": 2,
@@ -21086,17 +21090,18 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 151,
-"scanned": 40208,
+"runs": 152,
+"scanned": 40188,
 "sections": {
 "aggregator": 1,
-"big_tech": 4
+"big_tech": 5
 }
 },
 "_week": {
 "alerts": {
 "Amazon": 1,
 "DigiFlight": 1,
+"Goldman Sachs": 1,
 "IBM": 1,
 "JPMorgan Chase": 1,
 "eBay": 1
@@ -21107,33 +21112,45 @@
 "Amazon",
 "Software Development Engineer, Fleet Telematics and Traceability",
 "https://www.amazon.jobs/en/jobs/10637849/software-development-engineer-fleet-telematics-and-traceability"
+],
+[
+75,
+"Goldman Sachs",
+"The Core Engineering, New York, Associate, Quantitative Engineering",
+"https://higher.gs.com/roles/180216"
 ]
 ],
 "counted": [
 "amazon:10637849",
 "digiflight:f-4e15-8ace-7c47804f39d7",
 "ebay:R0077918",
+"goldmansachs:180216",
 "ibm:142303",
 "jpmorganchase:210815898"
 ],
 "sections": {
 "aggregator": 1,
-"big_tech": 4
+"big_tech": 5
 },
-"skill_jobs": 5,
+"skill_jobs": 6,
 "skills": {
-"AWS": 1,
+"AWS": 2,
 "C#": 1,
-"C++": 1,
+"C++": 2,
 "Concurrency": 1,
 "Docker": 1,
 "ETL / data pipelines": 1,
 "Event-driven": 1,
 "Java": 1,
 "JavaScript": 1,
-"Machine learning": 1,
+"Machine learning": 2,
 "NoSQL": 1,
+"Observability": 1,
+"Python": 1,
+"Rust": 1,
+"SQL": 1,
 "Security": 1,
+"System design": 1,
 "Testing": 1
 },
 "start": "Dec 28",
@@ -29713,6 +29730,8 @@
 "/job/McLean-VA/Director--Risk-Advisory---Global-Payment-Network_R1004145-1",
 "/job/McLean-VA/Full-Stack-Engineer-4--Nodejs--Angularjs--Java-_R1001599-1",
 "/job/McLean-VA/Full-Stack-Engineer-4--Python--AWS--Network-Automation-_R1001554-1",
+"/job/McLean-VA/Full-stack-Engineer-4--Go--AWS-_R1008134-1",
+"/job/McLean-VA/Full-stack-Engineer-4--Go--AWS-_R1008135-1",
 "/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1007838-1",
 "/job/McLean-VA/Full-stack-Engineer-4--Python-Java-AWS-_R1005832-1",
 "/job/McLean-VA/Full-stack-Engineer-4_R1007828-1",
@@ -34571,6 +34590,7 @@
 "171764",
 "173976",
 "174505",
+"180216",
 "180567",
 "180700",
 "180880",
@@ -40751,10 +40771,8 @@
 "8031491",
 "8044767",
 "8049518",
-"8072076",
 "8075185",
 "8095009",
-"8103609",
 "8104403",
 "8110339",
 "8114666",
@@ -44042,6 +44060,7 @@
 "8240709003",
 "8240800003",
 "8241700003",
+"8241756003",
 "8243875003"
 ],
 "big_tech:SpaceX": [
