@@ -833,12 +833,12 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1008,
-"Groq": 1008,
-"Obin AI": 1008,
-"Retool": 1008,
-"Ultra": 1008,
-"Unsiloed AI": 1008
+"BackOps AI": 1009,
+"Groq": 1009,
+"Obin AI": 1009,
+"Retool": 1009,
+"Ultra": 1009,
+"Unsiloed AI": 1009
 },
 "_hn_boards": [
 [
@@ -21085,7 +21085,7 @@
 "Asana": 1,
 "AssemblyAI": 1,
 "Atom Computing": 1,
-"BackOps AI": 282,
+"BackOps AI": 283,
 "Baselayer": 1,
 "Betterment": 1,
 "Bill.com": 1,
@@ -21138,7 +21138,7 @@
 "Gong": 1,
 "Goodfire": 1,
 "Grafana Labs": 1,
-"Groq": 282,
+"Groq": 283,
 "Gusto": 1,
 "HeyGen": 1,
 "Honeycomb": 1,
@@ -21185,7 +21185,7 @@
 "New Relic": 1,
 "Nextdoor": 1,
 "Nuro": 1,
-"Obin AI": 282,
+"Obin AI": 283,
 "Observe.AI": 1,
 "Obsidian Security": 1,
 "Oklo": 1,
@@ -21207,7 +21207,7 @@
 "Recorded Future": 1,
 "Reddit": 1,
 "Relativity Space": 1,
-"Retool": 282,
+"Retool": 283,
 "Rightway": 1,
 "Riot Games": 1,
 "Ripple": 1,
@@ -21244,8 +21244,8 @@
 "Tulip": 1,
 "Twilio": 1,
 "Twitch": 1,
-"Ultra": 282,
-"Unsiloed AI": 282,
+"Ultra": 283,
+"Unsiloed AI": 283,
 "Veeva": 1,
 "Vercel": 1,
 "Verkada": 1,
@@ -21259,7 +21259,7 @@
 "Zscaler": 1,
 "ezCater": 1
 },
-"runs": 282,
+"runs": 283,
 "scanned": 40147,
 "sections": {
 "aggregator": 6
@@ -43244,6 +43244,7 @@
 "/job/Illinois---Chicago/Business-Consultant-7_JR373261",
 "/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
 "/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+"/job/India---Bangalore/Manager-Senior-Manager---Technical-Consulting--Revenue-Cloud-Comms-Cloud-exp-_JR372187",
 "/job/India---Bangalore/Principal-Member-of-Technical-Staff--PMTS----Core-Metadata-Platform--Informatica-CDGC-_JR339999",
 "/job/India---Bangalore/Software-Engineering-LMTS_JR338174",
 "/job/India---Bangalore/Software-Engineering-SMTS-SDET_JR372520",
