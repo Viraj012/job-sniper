@@ -843,9 +843,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Simplify New Grad": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21109,8 +21107,8 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 225,
-"scanned": 36716,
+"runs": 226,
+"scanned": 40166,
 "sections": {
 "aggregator": 7,
 "big_tech": 11,
@@ -22159,6 +22157,7 @@
 "7220608c-eedb-40b9-a70d-b17591a65f3d",
 "726a67fb-9bab-4e59-97a7-777e543943ab",
 "72726ef8-aae1-4aa6-835c-d5e4330af956",
+"728b4a21-cf12-475c-89a7-3b69f5c529b0",
 "72e6fea2-1172-47a7-ba68-e81f532d614f",
 "72fab0a8-114e-4990-8287-969e18eca449",
 "7318422d-42da-4f8a-8144-95e27d485c1f",
@@ -22570,6 +22569,7 @@
 "a606c133-ef27-45f0-ae38-0ecec64cfee0",
 "a62bfe3c-827f-4d3c-b91c-b3a6768bd499",
 "a64c4857-d548-434c-9c42-37aa29e6abe6",
+"a65f6baf-17a2-4352-b9da-cc9071534345",
 "a685622a-4b63-48aa-ada0-461b37b4d1ad",
 "a69d666d-f9d3-4321-9a63-85962cfda0a2",
 "a6f318a0-e5c1-4146-8ce3-18d29595f8b9",
@@ -23110,6 +23110,7 @@
 "eb3814c7-6fd3-4e58-852c-6cc00005cf9a",
 "eb3949ab-fb05-47ea-ab59-163a7584d703",
 "eb8b9ba6-d180-4ed1-9bcc-b814710b5758",
+"eba259a3-0909-41e5-8491-e4fede983234",
 "eba32eeb-b7a1-4b27-b3c2-1fdaa04d3bd9",
 "ebaabe2c-e6e3-42c7-9ac9-95445a48a7b4",
 "ebb527d9-fdcd-4e98-b641-92d6f8834dd6",
@@ -39365,6 +39366,7 @@
 "JR2031573",
 "JR2031589",
 "JR2031625",
+"JR2031667",
 "JR2031675",
 "JR2031686",
 "JR2031687",
