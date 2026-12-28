@@ -837,7 +837,11 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Applied Intuition": 1,
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21066,18 +21070,19 @@
 "JPMorgan Chase": 1,
 "eBay": 1
 },
-"companies": 523,
+"companies": 520,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
+"Applied Intuition": 1,
 "BackOps AI": 135,
 "Gopuff": 2,
 "Groq": 135,
-"Hugging Face": 7,
+"Hugging Face": 8,
 "Lyra Health": 1,
 "Microsoft": 13,
 "Obin AI": 135,
-"Palona AI": 7,
+"Palona AI": 8,
 "Qualcomm": 2,
 "Retool": 135,
 "Ro": 1,
@@ -21088,8 +21093,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 158,
-"scanned": 40204,
+"runs": 159,
+"scanned": 39945,
 "sections": {
 "aggregator": 1,
 "big_tech": 5
@@ -31728,7 +31733,6 @@
 "7651345002",
 "7680573002",
 "7698278002",
-"7716357002",
 "7734812002",
 "7737233002",
 "7762173002",
@@ -31773,7 +31777,6 @@
 "8041698002",
 "8085877002",
 "8091041002",
-"8103500002",
 "8125173002",
 "8133691002",
 "8133710002",
@@ -32575,7 +32578,6 @@
 "8234190",
 "8237332",
 "8237641",
-"8238455",
 "8238457",
 "8238495",
 "8240769",
@@ -42809,6 +42811,7 @@
 "/job/Germany---Munich/Account-Executive--New-Business----Data-Foundation--MuleSoft---Informatica_JR373792",
 "/job/Illinois---Chicago/Business-Consultant-7_JR373261",
 "/job/Illinois---Chicago/Business-Development-Associate_JR347430-1",
+"/job/Illinois---Chicago/REWS-Tech-Workplace-Manager_JR368713",
 "/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
 "/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173",
 "/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
@@ -50171,7 +50174,6 @@
 "7458013",
 "7460470",
 "7461052",
-"7477172",
 "7484282",
 "7531466",
 "7540248",
@@ -50228,7 +50230,6 @@
 "8052746",
 "8053726",
 "8056369",
-"8056720",
 "8064716",
 "8068431",
 "8068962",
@@ -50242,7 +50243,6 @@
 "8104309",
 "8110214",
 "8110366",
-"8116188",
 "8122146",
 "8140089",
 "8140624",
@@ -50262,7 +50262,6 @@
 "8165014",
 "8165872",
 "8172377",
-"8173977",
 "8178551",
 "8188973",
 "8191840",
@@ -50440,7 +50439,9 @@
 "8495497",
 "8501906",
 "8504748",
-"8508232"
+"8508232",
+"8517664",
+"8517668"
 ],
 "big_tech:Western Digital": [
 "744000146817855",
@@ -55541,7 +55542,6 @@
 "0f8b1fdc-4de2-4a3d-b577-857c7aae48e5",
 "132a4732-ee65-4879-a445-98407aa26870",
 "1777b2a7-9730-49df-892c-bbfc9a60bd74",
-"2c8afc90-915a-4ea4-b5fa-c881c2b0b33b",
 "39113faa-9a91-46d5-902c-aff48864b220",
 "3a3f31ce-8200-4652-aad0-e39d133f7f63",
 "3e3be48c-ccf0-4a39-9eb2-03a896787999",
@@ -63700,7 +63700,6 @@
 "067788c8-505b-4296-bc05-d5699cb87a1f",
 "0681fa01-76c2-47da-9ebd-b4677521e049",
 "07153f7c-7e8b-4283-a879-cb07a224e083",
-"071802bc-4af9-467b-8c64-b111db58eb12",
 "08e8d03a-df94-46af-8664-cd9aab1af445",
 "08ee6514-216d-48f6-bbcc-71952ed783b6",
 "090d599d-20cc-4bf8-a3a7-aa3841f6d2e4",
