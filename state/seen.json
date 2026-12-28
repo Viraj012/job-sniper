@@ -833,13 +833,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 957,
-"Groq": 957,
-"JPMorgan Chase": 119,
-"Obin AI": 957,
-"Retool": 957,
-"Ultra": 957,
-"Unsiloed AI": 957
+"BackOps AI": 958,
+"Groq": 958,
+"JPMorgan Chase": 120,
+"Obin AI": 958,
+"Retool": 958,
+"Ultra": 958,
+"Unsiloed AI": 958
 },
 "_hn_boards": [
 [
@@ -21064,8 +21064,11 @@
 },
 "_stats": {
 "alerts": {
+"Advantest": 2,
 "LG Energy Solution": 1,
-"Pioneering Evolution": 1
+"NIKSUN": 1,
+"Pioneering Evolution": 1,
+"Toyota Automated Logistics": 1
 },
 "companies": 516,
 "date": "2026-12-27",
@@ -21083,7 +21086,7 @@
 "Asana": 1,
 "AssemblyAI": 1,
 "Atom Computing": 1,
-"BackOps AI": 231,
+"BackOps AI": 232,
 "Baselayer": 1,
 "Betterment": 1,
 "Bill.com": 1,
@@ -21136,7 +21139,7 @@
 "Gong": 1,
 "Goodfire": 1,
 "Grafana Labs": 1,
-"Groq": 231,
+"Groq": 232,
 "Gusto": 1,
 "HeyGen": 1,
 "Honeycomb": 1,
@@ -21150,7 +21153,7 @@
 "Instawork": 1,
 "Intercom": 1,
 "JFrog": 1,
-"JPMorgan Chase": 120,
+"JPMorgan Chase": 121,
 "Jane Street": 1,
 "Jump Trading": 1,
 "Justworks": 1,
@@ -21183,7 +21186,7 @@
 "New Relic": 1,
 "Nextdoor": 1,
 "Nuro": 1,
-"Obin AI": 231,
+"Obin AI": 232,
 "Observe.AI": 1,
 "Obsidian Security": 1,
 "Oklo": 1,
@@ -21205,7 +21208,7 @@
 "Recorded Future": 1,
 "Reddit": 1,
 "Relativity Space": 1,
-"Retool": 231,
+"Retool": 232,
 "Rightway": 1,
 "Riot Games": 1,
 "Ripple": 1,
@@ -21242,8 +21245,8 @@
 "Tulip": 1,
 "Twilio": 1,
 "Twitch": 1,
-"Ultra": 231,
-"Unsiloed AI": 231,
+"Ultra": 232,
+"Unsiloed AI": 232,
 "Veeva": 1,
 "Vercel": 1,
 "Verkada": 1,
@@ -21257,16 +21260,17 @@
 "Zscaler": 1,
 "ezCater": 1
 },
-"runs": 231,
-"scanned": 40041,
+"runs": 232,
+"scanned": 40046,
 "sections": {
-"aggregator": 2
+"aggregator": 6
 }
 },
 "_week": {
 "alerts": {
 "AFL": 1,
 "Abridge": 1,
+"Advantest": 2,
 "Aflac": 1,
 "Ally Bank": 1,
 "Amazon": 13,
@@ -21325,6 +21329,7 @@
 "Mirendil": 1,
 "Mobility Ideal Health": 1,
 "MongoDB": 1,
+"NIKSUN": 1,
 "Nutrafol": 1,
 "Nvidia": 1,
 "OPEX": 1,
@@ -21357,6 +21362,7 @@
 "Teradyne": 2,
 "TetraMem": 1,
 "The Manitowoc Company": 1,
+"Toyota Automated Logistics": 1,
 "Trimble": 1,
 "Twilio": 1,
 "UMRF Ventures": 1,
@@ -21521,6 +21527,7 @@
 "mobilityidealh:4-4220-851a-85be8755a785",
 "mongodb:8474124",
 "neurohireai:b-4beb-b3cb-036323cd6315",
+"niksun:b-471b-ac27-5daf3fcce344",
 "oceaneering:5-4096-ba6c-adf2671b8552",
 "openbots:9-4628-8864-09665fd6e0af",
 "opex:2-4100-a2af-79f079465b9a",
@@ -21555,12 +21562,12 @@
 "westerndigital:744000168792269"
 ],
 "sections": {
-"aggregator": 115,
+"aggregator": 119,
 "big_tech": 58,
 "startup": 9
 },
 "sent": true,
-"skill_jobs": 128,
+"skill_jobs": 129,
 "skills": {
 ".NET": 1,
 "AWS": 26,
@@ -22071,6 +22078,7 @@
 "39667119-9873-4056-9ab6-55558bf51c54",
 "396ab914-9b03-4da6-9f29-96e4d098af1a",
 "39736322-a063-4f87-9243-bf344ce5c2b6",
+"39d03917-39fc-4ab6-925c-389c446b01ec",
 "3aa50c82-9381-4d06-bbd0-5f063ed38312",
 "3ace8680-5997-4467-ad7e-82ecc656e241",
 "3ad8abdb-5218-4ee5-bce8-7e8e8d0a45aa",
@@ -22406,6 +22414,7 @@
 "64229d89-7681-4284-9299-184a64384ab1",
 "645100d8-0e6e-414b-aa7c-96ecb3ea36e4",
 "64a83075-0a3c-4960-8c27-e093fbff1245",
+"64ac7dd6-2579-4c8b-a5dc-991753a57fca",
 "64b41a7b-4a92-4d69-bc33-95786288e3cd",
 "64bab59a-4a6f-4147-972e-5bc6557f8d24",
 "6521a00f-8b47-4195-a3ce-bdb80befcc30",
@@ -22430,6 +22439,7 @@
 "689ad122-ae50-4900-b5d1-2256e25eb65a",
 "6908222c-e936-4f53-9279-78f6f59e507d",
 "6910d1ac-48bc-4244-8d72-826b8363066f",
+"69111ce7-003b-471b-ac27-5daf3fcce344",
 "6928373d-a803-4768-8002-eccfe408b430",
 "69645016-7c7d-4959-9550-8554616c7692",
 "696b3354-b0bb-4ad0-bd2d-554d875e4e12",
@@ -23615,6 +23625,7 @@
 "fe96e955-5c8f-4119-b20e-11e0135840cc",
 "fea0962a-f41a-4ce0-96bb-cba68396ff4b",
 "feab8bd7-d5d9-47f8-9192-0c9ccd70d7d5",
+"feeffa07-f0ca-4e5e-b96f-c807a6f78f74",
 "fef271f0-0395-41e1-bc64-b0f2f454e58f",
 "fef5772b-caf8-4e02-886a-183a43294ad4",
 "ff3a075b-b45b-4c88-8471-f4a4f79e4257",
