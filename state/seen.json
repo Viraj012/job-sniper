@@ -833,13 +833,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1113,
-"Groq": 1113,
-"Microsoft": 1,
-"Obin AI": 1113,
-"Retool": 1113,
-"Ultra": 1113,
-"Unsiloed AI": 1113
+"BackOps AI": 1114,
+"Groq": 1114,
+"Obin AI": 1114,
+"Retool": 1114,
+"Simplify New Grad": 1,
+"Ultra": 1114,
+"Unsiloed AI": 1114
 },
 "_hn_boards": [
 [
@@ -21060,27 +21060,28 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 516,
+"companies": 517,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 96,
+"BackOps AI": 97,
 "Gopuff": 1,
-"Groq": 96,
+"Groq": 97,
 "Hugging Face": 1,
 "Microsoft": 8,
-"Obin AI": 96,
+"Obin AI": 97,
 "Palona AI": 1,
-"Retool": 96,
+"Retool": 97,
 "Ro": 1,
+"Simplify New Grad": 1,
 "SpeedyApply New Grad": 2,
-"Ultra": 96,
-"Unsiloed AI": 96,
+"Ultra": 97,
+"Unsiloed AI": 97,
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 96,
-"scanned": 40112,
+"runs": 97,
+"scanned": 36722,
 "sections": {}
 },
 "_week": {
@@ -60913,7 +60914,6 @@
 "60a82dbd-bc69-4de4-a133-c58ee0256716",
 "60e4e10c-9bcf-4544-878c-5edbd47b138b",
 "655f4071-2346-4b8d-bcc2-49fe3712a380",
-"670ef77a-137f-49a5-895b-8ff1dfafcc59",
 "67b84d2a-1f66-473a-b24c-b7ba35f02fe5",
 "68505c4a-7251-4f06-90d4-51da45c27cce",
 "6aa73d7d-a8b0-40ee-8a02-03c909160d96",
