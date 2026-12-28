@@ -838,7 +838,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Applied Intuition": 1,
+"Zip": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21069,11 +21072,11 @@
 "Verkada": 1,
 "eBay": 1
 },
-"companies": 523,
+"companies": 521,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"Applied Intuition": 1,
+"Applied Intuition": 2,
 "BackOps AI": 135,
 "Gopuff": 2,
 "Groq": 135,
@@ -21090,10 +21093,11 @@
 "Ultra": 136,
 "Unsiloed AI": 135,
 "Veeva": 2,
-"Wealthfront": 1
+"Wealthfront": 1,
+"Zip": 1
 },
-"runs": 166,
-"scanned": 40192,
+"runs": 167,
+"scanned": 39849,
 "sections": {
 "aggregator": 1,
 "big_tech": 6,
@@ -31264,6 +31268,7 @@
 "4671479006",
 "4671513006",
 "4673956006",
+"4676913006",
 "4678600006",
 "4678602006",
 "4679718006",
@@ -32214,7 +32219,6 @@
 "8905737002",
 "8905967002",
 "8906055002",
-"8906591002",
 "8906872002",
 "8907735002",
 "8907990002",
@@ -40057,7 +40061,8 @@
 "8517447",
 "8517729",
 "8517734",
-"8517743"
+"8517743",
+"8517747"
 ],
 "big_tech:Oura": [
 "4024438009",
