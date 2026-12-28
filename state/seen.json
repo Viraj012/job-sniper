@@ -837,9 +837,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Qualcomm": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21068,7 +21066,7 @@
 "JPMorgan Chase": 1,
 "eBay": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
@@ -21090,8 +21088,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 152,
-"scanned": 40188,
+"runs": 153,
+"scanned": 40208,
 "sections": {
 "aggregator": 1,
 "big_tech": 5
@@ -29367,6 +29365,7 @@
 "45713",
 "45720",
 "45729",
+"45733",
 "45738",
 "45743",
 "45746",
@@ -41223,7 +41222,6 @@
 "8969954002",
 "8969969002",
 "8971582002",
-"8971588002",
 "8971592002",
 "8971783002",
 "8971806002",
@@ -41845,7 +41843,6 @@
 "8347779",
 "8348625",
 "8350310",
-"8350721",
 "8350723",
 "8350725",
 "8350727",
@@ -48528,6 +48525,7 @@
 "8500362",
 "8505587",
 "8507413",
+"8508756",
 "8508759",
 "8510069",
 "8511871"
