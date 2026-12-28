@@ -835,12 +835,12 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1142,
-"Groq": 1142,
-"Obin AI": 1142,
-"Retool": 1142,
-"Ultra": 1142,
-"Unsiloed AI": 1142
+"BackOps AI": 1143,
+"Groq": 1143,
+"Obin AI": 1143,
+"Retool": 1143,
+"Ultra": 1143,
+"Unsiloed AI": 1143
 },
 "_hn_boards": [
 [
@@ -21070,24 +21070,24 @@
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 125,
+"BackOps AI": 126,
 "Gopuff": 1,
-"Groq": 125,
+"Groq": 126,
 "Hugging Face": 5,
 "Microsoft": 13,
-"Obin AI": 125,
+"Obin AI": 126,
 "Palona AI": 5,
 "Qualcomm": 1,
-"Retool": 125,
+"Retool": 126,
 "Ro": 1,
 "Simplify New Grad": 2,
 "SpeedyApply New Grad": 2,
-"Ultra": 125,
-"Unsiloed AI": 125,
+"Ultra": 126,
+"Unsiloed AI": 126,
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 125,
+"runs": 126,
 "scanned": 40125,
 "sections": {
 "big_tech": 2
@@ -39789,6 +39789,7 @@
 "354595",
 "354596",
 "354634",
+"354658",
 "354700",
 "354707",
 "354734",
@@ -51651,7 +51652,6 @@
 "d197c3f8-8b91-4d1b-9191-16a0764e4d10",
 "d22635cc-72eb-4f23-939b-43eedceb8f3e",
 "d4eac426-af73-4c27-90dc-337da930a0e8",
-"d8be7246-474f-4a21-8b23-2f5f2d326f5b",
 "db70ddf7-344c-4bd5-9608-b0989bc76197",
 "dbb6e7a3-4bd5-49f9-a2a1-8a35130776b7",
 "dc92eb6c-20cf-4013-8497-e2560f57fa87",
@@ -51779,6 +51779,7 @@
 "/job/Chicago-IL/Software-Engineer-II_JR-1000",
 "/job/Chicago-IL/Software-Engineer-II_JR-1002",
 "/job/Chicago-IL/Technical-Support-Engineer_JR-1032",
+"/job/Chicago/Lead-Security-Engineer---AppSec---CloudSec---PenTest---SecOps_JR-1092",
 "/job/Cluj-Napoca-Romania/Site-Reliability-Engineer-II_JR-1042",
 "/job/Indonesia-Remote/Client-Success-Specialist--Bali-based-_R-100056-1",
 "/job/London/Senior-Business-Systems-Analyst--Workday_R-100071",
