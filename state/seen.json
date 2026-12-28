@@ -836,9 +836,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Lyra Health": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21066,7 +21064,7 @@
 "JPMorgan Chase": 1,
 "eBay": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
@@ -21088,8 +21086,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 150,
-"scanned": 39789,
+"runs": 151,
+"scanned": 40208,
 "sections": {
 "aggregator": 1,
 "big_tech": 4
@@ -50344,7 +50342,6 @@
 "8349830",
 "8350109",
 "8350276",
-"8350832",
 "8351210",
 "8351324",
 "8351491",
@@ -55195,7 +55192,6 @@
 ],
 "startup:Arcadia": [
 "16fb294b-eb50-4f1d-a3e9-fd0c34a8594e",
-"2095cc98-e1ea-4343-a7b9-1490dde535fd",
 "31ec9604-d792-497b-b898-8e216709ec19",
 "371d9d87-3684-4acb-b73c-202855b329a6",
 "39a1fc05-96b4-4d61-ad5b-9abd5aed38cf",
@@ -57464,6 +57460,7 @@
 "a3c7868e-0e0d-4fad-aa76-965562bb81fb",
 "ad53648d-425c-4a4a-a6e5-f98d42700330",
 "b1d615bc-2040-4593-84ba-54039a5a8c75",
+"b7b6c8ea-c20f-421f-b1f9-5325e0a12f76",
 "b9433fe4-b50d-4b41-bc1d-d26deaecf11c",
 "c61f8645-a090-44ec-ba0e-661f10c66033",
 "c7ee40c1-ac61-4329-9b7b-b5b7945cddc0",
@@ -60777,7 +60774,6 @@
 "52d723e5-6599-493b-8e1f-b023a541a00f",
 "57af6afc-e62e-46ec-a5d4-c80ac0350664",
 "5f6ec723-fb80-4144-b1c1-3b63ea04f8a9",
-"60554d02-c92a-43c0-835e-da59cf5853ba",
 "6d837e59-f26d-4598-a097-6d4f23b7e600",
 "6f817cad-cb24-41f5-82e8-3ea09cbe62be",
 "72d321d7-897c-4476-b736-1caba0c87716",
