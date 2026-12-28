@@ -290,6 +290,7 @@
 "microsoftsoftwareengineeridna",
 "microsoftsoftwareengineerii",
 "microsoftsoftwareengineeriiaiinfrastructure",
+"microsoftsoftwareengineeriictjpoly",
 "microsoftsoftwareengineeriiminecraft",
 "microsoftsoftwareengineeriixbox",
 "mirendilmemberoftechnicalstaffdesigner",
@@ -840,7 +841,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Lyra Health": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21076,7 +21079,7 @@
 "Verkada": 1,
 "eBay": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
@@ -21085,7 +21088,7 @@
 "Gopuff": 2,
 "Groq": 135,
 "Hugging Face": 8,
-"Lyra Health": 1,
+"Lyra Health": 2,
 "Microsoft": 13,
 "Obin AI": 135,
 "Palona AI": 8,
@@ -21100,8 +21103,8 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 183,
-"scanned": 40200,
+"runs": 184,
+"scanned": 39781,
 "sections": {
 "aggregator": 5,
 "big_tech": 8,
@@ -35661,7 +35664,6 @@
 "8244957",
 "8244981",
 "8248374",
-"8250243",
 "8257486",
 "8257865",
 "8257983",
@@ -38284,6 +38286,7 @@
 "200067758",
 "200067996",
 "200068115",
+"200068224",
 "200068325",
 "200069229",
 "200069779",
@@ -62596,6 +62599,7 @@
 "3a82222e-34cf-4a7f-af7d-4b269456788d",
 "6f90b4b1-c122-4f56-bb16-1773802bf148",
 "73212294-da1e-4b58-8e2f-bd807f1b8eff",
+"9f7c1634-feac-4401-b7cf-0c078e813281",
 "a352d80e-5640-4853-9bea-28d56fb7dee2",
 "a72b1048-1001-49b1-92bd-9c44574f939b",
 "ac623b9f-19d8-4f59-b4a7-84c903782388",
