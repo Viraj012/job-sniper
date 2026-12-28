@@ -21107,8 +21107,8 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 228,
-"scanned": 40168,
+"runs": 229,
+"scanned": 40169,
 "sections": {
 "aggregator": 7,
 "big_tech": 11,
@@ -54449,7 +54449,8 @@
 "8981013002",
 "8982140002",
 "8986733002",
-"8993544002"
+"8993544002",
+"9001221002"
 ],
 "startup:Alternative Payments (via HN)": [
 "3a481a93-c3c9-45a9-8582-1698a5e149ac",
