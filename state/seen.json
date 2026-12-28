@@ -833,12 +833,12 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1060,
-"Groq": 1060,
-"Obin AI": 1060,
-"Retool": 1060,
-"Ultra": 1060,
-"Unsiloed AI": 1060
+"BackOps AI": 1061,
+"Groq": 1061,
+"Obin AI": 1061,
+"Retool": 1061,
+"Ultra": 1061,
+"Unsiloed AI": 1061
 },
 "_hn_boards": [
 [
@@ -21063,21 +21063,21 @@
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 43,
+"BackOps AI": 44,
 "Gopuff": 1,
-"Groq": 43,
+"Groq": 44,
 "Hugging Face": 1,
 "Microsoft": 4,
-"Obin AI": 43,
+"Obin AI": 44,
 "Palona AI": 1,
-"Retool": 43,
+"Retool": 44,
 "Ro": 1,
 "SpeedyApply New Grad": 1,
-"Ultra": 43,
-"Unsiloed AI": 43,
+"Ultra": 44,
+"Unsiloed AI": 44,
 "Veeva": 1
 },
-"runs": 43,
+"runs": 44,
 "scanned": 40135,
 "sections": {}
 },
@@ -42794,6 +42794,7 @@
 "/job/Taiwan---Remote/Manager--Tableau_JR371573-1",
 "/job/Taiwan---Remote/Sales-Development-Representative--Taiwan-Market-_JR368161",
 "/job/Texas---Austin/Strategic-Account-Executive_JR367484-1",
+"/job/Thailand---Bangkok/Named-Account-Executive---Enterprise_JR373444",
 "/job/United-Kingdom---London/Account-Solution-Engineer_JR371774",
 "/job/United-Kingdom---London/Enterprise-Account-Executive---Retail---Consumer-Goods_JR373208-1",
 "/job/United-Kingdom---London/Enterprise-Service-Cloud-Account-Executive---Public-Sector-Education--ITSM---HR-_JR370039",
