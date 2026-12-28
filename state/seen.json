@@ -834,13 +834,15 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1130,
-"Groq": 1130,
-"Microsoft": 1,
-"Obin AI": 1130,
-"Retool": 1130,
-"Ultra": 1130,
-"Unsiloed AI": 1130
+"BackOps AI": 1131,
+"Groq": 1131,
+"Hugging Face": 1,
+"Microsoft": 2,
+"Obin AI": 1131,
+"Palona AI": 1,
+"Retool": 1131,
+"Ultra": 1131,
+"Unsiloed AI": 1131
 },
 "_hn_boards": [
 [
@@ -21065,29 +21067,29 @@
 "alerts": {
 "JPMorgan Chase": 1
 },
-"companies": 516,
+"companies": 514,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 113,
+"BackOps AI": 114,
 "Gopuff": 1,
-"Groq": 113,
-"Hugging Face": 4,
-"Microsoft": 12,
-"Obin AI": 113,
-"Palona AI": 4,
+"Groq": 114,
+"Hugging Face": 5,
+"Microsoft": 13,
+"Obin AI": 114,
+"Palona AI": 5,
 "Qualcomm": 1,
-"Retool": 113,
+"Retool": 114,
 "Ro": 1,
 "Simplify New Grad": 1,
 "SpeedyApply New Grad": 2,
-"Ultra": 113,
-"Unsiloed AI": 113,
+"Ultra": 114,
+"Unsiloed AI": 114,
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 113,
-"scanned": 40115,
+"runs": 114,
+"scanned": 40100,
 "sections": {
 "big_tech": 1
 }
@@ -24978,7 +24980,8 @@
 "8236615003",
 "8237191003",
 "8237469003",
-"8238129003"
+"8238129003",
+"8240896003"
 ],
 "big_tech:Airbnb": [
 "6757302",
@@ -32500,7 +32503,6 @@
 "8210323",
 "8212114",
 "8219989",
-"8223855",
 "8223858",
 "8230620",
 "8231811",
@@ -63652,7 +63654,6 @@
 ],
 "startup:Oneleet": [
 "5d191625-862d-471c-b44e-396def2f53bb",
-"61208670-918f-4b8e-b70a-6d86da715f48",
 "6a1aaa76-cc49-4f74-8cf6-1b57685c3eb4",
 "6d865ca7-1b9a-404a-b974-7c8a408a92bd",
 "888688ea-3b8d-4a07-9d14-569a9831175c",
