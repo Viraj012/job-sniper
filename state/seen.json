@@ -843,7 +843,8 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Veeva": 1
+"Gopuff": 1,
+"Lyra Health": 1
 },
 "_hn_boards": [
 [
@@ -21082,17 +21083,17 @@
 "Verkada": 1,
 "eBay": 1
 },
-"companies": 522,
+"companies": 521,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
 "Applied Intuition": 2,
 "Arcadia": 1,
 "BackOps AI": 135,
-"Gopuff": 2,
+"Gopuff": 3,
 "Groq": 135,
 "Hugging Face": 8,
-"Lyra Health": 2,
+"Lyra Health": 3,
 "Microsoft": 15,
 "Obin AI": 135,
 "Palona AI": 8,
@@ -21107,8 +21108,8 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 209,
-"scanned": 39292,
+"runs": 210,
+"scanned": 38989,
 "sections": {
 "aggregator": 7,
 "big_tech": 9,
@@ -39406,7 +39407,10 @@
 "JR2032349",
 "JR2032359",
 "JR2032376",
-"JR2032518"
+"JR2032514",
+"JR2032518",
+"JR2032530",
+"JR2032531"
 ],
 "big_tech:Okta": [
 "6671260",
@@ -51407,6 +51411,7 @@
 "R0077471",
 "R0077474",
 "R0077521",
+"R0077582",
 "R0077918",
 "R0078077",
 "R0078081",
@@ -59984,6 +59989,7 @@
 "7f607c0b-291d-4c17-9897-6d8c5d35eb00",
 "8d05df68-16fa-4b94-a59e-668ea3888a3d",
 "900c3f02-ea0e-493c-b2c9-51d444003bc1",
+"92561f85-28c8-40d6-afe6-a0e43bc0aec5",
 "95aa22a9-aab6-4bed-a424-0986950b58a8",
 "9c1fe075-be13-468f-bc0f-c8cfb5d62581",
 "9c8b9739-d5c6-4dc0-bd89-fe0b1171c990",
@@ -60400,6 +60406,7 @@
 "fb3ecf9e-9379-4839-817c-f620a3e6034d",
 "fb47e267-ce85-4fcd-9bbe-bda79afd341b",
 "fc038666-be6f-4365-be8d-fb46e520473d",
+"fcfdeffe-5890-49b0-a98f-8689a930c151",
 "fd3eee99-2c94-4127-8b82-3582a79cd418",
 "fda3b4e5-3c1f-45fb-aaf1-a0ccd4130335",
 "fffebcb9-209f-4d8d-8678-4bff6b32b931"
@@ -64758,6 +64765,7 @@
 "5302a69d-a764-4f99-b2b5-7037f866f63f",
 "54d8a3cf-d69f-46bb-8757-a8b24cc02b37",
 "58629883-c075-4169-bfc4-5188d5c3b8e3",
+"5d74b307-35d1-4ea2-8338-ad5a4619d3ec",
 "68f1a777-5130-4ad8-a04c-e4779153947e",
 "6b3a22e1-3477-420d-8515-9ed17eafdfe0",
 "70ffa91f-8bee-4dd6-9797-02127030c4a7",
