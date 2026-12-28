@@ -841,7 +841,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Veeva": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21077,7 +21079,7 @@
 "Verkada": 1,
 "eBay": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
@@ -21097,12 +21099,12 @@
 "SpeedyApply New Grad": 3,
 "Ultra": 136,
 "Unsiloed AI": 135,
-"Veeva": 2,
+"Veeva": 3,
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 187,
-"scanned": 40197,
+"runs": 188,
+"scanned": 39325,
 "sections": {
 "aggregator": 5,
 "big_tech": 8,
@@ -30756,7 +30758,6 @@
 "8402416",
 "8402703",
 "8402761",
-"8402822",
 "8402860",
 "8403410",
 "8404184",
@@ -48585,7 +48586,6 @@
 "8401711",
 "8402899",
 "8406483",
-"8408284",
 "8434350",
 "8437231",
 "8437235",
@@ -62182,6 +62182,7 @@
 "d062065e-05bb-42ce-a430-ec205695cc2e",
 "d3bc1ced-3ce4-4086-a050-555055dbb1ff",
 "d8890a6d-ce76-4c3d-aacc-34c1ed150d91",
+"ea0f12b2-5f8c-475f-9e26-c66014d5a714",
 "eac7f181-d658-4943-9430-51bae2bcd110",
 "fd11f7df-e689-466b-ba02-4634075b3db8"
 ],
