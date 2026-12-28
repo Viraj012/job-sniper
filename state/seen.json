@@ -21064,7 +21064,7 @@
 "JPMorgan Chase": 1,
 "eBay": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
@@ -21085,8 +21085,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 143,
-"scanned": 40220,
+"runs": 144,
+"scanned": 40211,
 "sections": {
 "aggregator": 1,
 "big_tech": 4
@@ -29758,6 +29758,8 @@
 "/job/New-York-NY/Business-Manager---Digital-Product-Strategy_R249574-2",
 "/job/New-York-NY/Content-Designer--Senior-Manager---Core-Card-Experiences_R1008107-1",
 "/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004242",
+"/job/New-York-NY/Full-stack-Engineer-4--Java--Scala--AWS-_R1001303-1",
+"/job/New-York-NY/Full-stack-Engineer-4--Scala--React--AWS-_R1001321-1",
 "/job/New-York-NY/Full-stack-Engineer-5---Intelligent-Foundations-and-Experiences--IFX-_R1005018-1",
 "/job/New-York-NY/Full-stack-Engineer-5--Senior-Manager--IC-_R1001206-2",
 "/job/New-York-NY/Machine-Learning-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001617-1",
@@ -61595,9 +61597,7 @@
 "5518643008",
 "5518648008"
 ],
-"startup:Kairon Health": [
-"70e82147-163d-46a7-9ec9-3bab2c263541"
-],
+"startup:Kairon Health": [],
 "startup:Kalepa": [
 "5322230004",
 "5983587004",
