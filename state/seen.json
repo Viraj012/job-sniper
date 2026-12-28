@@ -833,12 +833,12 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1065,
-"Groq": 1065,
-"Obin AI": 1065,
-"Retool": 1065,
-"Ultra": 1065,
-"Unsiloed AI": 1065
+"BackOps AI": 1066,
+"Groq": 1066,
+"Obin AI": 1066,
+"Retool": 1066,
+"Ultra": 1066,
+"Unsiloed AI": 1066
 },
 "_hn_boards": [
 [
@@ -21063,22 +21063,22 @@
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 48,
+"BackOps AI": 49,
 "Gopuff": 1,
-"Groq": 48,
+"Groq": 49,
 "Hugging Face": 1,
 "Microsoft": 4,
-"Obin AI": 48,
+"Obin AI": 49,
 "Palona AI": 1,
-"Retool": 48,
+"Retool": 49,
 "Ro": 1,
 "SpeedyApply New Grad": 1,
-"Ultra": 48,
-"Unsiloed AI": 48,
+"Ultra": 49,
+"Unsiloed AI": 49,
 "Veeva": 1
 },
-"runs": 48,
-"scanned": 40133,
+"runs": 49,
+"scanned": 40136,
 "sections": {}
 },
 "_week": {
@@ -37717,6 +37717,7 @@
 "134a1a23-9d8e-424c-a46a-e2df539c2d9d",
 "13ca159c-8ff1-456e-96fe-4cb942e59195",
 "1440f9d6-4cc1-4aa9-a02d-93f28a544c86",
+"14b7f0ef-ab1c-4564-883f-c88558d3f336",
 "14ce17bf-342d-4b39-a021-e3266cf6911f",
 "173a9843-57da-4f04-a07b-45b30478339d",
 "177f405e-64ab-4983-9572-6bcda2fee8bc",
@@ -37816,6 +37817,7 @@
 "4d1378c3-be99-42ff-a565-21625a140365",
 "4ee35453-47ec-4612-8b81-630aec0ed40a",
 "512aaf33-307d-4218-a624-311fe06bb2dc",
+"521d262a-1d02-4250-914f-d9551f14b163",
 "5382bc8d-c67a-4f54-b192-71dcdbad5822",
 "53beed7d-855c-44cd-8628-bf236ea45401",
 "5408e5ed-80d8-44c6-87de-3843feb059cf",
@@ -37991,6 +37993,7 @@
 "bc204a57-cd57-4f23-b8bb-119b013cbad2",
 "bca33879-73db-4c21-b9ef-e4ec7a290c42",
 "bcc33e57-5569-4e5c-aa3d-d36ac3ff741d",
+"bd9a8a15-3aa3-4e86-a859-aae448ced1a9",
 "bdc4c316-93b5-413f-9eee-082af2a488d9",
 "be241a7d-2deb-4e67-a13c-c5a0854e7030",
 "bec0c523-3ed3-43d4-93d3-c6617cd6b7ae",
