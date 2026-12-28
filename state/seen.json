@@ -617,6 +617,7 @@
 "palantiryearatpalantirforwarddeployedsoftwareengineerinternshipcommercial",
 "palantiryearatpalantirforwarddeployedsoftwareengineerinternshipusg",
 "palantiryearatpalantirsoftwareengineerinternship",
+"paypalsoftwareengineer",
 "perplexityappliedaiarchitectperplexitycomputer",
 "perplexitymemberoftechnicalstaffaiinferenceengineer",
 "perplexitymemberoftechnicalstaffaiproductsearlycareerindustry",
@@ -21074,6 +21075,7 @@
 "MTSI": 1,
 "Microsoft": 2,
 "NIKSUN": 1,
+"PayPal": 1,
 "Perplexity": 1,
 "Verkada": 1,
 "eBay": 1
@@ -21102,11 +21104,11 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 192,
-"scanned": 40200,
+"runs": 193,
+"scanned": 40197,
 "sections": {
 "aggregator": 7,
-"big_tech": 8,
+"big_tech": 9,
 "startup": 1
 }
 },
@@ -21122,6 +21124,7 @@
 "MTSI": 1,
 "Microsoft": 2,
 "NIKSUN": 1,
+"PayPal": 1,
 "Perplexity": 1,
 "Verkada": 1,
 "eBay": 1
@@ -21192,15 +21195,16 @@
 "microsoft:200072249",
 "mtsi:3-4e95-b646-da3dcce296c3",
 "niksun:f-47a8-822d-3e2b95a23e54",
+"paypal:R0139943",
 "perplexity:8-44b6-a8d6-2b9dbfeff725",
 "verkada:5328023007"
 ],
 "sections": {
 "aggregator": 7,
-"big_tech": 8,
+"big_tech": 9,
 "startup": 1
 },
-"skill_jobs": 17,
+"skill_jobs": 18,
 "skills": {
 "AWS": 2,
 "Azure": 2,
@@ -21228,7 +21232,7 @@
 "Redis": 1,
 "Rust": 1,
 "SQL": 2,
-"Security": 6,
+"Security": 7,
 "Spring": 1,
 "System design": 3,
 "TensorFlow": 1,
@@ -40624,7 +40628,8 @@
 "R0139710",
 "R0139778",
 "R0139798",
-"R0139804"
+"R0139804",
+"R0139943"
 ],
 "big_tech:Peloton": [
 "7290826",
@@ -41568,7 +41573,6 @@
 "8082718",
 "8105960",
 "8107212",
-"8114730",
 "8162450",
 "8164884",
 "8167546",
@@ -50378,7 +50382,6 @@
 "8227640",
 "8227762",
 "8231377",
-"8231680",
 "8232523",
 "8233746",
 "8234161",
@@ -50387,7 +50390,6 @@
 "8243556",
 "8243732",
 "8244128",
-"8244827",
 "8245284",
 "8247216",
 "8247352",
@@ -50433,7 +50435,6 @@
 "8319591",
 "8325820",
 "8327902",
-"8327904",
 "8329325",
 "8329369",
 "8334474",
@@ -64745,6 +64746,7 @@
 "3c918d3d-6817-4331-970a-fb530e406420",
 "420e8c89-713e-4ea3-840d-e4f14fba1970",
 "47473982-d27f-4009-8185-39cceb97bb59",
+"4c107bd8-6fee-42e3-bb96-da267a7719b8",
 "4c4db5f8-328a-4c59-a232-1db526ca78ea",
 "5111e550-3249-4505-b545-a6ce47b38133",
 "526c09ea-9325-4d18-9595-1b084fd8b1b0",
