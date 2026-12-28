@@ -836,7 +836,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Gopuff": 1,
+"SpeedyApply New Grad": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21064,12 +21067,12 @@
 "JPMorgan Chase": 1,
 "eBay": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
 "BackOps AI": 135,
-"Gopuff": 1,
+"Gopuff": 2,
 "Groq": 135,
 "Hugging Face": 6,
 "Microsoft": 13,
@@ -21079,14 +21082,14 @@
 "Retool": 135,
 "Ro": 1,
 "Simplify New Grad": 2,
-"SpeedyApply New Grad": 2,
+"SpeedyApply New Grad": 3,
 "Ultra": 136,
 "Unsiloed AI": 135,
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 146,
-"scanned": 40217,
+"runs": 147,
+"scanned": 38593,
 "sections": {
 "aggregator": 1,
 "big_tech": 4
@@ -25680,7 +25683,12 @@
 "10637561",
 "10637587",
 "10637849",
-"10637862"
+"10637862",
+"10637938",
+"10637942",
+"10637944",
+"10637945",
+"10637946"
 ],
 "big_tech:Amplitude": [
 "0104b973-7037-48c8-a263-2131e186a561",
@@ -38163,6 +38171,7 @@
 "200046765",
 "200048292",
 "200048847",
+"200049295",
 "200053343",
 "200053606",
 "200056276",
@@ -43657,7 +43666,6 @@
 "357d22a5-666d-476d-9f39-a5d5c120dbab",
 "35dfd8bf-a458-4c9c-a5d2-0b5d487b9640",
 "362e970d-9bc1-4d30-9d67-4f0a4be31602",
-"3744bda5-c74a-4fa0-abb2-73da7fcfef09",
 "37486eb0-a34a-4778-a8b4-5290c1c29675",
 "39edc34d-fe15-47f5-a785-f527074362ba",
 "3aa4159f-3132-416d-b46c-9e8a198c3810",
@@ -68273,7 +68281,6 @@
 "4947885008",
 "5218575008",
 "5238085008",
-"5361682008",
 "5374995008",
 "5382974008",
 "5392581008",
