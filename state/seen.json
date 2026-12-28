@@ -833,12 +833,12 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1078,
-"Groq": 1078,
-"Obin AI": 1078,
-"Retool": 1078,
-"Ultra": 1078,
-"Unsiloed AI": 1078
+"BackOps AI": 1079,
+"Groq": 1079,
+"Obin AI": 1079,
+"Retool": 1079,
+"Ultra": 1079,
+"Unsiloed AI": 1079
 },
 "_hn_boards": [
 [
@@ -21063,22 +21063,22 @@
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 61,
+"BackOps AI": 62,
 "Gopuff": 1,
-"Groq": 61,
+"Groq": 62,
 "Hugging Face": 1,
 "Microsoft": 5,
-"Obin AI": 61,
+"Obin AI": 62,
 "Palona AI": 1,
-"Retool": 61,
+"Retool": 62,
 "Ro": 1,
 "SpeedyApply New Grad": 2,
-"Ultra": 61,
-"Unsiloed AI": 61,
+"Ultra": 62,
+"Unsiloed AI": 62,
 "Veeva": 2
 },
-"runs": 61,
-"scanned": 40136,
+"runs": 62,
+"scanned": 40138,
 "sections": {}
 },
 "_week": {
@@ -50532,7 +50532,8 @@
 "4736606006",
 "4736895006",
 "4737076006",
-"4737417006"
+"4737417006",
+"4738832006"
 ],
 "big_tech:Zocdoc": [
 "4655197",
@@ -52884,6 +52885,7 @@
 "8983554002",
 "8985074002",
 "8986237002",
+"8989094002",
 "8990920002"
 ],
 "boston:Toast": [
