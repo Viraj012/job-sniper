@@ -841,9 +841,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21080,7 +21078,7 @@
 "Verkada": 1,
 "eBay": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
@@ -21104,8 +21102,8 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 189,
-"scanned": 40176,
+"runs": 190,
+"scanned": 40203,
 "sections": {
 "aggregator": 7,
 "big_tech": 8,
@@ -42886,6 +42884,7 @@
 "/job/California---San-Francisco/Software-Engineering-PMTS_JR372718",
 "/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1",
 "/job/California---San-Francisco/Staff-Software-Engineer--Data-Infrastructure_JR363305-1",
+"/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1",
 "/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1",
 "/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2",
 "/job/California---San-Francisco/Systems-Engineering-Engineer_JR373283",
@@ -52293,7 +52292,6 @@
 "8414304",
 "8414498",
 "8415340",
-"8415354",
 "8415364",
 "8416814",
 "8416815",
@@ -52411,7 +52409,8 @@
 "8511118",
 "8511123",
 "8511130",
-"8511386"
+"8511386",
+"8517946"
 ],
 "boston:Generate Biomedicines": [
 "4364980006",
@@ -60300,7 +60299,6 @@
 "b0bbb813-d897-4627-905f-6352119321b7",
 "b139a717-23d8-4637-9ac2-310c135a7ef6",
 "b148313f-ed64-422c-8222-a33896f8d42e",
-"b63348d7-af4f-4030-83d7-663b495bfacc",
 "b774c88e-5d8f-48d3-aed7-948f2e4292b7",
 "b8348643-507b-4793-8e8c-62ffa6a0c254",
 "b8e8a8a6-9609-4095-af49-ba7dcf82dbe1",
@@ -60358,7 +60356,6 @@
 "de1d9fbe-c7a9-49ac-b5c0-aaaa606325b2",
 "e021f3ef-1be5-4d4c-b92b-030ae70f2327",
 "e04146f6-f79a-4023-9523-fe691038b330",
-"e0d05322-1dd6-4271-bd15-825108273807",
 "e1a075aa-509b-4b6f-b19f-269f38df5fc1",
 "e22b1e1c-2d67-469b-b112-729132215d62",
 "e25c329d-178a-47fa-9278-becd45d9fba3",
@@ -62626,7 +62623,6 @@
 "ad7a2ec8-cc7a-4b30-bb2d-5680470bc60e",
 "b5d72aa4-6fa0-492f-beb8-b4c4a8a4d423",
 "c7f766eb-2824-4096-ba8f-67feeb9c0d90",
-"ce344f6c-f245-4751-ad36-c60abfccfab7",
 "d52261cb-260c-414a-af1e-9d055748b557",
 "da406960-d70c-4a53-88bf-01879f55fe9b",
 "e1c6af86-dce1-495f-a710-ad369fd1308c",
