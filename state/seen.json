@@ -833,12 +833,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1103,
-"Groq": 1103,
-"Obin AI": 1103,
-"Retool": 1103,
-"Ultra": 1103,
-"Unsiloed AI": 1103
+"BackOps AI": 1104,
+"Groq": 1104,
+"Microsoft": 1,
+"Obin AI": 1104,
+"Retool": 1104,
+"Ultra": 1104,
+"Unsiloed AI": 1104
 },
 "_hn_boards": [
 [
@@ -21059,27 +21060,27 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 517,
+"companies": 516,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 86,
+"BackOps AI": 87,
 "Gopuff": 1,
-"Groq": 86,
+"Groq": 87,
 "Hugging Face": 1,
-"Microsoft": 6,
-"Obin AI": 86,
+"Microsoft": 7,
+"Obin AI": 87,
 "Palona AI": 1,
-"Retool": 86,
+"Retool": 87,
 "Ro": 1,
 "SpeedyApply New Grad": 2,
-"Ultra": 86,
-"Unsiloed AI": 86,
+"Ultra": 87,
+"Unsiloed AI": 87,
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 86,
-"scanned": 40140,
+"runs": 87,
+"scanned": 40110,
 "sections": {}
 },
 "_week": {
@@ -42737,6 +42738,7 @@
 "/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
 "/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173",
 "/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+"/job/India---Bangalore/Manager--Technical-Consulting--Slack_JR363642",
 "/job/India---Bangalore/Manager-Senior-Manager---Technical-Consulting--Revenue-Cloud-Comms-Cloud-exp-_JR372187",
 "/job/India---Bangalore/Principal-Member-of-Technical-Staff--PMTS----Core-Metadata-Platform--Informatica-CDGC-_JR339999",
 "/job/India---Bangalore/Software-Engineering-LMTS_JR338174",
