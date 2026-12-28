@@ -842,10 +842,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Gopuff": 1,
-"Lyra Health": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21083,7 +21080,7 @@
 "Verkada": 1,
 "eBay": 1
 },
-"companies": 521,
+"companies": 523,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
@@ -21108,8 +21105,8 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 210,
-"scanned": 38989,
+"runs": 211,
+"scanned": 40166,
 "sections": {
 "aggregator": 7,
 "big_tech": 9,
