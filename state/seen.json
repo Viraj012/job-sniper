@@ -21067,6 +21067,7 @@
 "DigiFlight": 1,
 "Goldman Sachs": 1,
 "IBM": 1,
+"Infineon Technologies": 2,
 "JPMorgan Chase": 1,
 "MTSI": 1,
 "Microsoft": 2,
@@ -21099,10 +21100,10 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 182,
-"scanned": 40182,
+"runs": 183,
+"scanned": 40200,
 "sections": {
-"aggregator": 3,
+"aggregator": 5,
 "big_tech": 8,
 "startup": 1
 }
@@ -21113,6 +21114,7 @@
 "DigiFlight": 1,
 "Goldman Sachs": 1,
 "IBM": 1,
+"Infineon Technologies": 2,
 "JPMorgan Chase": 1,
 "MTSI": 1,
 "Microsoft": 2,
@@ -21166,6 +21168,8 @@
 "ebay:R0077918",
 "goldmansachs:180216",
 "ibm:142303",
+"infineontechno:0-425d-9d92-9c5585ec7cd6",
+"infineontechno:5-4f39-ae74-e8af5d7d50b1",
 "jpmorganchase:210815898",
 "microsoft:200071054",
 "microsoft:200072249",
@@ -21175,16 +21179,16 @@
 "verkada:5328023007"
 ],
 "sections": {
-"aggregator": 3,
+"aggregator": 5,
 "big_tech": 8,
 "startup": 1
 },
-"skill_jobs": 13,
+"skill_jobs": 15,
 "skills": {
 "AWS": 2,
 "Azure": 2,
 "C#": 3,
-"C++": 5,
+"C++": 6,
 "Concurrency": 2,
 "Distributed systems": 1,
 "Docker": 1,
@@ -21205,6 +21209,7 @@
 "Rust": 1,
 "SQL": 2,
 "Security": 5,
+"Spring": 1,
 "System design": 3,
 "Terraform": 2,
 "Testing": 1
@@ -21385,6 +21390,7 @@
 "1712cac2-b710-4c41-a381-3eb6e3155972",
 "173a8b63-ed46-4aa4-be9f-9519b5d3ebe2",
 "17ab38bf-40f6-40f0-be3f-313e9c8c4654",
+"17c22624-ef00-425d-9d92-9c5585ec7cd6",
 "17c55633-7262-4c24-99b6-90524a31f66c",
 "17caa628-9c18-425c-9388-ad89219fba54",
 "17d69283-da63-4dd6-9a25-7b0b38a6a7f5",
@@ -21906,6 +21912,7 @@
 "571da82a-c8c1-4683-bcd8-35ce56fdb8c4",
 "574ed495-74af-4f04-bd8a-3d57aa8a2151",
 "5750322c-f871-40bd-b814-8be18b1fbf45",
+"57629762-e063-4b1e-8112-76ba97377508",
 "57641c09-7636-4c07-a841-ee3f1368f862",
 "5766048d-a362-4cec-98be-e313e4e6a838",
 "57766fc6-4f77-4efb-ae12-02a6133da48d",
@@ -21986,6 +21993,7 @@
 "62062c60-b51b-42e1-ad42-76f03297fcb6",
 "6211047e-7c2b-4b17-a41f-8ece45208ed1",
 "6237ff2d-7436-4949-9292-43ad6ca97359",
+"6239fc69-2809-4147-b669-18f77755d8b9",
 "62751ae8-bd05-4fa8-8629-d50f034fcc04",
 "628819fc-d652-4fd1-9a14-5c20d1960230",
 "62b3105d-02fa-4b9e-8353-8bf00522e996",
@@ -22188,6 +22196,7 @@
 "7e30f1f0-3f18-4694-9629-2b6b8df5ace9",
 "7e5f1121-5fb4-4ef7-a71e-727b0e183363",
 "7e6bd0d2-3a3d-4d2a-83f4-64033b6f59e2",
+"7e89cc0d-5365-4f39-ae74-e8af5d7d50b1",
 "7e9606aa-9929-4fef-ac09-5b2a857dca9c",
 "7ecc58ea-032d-416e-b399-32ebdff54d06",
 "7ed7bca3-3d6c-44d6-bd28-12d919879834",
@@ -22417,6 +22426,7 @@
 "9ac8fdf1-ae90-4f20-8e32-7a3f2c0d52e9",
 "9ad96b8f-7cff-412b-8ac0-8cc952fa542f",
 "9b068c53-a919-4d8c-ac6d-90b7524c15e6",
+"9b1f9a0f-f3c7-4e7d-aca7-4787526f4fb1",
 "9b2081d8-c1a7-4e77-ba2d-07e144090436",
 "9b2f86a1-f316-46c9-a13f-5878390ee0e0",
 "9b3d2be7-1291-4e46-8d88-5212363141cd",
@@ -22844,6 +22854,7 @@
 "cea336b4-1147-402b-9c76-6b7ed2757eee",
 "ceafe55a-b038-4f84-97a8-40d747032438",
 "cebacf2d-c315-44ec-bc51-8dc5ba91dbbe",
+"ceccfb7b-29b9-4511-8837-7cc151084331",
 "cef21a03-a5d0-4f38-9956-a0132356089d",
 "cf0528a8-6879-4132-9ee3-77417f4aeec2",
 "cf1e6f61-de4a-4aaf-ade0-09962cc13b33",
@@ -41052,7 +41063,6 @@
 "8643768002",
 "8643770002",
 "8646582002",
-"8648021002",
 "8657175002",
 "8659908002",
 "8659972002",
@@ -51522,7 +51532,9 @@
 "639871",
 "639876",
 "639886",
-"639905"
+"639905",
+"639910",
+"639915"
 ],
 "boston:Cambridge Mobile Telematics": [
 "6300371"
