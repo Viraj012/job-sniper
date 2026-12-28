@@ -842,7 +842,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Veeva": 1
+"Microsoft": 1
 },
 "_hn_boards": [
 [
@@ -21068,6 +21068,7 @@
 "alerts": {
 "Amazon": 1,
 "DigiFlight": 1,
+"Fiery": 2,
 "Goldman Sachs": 1,
 "IBM": 1,
 "Infineon Technologies": 2,
@@ -21089,7 +21090,7 @@
 "Groq": 135,
 "Hugging Face": 8,
 "Lyra Health": 2,
-"Microsoft": 14,
+"Microsoft": 15,
 "Obin AI": 135,
 "Palona AI": 8,
 "Qualcomm": 2,
@@ -21103,10 +21104,10 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 188,
-"scanned": 39325,
+"runs": 189,
+"scanned": 40176,
 "sections": {
-"aggregator": 5,
+"aggregator": 7,
 "big_tech": 8,
 "startup": 1
 }
@@ -21115,6 +21116,7 @@
 "alerts": {
 "Amazon": 1,
 "DigiFlight": 1,
+"Fiery": 2,
 "Goldman Sachs": 1,
 "IBM": 1,
 "Infineon Technologies": 2,
@@ -21132,6 +21134,12 @@
 "Amazon",
 "Software Development Engineer, Fleet Telematics and Traceability",
 "https://www.amazon.jobs/en/jobs/10637849/software-development-engineer-fleet-telematics-and-traceability"
+],
+[
+100,
+"Fiery",
+"Software Engineer",
+"https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer-CA-94555/1442582300/?ats=successfactors"
 ],
 [
 92,
@@ -21162,6 +21170,12 @@
 "Microsoft",
 "Software Engineer",
 "https://apply.careers.microsoft.com/careers/job/1970393557159027"
+],
+[
+60,
+"Fiery",
+"Software Engineer - Color, RIP & Imaging",
+"https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500/?ats=successfactors"
 ]
 ],
 "counted": [
@@ -21169,6 +21183,8 @@
 "amplitude:e-421d-a852-ba9607e1bacb",
 "digiflight:f-4e15-8ace-7c47804f39d7",
 "ebay:R0077918",
+"fiery:2-4176-8adb-17d15c288a2d",
+"fiery:c-4132-b708-f015ed141d31",
 "goldmansachs:180216",
 "ibm:142303",
 "infineontechno:0-425d-9d92-9c5585ec7cd6",
@@ -21182,38 +21198,42 @@
 "verkada:5328023007"
 ],
 "sections": {
-"aggregator": 5,
+"aggregator": 7,
 "big_tech": 8,
 "startup": 1
 },
-"skill_jobs": 15,
+"skill_jobs": 17,
 "skills": {
 "AWS": 2,
 "Azure": 2,
 "C#": 3,
-"C++": 6,
-"Concurrency": 2,
+"C++": 8,
+"CI/CD": 1,
+"Concurrency": 3,
 "Distributed systems": 1,
 "Docker": 1,
 "ETL / data pipelines": 1,
 "Event-driven": 1,
+"Git": 1,
 "Java": 4,
 "JavaScript": 4,
 "Kafka": 1,
 "Kubernetes": 1,
-"Linux": 1,
-"Machine learning": 2,
+"Linux": 2,
+"Machine learning": 3,
 "NoSQL": 2,
 "Observability": 2,
 "PostgreSQL": 1,
-"Python": 5,
+"PyTorch": 1,
+"Python": 7,
 "REST APIs": 1,
 "Redis": 1,
 "Rust": 1,
 "SQL": 2,
-"Security": 5,
+"Security": 6,
 "Spring": 1,
 "System design": 3,
+"TensorFlow": 1,
 "Terraform": 2,
 "Testing": 1
 },
@@ -21530,6 +21550,7 @@
 "28aae0c2-d80b-44a5-a6a7-7ecabb7e51af",
 "28c9ad11-c524-400c-a923-30ef55704eac",
 "28dcb8c6-54eb-4643-b3a1-3e88e95fd009",
+"28e7bf27-d47c-4132-b708-f015ed141d31",
 "28f533ee-77db-4862-babb-7897aa104c42",
 "290bfc2a-b8a3-46eb-b815-fa0296cb7b4d",
 "290f897e-45bc-4883-a57d-71b8135ece08",
@@ -22178,6 +22199,7 @@
 "7ad57a9d-6cf2-4dea-bbb4-f6ad41b8a491",
 "7b28ad1a-3b67-44fa-9397-e62fd4fab9d3",
 "7b73b931-c375-4f99-a548-74efc93fbc1b",
+"7bb214ea-a39e-4722-91d8-86bfbdda6b21",
 "7c151982-dd76-45a2-9e9e-01631bb4e9f2",
 "7c1b04da-848d-41e2-a4a0-f31fa0dac003",
 "7c378aeb-7ed5-4825-a428-ffb19f70e2fe",
@@ -23213,6 +23235,7 @@
 "fb24800d-9071-4222-88c5-21a669cb81ec",
 "fb25f8b1-3b94-4b75-8ef4-751f41c590dd",
 "fb4266cc-3f6c-4d65-a1fd-a99a883ad9a1",
+"fb646042-7362-4176-8adb-17d15c288a2d",
 "fb7e29be-e0f0-40a5-be98-43d4039b42fe",
 "fb7e5b37-dce6-487d-9ad2-a804d73279bf",
 "fb8853a7-0ee0-4c02-86a9-8b82f9acf5eb",
@@ -70077,7 +70100,6 @@
 "9aea2627-bc0a-45ca-9255-e68e79a6e503",
 "a4ea23ae-4044-4296-b76a-10ba11622495",
 "a680403b-9f1d-4cad-8861-4e4ff81681e2",
-"a87590f6-4226-4165-b2d0-15376b7d4ee3",
 "a9032fca-cdac-44b1-9114-0118c20a43dd",
 "a9d07ec7-1080-469b-a40c-2a5433702846",
 "adf33342-3882-4808-952f-76bb6ecca275",
