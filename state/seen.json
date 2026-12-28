@@ -245,6 +245,7 @@
 "ibmagenticaiengineer",
 "ibmapplicationdevelopersapabaphana",
 "ibmentrylevelsoftwareengineer2027",
+"ibmresearchscientistaifoundations",
 "ibmsalesforcedeveloper",
 "imctradingoperationsengineer",
 "jpmorganchaseappliedaimlpythoncloudsoftwareengineerii",
@@ -834,12 +835,12 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1133,
-"Groq": 1133,
-"Obin AI": 1133,
-"Retool": 1133,
-"Ultra": 1133,
-"Unsiloed AI": 1133
+"BackOps AI": 1134,
+"Groq": 1134,
+"Obin AI": 1134,
+"Retool": 1134,
+"Ultra": 1134,
+"Unsiloed AI": 1134
 },
 "_hn_boards": [
 [
@@ -21062,48 +21063,53 @@
 },
 "_stats": {
 "alerts": {
+"IBM": 1,
 "JPMorgan Chase": 1
 },
 "companies": 517,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 116,
+"BackOps AI": 117,
 "Gopuff": 1,
-"Groq": 116,
+"Groq": 117,
 "Hugging Face": 5,
 "Microsoft": 13,
-"Obin AI": 116,
+"Obin AI": 117,
 "Palona AI": 5,
 "Qualcomm": 1,
-"Retool": 116,
+"Retool": 117,
 "Ro": 1,
 "Simplify New Grad": 1,
 "SpeedyApply New Grad": 2,
-"Ultra": 116,
-"Unsiloed AI": 116,
+"Ultra": 117,
+"Unsiloed AI": 117,
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 116,
-"scanned": 40145,
+"runs": 117,
+"scanned": 40143,
 "sections": {
-"big_tech": 1
+"big_tech": 2
 }
 },
 "_week": {
 "alerts": {
+"IBM": 1,
 "JPMorgan Chase": 1
 },
 "best": [],
 "counted": [
+"ibm:142303",
 "jpmorganchase:210815898"
 ],
 "sections": {
-"big_tech": 1
+"big_tech": 2
 },
-"skill_jobs": 1,
-"skills": {},
+"skill_jobs": 2,
+"skills": {
+"JavaScript": 1
+},
 "start": "Dec 28",
 "week": "2026-W53"
 },
@@ -24852,8 +24858,6 @@
 "8017284003",
 "8017286003",
 "8020318003",
-"8032173003",
-"8032175003",
 "8033261003",
 "8033589003",
 "8034825003",
@@ -35725,6 +35729,7 @@
 "137974",
 "138783",
 "141091",
+"142303",
 "143388",
 "143586",
 "143624",
