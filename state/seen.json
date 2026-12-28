@@ -833,12 +833,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1101,
-"Groq": 1101,
-"Obin AI": 1101,
-"Retool": 1101,
-"Ultra": 1101,
-"Unsiloed AI": 1101
+"BackOps AI": 1102,
+"Groq": 1102,
+"Obin AI": 1102,
+"Retool": 1102,
+"Ultra": 1102,
+"Unsiloed AI": 1102,
+"Wealthfront": 1
 },
 "_hn_boards": [
 [
@@ -21059,26 +21060,27 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 517,
+"companies": 516,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 84,
+"BackOps AI": 85,
 "Gopuff": 1,
-"Groq": 84,
+"Groq": 85,
 "Hugging Face": 1,
 "Microsoft": 6,
-"Obin AI": 84,
+"Obin AI": 85,
 "Palona AI": 1,
-"Retool": 84,
+"Retool": 85,
 "Ro": 1,
 "SpeedyApply New Grad": 2,
-"Ultra": 84,
-"Unsiloed AI": 84,
-"Veeva": 2
+"Ultra": 85,
+"Unsiloed AI": 85,
+"Veeva": 2,
+"Wealthfront": 1
 },
-"runs": 84,
-"scanned": 40138,
+"runs": 85,
+"scanned": 40126,
 "sections": {}
 },
 "_week": {
@@ -42732,6 +42734,7 @@
 "/job/Germany---Munich/Account-Executive--New-Business----Data-Foundation--MuleSoft---Informatica_JR373792",
 "/job/Illinois---Chicago/Business-Consultant-7_JR373261",
 "/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
+"/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173",
 "/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
 "/job/India---Bangalore/Manager-Senior-Manager---Technical-Consulting--Revenue-Cloud-Comms-Cloud-exp-_JR372187",
 "/job/India---Bangalore/Principal-Member-of-Technical-Staff--PMTS----Core-Metadata-Platform--Informatica-CDGC-_JR339999",
