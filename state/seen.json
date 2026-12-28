@@ -833,12 +833,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1000,
-"Groq": 1000,
-"Obin AI": 1000,
-"Retool": 1000,
-"Ultra": 1000,
-"Unsiloed AI": 1000
+"BackOps AI": 1001,
+"Groq": 1001,
+"Microsoft": 1,
+"Obin AI": 1001,
+"Retool": 1001,
+"Ultra": 1001,
+"Unsiloed AI": 1001
 },
 "_hn_boards": [
 [
@@ -21069,7 +21070,7 @@
 "Pioneering Evolution": 1,
 "Toyota Automated Logistics": 1
 },
-"companies": 517,
+"companies": 516,
 "date": "2026-12-27",
 "errors": {
 "Affirm": 1,
@@ -21085,7 +21086,7 @@
 "Asana": 1,
 "AssemblyAI": 1,
 "Atom Computing": 1,
-"BackOps AI": 274,
+"BackOps AI": 275,
 "Baselayer": 1,
 "Betterment": 1,
 "Bill.com": 1,
@@ -21138,7 +21139,7 @@
 "Gong": 1,
 "Goodfire": 1,
 "Grafana Labs": 1,
-"Groq": 274,
+"Groq": 275,
 "Gusto": 1,
 "HeyGen": 1,
 "Honeycomb": 1,
@@ -21175,7 +21176,7 @@
 "Lyft": 1,
 "Maven Robotics": 1,
 "Mercury": 1,
-"Microsoft": 19,
+"Microsoft": 20,
 "Mixpanel": 1,
 "MongoDB": 1,
 "Motional": 1,
@@ -21185,7 +21186,7 @@
 "New Relic": 1,
 "Nextdoor": 1,
 "Nuro": 1,
-"Obin AI": 274,
+"Obin AI": 275,
 "Observe.AI": 1,
 "Obsidian Security": 1,
 "Oklo": 1,
@@ -21207,7 +21208,7 @@
 "Recorded Future": 1,
 "Reddit": 1,
 "Relativity Space": 1,
-"Retool": 274,
+"Retool": 275,
 "Rightway": 1,
 "Riot Games": 1,
 "Ripple": 1,
@@ -21244,8 +21245,8 @@
 "Tulip": 1,
 "Twilio": 1,
 "Twitch": 1,
-"Ultra": 274,
-"Unsiloed AI": 274,
+"Ultra": 275,
+"Unsiloed AI": 275,
 "Veeva": 1,
 "Vercel": 1,
 "Verkada": 1,
@@ -21259,8 +21260,8 @@
 "Zscaler": 1,
 "ezCater": 1
 },
-"runs": 274,
-"scanned": 40147,
+"runs": 275,
+"scanned": 40118,
 "sections": {
 "aggregator": 6
 },
@@ -26206,6 +26207,7 @@
 "d5ca7e93-0811-455e-a942-e85da8b29041",
 "ecc98882-31dc-4720-920c-ed546d27ce1c",
 "efa1d22a-de50-438c-8b6f-a65702241fa9",
+"f1863e68-ad89-4fe1-8d37-94020e994b36",
 "f8fa9a4c-82a6-4ce3-9b39-8786e74aca32",
 "fa3b877a-1bc7-4cbd-b816-45e54c1e19ef",
 "fb0db5a8-37c7-43cb-a6f8-2c8741bdd14e",
@@ -39629,6 +39631,7 @@
 "JR2026956",
 "JR2027043",
 "JR2027271",
+"JR2027461",
 "JR2027645",
 "JR2027859",
 "JR2028122",
