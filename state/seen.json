@@ -835,12 +835,12 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1144,
-"Groq": 1144,
-"Obin AI": 1144,
-"Retool": 1144,
-"Ultra": 1144,
-"Unsiloed AI": 1144
+"BackOps AI": 1145,
+"Groq": 1145,
+"Obin AI": 1145,
+"Retool": 1145,
+"Ultra": 1145,
+"Unsiloed AI": 1145
 },
 "_hn_boards": [
 [
@@ -21070,25 +21070,25 @@
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 127,
+"BackOps AI": 128,
 "Gopuff": 1,
-"Groq": 127,
+"Groq": 128,
 "Hugging Face": 5,
 "Microsoft": 13,
-"Obin AI": 127,
+"Obin AI": 128,
 "Palona AI": 5,
 "Qualcomm": 1,
-"Retool": 127,
+"Retool": 128,
 "Ro": 1,
 "Simplify New Grad": 2,
 "SpeedyApply New Grad": 2,
-"Ultra": 127,
-"Unsiloed AI": 127,
+"Ultra": 128,
+"Unsiloed AI": 128,
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 127,
-"scanned": 40125,
+"runs": 128,
+"scanned": 40119,
 "sections": {
 "big_tech": 2
 }
@@ -37555,12 +37555,8 @@
 "5333123007",
 "5333131007",
 "5333355007",
-"5333796007",
 "5334619007",
-"5334737007",
 "5334861007",
-"5334862007",
-"5334867007",
 "5336452007"
 ],
 "big_tech:Lyft": [
@@ -42752,6 +42748,7 @@
 "/job/California---San-Francisco/Software-Engineering-LMTS_JR371298-2",
 "/job/California---San-Francisco/Software-Engineering-LMTS_JR373317",
 "/job/California---San-Francisco/Software-Engineering-PMTS_JR372718",
+"/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1",
 "/job/California---San-Francisco/Staff-Software-Engineer--Data-Infrastructure_JR363305-1",
 "/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1",
 "/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2",
@@ -51774,6 +51771,7 @@
 "/job/Boston-MA/Senior-Product-Marketing-Manager--Travel_JR-1010",
 "/job/Boston-MA/Senior-Security-Technical-Program-Manager_JR-1004",
 "/job/Chicago-IL/Application-Support-Engineer-II_R-100149",
+"/job/Chicago-IL/Enterprise-Client-Success-Manager_R-100152",
 "/job/Chicago-IL/Senior-QA-Engineer-I_R-100150",
 "/job/Chicago-IL/Senior-Software-Engineer-I_R-100082",
 "/job/Chicago-IL/Software-Engineer-II_JR-1000",
@@ -56981,7 +56979,6 @@
 "startup:Coast": [
 "4000170004",
 "4645584004",
-"5778515004",
 "6174236004",
 "6191583004",
 "6191808004",
@@ -66456,7 +66453,6 @@
 "9445bb8c-0b32-49b6-a9d6-32e283c41927",
 "96db2e06-3776-42f3-adfd-86dee386a0a6",
 "9953d556-c381-41ce-bb26-a3c80b696262",
-"99bc46d7-9585-4f98-836e-c6f3bc31d153",
 "ad268dbb-1307-4dbc-aede-e50ab252758f",
 "b77adac9-786e-4233-9f06-ea85d9ce7eba",
 "bacb3f00-eda1-480b-97ff-69b3a1c9f520",
@@ -69941,7 +69937,6 @@
 "2113e35a-8938-44b8-901f-17c60e7b199c",
 "21a32be7-fe24-4611-be51-fd591b7e2bff",
 "249da127-7ddd-4427-81c5-4857b7168217",
-"2b00c4fc-3a21-469b-8114-de7ca1b1fa71",
 "2be4075c-64f7-4d0d-ab69-201a6e632cbf",
 "2f9dc460-7f0d-4ecd-b3eb-6bc350be6dd7",
 "34ff6f7b-a66e-4fc2-8385-a85e64b62525",
