@@ -836,7 +836,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21064,17 +21067,17 @@
 "JPMorgan Chase": 1,
 "eBay": 1
 },
-"companies": 522,
+"companies": 521,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
 "BackOps AI": 135,
 "Gopuff": 1,
 "Groq": 135,
-"Hugging Face": 5,
+"Hugging Face": 6,
 "Microsoft": 13,
 "Obin AI": 135,
-"Palona AI": 5,
+"Palona AI": 6,
 "Qualcomm": 1,
 "Retool": 135,
 "Ro": 1,
@@ -21085,8 +21088,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 144,
-"scanned": 40211,
+"runs": 145,
+"scanned": 40204,
 "sections": {
 "aggregator": 1,
 "big_tech": 4
@@ -37268,7 +37271,6 @@
 "5281965007",
 "5282076007",
 "5282080007",
-"5282114007",
 "5282234007",
 "5282236007",
 "5282258007",
@@ -38202,7 +38204,8 @@
 "200072032",
 "200072051",
 "200072105",
-"200072191"
+"200072191",
+"200072309"
 ],
 "big_tech:Mixpanel": [
 "7943560",
@@ -57665,7 +57668,6 @@
 "709a5166-db63-4840-bc5f-41cabaf6881d",
 "7360f5f7-1ca0-4ff6-a504-d45792376725",
 "7422b0eb-b7c0-4713-854a-65221a44f874",
-"74419277-c2b4-45a9-8bc9-12dc2d363eef",
 "7548e8b7-d8d3-4bd6-885a-91ad604ee179",
 "7594d737-5744-49e6-b9d4-1154d080d954",
 "773c2712-82cf-4464-837e-436e5965b6ba",
