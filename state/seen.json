@@ -842,7 +842,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21080,7 +21082,7 @@
 "Verkada": 1,
 "eBay": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
@@ -21091,7 +21093,7 @@
 "Groq": 135,
 "Hugging Face": 8,
 "Lyra Health": 3,
-"Microsoft": 15,
+"Microsoft": 16,
 "Obin AI": 135,
 "Palona AI": 8,
 "Qualcomm": 2,
@@ -21105,8 +21107,8 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 211,
-"scanned": 40166,
+"runs": 212,
+"scanned": 40135,
 "sections": {
 "aggregator": 7,
 "big_tech": 9,
@@ -41238,7 +41240,6 @@
 "8922903002",
 "8924090002",
 "8924159002",
-"8924275002",
 "8924597002",
 "8925631002",
 "8925901002",
@@ -51569,6 +51570,7 @@
 "639886",
 "639905",
 "639910",
+"639912",
 "639914",
 "639915"
 ],
