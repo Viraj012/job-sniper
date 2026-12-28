@@ -833,12 +833,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1011,
-"Groq": 1011,
-"Obin AI": 1011,
-"Retool": 1011,
-"Ultra": 1011,
-"Unsiloed AI": 1011
+"BackOps AI": 1012,
+"Groq": 1012,
+"Microsoft": 1,
+"Obin AI": 1012,
+"Retool": 1012,
+"Ultra": 1012,
+"Unsiloed AI": 1012
 },
 "_hn_boards": [
 [
@@ -21069,7 +21070,7 @@
 "Pioneering Evolution": 1,
 "Toyota Automated Logistics": 1
 },
-"companies": 517,
+"companies": 516,
 "date": "2026-12-27",
 "errors": {
 "Affirm": 1,
@@ -21085,7 +21086,7 @@
 "Asana": 1,
 "AssemblyAI": 1,
 "Atom Computing": 1,
-"BackOps AI": 285,
+"BackOps AI": 286,
 "Baselayer": 1,
 "Betterment": 1,
 "Bill.com": 1,
@@ -21138,7 +21139,7 @@
 "Gong": 1,
 "Goodfire": 1,
 "Grafana Labs": 1,
-"Groq": 285,
+"Groq": 286,
 "Gusto": 1,
 "HeyGen": 1,
 "Honeycomb": 1,
@@ -21175,7 +21176,7 @@
 "Lyft": 1,
 "Maven Robotics": 1,
 "Mercury": 1,
-"Microsoft": 21,
+"Microsoft": 22,
 "Mixpanel": 1,
 "MongoDB": 1,
 "Motional": 1,
@@ -21185,7 +21186,7 @@
 "New Relic": 1,
 "Nextdoor": 1,
 "Nuro": 1,
-"Obin AI": 285,
+"Obin AI": 286,
 "Observe.AI": 1,
 "Obsidian Security": 1,
 "Oklo": 1,
@@ -21207,7 +21208,7 @@
 "Recorded Future": 1,
 "Reddit": 1,
 "Relativity Space": 1,
-"Retool": 285,
+"Retool": 286,
 "Rightway": 1,
 "Riot Games": 1,
 "Ripple": 1,
@@ -21244,8 +21245,8 @@
 "Tulip": 1,
 "Twilio": 1,
 "Twitch": 1,
-"Ultra": 285,
-"Unsiloed AI": 285,
+"Ultra": 286,
+"Unsiloed AI": 286,
 "Veeva": 1,
 "Vercel": 1,
 "Verkada": 1,
@@ -21259,8 +21260,8 @@
 "Zscaler": 1,
 "ezCater": 1
 },
-"runs": 285,
-"scanned": 40145,
+"runs": 286,
+"scanned": 40116,
 "sections": {
 "aggregator": 6
 },
@@ -39438,6 +39439,7 @@
 "5453056008",
 "5453341008",
 "5456996008",
+"5463259008",
 "5465612008",
 "5468037008",
 "5469526008",
@@ -43255,6 +43257,7 @@
 "/job/India---Hyderabad/Customer-Success-Manager--Mulesoft-exp-mandatory_JR351592",
 "/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
 "/job/India---Hyderabad/Salesforce-Project-Manager_JR373440-1",
+"/job/India---Hyderabad/Salesforce-Senior-Technical-Manager_JR327146",
 "/job/India---Hyderabad/Senior-Salesforce-Developer--SMTS_JR373781",
 "/job/India---Hyderabad/Senior-Salesforce-Project-Manager--Salesforce-Implementation-Experience-Mandatory-_JR355896",
 "/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272",
