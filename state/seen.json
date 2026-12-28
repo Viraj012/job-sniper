@@ -835,12 +835,12 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1151,
-"Groq": 1151,
-"Obin AI": 1151,
-"Retool": 1151,
-"Ultra": 1151,
-"Unsiloed AI": 1151
+"BackOps AI": 1152,
+"Groq": 1152,
+"Obin AI": 1152,
+"Retool": 1152,
+"Ultra": 1152,
+"Unsiloed AI": 1152
 },
 "_hn_boards": [
 [
@@ -21071,25 +21071,25 @@
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 134,
+"BackOps AI": 135,
 "Gopuff": 1,
-"Groq": 134,
+"Groq": 135,
 "Hugging Face": 5,
 "Microsoft": 13,
-"Obin AI": 134,
+"Obin AI": 135,
 "Palona AI": 5,
 "Qualcomm": 1,
-"Retool": 134,
+"Retool": 135,
 "Ro": 1,
 "Simplify New Grad": 2,
 "SpeedyApply New Grad": 2,
-"Ultra": 134,
-"Unsiloed AI": 134,
+"Ultra": 135,
+"Unsiloed AI": 135,
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 134,
-"scanned": 40103,
+"runs": 135,
+"scanned": 40099,
 "sections": {
 "aggregator": 1,
 "big_tech": 2
@@ -22723,6 +22723,7 @@
 "cd348513-af72-40c0-953b-54cf68937e91",
 "cd3a08f8-9a0f-49a4-8294-6c0aaffcbe39",
 "cd59c8ab-bb78-4dc8-bd88-7203bb950533",
+"cd720946-63c7-46fd-8359-1d238781646c",
 "cd83664d-cb72-48b7-84e1-793e51b160b5",
 "cd8a6c3c-227a-495b-8626-a65ccf2bdb26",
 "cd99e89a-1d5f-4c16-96ba-8cb7f7ee8eec",
@@ -43713,7 +43714,6 @@
 "67efc76a-fd66-4fa8-b2a6-473baaf31249",
 "6a3ddb3d-916e-4d67-ab69-246d4e74cd2b",
 "6aaf487e-e930-4914-81c6-9e94eaf39c69",
-"6af7411a-eed3-4e9c-a38c-209be1a600af",
 "6c1db466-b22f-4f44-afd2-ff9895cec221",
 "6dbb2fb3-fa97-4ee6-8741-0aad9a0be386",
 "6e59230a-3356-4a4e-9c31-85f59c8b9329",
@@ -59997,7 +59997,6 @@
 "26505be6-e912-4f87-80a8-7f505ecf0593",
 "2807b46b-3ea5-43e2-94ea-4e6cdc6d4bb2",
 "29d8945b-dbc8-48d1-b7fe-5a9f0b7517ed",
-"2a05532b-4746-45ee-965a-ba423efb62fb",
 "2a6e84f5-0fd3-4e69-8539-d00c35603a64",
 "2aaa1dab-b27a-4f4d-b4ac-ca8886d37411",
 "2afeecc1-d272-4562-a8df-50f720f5991d",
@@ -63183,7 +63182,6 @@
 "2879eea4-cf9b-42f8-9257-371425c5b7b0",
 "4592da34-56a9-404c-9543-e26f74b97bcb",
 "577cbc41-08df-47a2-89fd-554e5a4d5f1f",
-"58400b30-dccb-4b10-aa64-cb01ca805494",
 "6bdeaec9-bc21-4864-bf8c-826ed463fac7",
 "79610104-659b-4a7a-bb21-1817d4d34c5d",
 "871f284c-0b75-46f3-b857-be7d75115ed8",
@@ -69203,7 +69201,6 @@
 "c22be23e-4495-403a-abd5-eb5a60beca04",
 "c9bb631a-f33d-440b-b107-fe27f21166c8",
 "d3851f0c-6160-4bfd-813b-93100d04cb0d",
-"d5d9ec07-4cda-4d5a-97b8-23aee7209b3a",
 "e90e42b8-0237-40a2-973b-753ab2357c77",
 "f3f014bd-997c-41e5-99d2-4eb7d51567c7"
 ],
