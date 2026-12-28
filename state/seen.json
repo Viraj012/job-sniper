@@ -837,10 +837,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21069,7 +21066,7 @@
 "JPMorgan Chase": 1,
 "eBay": 1
 },
-"companies": 521,
+"companies": 523,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
@@ -21091,8 +21088,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 155,
-"scanned": 40190,
+"runs": 156,
+"scanned": 40203,
 "sections": {
 "aggregator": 1,
 "big_tech": 5
@@ -29736,6 +29733,7 @@
 "/job/McLean-VA/Full-stack-Engineer-4--Go--AWS-_R1008135-1",
 "/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1007838-1",
 "/job/McLean-VA/Full-stack-Engineer-4--Python-Java-AWS-_R1005832-1",
+"/job/McLean-VA/Full-stack-Engineer-4_R1004091-1",
 "/job/McLean-VA/Full-stack-Engineer-4_R1007828-1",
 "/job/McLean-VA/Full-stack-Engineer-4_R1007831-1",
 "/job/McLean-VA/Full-stack-Engineer-5--Go--AWS-_R1006548",
@@ -38173,7 +38171,6 @@
 "f7576e50-c68f-4fc0-9a03-74a2ce1389d8",
 "f7de92d4-e61b-4052-ba03-5b4cda00236b",
 "f83ee0d0-4799-4abd-9b39-554bbb6a1474",
-"f8be6a09-a0c0-4292-8029-acf9e33bab70",
 "f9783abc-6d9c-48c8-bc10-5f237612c463",
 "f9dff7f4-33d0-44dc-b897-e7e085e31735",
 "f9e2d0d8-182a-4c50-a2f0-8ee6fa46468d",
@@ -44057,7 +44054,8 @@
 "8240800003",
 "8241700003",
 "8241756003",
-"8243875003"
+"8243875003",
+"8243987003"
 ],
 "big_tech:SpaceX": [
 "8457155002",
