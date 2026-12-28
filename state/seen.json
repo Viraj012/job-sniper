@@ -838,10 +838,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Applied Intuition": 1,
-"Zip": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21072,7 +21069,7 @@
 "Verkada": 1,
 "eBay": 1
 },
-"companies": 521,
+"companies": 523,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
@@ -21096,8 +21093,8 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 167,
-"scanned": 39849,
+"runs": 168,
+"scanned": 40187,
 "sections": {
 "aggregator": 1,
 "big_tech": 6,
@@ -29803,6 +29800,7 @@
 "/job/Nanuet-NY/Part-Time-Branch-Ambassador---Nanuet_R1006921-1",
 "/job/New-York-NY/Business-Manager---Digital-Product-Strategy_R249574-2",
 "/job/New-York-NY/Content-Designer--Senior-Manager---Core-Card-Experiences_R1008107-1",
+"/job/New-York-NY/Director--Full-Stack-Engineer---AML--Anti-Money-Laundering-_R1005391-1",
 "/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004242",
 "/job/New-York-NY/Full-stack-Engineer-4--Java--Scala--AWS-_R1001303-1",
 "/job/New-York-NY/Full-stack-Engineer-4--Scala--React--AWS-_R1001321-1",
@@ -35552,11 +35550,6 @@
 "6267173004",
 "6267334004",
 "6275224004",
-"6278542004",
-"6278546004",
-"6278548004",
-"6278549004",
-"6278552004",
 "6280752004",
 "6280754004",
 "6280757004",
@@ -40005,6 +39998,7 @@
 "8407154",
 "8407160",
 "8407472",
+"8407480",
 "8407504",
 "8412428",
 "8414269",
@@ -40061,8 +40055,7 @@
 "8517447",
 "8517729",
 "8517734",
-"8517743",
-"8517747"
+"8517743"
 ],
 "big_tech:Oura": [
 "4024438009",
@@ -51484,7 +51477,8 @@
 "639865",
 "639871",
 "639876",
-"639886"
+"639886",
+"639905"
 ],
 "boston:Cambridge Mobile Telematics": [
 "6300371"
@@ -65572,7 +65566,6 @@
 "90586858-e2eb-4051-a8a6-eff2868a5d55",
 "90a2b16b-dfb2-45aa-aa89-93e37a43aded",
 "9b88908b-09be-45d5-b1cc-a8b1a1af5480",
-"c92c3385-64f1-42dd-82b8-aeb9c063cd95",
 "d1f79995-3883-4e3f-8a85-fde5db2dc09e",
 "d825938a-8223-4eeb-a264-e5263aa42f62",
 "d9a609c0-0245-43e5-9d33-41744f986037",
@@ -70006,7 +69999,6 @@
 "5545d5a9-c025-42d3-bb99-5f80d65b6884",
 "577601e1-8a5e-44e3-aec7-2f95644507ab",
 "5efb6f2b-0012-4544-b4a5-ce982b78078a",
-"62ca0e8f-23f7-40a5-98e5-b75f7ad8f0e5",
 "6a2338c5-2199-4d7d-a99f-999f9135f75d",
 "6a29fd06-866c-4afe-a203-5a3fa452258e",
 "6afa02a1-82ed-4479-a04b-b01ea05a6422",
