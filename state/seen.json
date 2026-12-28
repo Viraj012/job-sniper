@@ -833,12 +833,12 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1098,
-"Groq": 1098,
-"Obin AI": 1098,
-"Retool": 1098,
-"Ultra": 1098,
-"Unsiloed AI": 1098
+"BackOps AI": 1099,
+"Groq": 1099,
+"Obin AI": 1099,
+"Retool": 1099,
+"Ultra": 1099,
+"Unsiloed AI": 1099
 },
 "_hn_boards": [
 [
@@ -21063,21 +21063,21 @@
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 81,
+"BackOps AI": 82,
 "Gopuff": 1,
-"Groq": 81,
+"Groq": 82,
 "Hugging Face": 1,
 "Microsoft": 6,
-"Obin AI": 81,
+"Obin AI": 82,
 "Palona AI": 1,
-"Retool": 81,
+"Retool": 82,
 "Ro": 1,
 "SpeedyApply New Grad": 2,
-"Ultra": 81,
-"Unsiloed AI": 81,
+"Ultra": 82,
+"Unsiloed AI": 82,
 "Veeva": 2
 },
-"runs": 81,
+"runs": 82,
 "scanned": 40138,
 "sections": {}
 },
@@ -42743,6 +42743,7 @@
 "/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
 "/job/India---Hyderabad/Salesforce-Project-Manager_JR373440-1",
 "/job/India---Hyderabad/Salesforce-Senior-Technical-Manager_JR327146",
+"/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736",
 "/job/India---Hyderabad/Senior-Salesforce-Developer--SMTS_JR373781",
 "/job/India---Hyderabad/Senior-Salesforce-Project-Manager--Salesforce-Implementation-Experience-Mandatory-_JR355896",
 "/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272",
