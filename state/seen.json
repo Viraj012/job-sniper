@@ -53,6 +53,7 @@
 "amazonsoftwaredevengineerkeymanagementservice",
 "amazonsoftwareengineeraimlamazonneurontraining",
 "amazonsolutionsarchitectiiappliedaisolutionspartnergtm",
+"amplitudesecurityengineerii",
 "andurilscientificsoftwareengineer",
 "andurilsoftwareengineer",
 "andurilsoftwareengineerairmissiledefense",
@@ -2053,7 +2054,7 @@
 },
 "Amplitude": {
 "d": [
-0,
+1,
 0,
 0,
 0,
@@ -2076,7 +2077,7 @@
 0,
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -21097,8 +21098,8 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 179,
-"scanned": 40185,
+"runs": 180,
+"scanned": 40188,
 "sections": {
 "aggregator": 3,
 "big_tech": 8,
@@ -21159,6 +21160,7 @@
 ],
 "counted": [
 "amazon:10637849",
+"amplitude:e-421d-a852-ba9607e1bacb",
 "digiflight:f-4e15-8ace-7c47804f39d7",
 "ebay:R0077918",
 "goldmansachs:180216",
@@ -21176,7 +21178,7 @@
 "big_tech": 8,
 "startup": 1
 },
-"skill_jobs": 12,
+"skill_jobs": 13,
 "skills": {
 "AWS": 2,
 "Azure": 2,
@@ -21201,9 +21203,9 @@
 "Redis": 1,
 "Rust": 1,
 "SQL": 2,
-"Security": 4,
+"Security": 5,
 "System design": 3,
-"Terraform": 1,
+"Terraform": 2,
 "Testing": 1
 },
 "start": "Dec 28",
@@ -25787,6 +25789,7 @@
 "598357ed-786e-4bde-80c2-8b815470487f",
 "5be2be8e-c1e4-4f85-bab6-e8c11e14d603",
 "6188144e-15cc-4044-aba8-6f5e9e33291f",
+"6aabd79d-8d2e-421d-a852-ba9607e1bacb",
 "70e2f3f0-71fd-473e-9c69-c6ed937ca57d",
 "7b701a7d-c084-4688-9952-ae69981ab9bc",
 "7e773392-9aaf-4c56-b289-8083c2ea96de",
@@ -33012,7 +33015,6 @@
 "8171815",
 "8176863",
 "8180903",
-"8187513",
 "8188161",
 "8191134",
 "8191886",
@@ -33258,7 +33260,8 @@
 "8511867",
 "8511923",
 "8512050",
-"8512872"
+"8512872",
+"8517869"
 ],
 "big_tech:Dropbox": [
 "6330333",
@@ -36789,7 +36792,6 @@
 "6172858",
 "6603013",
 "6786146",
-"6881808",
 "7217856",
 "7340244",
 "7405156",
@@ -39250,6 +39252,7 @@
 "JR2024331",
 "JR2024421",
 "JR2024804",
+"JR2024825",
 "JR2024972",
 "JR2025019",
 "JR2026403",
@@ -58071,6 +58074,7 @@
 "cdecda60-85d8-4b7f-94db-c4665b3d5988",
 "d0660127-6c26-4053-943c-c006990b8edc",
 "d28f0a61-4a59-4817-b101-3457077b01b7",
+"d6290753-7ce3-4862-8a3f-a95528f3f099",
 "d98e6723-3485-4b58-9494-d6bf028fa905",
 "d9969b4c-6203-4910-9c2c-d1d8bc428d22",
 "dbf72159-6a8f-4825-ae7c-124cfda76de4",
