@@ -249,6 +249,7 @@
 "imctradingoperationsengineer",
 "jpmorganchaseappliedaimlpythoncloudsoftwareengineerii",
 "jpmorganchasesoftwareengineeriiobservabilityengineer",
+"jpmorganchasesoftwareengineermultiplepositionsavailable",
 "klaviyosoftwareengineerconversationalproductsagentworkflows",
 "klaviyosoftwareengineeriiflowsexperience",
 "lambdasoftwaredevelopmentengineer",
@@ -833,14 +834,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1129,
-"Groq": 1129,
-"Hugging Face": 1,
-"Obin AI": 1129,
-"Palona AI": 1,
-"Retool": 1129,
-"Ultra": 1129,
-"Unsiloed AI": 1129
+"BackOps AI": 1130,
+"Groq": 1130,
+"Microsoft": 1,
+"Obin AI": 1130,
+"Retool": 1130,
+"Ultra": 1130,
+"Unsiloed AI": 1130
 },
 "_hn_boards": [
 [
@@ -21062,37 +21062,48 @@
 "startup:dili": "{\"ats\": \"ashby\", \"category\": \"startup\", \"name\": \"dili\", \"slug\": \"dili\"}"
 },
 "_stats": {
-"alerts": {},
-"companies": 515,
+"alerts": {
+"JPMorgan Chase": 1
+},
+"companies": 516,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 112,
+"BackOps AI": 113,
 "Gopuff": 1,
-"Groq": 112,
+"Groq": 113,
 "Hugging Face": 4,
-"Microsoft": 11,
-"Obin AI": 112,
+"Microsoft": 12,
+"Obin AI": 113,
 "Palona AI": 4,
 "Qualcomm": 1,
-"Retool": 112,
+"Retool": 113,
 "Ro": 1,
 "Simplify New Grad": 1,
 "SpeedyApply New Grad": 2,
-"Ultra": 112,
-"Unsiloed AI": 112,
+"Ultra": 113,
+"Unsiloed AI": 113,
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 112,
-"scanned": 40128,
-"sections": {}
+"runs": 113,
+"scanned": 40115,
+"sections": {
+"big_tech": 1
+}
 },
 "_week": {
-"alerts": {},
+"alerts": {
+"JPMorgan Chase": 1
+},
 "best": [],
-"counted": [],
-"sections": {},
+"counted": [
+"jpmorganchase:210815898"
+],
+"sections": {
+"big_tech": 1
+},
+"skill_jobs": 1,
 "skills": {},
 "start": "Dec 28",
 "week": "2026-W53"
@@ -36303,7 +36314,8 @@
 "8512733",
 "8512737",
 "8512797",
-"8512877"
+"8512877",
+"8516929"
 ],
 "big_tech:JPMorgan Chase": [
 "210712716",
@@ -36384,6 +36396,7 @@
 "210815289",
 "210815530",
 "210815558",
+"210815898",
 "210815992",
 "210816028",
 "210816070",
@@ -39972,7 +39985,9 @@
 "8498549",
 "8499009",
 "8499132",
-"8510208"
+"8509657",
+"8510208",
+"8517309"
 ],
 "big_tech:Oura": [
 "4024438009",
@@ -51451,6 +51466,7 @@
 "8433504",
 "8442045",
 "8446935",
+"8457125",
 "8464122",
 "8494511"
 ],
@@ -51708,7 +51724,6 @@
 "82232ed7-b374-4e36-bada-22279d78612a",
 "85a22260-a520-4640-b846-98e179317f10",
 "91491000-bbef-4e32-b719-3f42f41b07ce",
-"9f0ed204-2bce-44e4-bfdd-f28394fad5cf",
 "b12d6cea-1083-4b11-8db4-db49d7441190",
 "ba779e63-09a4-4d71-8373-192734add757",
 "c7039cd4-4471-4eb8-8a1f-4dc05bbc7cbf",
