@@ -836,10 +836,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Gopuff": 1,
-"SpeedyApply New Grad": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21067,7 +21064,7 @@
 "JPMorgan Chase": 1,
 "eBay": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
@@ -21088,8 +21085,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 147,
-"scanned": 38593,
+"runs": 148,
+"scanned": 40209,
 "sections": {
 "aggregator": 1,
 "big_tech": 4
@@ -57933,7 +57930,6 @@
 "8e27d42e-df66-4e87-b045-b2b650538d4b",
 "900c16c2-57b4-483c-9ec3-e2fab77f897a",
 "9231a1ba-d9f5-4ddd-b398-158297ea7db9",
-"95524337-b5e7-4156-9022-af5c192f174d",
 "95dadea4-8bd2-421a-bf3f-51c04e102ee2",
 "97f14fcf-d8ff-41b2-9108-d35ddd9f595e",
 "9875ed62-9d62-4485-8d47-fc897d43493b",
@@ -58052,9 +58048,7 @@
 ],
 "startup:Ditto": [
 "32a73ba0-9e46-4871-bea8-d4ceab39ba88",
-"3aed2e9f-7ca7-43ee-a565-8d8789baacd4",
 "44047e96-9d96-4ea9-9287-dcd112a9542a",
-"982f8b1c-8192-43f9-8854-5b9a750cb53a",
 "b0dcef02-36a6-434f-aaf3-0f8f689554db",
 "cc821eb7-4c6d-473b-8e25-4d9f4e380ce3",
 "e2fe7dd9-a56c-4f63-9b5b-26d4badb4dbb",
