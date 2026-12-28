@@ -843,7 +843,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Simplify New Grad": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21099,7 +21101,7 @@
 "Qualcomm": 2,
 "Retool": 135,
 "Ro": 1,
-"Simplify New Grad": 2,
+"Simplify New Grad": 3,
 "SpeedyApply New Grad": 4,
 "Ultra": 136,
 "Unsiloed AI": 135,
@@ -21107,8 +21109,8 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 224,
-"scanned": 40161,
+"runs": 225,
+"scanned": 36716,
 "sections": {
 "aggregator": 7,
 "big_tech": 11,
@@ -39621,7 +39623,6 @@
 "8359949",
 "8359953",
 "8360107",
-"8373834",
 "8374832",
 "8377182",
 "8378013",
@@ -68792,7 +68793,9 @@
 "4766389005",
 "4766948005",
 "4766955005",
-"4766957005"
+"4766957005",
+"4767267005",
+"4767269005"
 ],
 "startup:Taktile": [
 "02f8cf81-b0fa-4d68-9947-9f4ac5f2c4d5",
