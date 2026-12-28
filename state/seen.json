@@ -835,12 +835,12 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1145,
-"Groq": 1145,
-"Obin AI": 1145,
-"Retool": 1145,
-"Ultra": 1145,
-"Unsiloed AI": 1145
+"BackOps AI": 1146,
+"Groq": 1146,
+"Obin AI": 1146,
+"Retool": 1146,
+"Ultra": 1146,
+"Unsiloed AI": 1146
 },
 "_hn_boards": [
 [
@@ -21063,6 +21063,7 @@
 },
 "_stats": {
 "alerts": {
+"DigiFlight": 1,
 "IBM": 1,
 "JPMorgan Chase": 1
 },
@@ -21070,43 +21071,47 @@
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 128,
+"BackOps AI": 129,
 "Gopuff": 1,
-"Groq": 128,
+"Groq": 129,
 "Hugging Face": 5,
 "Microsoft": 13,
-"Obin AI": 128,
+"Obin AI": 129,
 "Palona AI": 5,
 "Qualcomm": 1,
-"Retool": 128,
+"Retool": 129,
 "Ro": 1,
 "Simplify New Grad": 2,
 "SpeedyApply New Grad": 2,
-"Ultra": 128,
-"Unsiloed AI": 128,
+"Ultra": 129,
+"Unsiloed AI": 129,
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 128,
-"scanned": 40119,
+"runs": 129,
+"scanned": 40115,
 "sections": {
+"aggregator": 1,
 "big_tech": 2
 }
 },
 "_week": {
 "alerts": {
+"DigiFlight": 1,
 "IBM": 1,
 "JPMorgan Chase": 1
 },
 "best": [],
 "counted": [
+"digiflight:f-4e15-8ace-7c47804f39d7",
 "ibm:142303",
 "jpmorganchase:210815898"
 ],
 "sections": {
+"aggregator": 1,
 "big_tech": 2
 },
-"skill_jobs": 2,
+"skill_jobs": 3,
 "skills": {
 "JavaScript": 1
 },
@@ -21268,6 +21273,7 @@
 "148f5d32-0272-4e18-8f2a-7b0e48c7fa21",
 "149755d9-2203-47f2-bb46-36eb4f4b69e4",
 "14a5fbe4-a6ad-4ea2-babb-040339874edb",
+"1520551c-d6ef-4e15-8ace-7c47804f39d7",
 "1523206c-d17d-4209-a39b-a6f57d0eb4b9",
 "152af2dd-b2be-4726-8e26-0344e48e9377",
 "15343a9f-8596-4e85-8334-745e019dad63",
@@ -22400,6 +22406,7 @@
 "a51fd528-2971-4d22-9b34-736913586603",
 "a53a0a6c-340c-4412-b269-dfcc7d3edae2",
 "a5631234-0f85-4ae4-9354-052664dc0f8e",
+"a5683c1d-d97d-42eb-975b-5da70cb8f437",
 "a5b917ab-9391-450c-bfc5-59a62a120ae6",
 "a5f0ee27-0022-4c8c-80bd-2b26bc3a4c56",
 "a606c133-ef27-45f0-ae38-0ecec64cfee0",
@@ -32792,7 +32799,6 @@
 "7336853",
 "7344739",
 "7406475",
-"7467955",
 "7481871",
 "7485779",
 "7490108",
@@ -37011,7 +37017,6 @@
 "5203211007",
 "5203214007",
 "5205112007",
-"5206328007",
 "5207660007",
 "5207709007",
 "5209288007",
@@ -37529,7 +37534,6 @@
 "5329497007",
 "5329503007",
 "5329507007",
-"5330247007",
 "5330323007",
 "5330426007",
 "5330879007",
@@ -60155,7 +60159,6 @@
 "9f52cc35-17a3-4ec2-9ff6-f8e28e0e1cf5",
 "9f57ab6f-b16c-465b-ae4e-8f3ccd90920f",
 "9fe1324c-8eeb-4138-ab85-f4d75968e48a",
-"a009e4a8-518e-4d92-a0f4-92f2e2dcee7a",
 "a01c42fc-fdbf-46c7-a736-618240b3d25c",
 "a149e6ed-68b4-450c-801b-56c77f71793f",
 "a1a3df86-a657-4526-917e-92022d6333a3",
