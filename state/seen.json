@@ -833,13 +833,12 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1005,
-"Groq": 1005,
-"Microsoft": 1,
-"Obin AI": 1005,
-"Retool": 1005,
-"Ultra": 1005,
-"Unsiloed AI": 1005
+"BackOps AI": 1006,
+"Groq": 1006,
+"Obin AI": 1006,
+"Retool": 1006,
+"Ultra": 1006,
+"Unsiloed AI": 1006
 },
 "_hn_boards": [
 [
@@ -21070,7 +21069,7 @@
 "Pioneering Evolution": 1,
 "Toyota Automated Logistics": 1
 },
-"companies": 516,
+"companies": 517,
 "date": "2026-12-27",
 "errors": {
 "Affirm": 1,
@@ -21086,7 +21085,7 @@
 "Asana": 1,
 "AssemblyAI": 1,
 "Atom Computing": 1,
-"BackOps AI": 279,
+"BackOps AI": 280,
 "Baselayer": 1,
 "Betterment": 1,
 "Bill.com": 1,
@@ -21139,7 +21138,7 @@
 "Gong": 1,
 "Goodfire": 1,
 "Grafana Labs": 1,
-"Groq": 279,
+"Groq": 280,
 "Gusto": 1,
 "HeyGen": 1,
 "Honeycomb": 1,
@@ -21186,7 +21185,7 @@
 "New Relic": 1,
 "Nextdoor": 1,
 "Nuro": 1,
-"Obin AI": 279,
+"Obin AI": 280,
 "Observe.AI": 1,
 "Obsidian Security": 1,
 "Oklo": 1,
@@ -21208,7 +21207,7 @@
 "Recorded Future": 1,
 "Reddit": 1,
 "Relativity Space": 1,
-"Retool": 279,
+"Retool": 280,
 "Rightway": 1,
 "Riot Games": 1,
 "Ripple": 1,
@@ -21245,8 +21244,8 @@
 "Tulip": 1,
 "Twilio": 1,
 "Twitch": 1,
-"Ultra": 279,
-"Unsiloed AI": 279,
+"Ultra": 280,
+"Unsiloed AI": 280,
 "Veeva": 1,
 "Vercel": 1,
 "Verkada": 1,
@@ -21260,8 +21259,8 @@
 "Zscaler": 1,
 "ezCater": 1
 },
-"runs": 279,
-"scanned": 40117,
+"runs": 280,
+"scanned": 40143,
 "sections": {
 "aggregator": 6
 },
