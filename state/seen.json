@@ -21091,8 +21091,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 163,
-"scanned": 40185,
+"runs": 164,
+"scanned": 40188,
 "sections": {
 "aggregator": 1,
 "big_tech": 6
@@ -43615,6 +43615,7 @@
 "0b830c52-5bdc-4149-8937-9a78e011fcbe",
 "0be92cda-a07a-4df5-a8a3-5ca11c3f791d",
 "0d7f4c12-fc1b-481d-b61b-4984ece8606d",
+"0daa902f-64ce-4aba-a015-abcca5f867e8",
 "0ddafec6-21fb-4b2a-b7ba-7d137695340c",
 "0ddbb960-df61-4d19-82f1-e6cd5ab8dd64",
 "0ded6dad-82a0-4c4e-a618-e442fd02ec63",
@@ -59078,6 +59079,7 @@
 "9a284886-3a06-4ac4-9e24-64eb1759c312",
 "bda40f47-a69b-44d4-ac1a-3f86f20d802d",
 "cbb5e542-1446-41d9-975b-7b2395728eea",
+"d35c74ec-bd98-485f-81e7-663cfe2d5dc3",
 "d96c0160-113d-441a-8e90-92d1bd28591a",
 "f5366bbb-1f86-4274-a898-651e8f4a6b72"
 ],
