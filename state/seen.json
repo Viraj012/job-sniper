@@ -833,12 +833,12 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1050,
-"Groq": 1050,
-"Obin AI": 1050,
-"Retool": 1050,
-"Ultra": 1050,
-"Unsiloed AI": 1050
+"BackOps AI": 1051,
+"Groq": 1051,
+"Obin AI": 1051,
+"Retool": 1051,
+"Ultra": 1051,
+"Unsiloed AI": 1051
 },
 "_hn_boards": [
 [
@@ -21063,22 +21063,22 @@
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 33,
+"BackOps AI": 34,
 "Gopuff": 1,
-"Groq": 33,
+"Groq": 34,
 "Hugging Face": 1,
 "Microsoft": 4,
-"Obin AI": 33,
+"Obin AI": 34,
 "Palona AI": 1,
-"Retool": 33,
+"Retool": 34,
 "Ro": 1,
 "SpeedyApply New Grad": 1,
-"Ultra": 33,
-"Unsiloed AI": 33,
+"Ultra": 34,
+"Unsiloed AI": 34,
 "Veeva": 1
 },
-"runs": 33,
-"scanned": 40141,
+"runs": 34,
+"scanned": 40140,
 "sections": {}
 },
 "_week": {
@@ -36241,7 +36241,6 @@
 "8325310",
 "8331291",
 "8336195",
-"8344440",
 "8344450",
 "8344532",
 "8355847",
@@ -36907,6 +36906,7 @@
 ],
 "big_tech:Lucid Motors": [
 "4620390007",
+"4838637007",
 "4838843007",
 "4838992007",
 "4839165007",
@@ -38320,7 +38320,6 @@
 "8187896",
 "8195324",
 "8200824",
-"8201518",
 "8201521",
 "8201554",
 "8205430",
