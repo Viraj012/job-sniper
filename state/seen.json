@@ -833,6 +833,7 @@
 "vercelsoftwareengineertrustsafety",
 "vercelsoftwareengineervercelagent",
 "vercelsoftwareengineerwebsite",
+"verkadabackendengineerintercom",
 "waymosoftwareengineermotioncontrol",
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
@@ -19293,7 +19294,7 @@
 },
 "Verkada": {
 "d": [
-0,
+1,
 0,
 0,
 0,
@@ -19315,7 +19316,7 @@
 0,
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -21064,6 +21065,7 @@
 "Goldman Sachs": 1,
 "IBM": 1,
 "JPMorgan Chase": 1,
+"Verkada": 1,
 "eBay": 1
 },
 "companies": 523,
@@ -21089,11 +21091,11 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 162,
-"scanned": 40184,
+"runs": 163,
+"scanned": 40185,
 "sections": {
 "aggregator": 1,
-"big_tech": 5
+"big_tech": 6
 }
 },
 "_week": {
@@ -21103,6 +21105,7 @@
 "Goldman Sachs": 1,
 "IBM": 1,
 "JPMorgan Chase": 1,
+"Verkada": 1,
 "eBay": 1
 },
 "best": [
@@ -21111,6 +21114,12 @@
 "Amazon",
 "Software Development Engineer, Fleet Telematics and Traceability",
 "https://www.amazon.jobs/en/jobs/10637849/software-development-engineer-fleet-telematics-and-traceability"
+],
+[
+92,
+"Verkada",
+"Backend Engineer - Intercom ",
+"https://job-boards.greenhouse.io/verkada/jobs/5328023007"
 ],
 [
 75,
@@ -21125,31 +21134,39 @@
 "ebay:R0077918",
 "goldmansachs:180216",
 "ibm:142303",
-"jpmorganchase:210815898"
+"jpmorganchase:210815898",
+"verkada:5328023007"
 ],
 "sections": {
 "aggregator": 1,
-"big_tech": 5
+"big_tech": 6
 },
-"skill_jobs": 6,
+"skill_jobs": 7,
 "skills": {
 "AWS": 2,
 "C#": 1,
 "C++": 2,
-"Concurrency": 1,
+"Concurrency": 2,
+"Distributed systems": 1,
 "Docker": 1,
 "ETL / data pipelines": 1,
 "Event-driven": 1,
 "Java": 1,
 "JavaScript": 1,
+"Kafka": 1,
+"Kubernetes": 1,
 "Machine learning": 2,
-"NoSQL": 1,
+"NoSQL": 2,
 "Observability": 1,
-"Python": 1,
+"PostgreSQL": 1,
+"Python": 2,
+"REST APIs": 1,
+"Redis": 1,
 "Rust": 1,
 "SQL": 1,
-"Security": 1,
-"System design": 1,
+"Security": 2,
+"System design": 2,
+"Terraform": 1,
 "Testing": 1
 },
 "start": "Dec 28",
@@ -50118,6 +50135,7 @@
 "5326397007",
 "5326620007",
 "5327856007",
+"5328023007",
 "5328173007",
 "5328608007",
 "5329463007",
