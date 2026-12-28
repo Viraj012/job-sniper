@@ -835,12 +835,13 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1139,
-"Groq": 1139,
-"Obin AI": 1139,
-"Retool": 1139,
-"Ultra": 1139,
-"Unsiloed AI": 1139
+"BackOps AI": 1140,
+"Groq": 1140,
+"Obin AI": 1140,
+"Retool": 1140,
+"Simplify New Grad": 1,
+"Ultra": 1140,
+"Unsiloed AI": 1140
 },
 "_hn_boards": [
 [
@@ -21070,25 +21071,25 @@
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
-"BackOps AI": 122,
+"BackOps AI": 123,
 "Gopuff": 1,
-"Groq": 122,
+"Groq": 123,
 "Hugging Face": 5,
 "Microsoft": 13,
-"Obin AI": 122,
+"Obin AI": 123,
 "Palona AI": 5,
 "Qualcomm": 1,
-"Retool": 122,
+"Retool": 123,
 "Ro": 1,
-"Simplify New Grad": 1,
+"Simplify New Grad": 2,
 "SpeedyApply New Grad": 2,
-"Ultra": 122,
-"Unsiloed AI": 122,
+"Ultra": 123,
+"Unsiloed AI": 123,
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 122,
-"scanned": 40138,
+"runs": 123,
+"scanned": 36715,
 "sections": {
 "big_tech": 2
 }
@@ -25274,6 +25275,7 @@
 "4804",
 "4807",
 "4809",
+"4810",
 "4819",
 "4820",
 "4823",
@@ -30329,7 +30331,6 @@
 "8042034",
 "8043974",
 "8049820",
-"8050813",
 "8055118",
 "8055320",
 "8063946",
@@ -40866,6 +40867,7 @@
 "8473292",
 "8476557",
 "8477534",
+"8477770",
 "8486463",
 "8486996",
 "8486997",
@@ -42969,7 +42971,6 @@
 "8175608",
 "8180630",
 "8180693",
-"8186048",
 "8186992",
 "8202839",
 "8202872",
@@ -53144,7 +53145,6 @@
 "8473546",
 "8476643",
 "8476672",
-"8476794",
 "8477183",
 "8477194",
 "8484650",
@@ -61149,9 +61149,7 @@
 "4509396009",
 "4516780009",
 "4517917009",
-"4554495009",
-"4561247009",
-"4561248009"
+"4554495009"
 ],
 "startup:Instawork": [
 "4023534006",
