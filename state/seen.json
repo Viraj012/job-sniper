@@ -28,6 +28,7 @@
 "amazonsoftwaredevelopmentengineeramazonquicksuite",
 "amazonsoftwaredevelopmentengineerawscentralsdeteam",
 "amazonsoftwaredevelopmentengineerawsdataservicesearlycareer2027us",
+"amazonsoftwaredevelopmentengineerfleettelematicsandtraceability",
 "amazonsoftwaredevelopmentengineerglacier",
 "amazonsoftwaredevelopmentengineerii",
 "amazonsoftwaredevelopmentengineeriiamazoncompensationtechnology",
@@ -21057,6 +21058,7 @@
 },
 "_stats": {
 "alerts": {
+"Amazon": 1,
 "DigiFlight": 1,
 "IBM": 1,
 "JPMorgan Chase": 1,
@@ -21083,22 +21085,31 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 139,
-"scanned": 40223,
+"runs": 140,
+"scanned": 40225,
 "sections": {
 "aggregator": 1,
-"big_tech": 3
+"big_tech": 4
 }
 },
 "_week": {
 "alerts": {
+"Amazon": 1,
 "DigiFlight": 1,
 "IBM": 1,
 "JPMorgan Chase": 1,
 "eBay": 1
 },
-"best": [],
+"best": [
+[
+100,
+"Amazon",
+"Software Development Engineer, Fleet Telematics and Traceability",
+"https://www.amazon.jobs/en/jobs/10637849/software-development-engineer-fleet-telematics-and-traceability"
+]
+],
 "counted": [
+"amazon:10637849",
 "digiflight:f-4e15-8ace-7c47804f39d7",
 "ebay:R0077918",
 "ibm:142303",
@@ -21106,11 +21117,23 @@
 ],
 "sections": {
 "aggregator": 1,
-"big_tech": 3
+"big_tech": 4
 },
-"skill_jobs": 4,
+"skill_jobs": 5,
 "skills": {
-"JavaScript": 1
+"AWS": 1,
+"C#": 1,
+"C++": 1,
+"Concurrency": 1,
+"Docker": 1,
+"ETL / data pipelines": 1,
+"Event-driven": 1,
+"Java": 1,
+"JavaScript": 1,
+"Machine learning": 1,
+"NoSQL": 1,
+"Security": 1,
+"Testing": 1
 },
 "start": "Dec 28",
 "week": "2026-W53"
@@ -25653,7 +25676,8 @@
 "10637400",
 "10637544",
 "10637561",
-"10637587"
+"10637587",
+"10637849"
 ],
 "big_tech:Amplitude": [
 "0104b973-7037-48c8-a263-2131e186a561",
@@ -29535,6 +29559,7 @@
 "8357811",
 "8375618",
 "8375687",
+"8383688",
 "8384633",
 "8387844",
 "8394016",
@@ -38137,6 +38162,7 @@
 ],
 "big_tech:Microsoft": [
 "200043430",
+"200046765",
 "200048292",
 "200048847",
 "200053343",
@@ -44005,6 +44031,7 @@
 "8236589003",
 "8237371003",
 "8237964003",
+"8238155003",
 "8240705003",
 "8240709003",
 "8240800003",
