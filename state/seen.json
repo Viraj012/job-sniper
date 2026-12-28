@@ -833,13 +833,12 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"BackOps AI": 1032,
-"Groq": 1032,
-"Microsoft": 1,
-"Obin AI": 1032,
-"Retool": 1032,
-"Ultra": 1032,
-"Unsiloed AI": 1032
+"BackOps AI": 1033,
+"Groq": 1033,
+"Obin AI": 1033,
+"Retool": 1033,
+"Ultra": 1033,
+"Unsiloed AI": 1033
 },
 "_hn_boards": [
 [
@@ -21060,23 +21059,23 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 516,
+"companies": 517,
 "date": "2026-12-28",
 "errors": {
-"BackOps AI": 15,
+"BackOps AI": 16,
 "Gopuff": 1,
-"Groq": 15,
+"Groq": 16,
 "Microsoft": 2,
-"Obin AI": 15,
-"Retool": 15,
+"Obin AI": 16,
+"Retool": 16,
 "Ro": 1,
 "SpeedyApply New Grad": 1,
-"Ultra": 15,
-"Unsiloed AI": 15,
+"Ultra": 16,
+"Unsiloed AI": 16,
 "Veeva": 1
 },
-"runs": 15,
-"scanned": 40107,
+"runs": 16,
+"scanned": 40137,
 "sections": {}
 },
 "_week": {
@@ -29620,6 +29619,7 @@
 "big_tech:Capital One": [
 "/job/Bangalore-In/Accounting--Audit-and-Tax-Manager_R247703",
 "/job/Bangalore-In/Director---HR-Operations-and-Risk_R249605",
+"/job/Bangalore-In/Senior-Manager--Total-Rewards_R1007055-1",
 "/job/Cambridge-MA/Full-Stack-Engineer-4--Python--React--AWS-_R1003263",
 "/job/Cambridge-MA/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004243-1",
 "/job/Chicago-IL/Assistant-Relationship-Manager_R1008152-2",
