@@ -837,7 +837,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21066,18 +21069,18 @@
 "JPMorgan Chase": 1,
 "eBay": 1
 },
-"companies": 523,
+"companies": 521,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
 "BackOps AI": 135,
 "Gopuff": 2,
 "Groq": 135,
-"Hugging Face": 6,
+"Hugging Face": 7,
 "Lyra Health": 1,
 "Microsoft": 13,
 "Obin AI": 135,
-"Palona AI": 6,
+"Palona AI": 7,
 "Qualcomm": 2,
 "Retool": 135,
 "Ro": 1,
@@ -21088,8 +21091,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 154,
-"scanned": 40205,
+"runs": 155,
+"scanned": 40190,
 "sections": {
 "aggregator": 1,
 "big_tech": 5
@@ -35757,7 +35760,6 @@
 "8234851003",
 "8234869003",
 "8234871003",
-"8236469003",
 "8236471003",
 "8236550003"
 ],
@@ -38456,7 +38458,6 @@
 "8286403",
 "8300391",
 "8300746",
-"8304146",
 "8304154",
 "8304447",
 "8304692",
@@ -50174,7 +50175,6 @@
 "7540248",
 "7540809",
 "7561934",
-"7595124",
 "7596467",
 "7680942",
 "7682770",
@@ -59020,7 +59020,8 @@
 "4736958006",
 "4736967006",
 "4736969006",
-"4737891006"
+"4737891006",
+"4738922006"
 ],
 "startup:Fireblocks": [
 "4352196006",
