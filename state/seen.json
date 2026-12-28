@@ -836,7 +836,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Lyra Health": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21064,7 +21066,7 @@
 "JPMorgan Chase": 1,
 "eBay": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
@@ -21072,6 +21074,7 @@
 "Gopuff": 2,
 "Groq": 135,
 "Hugging Face": 6,
+"Lyra Health": 1,
 "Microsoft": 13,
 "Obin AI": 135,
 "Palona AI": 6,
@@ -21085,8 +21088,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 149,
-"scanned": 40212,
+"runs": 150,
+"scanned": 39789,
 "sections": {
 "aggregator": 1,
 "big_tech": 4
@@ -29703,6 +29706,7 @@
 "/job/McLean-VA/Associate--Specialty-Underwriter---Portfolio-Manager---CRE_R1008104-1",
 "/job/McLean-VA/Associate--Students---Grads-Analyst-Program-Operations_R1008049-1",
 "/job/McLean-VA/Business-Director--Digital-Product-Strategy-and-Analytics---Enterprise-Consumer-Product-_R1008017-1",
+"/job/McLean-VA/Business-Manager---Retail-Bank-Organizations_R1007770-1",
 "/job/McLean-VA/Director---US-Benefits-Strategy_R1005215-1",
 "/job/McLean-VA/Director--Assistant-General-Counsel---Global-Payment-Network--Commercial---Product---Network-Alliances_R1007777-1",
 "/job/McLean-VA/Director--Cyber-Security--IAM-Product-Manager-_R1007998-1",
@@ -29805,6 +29809,7 @@
 "/job/Richmond-VA/Integration-Engineer-4_R1001082-1",
 "/job/Richmond-VA/Senior-Manager--In-Store---Card-Linked-Offers---Capital-One-Ad-Soluions--Remote-_R1007364-1",
 "/job/Richmond-VA/Senior-Manager--Product-Management--Workplace-Experience_R1007205-1",
+"/job/Riverwoods-IL/Senior-Associate--Data-Scientist---Credit-Risk-Models-and-Data_R1006808-1",
 "/job/Riverwoods-IL/Senior-Business-Analyst---Global-Payment-Network_R247837-2",
 "/job/Sacramento-CA/Director--Regional-Sales-Manager_R1008101-1",
 "/job/San-Francisco--CA/AI-Engineer-4--Gen-AI-Platform-Services--Agentic-Systems-_R1004590-1",
@@ -31048,7 +31053,6 @@
 "8498908",
 "8499597",
 "8501912",
-"8502459",
 "8507335",
 "8507347",
 "8508296",
@@ -51256,7 +51260,6 @@
 "5327780007",
 "5327782007",
 "5327792007",
-"5328936007",
 "5329200007",
 "5330420007",
 "5330774007",
@@ -51489,7 +51492,8 @@
 "8446935",
 "8457125",
 "8464122",
-"8494511"
+"8494511",
+"8517588"
 ],
 "boston:Cohere Health": [
 "7606008003",
@@ -66818,7 +66822,6 @@
 "5a6411d4-455f-48d5-a282-7bec2bec3494",
 "608df249-9777-4149-8fd2-5e3130c760a4",
 "63f9b76c-0df0-49c1-b6a6-7147a52ccfc4",
-"641082af-8e20-498d-a646-4ec115ac5e6a",
 "69de7022-6ef3-4dbd-8cbe-29468ff27ddc",
 "6f2e7d74-5e18-4c5d-acac-0735ccb8e0be",
 "7b1fa71e-4de6-4d45-bbcb-7ffc5f9297b6",
@@ -66833,7 +66836,6 @@
 "ae38f6b8-91c6-4914-9113-e146813e2b28",
 "b03b9dc7-9655-4eda-b918-7acd3da2ffb0",
 "b9119961-806c-40d9-a38f-b9df69ecf684",
-"bd0c47e6-4d8a-4c3e-84b4-d941dad09c08",
 "c9979045-5ce5-471b-9900-f7244da0cb10",
 "cd94c5a4-6ad8-469a-b4cd-6ac5368800bd",
 "d913dd28-070b-45c9-8ebf-20f0a2233ed6",
