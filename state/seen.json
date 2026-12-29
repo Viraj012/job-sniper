@@ -847,9 +847,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Gopuff": 1,
-"Microsoft": 1,
-"Nvidia": 1
+"Gopuff": 2
 },
 "_hn_boards": [
 [
@@ -21073,11 +21071,11 @@
 "Perplexity": 1,
 "State of Hawaii": 1
 },
-"companies": 520,
+"companies": 522,
 "date": "2026-12-29",
 "errors": {
 "Commonwealth Fusion": 1,
-"Gopuff": 1,
+"Gopuff": 2,
 "Hugging Face": 4,
 "Lyra Health": 1,
 "Microsoft": 4,
@@ -21088,8 +21086,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 98,
-"scanned": 39364,
+"runs": 99,
+"scanned": 39454,
 "sections": {
 "aggregator": 1,
 "startup": 1
@@ -33365,7 +33363,8 @@
 "8511923",
 "8512050",
 "8512872",
-"8517869"
+"8517869",
+"8518419"
 ],
 "big_tech:Dropbox": [
 "6330333",
