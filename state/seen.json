@@ -21089,8 +21089,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 113,
-"scanned": 40217,
+"runs": 114,
+"scanned": 40214,
 "sections": {
 "aggregator": 1,
 "startup": 1
@@ -43089,6 +43089,7 @@
 "/job/Mexico---Mexico-City/Success-Architect_JR371364-1",
 "/job/Netherlands---Amsterdam/Enterprise-Account-Executive---Mulesoft---Amsterdam_JR373465",
 "/job/Netherlands---Amsterdam/Enterprise-Service-Cloud-Account-Executive---Public-Sector--ITSM---HR-_JR370047",
+"/job/New-York---New-York/Chief-of-Staff_JR373886",
 "/job/New-York---New-York/Enterprise-Account-Executive---Listen-Labs_JR373810",
 "/job/New-York---New-York/Industry-Security-Executive--Financial-Services--Office-of-the-CISO_JR372429",
 "/job/New-York---New-York/SMB-Account-Executive---Agentforce---Data-Cloud_JR277567",
@@ -52095,7 +52096,6 @@
 "25722c63-9037-4883-af24-dc8a84919cfa",
 "268538a0-dd9a-48de-8864-aeb7edb90ee8",
 "28362a59-c8ab-4e62-a01a-7e97da7e5ebe",
-"28c06fb0-f384-4e7e-bf69-98e9c9b4eb42",
 "2d87c048-9c9b-4ec6-8712-69676e0b4612",
 "2ef24ad2-b366-4bce-b9b5-eef2da3194f7",
 "2f7c2dfc-82e1-46c5-9533-06a6a0776371",
@@ -52744,8 +52744,6 @@
 "8038891003",
 "8041054003",
 "8042236003",
-"8048080003",
-"8048082003",
 "8182740003",
 "8196940003",
 "8199437003",
