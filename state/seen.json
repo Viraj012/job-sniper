@@ -21074,8 +21074,8 @@
 "Microsoft": 2,
 "Palona AI": 2
 },
-"runs": 10,
-"scanned": 40217,
+"runs": 11,
+"scanned": 40218,
 "sections": {}
 },
 "_week": {
@@ -63683,7 +63683,8 @@
 "b7631d5c-6fae-4415-bd74-dc49a5789567",
 "c0c86c4a-19fd-405d-a3bc-453b91f5066d",
 "c5563fb9-303b-40b4-98ad-8ddea722c49b",
-"e44380f6-1c65-428f-9633-956f659dad1d"
+"e44380f6-1c65-428f-9633-956f659dad1d",
+"f35aa786-29eb-421c-aeb5-540c16f821a2"
 ],
 "startup:Nova Credit (via HN)": [
 "4037116009",
