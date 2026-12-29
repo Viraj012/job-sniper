@@ -846,9 +846,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Nvidia": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21070,7 +21068,7 @@
 "alerts": {
 "Perplexity": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-29",
 "errors": {
 "Hugging Face": 3,
@@ -21082,8 +21080,8 @@
 "Qualcomm": 1,
 "Veeva": 1
 },
-"runs": 38,
-"scanned": 40147,
+"runs": 39,
+"scanned": 40207,
 "sections": {
 "startup": 1
 }
@@ -25613,7 +25611,6 @@
 "8893506002",
 "8895053002",
 "8899631002",
-"8900183002",
 "8902139002",
 "8919240002",
 "8920908002",
@@ -43775,7 +43772,8 @@
 "8501919",
 "8512098",
 "8517213",
-"8517571"
+"8517571",
+"8518388"
 ],
 "big_tech:Snowflake": [
 "040b1b19-1989-4f53-8020-371b4b164b14",
@@ -51432,6 +51430,7 @@
 "5322000007",
 "5322016007",
 "5324078007",
+"5324348007",
 "5324364007",
 "5324366007",
 "5324868007",
@@ -60081,6 +60080,7 @@
 "ae954f04-b92e-49be-90b6-4ca2d17558d5",
 "b153259e-1c23-4822-a768-e14142f4218b",
 "b92add8f-56a6-48df-beb6-6f24de949c03",
+"ba86755b-c182-41a5-91de-497988a395b3",
 "c1dd3fbd-bf0b-45d1-ba27-c15b12269e10",
 "c2cea12b-4dba-4782-ac2d-279c6865a4b7",
 "c5753428-968f-4142-9dbc-49d419f0a020",
