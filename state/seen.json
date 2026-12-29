@@ -847,7 +847,8 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Veeva": 1
+"Hugging Face": 1,
+"Palona AI": 1
 },
 "_hn_boards": [
 [
@@ -21068,17 +21069,17 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 522,
+"companies": 521,
 "date": "2026-12-29",
 "errors": {
-"Hugging Face": 2,
+"Hugging Face": 3,
 "Lyra Health": 1,
 "Microsoft": 2,
-"Palona AI": 2,
+"Palona AI": 3,
 "Veeva": 1
 },
-"runs": 16,
-"scanned": 39347,
+"runs": 17,
+"scanned": 40203,
 "sections": {}
 },
 "_week": {
