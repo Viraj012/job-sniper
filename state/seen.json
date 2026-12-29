@@ -846,7 +846,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Palantir": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21069,7 +21071,7 @@
 "Perplexity": 1,
 "State of Hawaii": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21080,14 +21082,15 @@
 "Microsoft": 4,
 "Netflix": 1,
 "Nvidia": 3,
+"Palantir": 1,
 "Palona AI": 4,
 "Pigment": 1,
 "Qualcomm": 1,
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 107,
-"scanned": 40217,
+"runs": 108,
+"scanned": 39902,
 "sections": {
 "aggregator": 1,
 "startup": 1
