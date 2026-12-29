@@ -157,6 +157,7 @@
 "bloombergitsecurityanalystthreatandvulnerabilitymanagementteam",
 "bloomberglogisticsfinanceanalystfinancecontrols",
 "bloombergnetworktriageengineer",
+"capitalonesitereliabilityengineercoretechnologiesvpnsproxiesandsecurewebgatewaysntpddos",
 "chimesoftwareengineermembershipexperience",
 "ciscodatabasereliabilityengineerelasticsearchopensearch",
 "ciscosdksoftwareengineer",
@@ -846,7 +847,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21068,31 +21072,33 @@
 },
 "_stats": {
 "alerts": {
+"Capital One": 1,
 "Perplexity": 1,
 "State of Hawaii": 1
 },
-"companies": 523,
+"companies": 521,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
 "Commonwealth Fusion": 1,
 "Gopuff": 3,
-"Hugging Face": 4,
+"Hugging Face": 5,
 "Lyra Health": 1,
 "Microsoft": 5,
 "Netflix": 1,
 "Nvidia": 3,
 "Palantir": 1,
-"Palona AI": 4,
+"Palona AI": 5,
 "Pigment": 1,
 "Qualcomm": 1,
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 119,
-"scanned": 40216,
+"runs": 120,
+"scanned": 40199,
 "sections": {
 "aggregator": 1,
+"big_tech": 1,
 "startup": 1
 }
 },
@@ -21100,6 +21106,7 @@
 "alerts": {
 "Amazon": 1,
 "Bitdeer": 1,
+"Capital One": 1,
 "DigiFlight": 1,
 "Fiery": 2,
 "General Atomics": 5,
@@ -21141,6 +21148,12 @@
 "https://job-boards.greenhouse.io/verkada/jobs/5328023007"
 ],
 [
+89,
+"Capital One",
+"Site Reliability Engineer - CORE Technologies (VPNs, Proxies and Secure Web Gate",
+"https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Site-Reliability-Engineer---CORE-Technologies--VPNs--Proxies-and-Secure-Web-Gateways--NTP--DDoS-_R1008143-2"
+],
+[
 88,
 "Microsoft",
 "Software Engineer II",
@@ -21175,18 +21188,13 @@
 "Perplexity",
 "Member of Technical Staff (AI Software Engineer, Agent Engine)",
 "https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4"
-],
-[
-75,
-"Goldman Sachs",
-"The Core Engineering, New York, Associate, Quantitative Engineering",
-"https://higher.gs.com/roles/180216"
 ]
 ],
 "counted": [
 "amazon:10637849",
 "amplitude:e-421d-a852-ba9607e1bacb",
 "bitdeer:2-4e21-a940-91bcdf3e72e4",
+"capitalone:s--NTP--DDoS-_R1008143-2",
 "digiflight:f-4e15-8ace-7c47804f39d7",
 "ebay:R0076323",
 "ebay:R0077918",
@@ -21224,21 +21232,22 @@
 ],
 "sections": {
 "aggregator": 20,
-"big_tech": 14,
+"big_tech": 15,
 "startup": 2
 },
-"skill_jobs": 37,
+"skill_jobs": 38,
 "skills": {
-"AWS": 4,
-"Azure": 4,
+"AWS": 5,
+"Azure": 5,
 "C#": 4,
 "C++": 9,
-"CI/CD": 2,
+"CI/CD": 3,
 "Concurrency": 4,
 "Distributed systems": 2,
 "Docker": 11,
 "ETL / data pipelines": 1,
 "Event-driven": 1,
+"GCP": 1,
 "Git": 1,
 "Go": 1,
 "GraphQL": 1,
@@ -21250,18 +21259,18 @@
 "Linux": 3,
 "Machine learning": 5,
 "NoSQL": 2,
-"Observability": 8,
+"Observability": 9,
 "PostgreSQL": 1,
 "PyTorch": 4,
-"Python": 13,
+"Python": 14,
 "REST APIs": 2,
 "React": 2,
 "Redis": 1,
 "Rust": 2,
-"SQL": 4,
-"Security": 10,
+"SQL": 5,
+"Security": 11,
 "Spring": 1,
-"System design": 7,
+"System design": 8,
 "TensorFlow": 1,
 "Terraform": 3,
 "Testing": 2,
@@ -30000,6 +30009,7 @@
 "/job/Plano-TX/Senior-Associate--Process-Manager--Decision-the-Deal_R1000178-1",
 "/job/Plano-TX/Senior-Associate--Process-Manager_R1007936-1",
 "/job/Plano-TX/Senior-Staff-Full-Stack-Engineer---Real-Time-Systems---Cloud-Architecture_R1008041-2",
+"/job/Plano-TX/Site-Reliability-Engineer---CORE-Technologies--VPNs--Proxies-and-Secure-Web-Gateways--NTP--DDoS-_R1008143-2",
 "/job/Plano-TX/Sr-Manager--Sr-Counsel---Navigator-Platform_R1008092",
 "/job/Richmond-VA/Area-Sales-Manager---Richmond--VA-_R1007824-1",
 "/job/Richmond-VA/Cloud-Engineer-4--Managing-Individual-Contributor----Core-Technologies---AWS--Python--Gen-AI-Tooling_R1007707-1",
@@ -48542,7 +48552,6 @@
 "8397983",
 "8397987",
 "8398395",
-"8399913",
 "8401662",
 "8403659",
 "8404115",
@@ -50859,7 +50868,6 @@
 "7824775",
 "7994223",
 "8010748",
-"8028799",
 "8060755",
 "8072568",
 "8082085",
@@ -57214,7 +57222,6 @@
 "a92ff58c-7dc7-442b-a743-60dafd1c5531",
 "ab3a5c0c-7f86-47e7-9001-055598908b6a",
 "abbadbef-5195-471a-a271-f8f1cefef99b",
-"abcd8589-5341-4890-99bb-3dcfc93246a9",
 "ad409aa5-7c27-4ef5-aaf9-2c81095dc557",
 "b6c0a31b-83b6-43f6-8e50-0d91dda7c767",
 "b8ff5d05-8158-42bb-8d87-296848a0e99f",
@@ -57225,7 +57232,6 @@
 "d29aff4d-d811-486d-ac04-5e0f4e3d7e82",
 "d662885d-0ecd-4c26-adf4-67028081696b",
 "d6782da5-01cc-4c43-b7e2-e88af54dc6a0",
-"e2c5f2f8-ca43-4e10-a383-85ab3553e6a0",
 "ea7aff36-2b4b-4494-8a67-1bb4ddab09c9",
 "f27802b9-4928-442f-98f7-d8ed0101d20a",
 "f919c7fa-88b9-4c7d-9990-153cd26e014f"
