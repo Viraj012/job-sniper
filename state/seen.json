@@ -36,6 +36,7 @@
 "amazonsoftwaredevelopmentengineeriiamazonsecurity",
 "amazonsoftwaredevelopmentengineeriiamazonsecuritydataengineeringboat",
 "amazonsoftwaredevelopmentengineeriibusinessdatatechnologieshuron",
+"amazonsoftwaredevelopmentengineeriicontrollershipengineeringstoresfintech",
 "amazonsoftwaredevelopmentengineeriiembeddednetworkingamazonleo",
 "amazonsoftwaredevelopmentengineeriiipriceperceptionandevaluation",
 "amazonsoftwaredevelopmentengineeriinetworkoperations",
@@ -21074,6 +21075,7 @@
 },
 "_stats": {
 "alerts": {
+"Amazon": 1,
 "Capital One": 1,
 "Nvidia": 1,
 "Perplexity": 1,
@@ -21100,17 +21102,17 @@
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 188,
-"scanned": 40178,
+"runs": 189,
+"scanned": 40177,
 "sections": {
 "aggregator": 1,
-"big_tech": 4,
+"big_tech": 5,
 "startup": 1
 }
 },
 "_week": {
 "alerts": {
-"Amazon": 1,
+"Amazon": 2,
 "Bitdeer": 1,
 "Capital One": 1,
 "DigiFlight": 1,
@@ -21162,6 +21164,12 @@
 "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Site-Reliability-Engineer---CORE-Technologies--VPNs--Proxies-and-Secure-Web-Gateways--NTP--DDoS-_R1008143-2"
 ],
 [
+89,
+"Amazon",
+"Software Development Engineer II, Controllership Engineering, Stores FinTech",
+"https://www.amazon.jobs/en/jobs/10638885/software-development-engineer-ii-controllership-engineering-stores-fintech"
+],
+[
 88,
 "Microsoft",
 "Software Engineer II",
@@ -21190,16 +21198,11 @@
 "Infosys",
 "Java Developer",
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255597"
-],
-[
-80,
-"Perplexity",
-"Member of Technical Staff (AI Software Engineer, Agent Engine)",
-"https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4"
 ]
 ],
 "counted": [
 "amazon:10637849",
+"amazon:10638885",
 "amplitude:e-421d-a852-ba9607e1bacb",
 "bitdeer:2-4e21-a940-91bcdf3e72e4",
 "capitalone:s--NTP--DDoS-_R1008143-2",
@@ -21243,39 +21246,39 @@
 ],
 "sections": {
 "aggregator": 20,
-"big_tech": 18,
+"big_tech": 19,
 "startup": 2
 },
-"skill_jobs": 41,
+"skill_jobs": 42,
 "skills": {
-"AWS": 5,
+"AWS": 6,
 "Azure": 5,
-"C#": 4,
-"C++": 9,
+"C#": 5,
+"C++": 10,
 "CI/CD": 3,
-"Concurrency": 4,
+"Concurrency": 5,
 "Distributed systems": 2,
 "Docker": 11,
-"ETL / data pipelines": 1,
+"ETL / data pipelines": 2,
 "Event-driven": 1,
 "GCP": 1,
 "Git": 1,
 "Go": 1,
 "GraphQL": 1,
-"Java": 8,
+"Java": 9,
 "JavaScript": 9,
 "Kafka": 1,
 "Kubernetes": 3,
 "LLMs": 2,
 "Linux": 4,
 "Machine learning": 5,
-"NoSQL": 2,
+"NoSQL": 3,
 "Observability": 9,
 "PostgreSQL": 1,
 "PyTorch": 4,
 "Python": 15,
 "REST APIs": 2,
-"React": 2,
+"React": 3,
 "Redis": 1,
 "Rust": 2,
 "SQL": 5,
@@ -21286,7 +21289,7 @@
 "TensorFlow": 1,
 "Terraform": 3,
 "Testing": 2,
-"TypeScript": 3,
+"TypeScript": 4,
 "eBPF": 1
 },
 "start": "Dec 28",
@@ -25962,7 +25965,8 @@
 "10638438",
 "10638817",
 "10638852",
-"10638883"
+"10638883",
+"10638885"
 ],
 "big_tech:Amplitude": [
 "0104b973-7037-48c8-a263-2131e186a561",
@@ -41258,7 +41262,6 @@
 "8419276002",
 "8419277002",
 "8440913002",
-"8449561002",
 "8451321002",
 "8464747002",
 "8470255002",
@@ -58598,7 +58601,6 @@
 "4ec9e29c-1281-44d4-8b4c-2ad1c52e7b33",
 "5025f40b-79da-4c4d-874c-2ffdea9bcc4e",
 "51270e3c-3b0d-40b0-8f81-b49aeec2b757",
-"5253b19c-aeaa-4f9a-9950-0d8f0896352f",
 "53606755-076f-4259-810b-372cfd187240",
 "54f71abf-9184-4b4a-8d41-43ebf1600eba",
 "5905dd79-717e-47ce-8888-90a4db4a41ca",
@@ -69363,6 +69365,7 @@
 "5202015007",
 "5210729007",
 "5210951007",
+"5211582007",
 "5211627007",
 "5212018007",
 "5217063007",
