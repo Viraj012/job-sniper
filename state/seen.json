@@ -21093,7 +21093,7 @@
 "Veeva": 3,
 "Wealthfront": 1
 },
-"runs": 142,
+"runs": 143,
 "scanned": 40194,
 "sections": {
 "aggregator": 1,
@@ -31740,6 +31740,7 @@
 "4737359006",
 "4737391006",
 "4737566006",
+"4737646006",
 "4737649006",
 "4737734006",
 "4737823006",
@@ -42996,6 +42997,7 @@
 "/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Public-Sector--Nonprofit---Education_JR373344",
 "/job/California---Irvine/Small--Medium-and-Growth-Business---Account-Executive---Irvine_JR364153",
 "/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR365307-1",
+"/job/California---Remote/Qualified-Solution-Engineer_JR343815",
 "/job/California---San-Francisco-Metro---Remote/Program-Manager_JR371683",
 "/job/California---San-Francisco-Metro---Remote/Senior-Director--Content-Design---Slack_JR366375-2",
 "/job/California---San-Francisco/Agentic-Customer-Success-Manager-Senior-Manager_JR373330-1",
@@ -54552,7 +54554,6 @@
 "8959128002",
 "8981013002",
 "8982140002",
-"8986733002",
 "8993544002",
 "9001221002"
 ],
