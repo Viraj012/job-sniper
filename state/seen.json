@@ -848,7 +848,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Lyra Health": 1,
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21075,15 +21078,15 @@
 "Salesforce": 1,
 "State of Hawaii": 1
 },
-"companies": 523,
+"companies": 521,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
 "Commonwealth Fusion": 1,
 "Gopuff": 6,
 "Hugging Face": 6,
-"Lyra Health": 1,
-"Microsoft": 7,
+"Lyra Health": 2,
+"Microsoft": 8,
 "Netflix": 1,
 "Nvidia": 3,
 "Palantir": 1,
@@ -21093,8 +21096,8 @@
 "Veeva": 3,
 "Wealthfront": 1
 },
-"runs": 140,
-"scanned": 40192,
+"runs": 141,
+"scanned": 39742,
 "sections": {
 "aggregator": 1,
 "big_tech": 2,
@@ -31752,6 +31755,7 @@
 "4738259006",
 "4738274006",
 "4738421006",
+"4739029006",
 "4739044006",
 "4739047006",
 "4739050006",
@@ -60038,7 +60042,6 @@
 "am9icG9zdDo_iRitOel7suGzw8SGU8CY",
 "am9icG9zdDotAILf5clw3zNEk2QmmC9Y",
 "am9icG9zdDotKsKMK88W3jGynOYOWuWZ",
-"am9icG9zdDoxMBzxxp6WCiWSyiLxTYM2",
 "am9icG9zdDp-812kE2gPLH-GPw6NeVTS",
 "am9icG9zdDp-TIT4ZSlPW0ItWI7T-8WT",
 "am9icG9zdDpACL8Z4dO4sDnqTZ1ezpqU",
