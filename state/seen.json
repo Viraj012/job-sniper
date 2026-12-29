@@ -846,9 +846,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Netflix": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21071,7 +21069,7 @@
 "Perplexity": 1,
 "State of Hawaii": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21088,8 +21086,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 104,
-"scanned": 40185,
+"runs": 105,
+"scanned": 40215,
 "sections": {
 "aggregator": 1,
 "startup": 1
@@ -22558,6 +22556,7 @@
 "a06a1856-cdbd-4ca1-a106-b34bbefe114b",
 "a09f224d-f684-4fb4-915b-6dbc5f486570",
 "a0b422cd-dc70-43c3-adaa-7870472fe1df",
+"a0b8e692-ed11-4ed7-a1bd-a97d81f03529",
 "a0c01350-8a5a-48fa-bfbf-06862b1a51ad",
 "a0d4d00b-a055-4b49-947b-a6bc88ab8875",
 "a0ff7708-eecd-4cca-8f73-d062d91a94f2",
