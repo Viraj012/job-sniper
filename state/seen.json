@@ -846,10 +846,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21069,7 +21066,7 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 521,
+"companies": 523,
 "date": "2026-12-29",
 "errors": {
 "Hugging Face": 2,
@@ -21077,8 +21074,8 @@
 "Microsoft": 2,
 "Palona AI": 2
 },
-"runs": 9,
-"scanned": 40203,
+"runs": 10,
+"scanned": 40217,
 "sections": {}
 },
 "_week": {
@@ -63685,7 +63682,8 @@
 "8dbaab89-5a93-40c6-b71f-28761b9e1115",
 "b7631d5c-6fae-4415-bd74-dc49a5789567",
 "c0c86c4a-19fd-405d-a3bc-453b91f5066d",
-"c5563fb9-303b-40b4-98ad-8ddea722c49b"
+"c5563fb9-303b-40b4-98ad-8ddea722c49b",
+"e44380f6-1c65-428f-9633-956f659dad1d"
 ],
 "startup:Nova Credit (via HN)": [
 "4037116009",
