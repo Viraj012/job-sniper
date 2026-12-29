@@ -21096,8 +21096,8 @@
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 170,
-"scanned": 40163,
+"runs": 171,
+"scanned": 40164,
 "sections": {
 "aggregator": 1,
 "big_tech": 3,
@@ -31762,7 +31762,8 @@
 "4739044006",
 "4739047006",
 "4739050006",
-"4739065006"
+"4739065006",
+"4739141006"
 ],
 "big_tech:DRW": [
 "5851712",
@@ -37111,6 +37112,7 @@
 "edfb4c2f-9ef3-4c37-89b9-ad77e8b9a06e",
 "eea494f4-4383-4191-b661-ec60e6100c38",
 "f26582d6-89d2-47f8-bb52-9cb1a3aac325",
+"f308ad30-8b33-46f4-82a2-42f1b54131e6",
 "f327f568-ba90-47c6-af53-bbadc5cd636b",
 "f5a6a1e2-ab05-4510-a8bd-2b9596899ad9",
 "f76de596-c105-4e6a-b642-b87e13409424",
@@ -40751,7 +40753,9 @@
 "R0136772",
 "R0137549",
 "R0138267",
+"R0138664",
 "R0138924",
+"R0139044",
 "R0139107",
 "R0139255",
 "R0139259",
@@ -40760,6 +40764,7 @@
 "R0139269",
 "R0139287",
 "R0139288",
+"R0139304",
 "R0139324",
 "R0139326",
 "R0139453",
@@ -43089,6 +43094,7 @@
 "/job/Indiana---Indianapolis/Technical-Operations-Senior-Analyst_JR366146",
 "/job/Ireland---Dublin/Cloud-Account-Executive---Tableau_JR373018",
 "/job/Ireland---Dublin/ES-Operations---Program-Specialist---Polish-speaking_JR366761",
+"/job/Ireland---Dublin/Fin-Account-Executive_JR373905-1",
 "/job/Ireland---Dublin/Senior-Account-Solution-Engineer-SMB---German-Speaking_JR373244",
 "/job/Ireland---Dublin/Senior-Art-Director_JR363175",
 "/job/Israel---Tel-Aviv/Lead-AI-Automation-Developer_JR353563",
@@ -53915,7 +53921,7 @@
 "7bde3315-b4b2-4d64-bdcd-8744df55dd12",
 "8b476294-6286-4292-8836-329db2128f89",
 "8b9c6705-c1d9-4353-93af-4678ed6f130f",
-"9bcbc5d1-368c-4123-a3fa-423b399ee09f",
+"9d8fa916-2287-4a53-bc26-b13a8b81f196",
 "a1098085-f25d-4403-8ab0-62aeb70fe94b",
 "ac31a63d-570f-4b5f-ba87-37c2c8a979ad",
 "af6a5db2-225e-43e3-bf77-ef433e7bb9a1",
