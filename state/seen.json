@@ -21098,8 +21098,8 @@
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 172,
-"scanned": 40159,
+"runs": 173,
+"scanned": 40161,
 "sections": {
 "aggregator": 1,
 "big_tech": 4,
@@ -32959,7 +32959,6 @@
 "8487835",
 "8487889",
 "8491010",
-"8494463",
 "8496703",
 "8497765",
 "8498418",
@@ -41509,6 +41508,7 @@
 "8994260002",
 "8995729002",
 "8997933002",
+"8998107002",
 "8999083002",
 "8999086002",
 "9001252002"
@@ -43035,6 +43035,7 @@
 "/job/California---San-Francisco/SMB-Account-Executive-Data-Foundations--Informatica---MuleSoft-_JR347125",
 "/job/California---San-Francisco/SVP-Experience-Operations---AI-Transformation_JR371855-1",
 "/job/California---San-Francisco/Senior-Director--Software-Engineering---MeshMesh_JR366541",
+"/job/California---San-Francisco/Senior-Forward-Deployed-Engineer_JR373887",
 "/job/California---San-Francisco/Senior-Manager--Software-Engineering---Telemetry-Platform_JR350150",
 "/job/California---San-Francisco/Senior-Motion-Designer_JR370384",
 "/job/California---San-Francisco/Senior-Product-Manager--Salesforce-Platform_JR360799",
@@ -50530,7 +50531,6 @@
 "8172377",
 "8173977",
 "8178551",
-"8188973",
 "8191840",
 "8193731",
 "8197014",
@@ -50579,7 +50579,6 @@
 "8262154",
 "8265173",
 "8275413",
-"8275507",
 "8279620",
 "8281630",
 "8281656",
@@ -52031,6 +52030,7 @@
 "JR15585"
 ],
 "boston:Eka Robotics": [
+"1d7a8035-4f42-4619-801d-23b4483458ba",
 "285e2126-4d34-4f4e-9ae0-38e5ae001fb9",
 "43c0b407-82c8-46a4-8ebc-0c6590c03527",
 "487c6c9c-d87a-4ae1-86c3-1ee53b5ffe84",
@@ -55555,6 +55555,7 @@
 "0f5dbf59-687b-4d88-88a7-73ee0a66b48d",
 "17b670f6-4371-4f6b-8094-14ad36485fe9",
 "188cc71b-a625-4022-94dc-7c43fa1a8b06",
+"1c086324-64fa-4714-83d3-b6a0bfded6f4",
 "1d7ac90f-ce1c-41ed-9c5b-b0dc8e561a39",
 "1f7e3bd7-a3a6-4ead-ab68-f126084868e3",
 "206c6a86-74e3-4fcf-9175-fdfe07858676",
