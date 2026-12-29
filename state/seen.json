@@ -846,11 +846,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1,
-"Veeva": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21070,9 +21066,10 @@
 },
 "_stats": {
 "alerts": {
-"Perplexity": 1
+"Perplexity": 1,
+"State of Hawaii": 1
 },
-"companies": 520,
+"companies": 523,
 "date": "2026-12-29",
 "errors": {
 "Commonwealth Fusion": 1,
@@ -21086,9 +21083,10 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 86,
-"scanned": 39333,
+"runs": 87,
+"scanned": 40216,
 "sections": {
+"aggregator": 1,
 "startup": 1
 }
 },
@@ -21112,6 +21110,7 @@
 "Nvidia": 2,
 "PayPal": 1,
 "Perplexity": 2,
+"State of Hawaii": 1,
 "Treatspace": 1,
 "Verkada": 1,
 "eBay": 2
@@ -21213,22 +21212,23 @@
 "paypal:R0139943",
 "perplexity:8-44b6-a8d6-2b9dbfeff725",
 "perplexity:a-4b2d-ba21-91b8e07c68d4",
+"stateofhawaii:0-4d73-8cf5-cef53b904efc",
 "treatspace:8-46a8-8e12-2e6d8d599a4b",
 "verkada:5328023007"
 ],
 "sections": {
-"aggregator": 19,
+"aggregator": 20,
 "big_tech": 14,
 "startup": 2
 },
-"skill_jobs": 36,
+"skill_jobs": 37,
 "skills": {
 "AWS": 4,
 "Azure": 4,
 "C#": 4,
 "C++": 9,
 "CI/CD": 2,
-"Concurrency": 3,
+"Concurrency": 4,
 "Distributed systems": 2,
 "Docker": 11,
 "ETL / data pipelines": 1,
@@ -21237,7 +21237,7 @@
 "Go": 1,
 "GraphQL": 1,
 "Java": 8,
-"JavaScript": 7,
+"JavaScript": 8,
 "Kafka": 1,
 "Kubernetes": 2,
 "LLMs": 2,
@@ -21253,7 +21253,7 @@
 "Redis": 1,
 "Rust": 2,
 "SQL": 4,
-"Security": 9,
+"Security": 10,
 "Spring": 1,
 "System design": 7,
 "TensorFlow": 1,
@@ -22306,6 +22306,7 @@
 "82bab3b9-b9f6-4637-86a8-939f2dff3178",
 "82c0990a-8a85-4096-ba6c-adf2671b8552",
 "82f604a5-b6df-4854-83c7-af85e10f402c",
+"82fe2de8-10a0-4d73-8cf5-cef53b904efc",
 "8318eb90-b6e0-4e78-8461-996c51a336ea",
 "8332f74f-5db8-4475-8cad-2be012c69b2c",
 "837f942e-61d6-40e0-82c6-fc70ed62102c",
