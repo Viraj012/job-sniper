@@ -249,6 +249,7 @@
 "ibmagenticaiengineer",
 "ibmapplicationdevelopersapabaphana",
 "ibmentrylevelsoftwareengineer2027",
+"ibmmanagementconsultantdataengineer",
 "ibmresearchscientistaifoundations",
 "ibmsalesforcedeveloper",
 "imctradingoperationsengineer",
@@ -21070,7 +21071,7 @@
 "DigiFlight": 1,
 "Fiery": 2,
 "Goldman Sachs": 1,
-"IBM": 1,
+"IBM": 2,
 "Infineon Technologies": 2,
 "JPMorgan Chase": 1,
 "MTSI": 1,
@@ -21107,11 +21108,11 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 232,
+"runs": 233,
 "scanned": 40162,
 "sections": {
 "aggregator": 7,
-"big_tech": 11,
+"big_tech": 12,
 "startup": 1
 }
 },
@@ -21121,7 +21122,7 @@
 "DigiFlight": 1,
 "Fiery": 2,
 "Goldman Sachs": 1,
-"IBM": 1,
+"IBM": 2,
 "Infineon Technologies": 2,
 "JPMorgan Chase": 1,
 "MTSI": 1,
@@ -21203,6 +21204,7 @@
 "fiery:2-4176-8adb-17d15c288a2d",
 "fiery:c-4132-b708-f015ed141d31",
 "goldmansachs:180216",
+"ibm:137558",
 "ibm:142303",
 "infineontechno:0-425d-9d92-9c5585ec7cd6",
 "infineontechno:5-4f39-ae74-e8af5d7d50b1",
@@ -21219,10 +21221,10 @@
 ],
 "sections": {
 "aggregator": 7,
-"big_tech": 11,
+"big_tech": 12,
 "startup": 1
 },
-"skill_jobs": 20,
+"skill_jobs": 21,
 "skills": {
 "AWS": 2,
 "Azure": 3,
@@ -21236,7 +21238,7 @@
 "Event-driven": 1,
 "Git": 1,
 "Java": 5,
-"JavaScript": 5,
+"JavaScript": 6,
 "Kafka": 1,
 "Kubernetes": 1,
 "Linux": 3,
@@ -35905,6 +35907,7 @@
 "136009",
 "136623",
 "136627",
+"137558",
 "137974",
 "138783",
 "141091",
