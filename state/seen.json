@@ -852,7 +852,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"IBM": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21083,14 +21085,14 @@
 "Salesforce": 1,
 "State of Hawaii": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
 "Commonwealth Fusion": 1,
 "Gopuff": 6,
 "Hugging Face": 7,
-"IBM": 2,
+"IBM": 3,
 "Lyra Health": 2,
 "Microsoft": 9,
 "Netflix": 1,
@@ -21102,8 +21104,8 @@
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 193,
-"scanned": 40176,
+"runs": 194,
+"scanned": 40077,
 "sections": {
 "aggregator": 1,
 "big_tech": 5,
@@ -32538,7 +32540,6 @@
 "8933011002",
 "8933236002",
 "8933257002",
-"8933544002",
 "8934111002",
 "8934249002",
 "8936408002",
@@ -41988,7 +41989,8 @@
 "8508139",
 "8508235",
 "8512420",
-"8521254"
+"8521254",
+"8521259"
 ],
 "big_tech:Roblox": [
 "7309267",
@@ -50702,7 +50704,6 @@
 "8354166",
 "8354438",
 "8354441",
-"8354486",
 "8354601",
 "8354618",
 "8355814",
@@ -56945,6 +56946,7 @@
 "4f66214c-7a46-4f79-a3f9-7ca66c0e2d2f",
 "530a74e8-ca12-44c2-9a3a-f4f2c309a41f",
 "7144f524-5857-4b55-93e2-fa77f491177f",
+"cc9331d3-cd3e-4459-8311-dfb21c7af09d",
 "cd3cb394-9f40-487e-86e5-2e045280f7c3",
 "d787f9c5-5713-476e-b66c-f847408564f2",
 "e09289f4-872c-4a93-96f1-11e72a5eac1d"
