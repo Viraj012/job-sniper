@@ -21093,7 +21093,7 @@
 "Veeva": 3,
 "Wealthfront": 1
 },
-"runs": 145,
+"runs": 146,
 "scanned": 40195,
 "sections": {
 "aggregator": 1,
@@ -29401,7 +29401,6 @@
 "5505298008",
 "5505322008",
 "5505326008",
-"5505502008",
 "5506113008",
 "5508143008",
 "5508144008",
@@ -43005,6 +43004,7 @@
 "/job/California---San-Francisco/Associate-Product-Designer--Slack--Early-Career-_JR371696",
 "/job/California---San-Francisco/Business-Development-Rep_JR365804",
 "/job/California---San-Francisco/Director--AI-Labs-Scouts_JR364780",
+"/job/California---San-Francisco/Director--Revenue-Strategy_JR373721",
 "/job/California---San-Francisco/Director-Product-Management--Salesforce-Core-CRM-Platform_JR372497",
 "/job/California---San-Francisco/Enterprise-Account-Executive--Apromore-Specialist_JR344578",
 "/job/California---San-Francisco/Forward-Deployed-Engineer-Senior_JR373270",
@@ -68266,6 +68266,7 @@
 "6167063004",
 "6175199004",
 "6185944004",
+"6192187004",
 "6192349004",
 "6204036004",
 "6204368004",
