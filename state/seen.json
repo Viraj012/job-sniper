@@ -846,7 +846,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Pigment": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -14197,7 +14199,7 @@
 "Perplexity": {
 "d": [
 1,
-0,
+1,
 0,
 0,
 0,
@@ -14207,7 +14209,7 @@
 "h": [
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -21065,20 +21067,25 @@
 "startup:dili": "{\"ats\": \"ashby\", \"category\": \"startup\", \"name\": \"dili\", \"slug\": \"dili\"}"
 },
 "_stats": {
-"alerts": {},
-"companies": 523,
+"alerts": {
+"Perplexity": 1
+},
+"companies": 522,
 "date": "2026-12-29",
 "errors": {
 "Hugging Face": 3,
 "Lyra Health": 1,
 "Microsoft": 2,
 "Palona AI": 3,
+"Pigment": 1,
 "Qualcomm": 1,
 "Veeva": 1
 },
-"runs": 31,
-"scanned": 40215,
-"sections": {}
+"runs": 32,
+"scanned": 40097,
+"sections": {
+"startup": 1
+}
 },
 "_week": {
 "alerts": {
@@ -21099,7 +21106,7 @@
 "NIKSUN": 1,
 "Nvidia": 2,
 "PayPal": 1,
-"Perplexity": 1,
+"Perplexity": 2,
 "Treatspace": 1,
 "Verkada": 1,
 "eBay": 2
@@ -21154,16 +21161,16 @@
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255597"
 ],
 [
+80,
+"Perplexity",
+"Member of Technical Staff (AI Software Engineer, Agent Engine)",
+"https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4"
+],
+[
 75,
 "Goldman Sachs",
 "The Core Engineering, New York, Associate, Quantitative Engineering",
 "https://higher.gs.com/roles/180216"
-],
-[
-75,
-"Microsoft",
-"Software Engineer",
-"https://apply.careers.microsoft.com/careers/job/1970393557159027"
 ]
 ],
 "counted": [
@@ -21200,15 +21207,16 @@
 "nvidia:JR2032405",
 "paypal:R0139943",
 "perplexity:8-44b6-a8d6-2b9dbfeff725",
+"perplexity:a-4b2d-ba21-91b8e07c68d4",
 "treatspace:8-46a8-8e12-2e6d8d599a4b",
 "verkada:5328023007"
 ],
 "sections": {
 "aggregator": 19,
 "big_tech": 14,
-"startup": 1
+"startup": 2
 },
-"skill_jobs": 35,
+"skill_jobs": 36,
 "skills": {
 "AWS": 4,
 "Azure": 4,
@@ -21221,6 +21229,7 @@
 "ETL / data pipelines": 1,
 "Event-driven": 1,
 "Git": 1,
+"Go": 1,
 "GraphQL": 1,
 "Java": 8,
 "JavaScript": 7,
@@ -21233,19 +21242,19 @@
 "Observability": 8,
 "PostgreSQL": 1,
 "PyTorch": 4,
-"Python": 12,
+"Python": 13,
 "REST APIs": 2,
 "React": 2,
 "Redis": 1,
-"Rust": 1,
+"Rust": 2,
 "SQL": 4,
 "Security": 9,
 "Spring": 1,
-"System design": 6,
+"System design": 7,
 "TensorFlow": 1,
 "Terraform": 3,
 "Testing": 2,
-"TypeScript": 2,
+"TypeScript": 3,
 "eBPF": 1
 },
 "start": "Dec 28",
@@ -65092,6 +65101,7 @@
 "2cfb391c-eaa4-4a97-83da-18ca275d50a5",
 "2d510148-8cce-4b67-be25-5784106bbff4",
 "2e73bc78-684c-47c5-95df-e9973a10e0b6",
+"33da1084-9d78-4dd0-bb64-6c9aae3d1836",
 "35eb74aa-63e6-485a-a1da-061d4004ab50",
 "375f9fc9-392e-4d0b-9a10-4b2013e05ad4",
 "39250c5d-1670-4a63-8a66-bfd495c85e6f",
@@ -65146,6 +65156,7 @@
 "8fe61c73-0daf-4432-a47d-44714c1ef764",
 "91814621-dd0e-46d1-8aba-24957c5a4296",
 "9246cf02-26fd-4ae8-90c5-639c6e85e9e2",
+"941866a9-b1aa-4b2d-ba21-91b8e07c68d4",
 "94ccf41e-d3e1-41aa-9569-c3bcbffc4184",
 "94e1b3a4-c773-4ee8-982a-ac9be04fbca8",
 "966d8dc8-2edd-4729-9e13-50e03ac29140",
@@ -65158,10 +65169,8 @@
 "9dfec7e8-33eb-490a-af21-263602426826",
 "9e3a4516-b893-4579-9a6a-3720658e4b6d",
 "9e738c21-f2ab-49d7-b545-b519bb2cf8ae",
-"9f00b1f1-f32c-40ec-a513-bed3a3c6da8d",
 "9f9f7f1a-df07-4b40-8e2b-bcf453af6c85",
 "9ffca709-f4e1-40e7-81bf-270ff73c7a50",
-"a095d600-f2a8-456b-bfc5-a6767be0a90b",
 "a2c00e70-8d38-441a-8633-ff1dbfbc94ee",
 "a4375bbf-5c7d-4b3d-ae70-4ff1a3f80fa5",
 "a5316915-559e-4839-8ea7-cb3b16b090ed",
