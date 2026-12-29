@@ -846,7 +846,11 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Gopuff": 1,
+"Microsoft": 1,
+"Nvidia": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21069,22 +21073,23 @@
 "Perplexity": 1,
 "State of Hawaii": 1
 },
-"companies": 523,
+"companies": 520,
 "date": "2026-12-29",
 "errors": {
 "Commonwealth Fusion": 1,
+"Gopuff": 1,
 "Hugging Face": 4,
 "Lyra Health": 1,
-"Microsoft": 3,
-"Nvidia": 2,
+"Microsoft": 4,
+"Nvidia": 3,
 "Palona AI": 4,
 "Pigment": 1,
 "Qualcomm": 1,
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 97,
-"scanned": 40213,
+"runs": 98,
+"scanned": 39364,
 "sections": {
 "aggregator": 1,
 "startup": 1
