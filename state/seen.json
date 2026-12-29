@@ -719,6 +719,7 @@
 "redditsoftwareengineerconsumerengineering",
 "redditsoftwareengineerinfrastructureengineering",
 "riveraiinfrastructureengineerhardware",
+"salesforceassociateproductdesignerslackearlycareer",
 "salesforceresearchscientistsalesforceairesearch",
 "salesforcesoftwareengineer",
 "salesforcesoftwareengineeringlmtsbackenddistributedsystems",
@@ -21071,6 +21072,7 @@
 "alerts": {
 "Capital One": 1,
 "Perplexity": 1,
+"Salesforce": 1,
 "State of Hawaii": 1
 },
 "companies": 523,
@@ -21091,11 +21093,11 @@
 "Veeva": 3,
 "Wealthfront": 1
 },
-"runs": 139,
+"runs": 140,
 "scanned": 40192,
 "sections": {
 "aggregator": 1,
-"big_tech": 1,
+"big_tech": 2,
 "startup": 1
 }
 },
@@ -21120,6 +21122,7 @@
 "Nvidia": 2,
 "PayPal": 1,
 "Perplexity": 2,
+"Salesforce": 1,
 "State of Hawaii": 1,
 "Treatspace": 1,
 "Verkada": 1,
@@ -21223,16 +21226,17 @@
 "paypal:R0139943",
 "perplexity:8-44b6-a8d6-2b9dbfeff725",
 "perplexity:a-4b2d-ba21-91b8e07c68d4",
+"salesforce:--Early-Career-_JR371696",
 "stateofhawaii:0-4d73-8cf5-cef53b904efc",
 "treatspace:8-46a8-8e12-2e6d8d599a4b",
 "verkada:5328023007"
 ],
 "sections": {
 "aggregator": 20,
-"big_tech": 15,
+"big_tech": 16,
 "startup": 2
 },
-"skill_jobs": 38,
+"skill_jobs": 39,
 "skills": {
 "AWS": 5,
 "Azure": 5,
@@ -31748,7 +31752,9 @@
 "4738259006",
 "4738274006",
 "4738421006",
+"4739044006",
 "4739047006",
+"4739050006",
 "4739065006"
 ],
 "big_tech:DRW": [
@@ -35673,7 +35679,6 @@
 "6233354004",
 "6233355004",
 "6233356004",
-"6234231004",
 "6238286004",
 "6239632004",
 "6239646004",
@@ -41364,7 +41369,6 @@
 "8925631002",
 "8925901002",
 "8927228002",
-"8927720002",
 "8928888002",
 "8928891002",
 "8928897002",
@@ -42993,6 +42997,8 @@
 "/job/California---San-Francisco-Metro---Remote/Program-Manager_JR371683",
 "/job/California---San-Francisco-Metro---Remote/Senior-Director--Content-Design---Slack_JR366375-2",
 "/job/California---San-Francisco/Agentic-Customer-Success-Manager-Senior-Manager_JR373330-1",
+"/job/California---San-Francisco/Associate-Product-Designer--Slack--Early-Career-_JR371696",
+"/job/California---San-Francisco/Business-Development-Rep_JR365804",
 "/job/California---San-Francisco/Director--AI-Labs-Scouts_JR364780",
 "/job/California---San-Francisco/Director-Product-Management--Salesforce-Core-CRM-Platform_JR372497",
 "/job/California---San-Francisco/Enterprise-Account-Executive--Apromore-Specialist_JR344578",
@@ -43130,6 +43136,7 @@
 "/job/United-Kingdom---London/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732",
 "/job/United-Kingdom---London/RVP-Sales--Service-Cloud_JR370049",
 "/job/United-Kingdom---London/Software-Engineering-LMTS_JR373268",
+"/job/United-Kingdom---London/Staff-Machine-Learning-Researcher_JR373888",
 "/job/Virginia---Mclean/AVP--Sales--Digital--Global-Public-Sector_JR371944",
 "/job/Virginia---Mclean/AVP-Sales--Data-Foundations----State--Local---Canada_JR371883",
 "/job/Virginia---Mclean/AVP-Sales--Data-Foundations----US-Federal_JR371884",
@@ -63516,7 +63523,6 @@
 "10b4468a-3216-4cc2-b279-cc4b468a105b",
 "1d885861-177f-43b8-a601-d8704ee820a8",
 "25b4f656-d0a1-43fe-8bfd-2c47c4e6c623",
-"3ae3adab-a7ff-4ac0-b60b-f374300abcee",
 "3c36f521-a59a-4903-b765-b40037b27b96",
 "4ed7222b-a4e6-4cf6-a4f9-9c4e16dcc19d",
 "5c9ff489-cd9b-4e8c-b740-62fd3b807247",
@@ -69924,6 +69930,7 @@
 "823abbcd-fbd3-4e35-b25c-def2b1764a22",
 "8327546e-d4f5-41c1-937e-203ce21b30b5",
 "832ea3b8-9efd-4407-b38c-18f9ba85907b",
+"8e3b93ba-4e96-47eb-8f88-d53bd1b1b225",
 "8f149a4c-f31f-4cee-b00f-3808523264e5",
 "93453282-d95c-42a3-87e4-b13df7d9ec03",
 "937c2a7a-4b2a-4525-8737-0c92a02f6f06",
