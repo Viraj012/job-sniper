@@ -845,7 +845,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"SpeedyApply New Grad": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21102,15 +21104,15 @@
 "Retool": 135,
 "Ro": 1,
 "Simplify New Grad": 3,
-"SpeedyApply New Grad": 4,
+"SpeedyApply New Grad": 5,
 "Ultra": 136,
 "Unsiloed AI": 135,
 "Veeva": 4,
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 234,
-"scanned": 40157,
+"runs": 235,
+"scanned": 39319,
 "sections": {
 "aggregator": 7,
 "big_tech": 13,
@@ -29652,6 +29654,7 @@
 "46675",
 "46678",
 "46684",
+"46688",
 "46689",
 "46692",
 "46709",
