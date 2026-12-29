@@ -847,7 +847,8 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Microsoft": 1
+"Hugging Face": 1,
+"Palona AI": 1
 },
 "_hn_boards": [
 [
@@ -21079,6 +21080,7 @@
 "Goldman Sachs": 1,
 "IBM": 2,
 "Infineon Technologies": 2,
+"Infinite Computer Solutions": 1,
 "Infosys": 3,
 "JPMorgan Chase": 1,
 "MTSI": 1,
@@ -21092,7 +21094,7 @@
 "Verkada": 1,
 "eBay": 2
 },
-"companies": 522,
+"companies": 521,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
@@ -21101,12 +21103,12 @@
 "BackOps AI": 135,
 "Gopuff": 3,
 "Groq": 135,
-"Hugging Face": 9,
+"Hugging Face": 10,
 "Lyra Health": 3,
 "Microsoft": 18,
 "Obin AI": 135,
 "Oracle": 1,
-"Palona AI": 9,
+"Palona AI": 10,
 "Qualcomm": 2,
 "Retool": 135,
 "Ro": 1,
@@ -21118,10 +21120,10 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 262,
-"scanned": 40191,
+"runs": 263,
+"scanned": 40213,
 "sections": {
-"aggregator": 18,
+"aggregator": 19,
 "big_tech": 14,
 "startup": 1
 },
@@ -21137,6 +21139,7 @@
 "Goldman Sachs": 1,
 "IBM": 2,
 "Infineon Technologies": 2,
+"Infinite Computer Solutions": 1,
 "Infosys": 3,
 "JPMorgan Chase": 1,
 "MTSI": 1,
@@ -21231,6 +21234,7 @@
 "ibm:142303",
 "infineontechno:0-425d-9d92-9c5585ec7cd6",
 "infineontechno:5-4f39-ae74-e8af5d7d50b1",
+"infinitecomput:d-4f5c-a510-dcbc2aad06f4",
 "infosys:8-4c5e-ac32-65ec912e34d9",
 "infosys:c-4fdc-9d08-aa1c03d4a50b",
 "infosys:e-4eba-b89f-45368fe80ce7",
@@ -21249,11 +21253,11 @@
 "verkada:5328023007"
 ],
 "sections": {
-"aggregator": 18,
+"aggregator": 19,
 "big_tech": 14,
 "startup": 1
 },
-"skill_jobs": 34,
+"skill_jobs": 35,
 "skills": {
 "AWS": 4,
 "Azure": 4,
@@ -21262,7 +21266,7 @@
 "CI/CD": 2,
 "Concurrency": 3,
 "Distributed systems": 2,
-"Docker": 10,
+"Docker": 11,
 "ETL / data pipelines": 1,
 "Event-driven": 1,
 "Git": 1,
@@ -21404,6 +21408,7 @@
 "0d1c69d1-e147-4307-a0d9-73744bf4a2cd",
 "0d2513a2-ea9b-4155-abcf-6cdc50cdb325",
 "0d66e489-1c30-4530-b119-1cffa6f507f7",
+"0d723402-2297-4398-a016-7248bf63348e",
 "0d7e5ade-c787-44c5-9358-0e54abadfdfe",
 "0ddd7d15-1004-4311-baad-8f4ee9e53f37",
 "0dfb966a-a27d-4904-9c2b-a420dbbc31dc",
@@ -22338,6 +22343,7 @@
 "8318eb90-b6e0-4e78-8461-996c51a336ea",
 "8332f74f-5db8-4475-8cad-2be012c69b2c",
 "837f942e-61d6-40e0-82c6-fc70ed62102c",
+"8384da0b-f76b-4b6c-a9c5-b37b80f85cd0",
 "83a81125-8501-43a2-b0c7-82b520ae9102",
 "83c652a5-05e7-4a0e-ab04-0f0763e29962",
 "83d0a294-51a6-4b84-867f-e039c06781af",
@@ -22479,6 +22485,7 @@
 "94e7c647-34b8-4895-aaf0-ee2f377d3673",
 "952112cd-2198-4636-808a-38d361447ec4",
 "9529a91a-0f92-4987-80c6-e2efaf3ba2f5",
+"95434f15-877d-4f5c-a510-dcbc2aad06f4",
 "9548272f-11ce-4e09-908a-bad97f0ca3ff",
 "9562d284-151f-4942-a823-c6614722a1da",
 "9565cf4f-99e7-4693-a5c0-4e0d6f8e10dc",
