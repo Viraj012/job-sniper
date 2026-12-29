@@ -47,6 +47,7 @@
 "amazonsoftwaredevelopmentengineerleotelemetryplatform",
 "amazonsoftwaredevelopmentengineermachinelearningautomatedreasoningearlycareer2027us",
 "amazonsoftwaredevelopmentengineermeasurementadtechanddatasciencemads",
+"amazonsoftwaredevelopmentengineerroboticsgroundtruthanddatafauna",
 "amazonsoftwaredevelopmentengineerserverplatformsoftwaretrainiumsystems",
 "amazonsoftwaredevengineeramazonleoaifoundations",
 "amazonsoftwaredevengineeriiaccessmanagementservicesamazonfoundationalsecurityservices",
@@ -169,6 +170,7 @@
 "ciscosoftwaresolutionsengineeriifulltimeunitedstates",
 "cohereforwarddeployedengineeragenticplatform",
 "cohereforwarddeployedengineerinference",
+"coherehealthdatascientist",
 "coherememberoftechnicalstaffmodelefficiency",
 "coherememberoftechnicalstaffmultimodalai",
 "coherememberoftechnicalstaffposttrainingdatainfrastructure",
@@ -4955,7 +4957,7 @@
 "Cohere Health": {
 "d": [
 0,
-0,
+1,
 0,
 0,
 0,
@@ -4979,7 +4981,7 @@
 0,
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -21077,8 +21079,9 @@
 },
 "_stats": {
 "alerts": {
-"Amazon": 1,
+"Amazon": 2,
 "Capital One": 1,
+"Cohere Health": 1,
 "Nvidia": 1,
 "PayPal": 1,
 "Perplexity": 1,
@@ -21105,19 +21108,21 @@
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 205,
+"runs": 206,
 "scanned": 40175,
 "sections": {
 "aggregator": 1,
-"big_tech": 6,
+"big_tech": 7,
+"boston": 1,
 "startup": 1
 }
 },
 "_week": {
 "alerts": {
-"Amazon": 2,
+"Amazon": 3,
 "Bitdeer": 1,
 "Capital One": 1,
+"Cohere Health": 1,
 "DigiFlight": 1,
 "Fiery": 2,
 "General Atomics": 5,
@@ -21155,6 +21160,18 @@
 "https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer-CA-94555/1442582300/?ats=successfactors"
 ],
 [
+100,
+"Cohere Health",
+"Data Scientist ",
+"https://job-boards.greenhouse.io/coherehealth/jobs/8239060003"
+],
+[
+100,
+"Amazon",
+"Software Development Engineer - Robotics Ground Truth and Data, Fauna",
+"https://www.amazon.jobs/en/jobs/10638298/software-development-engineer-robotics-ground-truth-and-data-fauna"
+],
+[
 92,
 "Verkada",
 "Backend Engineer - Intercom ",
@@ -21189,26 +21206,16 @@
 "MTSI",
 "Software Engineer",
 "https://mtsi-va.eightfold.ai/careers/job/1133916401127"
-],
-[
-83,
-"PayPal",
-"Software Engineer, iOS",
-"https://paypal.eightfold.ai/careers/job/274923558958"
-],
-[
-80,
-"Microsoft",
-"Software Engineer",
-"https://apply.careers.microsoft.com/careers/job/1970393557073452"
 ]
 ],
 "counted": [
 "amazon:10637849",
+"amazon:10638298",
 "amazon:10638885",
 "amplitude:e-421d-a852-ba9607e1bacb",
 "bitdeer:2-4e21-a940-91bcdf3e72e4",
 "capitalone:s--NTP--DDoS-_R1008143-2",
+"coherehealth:8239060003",
 "digiflight:f-4e15-8ace-7c47804f39d7",
 "ebay:R0076323",
 "ebay:R0077918",
@@ -21250,37 +21257,38 @@
 ],
 "sections": {
 "aggregator": 20,
-"big_tech": 20,
+"big_tech": 21,
+"boston": 1,
 "startup": 2
 },
-"skill_jobs": 43,
+"skill_jobs": 45,
 "skills": {
-"AWS": 6,
+"AWS": 7,
 "Azure": 5,
 "C#": 5,
-"C++": 10,
+"C++": 11,
 "CI/CD": 3,
 "Concurrency": 5,
 "Distributed systems": 2,
 "Docker": 11,
-"ETL / data pipelines": 2,
+"ETL / data pipelines": 3,
 "Event-driven": 1,
 "GCP": 1,
 "Git": 2,
 "Go": 1,
 "GraphQL": 1,
-"Java": 9,
+"Java": 10,
 "JavaScript": 9,
 "Kafka": 1,
 "Kubernetes": 3,
-"LLMs": 2,
-"Linux": 4,
+"LLMs": 3,
+"Linux": 5,
 "Machine learning": 5,
 "NoSQL": 3,
 "Observability": 9,
 "PostgreSQL": 1,
 "PyTorch": 4,
-"Python": 15,
+"Python": 17,
 "REST APIs": 3,
 "React": 3,
 "Redis": 1,
@@ -25969,6 +25977,7 @@
 "10638181",
 "10638251",
 "10638263",
+"10638298",
 "10638436",
 "10638438",
 "10638817",
@@ -33613,7 +33622,6 @@
 "8203528",
 "8204379",
 "8204380",
-"8207937",
 "8211249",
 "8214106",
 "8214187",
@@ -51932,7 +51940,8 @@
 "8234785003",
 "8234925003",
 "8238161003",
-"8239054003"
+"8239054003",
+"8239060003"
 ],
 "boston:Commonwealth Fusion": [
 "0806612a-e462-4f06-856a-482c664a7cf5",
