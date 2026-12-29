@@ -827,6 +827,7 @@
 "twosigmasoftwareengineertechnologysecurityrisk",
 "twosigmasoftwareengineertradingengineering",
 "twosigmatwosigmasecuritiessoftwareengineer",
+"vercelantiabuseautomationengineertrustsafety",
 "vercelforwarddeployedengineer",
 "vercelmemberoftechnicalstafffinancialdata",
 "vercelsecuritysoftwareengineerdetectionresponse",
@@ -19272,7 +19273,7 @@
 "Vercel": {
 "d": [
 0,
-0,
+1,
 0,
 0,
 0,
@@ -19296,7 +19297,7 @@
 0,
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -21102,8 +21103,8 @@
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 195,
-"scanned": 40175,
+"runs": 196,
+"scanned": 40176,
 "sections": {
 "aggregator": 1,
 "big_tech": 5,
@@ -29320,6 +29321,7 @@
 "4901418008",
 "5021176008",
 "5025529008",
+"5100615008",
 "5108007008",
 "5108009008",
 "5121341008",
@@ -34370,7 +34372,6 @@
 "7559949",
 "7564336",
 "7564342",
-"7651413",
 "7660304",
 "7702522",
 "7713237",
@@ -69757,7 +69758,8 @@
 "6288853004",
 "6293501004",
 "6297106004",
-"6298893004"
+"6298893004",
+"6308512004"
 ],
 "startup:Vestwell": [
 "6212756003",
