@@ -852,7 +852,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Palantir": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21083,7 +21085,7 @@
 "Salesforce": 1,
 "State of Hawaii": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21095,15 +21097,15 @@
 "Microsoft": 9,
 "Netflix": 1,
 "Nvidia": 3,
-"Palantir": 1,
+"Palantir": 2,
 "Palona AI": 7,
 "Pigment": 1,
 "Qualcomm": 3,
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 189,
-"scanned": 40177,
+"runs": 190,
+"scanned": 39864,
 "sections": {
 "aggregator": 1,
 "big_tech": 5,
@@ -33455,7 +33457,7 @@
 "big_tech:Dropbox": [
 "6330333",
 "7172701",
-"7172851",
+"7172905",
 "7752226",
 "8048844",
 "8275002",
@@ -41445,6 +41447,7 @@
 "8920809002",
 "8920853002",
 "8922903002",
+"8922920002",
 "8924090002",
 "8924159002",
 "8924597002",
@@ -43090,6 +43093,7 @@
 "/job/California---San-Francisco/Director--Revenue-Strategy_JR373721",
 "/job/California---San-Francisco/Director-Product-Management--Salesforce-Core-CRM-Platform_JR372497",
 "/job/California---San-Francisco/Enterprise-Account-Executive--Apromore-Specialist_JR344578",
+"/job/California---San-Francisco/Executive-Assistant-Senior-Executive-Assistant_JR368394",
 "/job/California---San-Francisco/Forward-Deployed-Engineer-Senior_JR373270",
 "/job/California---San-Francisco/Influencer-Marketing-Manager_JR366525",
 "/job/California---San-Francisco/Infrastructure-Service-Mesh-Principal--Software-Engineer_JR368846",
