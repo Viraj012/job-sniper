@@ -848,7 +848,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Veeva": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21075,7 +21077,7 @@
 "Salesforce": 1,
 "State of Hawaii": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21090,11 +21092,11 @@
 "Palona AI": 6,
 "Pigment": 1,
 "Qualcomm": 1,
-"Veeva": 3,
+"Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 152,
-"scanned": 40194,
+"runs": 153,
+"scanned": 39325,
 "sections": {
 "aggregator": 1,
 "big_tech": 2,
