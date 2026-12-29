@@ -847,8 +847,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
+"Oracle": 1
 },
 "_hn_boards": [
 [
@@ -21088,7 +21087,7 @@
 "Verkada": 1,
 "eBay": 2
 },
-"companies": 521,
+"companies": 522,
 "date": "2026-12-28",
 "errors": {
 "Anchorage Digital": 1,
@@ -21101,6 +21100,7 @@
 "Lyra Health": 3,
 "Microsoft": 17,
 "Obin AI": 135,
+"Oracle": 1,
 "Palona AI": 9,
 "Qualcomm": 2,
 "Retool": 135,
@@ -21113,13 +21113,14 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 254,
-"scanned": 40150,
+"runs": 255,
+"scanned": 40060,
 "sections": {
 "aggregator": 7,
 "big_tech": 14,
 "startup": 1
-}
+},
+"sent": true
 },
 "_week": {
 "alerts": {
@@ -63744,7 +63745,8 @@
 "5512186008",
 "5512189008",
 "5515024008",
-"5520730008"
+"5520730008",
+"5520968008"
 ],
 "startup:Odin (via HN)": [
 "4451837009",
