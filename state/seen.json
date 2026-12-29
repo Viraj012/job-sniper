@@ -846,7 +846,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Lyra Health": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21066,15 +21068,16 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 523,
+"companies": 522,
 "date": "2026-12-29",
 "errors": {
 "Hugging Face": 1,
+"Lyra Health": 1,
 "Microsoft": 2,
 "Palona AI": 1
 },
-"runs": 6,
-"scanned": 40216,
+"runs": 7,
+"scanned": 39798,
 "sections": {}
 },
 "_week": {
@@ -36522,11 +36525,14 @@
 "8505966",
 "8505972",
 "8506015",
+"8508585",
+"8508638",
 "8509030",
 "8512737",
 "8512797",
 "8512877",
-"8516929"
+"8516929",
+"8517128"
 ],
 "big_tech:JPMorgan Chase": [
 "210712716",
@@ -51386,7 +51392,6 @@
 "5307231007",
 "5307233007",
 "5307240007",
-"5307242007",
 "5307244007",
 "5308662007",
 "5309269007",
