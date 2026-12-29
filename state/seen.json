@@ -194,6 +194,7 @@
 "decagonsoftwareengineerdeveloperplatform",
 "durantaaidataengineer",
 "ebaymts2aiplatforms",
+"ebayplatformengineerjavaframeworks",
 "formlabs3dprintoptimizationengineerjune2027newgrads",
 "formlabsembeddedsoftwareengineerentrylevel",
 "formlabssoftwareengineerapiautomation",
@@ -21082,7 +21083,7 @@
 "PayPal": 1,
 "Perplexity": 1,
 "Verkada": 1,
-"eBay": 1
+"eBay": 2
 },
 "companies": 523,
 "date": "2026-12-28",
@@ -21109,11 +21110,11 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 246,
+"runs": 247,
 "scanned": 40162,
 "sections": {
 "aggregator": 7,
-"big_tech": 13,
+"big_tech": 14,
 "startup": 1
 }
 },
@@ -21133,7 +21134,7 @@
 "PayPal": 1,
 "Perplexity": 1,
 "Verkada": 1,
-"eBay": 1
+"eBay": 2
 },
 "best": [
 [
@@ -21201,6 +21202,7 @@
 "amazon:10637849",
 "amplitude:e-421d-a852-ba9607e1bacb",
 "digiflight:f-4e15-8ace-7c47804f39d7",
+"ebay:R0076323",
 "ebay:R0077918",
 "fiery:2-4176-8adb-17d15c288a2d",
 "fiery:c-4132-b708-f015ed141d31",
@@ -21223,10 +21225,10 @@
 ],
 "sections": {
 "aggregator": 7,
-"big_tech": 13,
+"big_tech": 14,
 "startup": 1
 },
-"skill_jobs": 22,
+"skill_jobs": 23,
 "skills": {
 "AWS": 2,
 "Azure": 3,
@@ -21239,7 +21241,7 @@
 "ETL / data pipelines": 1,
 "Event-driven": 1,
 "Git": 1,
-"Java": 5,
+"Java": 6,
 "JavaScript": 6,
 "Kafka": 1,
 "Kubernetes": 1,
@@ -51442,6 +51444,7 @@
 "R0075710",
 "R0075758",
 "R0076293",
+"R0076323",
 "R0076343",
 "R0076460",
 "R0076689",
@@ -59369,6 +59372,7 @@
 "79d37516-2a52-4b1a-bb67-11585db192e8",
 "bedf8494-de08-4730-abbc-e0b5b5b9c3c5",
 "e3029d08-1851-42e8-bd4e-e339462f4125",
+"e6652a09-94ba-464d-ad36-c3ef1a7d907e",
 "e9d6d7ef-c526-4916-a266-f4fd4380f846",
 "eb83d0b5-7121-450d-ad4a-f06be7bce003",
 "f5c0182b-73bd-43f5-8de2-3c9d6641f886"
