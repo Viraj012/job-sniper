@@ -846,7 +846,11 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1,
+"Veeva": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21068,22 +21072,22 @@
 "alerts": {
 "Perplexity": 1
 },
-"companies": 523,
+"companies": 520,
 "date": "2026-12-29",
 "errors": {
 "Commonwealth Fusion": 1,
-"Hugging Face": 3,
+"Hugging Face": 4,
 "Lyra Health": 1,
 "Microsoft": 3,
 "Nvidia": 2,
-"Palona AI": 3,
+"Palona AI": 4,
 "Pigment": 1,
 "Qualcomm": 1,
-"Veeva": 1,
+"Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 85,
-"scanned": 40216,
+"runs": 86,
+"scanned": 39333,
 "sections": {
 "startup": 1
 }
@@ -32351,7 +32355,6 @@
 "8899736002",
 "8899912002",
 "8899915002",
-"8899929002",
 "8899931002",
 "8902290002",
 "8902815002",
@@ -37535,7 +37538,6 @@
 "5295346007",
 "5296709007",
 "5297202007",
-"5297918007",
 "5297921007",
 "5298973007",
 "5299248007",
@@ -43888,6 +43890,7 @@
 "35dfd8bf-a458-4c9c-a5d2-0b5d487b9640",
 "362e970d-9bc1-4d30-9d67-4f0a4be31602",
 "37486eb0-a34a-4778-a8b4-5290c1c29675",
+"38c3c584-a906-496a-baad-18001788a44a",
 "39edc34d-fe15-47f5-a785-f527074362ba",
 "3aa4159f-3132-416d-b46c-9e8a198c3810",
 "3b88b373-39b0-472c-99ec-410efdf37a15",
