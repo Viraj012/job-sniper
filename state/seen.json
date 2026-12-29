@@ -849,7 +849,8 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"IBM": 1
+"Microsoft": 1,
+"Qualcomm": 1
 },
 "_hn_boards": [
 [
@@ -21077,7 +21078,7 @@
 "Salesforce": 1,
 "State of Hawaii": 1
 },
-"companies": 522,
+"companies": 521,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21086,18 +21087,18 @@
 "Hugging Face": 6,
 "IBM": 1,
 "Lyra Health": 2,
-"Microsoft": 8,
+"Microsoft": 9,
 "Netflix": 1,
 "Nvidia": 3,
 "Palantir": 1,
 "Palona AI": 6,
 "Pigment": 1,
-"Qualcomm": 1,
+"Qualcomm": 2,
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 158,
-"scanned": 40086,
+"runs": 159,
+"scanned": 40133,
 "sections": {
 "aggregator": 1,
 "big_tech": 2,
@@ -30040,6 +30041,7 @@
 "/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
 "/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
 "/job/Toronto-ON/Senior-Manager--Compliance-Advisory_R1007000-1",
+"/job/Toronto-ON/Staff-Software-Engineer---E360_R1007958-1",
 "/job/Toronto-ON/Staff-Software-Engineer_R1007843",
 "/job/Valley-Stream-NY/Full-Time-Branch-Ambassador---Southwest-Nassau_R1007385-1"
 ],
@@ -56849,7 +56851,6 @@
 "4738976006"
 ],
 "startup:Chamelio": [
-"08125179-04b7-42c2-98e6-8ea09d581df3",
 "1161e7b9-9721-459c-b779-acd1deb5bb21",
 "20792f61-d947-4535-acb2-2f55814ce733",
 "27adea8d-067a-47b9-b72b-2ac1e9f82af8",
@@ -68147,7 +68148,6 @@
 "8157670",
 "8162336",
 "8185122",
-"8202196",
 "8202243",
 "8202295",
 "8205389",
@@ -69521,7 +69521,6 @@
 "9e7b4bb4-04c8-498f-b399-fa749a35b39d",
 "a0a4687a-4641-48fa-92f2-12b152f0c3fd",
 "a0fc3496-aba7-4bd6-b148-c18528a71371",
-"bc171673-83fb-4f07-8943-7cee6934067a",
 "bef72038-2483-4c8c-b062-70b3c5c09593",
 "de0903c4-f947-47d5-8888-175f5a4fa541"
 ],
