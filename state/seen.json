@@ -21091,8 +21091,8 @@
 "Veeva": 3,
 "Wealthfront": 1
 },
-"runs": 138,
-"scanned": 40196,
+"runs": 139,
+"scanned": 40192,
 "sections": {
 "aggregator": 1,
 "big_tech": 1,
@@ -29978,6 +29978,7 @@
 "/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004242",
 "/job/New-York-NY/Full-stack-Engineer-4--Java--Scala--AWS-_R1001303-1",
 "/job/New-York-NY/Full-stack-Engineer-4--Scala--React--AWS-_R1001321-1",
+"/job/New-York-NY/Full-stack-Engineer-4_R1008001-1",
 "/job/New-York-NY/Full-stack-Engineer-5---Intelligent-Foundations-and-Experiences--IFX-_R1005018-1",
 "/job/New-York-NY/Full-stack-Engineer-5--Senior-Manager--IC-_R1001206-2",
 "/job/New-York-NY/Machine-Learning-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001617-1",
@@ -42877,7 +42878,6 @@
 "8382713",
 "8382716",
 "8382717",
-"8382779",
 "8382781",
 "8382805",
 "8385208",
@@ -51511,8 +51511,7 @@
 "5330420007",
 "5330774007",
 "5331427007",
-"5331429007",
-"5336490007"
+"5331429007"
 ],
 "big_tech:eBay": [
 "R0052824",
@@ -65480,7 +65479,6 @@
 "3a0611c3-7b8e-4962-bb48-dcd7ba04f352",
 "3a15bd9d-e44c-4f88-bdbe-3f75d9053002",
 "3b205208-b07b-4acd-8abc-09f0fd0f88f1",
-"3c20e5d7-70e7-4f16-9c10-478c095d974a",
 "41448609-24d6-44ea-a5ba-c87cf3dc3f0d",
 "43e5792e-272d-4f6f-8f88-7ae1c30c4bcf",
 "453966dc-6854-421d-8cac-0eee80cf2048",
@@ -67771,7 +67769,6 @@
 "5d3e213d-cdda-458e-a57f-b39ab1cb7456",
 "60e9f06a-e473-438d-b8e4-916f5dadc2f5",
 "6f331c60-0783-4198-935f-6fd3412b4bee",
-"711af20c-774f-4443-9ab5-acfead236a57",
 "711eef74-d8ce-4984-80a3-3c46c4bd5879",
 "77514f30-6a54-4bb3-b9aa-28b86f6ce7c6",
 "7928f65b-538e-422f-8c82-cf69910411cc",
