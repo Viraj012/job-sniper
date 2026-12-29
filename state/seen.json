@@ -21117,8 +21117,8 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 279,
-"scanned": 40224,
+"runs": 280,
+"scanned": 40218,
 "sections": {
 "aggregator": 19,
 "big_tech": 14,
@@ -69902,6 +69902,7 @@
 "startup:Wealthfront": [
 "01d4c688-ca68-4c03-bc36-05d3bd4b32db",
 "35cbe2ef-d92b-40cf-84c2-c51d8647782c",
+"367b310e-0aa2-4eb2-9587-908069ab099d",
 "5cead124-1663-4ae2-9c28-708e1dee1ad7",
 "709a061c-01bb-4f1e-a900-d2361930020c",
 "91c149ed-18fa-4e72-a3a6-386840aae86e",
