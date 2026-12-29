@@ -849,7 +849,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"IBM": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21077,14 +21079,14 @@
 "Salesforce": 1,
 "State of Hawaii": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
 "Commonwealth Fusion": 1,
 "Gopuff": 6,
 "Hugging Face": 6,
-"IBM": 1,
+"IBM": 2,
 "Lyra Health": 2,
 "Microsoft": 9,
 "Netflix": 1,
@@ -21096,8 +21098,8 @@
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 165,
-"scanned": 40169,
+"runs": 166,
+"scanned": 40066,
 "sections": {
 "aggregator": 1,
 "big_tech": 3,
@@ -31759,7 +31761,6 @@
 "4738259006",
 "4738274006",
 "4738421006",
-"4739029006",
 "4739044006",
 "4739047006",
 "4739050006",
@@ -41499,7 +41500,8 @@
 "8995729002",
 "8997933002",
 "8999083002",
-"8999086002"
+"8999086002",
+"9001252002"
 ],
 "big_tech:Riot Games": [
 "4519009",
@@ -50228,6 +50230,7 @@
 "5236672007",
 "5236674007",
 "5236678007",
+"5236920007",
 "5237420007",
 "5238218007",
 "5242253007",
@@ -50443,7 +50446,6 @@
 "7839759",
 "7845732",
 "7848842",
-"7884982",
 "7890957",
 "7891021",
 "7902617",
