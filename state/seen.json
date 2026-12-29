@@ -847,7 +847,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21073,26 +21076,26 @@
 "Perplexity": 1,
 "State of Hawaii": 1
 },
-"companies": 523,
+"companies": 521,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
 "Commonwealth Fusion": 1,
 "Gopuff": 6,
-"Hugging Face": 5,
+"Hugging Face": 6,
 "Lyra Health": 1,
 "Microsoft": 7,
 "Netflix": 1,
 "Nvidia": 3,
 "Palantir": 1,
-"Palona AI": 5,
+"Palona AI": 6,
 "Pigment": 1,
 "Qualcomm": 1,
 "Veeva": 3,
 "Wealthfront": 1
 },
-"runs": 136,
-"scanned": 40197,
+"runs": 137,
+"scanned": 40185,
 "sections": {
 "aggregator": 1,
 "big_tech": 1,
@@ -63515,6 +63518,7 @@
 "10b4468a-3216-4cc2-b279-cc4b468a105b",
 "1d885861-177f-43b8-a601-d8704ee820a8",
 "25b4f656-d0a1-43fe-8bfd-2c47c4e6c623",
+"3ae3adab-a7ff-4ac0-b60b-f374300abcee",
 "3c36f521-a59a-4903-b765-b40037b27b96",
 "4953365e-f911-4652-94d8-997a843410f8",
 "4ed7222b-a4e6-4cf6-a4f9-9c4e16dcc19d",
