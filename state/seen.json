@@ -851,7 +851,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Qualcomm": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21081,7 +21083,7 @@
 "Salesforce": 1,
 "State of Hawaii": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21096,12 +21098,12 @@
 "Palantir": 1,
 "Palona AI": 7,
 "Pigment": 1,
-"Qualcomm": 2,
+"Qualcomm": 3,
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 183,
-"scanned": 40172,
+"runs": 184,
+"scanned": 40160,
 "sections": {
 "aggregator": 1,
 "big_tech": 4,
@@ -22614,6 +22616,7 @@
 "a3c338cc-d68e-48c8-a215-39d211fae7b6",
 "a3d839b5-c0d2-421b-9448-1b4774c25796",
 "a3fa760c-c8ec-4d27-8090-1ff8948cd4d0",
+"a3fbe24c-94a3-4fa0-a788-91e0d9347ee5",
 "a43681bf-8c34-45b6-b4e2-2a15f57ba4a7",
 "a43f0e3b-aaba-4101-aece-59a5aa0ccc78",
 "a4647510-ce85-43c7-af8c-50d890fbd299",
@@ -22836,6 +22839,7 @@
 "be8dfc7e-49c9-4812-9edf-56c8f000bcb2",
 "beab905f-2ef4-480a-a1f0-38fa811746f4",
 "bed7436e-6c48-4818-a11a-c314cfbf6574",
+"bf001633-cf95-4fb3-8264-5726499b82e7",
 "bf10a48d-c59f-4775-844e-c402c2ee86a7",
 "bf110288-6bfb-43b4-b8dd-66c020222e16",
 "bf2f405c-0408-4c38-9e0c-74452b23f46e",
@@ -22845,6 +22849,7 @@
 "bffe4a66-1642-41af-985c-2ef4d0b2da75",
 "c02e9825-8b2c-416f-be37-b45081975537",
 "c09a7d6a-caaa-4820-98b7-82469a8a1b19",
+"c0b85c47-a87f-4b0d-9c70-0b7a6563e245",
 "c0c23aef-0693-4351-a30c-4e22e8ff165a",
 "c0c2fb2a-a52d-4323-babf-3f032163acf5",
 "c0db1ec2-4bd3-43f3-b7e2-c8a9d3bfab14",
@@ -58563,7 +58568,6 @@
 "startup:EliseAI": [
 "0cb9604c-1a23-4e0f-90b3-ee9fd1fd76ba",
 "10ac7fef-4ff8-4286-b545-91bfb79cd1e8",
-"1ab71da9-a5d7-44ee-b5a0-e0d9030390d9",
 "1f59c180-e4e0-4c35-a5e8-37eff6fa4910",
 "20a34eb4-d3bd-4a29-90db-782bccd25ea5",
 "20f406ef-5ab3-4df4-8ba6-99afeb6fa079",
@@ -58597,6 +58601,7 @@
 "53606755-076f-4259-810b-372cfd187240",
 "54f71abf-9184-4b4a-8d41-43ebf1600eba",
 "5905dd79-717e-47ce-8888-90a4db4a41ca",
+"59437d93-4f47-467c-86be-d45c84b0485c",
 "59d7a2a6-cb05-456f-bde7-5337f1d88589",
 "5ae4e913-e4cd-4655-9c80-b13b013552a7",
 "5b6f3775-3e79-4269-a255-47ee3057265d",
