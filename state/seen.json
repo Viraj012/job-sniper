@@ -845,6 +845,7 @@
 "vercelsoftwareengineertrustsafety",
 "vercelsoftwareengineervercelagent",
 "vercelsoftwareengineerwebsite",
+"verkadaanalyticsengineer",
 "verkadabackendengineerintercom",
 "waymosoftwareengineermotioncontrol",
 "westerndigitalwaferyieldfailureanalysisengineer",
@@ -19307,7 +19308,7 @@
 "Verkada": {
 "d": [
 1,
-0,
+1,
 0,
 0,
 0,
@@ -19329,7 +19330,7 @@
 0,
 0,
 1,
-0,
+1,
 0,
 0,
 0,
@@ -21098,8 +21099,8 @@
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 179,
-"scanned": 40163,
+"runs": 180,
+"scanned": 40172,
 "sections": {
 "aggregator": 1,
 "big_tech": 4,
@@ -36493,7 +36494,16 @@
 "8512278",
 "8517194",
 "8517505",
-"8518469"
+"8518028",
+"8518037",
+"8518042",
+"8518046",
+"8518050",
+"8518053",
+"8518056",
+"8518469",
+"8521388",
+"8521390"
 ],
 "big_tech:JFrog": [
 "7480202",
@@ -44228,7 +44238,6 @@
 "e5806abe-d416-4dae-b086-88a519a4bc62",
 "e596a7db-1eea-4fc9-afc8-e495add1a116",
 "e5e35ae2-ecbb-4e6d-bc62-2731381abaaf",
-"e649bc05-6cbb-43d8-af72-443b59bcecb8",
 "e65f2ee8-c5a8-48bc-aca7-513fa99d6aef",
 "e722d250-b28e-42df-9187-6c5a4943bd7d",
 "e76a4cac-b516-45cb-8adc-769424194a0a",
@@ -50418,6 +50427,7 @@
 "5330512007",
 "5331169007",
 "5331186007",
+"5331670007",
 "5334094007"
 ],
 "big_tech:Waymo": [
