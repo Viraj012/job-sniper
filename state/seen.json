@@ -852,9 +852,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Palantir": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21085,7 +21083,7 @@
 "Salesforce": 1,
 "State of Hawaii": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21104,8 +21102,8 @@
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 190,
-"scanned": 39864,
+"runs": 191,
+"scanned": 40178,
 "sections": {
 "aggregator": 1,
 "big_tech": 5,
@@ -36149,7 +36147,8 @@
 "150971",
 "150988",
 "151008",
-"151012"
+"151012",
+"151450"
 ],
 "big_tech:IMC Trading": [
 "4283842101",
@@ -63537,7 +63536,6 @@
 "0d953791-d878-41e8-974c-371f5c7098cb",
 "112156ee-a008-4566-85de-ad78311bb1a5",
 "2879eea4-cf9b-42f8-9257-371425c5b7b0",
-"4592da34-56a9-404c-9543-e26f74b97bcb",
 "577cbc41-08df-47a2-89fd-554e5a4d5f1f",
 "6bdeaec9-bc21-4864-bf8c-826ed463fac7",
 "79610104-659b-4a7a-bb21-1817d4d34c5d",
