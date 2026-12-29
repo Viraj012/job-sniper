@@ -847,9 +847,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Gopuff": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21075,7 +21073,7 @@
 "Perplexity": 1,
 "State of Hawaii": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21093,8 +21091,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 123,
-"scanned": 39451,
+"runs": 124,
+"scanned": 40210,
 "sections": {
 "aggregator": 1,
 "big_tech": 1,
@@ -32164,7 +32162,6 @@
 "8628029002",
 "8630011002",
 "8630019002",
-"8630913002",
 "8632383002",
 "8633071002",
 "8635182002",
@@ -58416,6 +58413,7 @@
 "startup:ElevenLabs": [
 "0547cf3a-856f-4db2-8307-73db634c4096",
 "062dba92-e25b-47ee-b119-aeca540f515f",
+"0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf",
 "0c982eaf-9284-4328-beae-e71eb830deb1",
 "0ceda3d9-d02f-4daa-b9e6-c8d1ca1404bc",
 "1713bfd7-a63b-4dd4-b6e7-b0b8b8560a4a",
@@ -58445,6 +58443,7 @@
 "777342d9-9256-4227-8aaa-8bd8e4b6a08b",
 "7a27a4f4-e32f-4ff2-a6b0-a01a5e187db0",
 "7d01b1ec-511d-40bf-a6ed-88b212932edb",
+"8087977b-f97b-489e-b144-c9444e3d04ad",
 "84a75f68-c964-4ad7-994d-a44506e333b2",
 "8a573932-b1fb-4df7-9023-e13a6cecbbbb",
 "8a587dcd-f3ff-4768-82d4-5f5e952edf6b",
@@ -61541,7 +61540,6 @@
 "8278376",
 "8285466",
 "8286381",
-"8286388",
 "8289444",
 "8324732",
 "8325517",
