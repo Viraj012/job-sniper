@@ -21098,8 +21098,8 @@
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 174,
-"scanned": 40161,
+"runs": 175,
+"scanned": 40163,
 "sections": {
 "aggregator": 1,
 "big_tech": 4,
@@ -25236,7 +25236,9 @@
 "8237191003",
 "8237469003",
 "8238129003",
-"8240896003"
+"8240896003",
+"8241577003",
+"8241579003"
 ],
 "big_tech:Airbnb": [
 "6757302",
@@ -25916,7 +25918,8 @@
 "10638251",
 "10638263",
 "10638436",
-"10638438"
+"10638438",
+"10638817"
 ],
 "big_tech:Amplitude": [
 "0104b973-7037-48c8-a263-2131e186a561",
@@ -29962,6 +29965,7 @@
 "/job/McLean-VA/Security-Engineer-4_R1008056-1",
 "/job/McLean-VA/Senior-Analyst--Financial-Planning---Analysis_R1008031-2",
 "/job/McLean-VA/Senior-Associate--Product-Manager--Customer-Restrictions_R1006686-1",
+"/job/McLean-VA/Senior-Business-Analyst--Enterprise-Services---Supplier-Product--Risk---Ops_R1007567-1",
 "/job/McLean-VA/Senior-Business-Analyst--Liquidity--Market--and-Capital-Risk-Oversight_R243495-1",
 "/job/McLean-VA/Senior-Business-Manager---Talent-Acquisition-Strategy---Analytics_R1008003-1",
 "/job/McLean-VA/Senior-Data-Analyst---Commercial-Banking_R1006224-1",
