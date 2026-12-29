@@ -848,10 +848,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Lyra Health": 1,
-"Microsoft": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21078,7 +21075,7 @@
 "Salesforce": 1,
 "State of Hawaii": 1
 },
-"companies": 521,
+"companies": 523,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21096,8 +21093,8 @@
 "Veeva": 3,
 "Wealthfront": 1
 },
-"runs": 141,
-"scanned": 39742,
+"runs": 142,
+"scanned": 40194,
 "sections": {
 "aggregator": 1,
 "big_tech": 2,
@@ -21923,6 +21920,7 @@
 "4db68403-cd75-4370-8b2b-304162a154ba",
 "4ddd3857-d361-49d5-8681-942b34a1fbb4",
 "4def3c49-c217-4bc0-9d97-163c5f109d02",
+"4df9725a-ec43-49ab-8c3c-6f32fb995c9c",
 "4e2d4aa8-3825-4d49-bb96-d3194a6ced1f",
 "4e77131c-36ed-4472-a799-7e3e206e8492",
 "4e81e707-3e88-46a8-8e12-2e6d8d599a4b",
@@ -33584,7 +33582,6 @@
 "8267984",
 "8274558",
 "8281119",
-"8282227",
 "8283666",
 "8283694",
 "8283713",
@@ -33631,7 +33628,6 @@
 "8355152",
 "8355157",
 "8358973",
-"8360384",
 "8371794",
 "8372378",
 "8372380",
@@ -34079,6 +34075,7 @@
 "8993480002",
 "8996044002",
 "8996109002",
+"8996138002",
 "8999197002",
 "8999409002"
 ],
@@ -39226,6 +39223,7 @@
 "5508878008",
 "5509646008",
 "5515245008",
+"5517834008",
 "5519497008"
 ],
 "big_tech:Nextdoor": [
@@ -43014,6 +43012,7 @@
 "/job/California---San-Francisco/Principal-Content-Designer--Agent-Experiences_JR372837",
 "/job/California---San-Francisco/Principal-Member-of-Technical-Staff---Core-Migration_JR371615",
 "/job/California---San-Francisco/Principal-Product-Designer--3rd-Party-Connections---Productivity_JR373318",
+"/job/California---San-Francisco/Qualified-Business-Development-Rep_JR373289",
 "/job/California---San-Francisco/Qualified-Success-Architect--University_JR352007",
 "/job/California---San-Francisco/SMB-Account-Executive-Data-Foundations--Informatica---MuleSoft-_JR347125",
 "/job/California---San-Francisco/SVP-Experience-Operations---AI-Transformation_JR371855-1",
@@ -63417,7 +63416,6 @@
 "4724599006",
 "4725673006",
 "4725721006",
-"4726071006",
 "4726451006",
 "4727060006",
 "4727062006",
@@ -63446,7 +63444,8 @@
 "4736173006",
 "4736779006",
 "4736783006",
-"4737575006"
+"4737575006",
+"4739113006"
 ],
 "startup:NetBox Labs": [
 "0d953791-d878-41e8-974c-371f5c7098cb",
