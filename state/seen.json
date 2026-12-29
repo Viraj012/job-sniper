@@ -254,6 +254,7 @@
 "hebbiasolutionsengineer",
 "ibmagenticaiengineer",
 "ibmapplicationdevelopersapabaphana",
+"ibmassociatedataengineeraianalytics2027",
 "ibmentrylevelsoftwareengineer2027",
 "ibmmanagementconsultantdataengineer",
 "ibmresearchscientistaifoundations",
@@ -21084,6 +21085,7 @@
 "Amazon": 3,
 "Capital One": 1,
 "Cohere Health": 1,
+"IBM": 1,
 "Nvidia": 1,
 "Obsidian Security": 1,
 "PayPal": 1,
@@ -21111,11 +21113,11 @@
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 228,
+"runs": 229,
 "scanned": 40167,
 "sections": {
 "aggregator": 1,
-"big_tech": 8,
+"big_tech": 9,
 "boston": 1,
 "startup": 2
 }
@@ -21130,7 +21132,7 @@
 "Fiery": 2,
 "General Atomics": 5,
 "Goldman Sachs": 1,
-"IBM": 2,
+"IBM": 3,
 "Infineon Technologies": 2,
 "Infinite Computer Solutions": 1,
 "Infosys": 3,
@@ -21232,6 +21234,7 @@
 "generalatomics:8-464e-bd4a-67f7cb94e0f2",
 "generalatomics:a-4ca9-b0d1-0145490d90dc",
 "goldmansachs:180216",
+"ibm:129114",
 "ibm:137558",
 "ibm:142303",
 "infineontechno:0-425d-9d92-9c5585ec7cd6",
@@ -21263,11 +21266,11 @@
 ],
 "sections": {
 "aggregator": 20,
-"big_tech": 22,
+"big_tech": 23,
 "boston": 1,
 "startup": 3
 },
-"skill_jobs": 47,
+"skill_jobs": 48,
 "skills": {
 "AWS": 8,
 "Azure": 5,
@@ -21284,7 +21287,7 @@
 "Go": 2,
 "GraphQL": 1,
 "Java": 11,
-"JavaScript": 9,
+"JavaScript": 10,
 "Kafka": 2,
 "Kubernetes": 4,
 "LLMs": 3,
@@ -36033,6 +36036,7 @@
 "big_tech:IBM": [
 "122571",
 "128497",
+"129114",
 "129794",
 "129888",
 "131401",
