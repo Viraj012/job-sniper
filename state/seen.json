@@ -848,8 +848,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
+"Gopuff": 1
 },
 "_hn_boards": [
 [
@@ -21076,12 +21075,12 @@
 "Perplexity": 1,
 "State of Hawaii": 1
 },
-"companies": 521,
+"companies": 522,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
 "Commonwealth Fusion": 1,
-"Gopuff": 3,
+"Gopuff": 4,
 "Hugging Face": 5,
 "Lyra Health": 1,
 "Microsoft": 5,
@@ -21094,8 +21093,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 120,
-"scanned": 40199,
+"runs": 121,
+"scanned": 39452,
 "sections": {
 "aggregator": 1,
 "big_tech": 1,
@@ -30696,7 +30695,6 @@
 "8220734",
 "8221248",
 "8222299",
-"8222732",
 "8223319",
 "8223359",
 "8223480",
