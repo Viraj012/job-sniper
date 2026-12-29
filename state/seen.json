@@ -847,9 +847,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21075,7 +21073,7 @@
 "Perplexity": 1,
 "State of Hawaii": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21093,8 +21091,8 @@
 "Veeva": 3,
 "Wealthfront": 1
 },
-"runs": 134,
-"scanned": 40167,
+"runs": 135,
+"scanned": 40198,
 "sections": {
 "aggregator": 1,
 "big_tech": 1,
@@ -38040,6 +38038,7 @@
 "27e8c3d7-23b5-4aaf-91e6-aa57784bceb4",
 "287ed17e-caf0-4152-a075-0dd6ac4d831f",
 "28a89551-168d-4b15-9bac-8028e003985f",
+"28f09312-525e-4226-a972-627f8a2be928",
 "2917588d-3c78-4a17-857c-e1cbdd42be24",
 "293baa26-7d08-4d55-a365-79c6e3a3ffc0",
 "2b2d4070-e793-4416-ad6d-454475855f03",
@@ -43020,6 +43019,7 @@
 "/job/California---San-Francisco/Staff-Software-Engineer--Data-Infrastructure_JR363305-1",
 "/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1",
 "/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1",
+"/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1",
 "/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2",
 "/job/California---San-Francisco/Systems-Engineering-Engineer_JR373283",
 "/job/California---San-Francisco/VP--Chief-Operating-Officer--Listen-Labs_JR373823",
