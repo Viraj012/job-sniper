@@ -853,10 +853,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21087,7 +21084,7 @@
 "Salesforce": 1,
 "State of Hawaii": 1
 },
-"companies": 521,
+"companies": 523,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21106,8 +21103,8 @@
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 202,
-"scanned": 40170,
+"runs": 203,
+"scanned": 40177,
 "sections": {
 "aggregator": 1,
 "big_tech": 5,
@@ -53887,8 +53884,7 @@
 "eefc60a9-fec8-4df6-bd4b-5b75bf57e04c",
 "f11a9cfe-8073-4658-9c6a-c78c3d7e8d93",
 "f420c6b5-f639-4108-9f22-ce8317b9ef00",
-"f63179b4-810c-49e9-be75-2060ba33c93d",
-"f7787844-f16f-455a-bae0-fa0c21a3f0f3"
+"f63179b4-810c-49e9-be75-2060ba33c93d"
 ],
 "boston:ezCater": [],
 "startup:1Password": [
@@ -55877,7 +55873,6 @@
 "ed4b6d48-9f47-4073-a7ae-202917e45c2a"
 ],
 "startup:Astronomer": [
-"0f8b1fdc-4de2-4a3d-b577-857c7aae48e5",
 "132a4732-ee65-4879-a445-98407aa26870",
 "1777b2a7-9730-49df-892c-bbfc9a60bd74",
 "39113faa-9a91-46d5-902c-aff48864b220",
