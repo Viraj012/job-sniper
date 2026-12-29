@@ -719,6 +719,7 @@
 "redditsoftwareengineerconsumerengineering",
 "redditsoftwareengineerinfrastructureengineering",
 "riveraiinfrastructureengineerhardware",
+"robinhoodsupportengineer",
 "salesforceassociateproductdesignerslackearlycareer",
 "salesforceresearchscientistsalesforceairesearch",
 "salesforcesoftwareengineer",
@@ -15790,7 +15791,7 @@
 "Robinhood": {
 "d": [
 0,
-0,
+1,
 0,
 0,
 0,
@@ -15811,7 +15812,7 @@
 0,
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -21072,6 +21073,7 @@
 "alerts": {
 "Capital One": 1,
 "Perplexity": 1,
+"Robinhood": 1,
 "Salesforce": 1,
 "State of Hawaii": 1
 },
@@ -21094,11 +21096,11 @@
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 162,
-"scanned": 40174,
+"runs": 163,
+"scanned": 40175,
 "sections": {
 "aggregator": 1,
-"big_tech": 2,
+"big_tech": 3,
 "startup": 1
 }
 },
@@ -21123,6 +21125,7 @@
 "Nvidia": 2,
 "PayPal": 1,
 "Perplexity": 2,
+"Robinhood": 1,
 "Salesforce": 1,
 "State of Hawaii": 1,
 "Treatspace": 1,
@@ -21227,6 +21230,7 @@
 "paypal:R0139943",
 "perplexity:8-44b6-a8d6-2b9dbfeff725",
 "perplexity:a-4b2d-ba21-91b8e07c68d4",
+"robinhood:8521254",
 "salesforce:--Early-Career-_JR371696",
 "stateofhawaii:0-4d73-8cf5-cef53b904efc",
 "treatspace:8-46a8-8e12-2e6d8d599a4b",
@@ -21234,10 +21238,10 @@
 ],
 "sections": {
 "aggregator": 20,
-"big_tech": 16,
+"big_tech": 17,
 "startup": 2
 },
-"skill_jobs": 39,
+"skill_jobs": 40,
 "skills": {
 "AWS": 5,
 "Azure": 5,
@@ -21270,7 +21274,8 @@
 "Redis": 1,
 "Rust": 2,
 "SQL": 5,
-"Security": 11,
+"Security": 12,
+"Spark": 1,
 "Spring": 1,
 "System design": 8,
 "TensorFlow": 1,
@@ -31415,7 +31420,8 @@
 "8517764",
 "8517765",
 "8517766",
-"8517768"
+"8517768",
+"8521367"
 ],
 "big_tech:CoreWeave": [
 "4412177006",
@@ -31750,7 +31756,6 @@
 "4737989006",
 "4738150006",
 "4738160006",
-"4738244006",
 "4738259006",
 "4738274006",
 "4738421006",
@@ -40822,6 +40827,7 @@
 "8499278",
 "8499629",
 "8499705",
+"8509015",
 "8509026",
 "8509803",
 "8511962"
@@ -41897,7 +41903,8 @@
 "8507819",
 "8508139",
 "8508235",
-"8512420"
+"8512420",
+"8521254"
 ],
 "big_tech:Roblox": [
 "7309267",
