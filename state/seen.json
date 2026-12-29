@@ -849,9 +849,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"IBM": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21079,7 +21077,7 @@
 "Salesforce": 1,
 "State of Hawaii": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21098,8 +21096,8 @@
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 166,
-"scanned": 40066,
+"runs": 167,
+"scanned": 40164,
 "sections": {
 "aggregator": 1,
 "big_tech": 3,
@@ -51528,7 +51526,9 @@
 "5330774007",
 "5331427007",
 "5331429007",
-"5336490007"
+"5336490007",
+"5339170007",
+"5339172007"
 ],
 "big_tech:eBay": [
 "R0052824",
@@ -54536,7 +54536,6 @@
 ],
 "startup:Alloy": [
 "7656028002",
-"8495229002",
 "8603583002",
 "8617057002",
 "8626476002",
@@ -57856,7 +57855,6 @@
 "3387e288-b852-400d-9b98-cf06d82b5978",
 "34466ae7-a0cc-4db5-a3ca-416477005bd2",
 "361a5ead-f053-41f5-b233-428ba80cb17b",
-"36b25aed-0e53-4a38-9dab-b4593f142b23",
 "3853c802-62a8-44c2-8fb7-207bd6fe85c7",
 "38ebf5c1-71e4-4a09-82d2-35c10b09421a",
 "39cc39cc-2971-45bb-bb73-80d3612a8ebe",
@@ -58037,7 +58035,6 @@
 "f5004216-9d8f-4265-be25-59c72bb2f949",
 "f50b9415-9657-4882-b0be-5e200c716776",
 "f581dfe7-d2c4-4a22-9974-b9d93e8c3293",
-"f5961d4a-cd6f-49ca-b3cc-e68272fd94e7",
 "f77006c7-a8cd-49b5-9216-8a661962afbc",
 "f84de7ef-c151-4454-88e5-8afe40d0a300",
 "fa9563f2-277a-4b31-9b73-e14df48af004",
