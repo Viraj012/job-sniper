@@ -20524,7 +20524,9 @@
 },
 "_reminders": {
 "date": "2026-12-29",
-"sent": []
+"sent": [
+9
+]
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21087,8 +21089,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 109,
-"scanned": 40218,
+"runs": 110,
+"scanned": 40219,
 "sections": {
 "aggregator": 1,
 "startup": 1
@@ -43427,6 +43429,7 @@
 "8456052",
 "8456509",
 "8464987",
+"8472715",
 "8474444",
 "8476334",
 "8478587",
