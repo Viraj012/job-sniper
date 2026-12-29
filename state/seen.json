@@ -847,7 +847,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21073,7 +21075,7 @@
 "Perplexity": 1,
 "State of Hawaii": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21081,7 +21083,7 @@
 "Gopuff": 6,
 "Hugging Face": 5,
 "Lyra Health": 1,
-"Microsoft": 5,
+"Microsoft": 6,
 "Netflix": 1,
 "Nvidia": 3,
 "Palantir": 1,
@@ -21091,8 +21093,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 127,
-"scanned": 40201,
+"runs": 128,
+"scanned": 40168,
 "sections": {
 "aggregator": 1,
 "big_tech": 1,
@@ -29382,7 +29384,6 @@
 "5495690008",
 "5496168008",
 "5496645008",
-"5497221008",
 "5498000008",
 "5498131008",
 "5498132008",
