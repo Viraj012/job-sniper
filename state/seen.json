@@ -21083,8 +21083,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 92,
-"scanned": 40214,
+"runs": 93,
+"scanned": 40212,
 "sections": {
 "aggregator": 1,
 "startup": 1
@@ -32392,7 +32392,6 @@
 "8918561002",
 "8918565002",
 "8918882002",
-"8919008002",
 "8920303002",
 "8920618002",
 "8921583002",
@@ -43084,7 +43083,9 @@
 "/job/Singapore---Singapore/Named-Account-Executive--Malaysia_JR373427",
 "/job/Spain---Madrid/Lead-Forward-Deployed-Engineer_JR373221",
 "/job/Spain---Madrid/Lead-Forward-Deployed-Engineer_JR373222",
+"/job/Sweden---Stockholm/Enterprise-AE--Data-Foundation---Stockholm_JR368069",
 "/job/Sweden---Stockholm/Enterprise-Service-Cloud-Account-Executive---Public-Sector--ITSM---HR-_JR370040",
+"/job/Sweden---Stockholm/Sr-Enterprise-AE---Data-Foundation---Sweden_JR367749",
 "/job/Switzerland---Lausanne/Named-Account-Executive--NGO-Nonprofit--Switzerland_JR372098-1",
 "/job/Switzerland---Lausanne/Named-Account-Executive_JR363330",
 "/job/Switzerland---Zurich/Sr-Solution-Engineer---Service-Cloud_JR372731",
