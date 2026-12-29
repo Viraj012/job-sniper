@@ -846,7 +846,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Anchorage Digital": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21069,9 +21071,10 @@
 "Perplexity": 1,
 "State of Hawaii": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-29",
 "errors": {
+"Anchorage Digital": 1,
 "Commonwealth Fusion": 1,
 "Gopuff": 2,
 "Hugging Face": 4,
@@ -21084,8 +21087,8 @@
 "Veeva": 2,
 "Wealthfront": 1
 },
-"runs": 100,
-"scanned": 40209,
+"runs": 101,
+"scanned": 40195,
 "sections": {
 "aggregator": 1,
 "startup": 1
@@ -31726,7 +31729,8 @@
 "4738244006",
 "4738259006",
 "4738274006",
-"4738421006"
+"4738421006",
+"4739065006"
 ],
 "big_tech:DRW": [
 "5851712",
