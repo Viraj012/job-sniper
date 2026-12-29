@@ -1094,7 +1094,7 @@
 "United Risk"
 ]
 ],
-"_hn_boards_day": "2026-12-28",
+"_hn_boards_day": "2026-12-29",
 "_post_times": {
 "1Password": {
 "d": [
@@ -20523,11 +20523,8 @@
 }
 },
 "_reminders": {
-"date": "2026-12-28",
-"sent": [
-9,
-15
-]
+"date": "2026-12-29",
+"sent": []
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21068,63 +21065,13 @@
 "startup:dili": "{\"ats\": \"ashby\", \"category\": \"startup\", \"name\": \"dili\", \"slug\": \"dili\"}"
 },
 "_stats": {
-"alerts": {
-"Amazon": 1,
-"Bitdeer": 1,
-"DigiFlight": 1,
-"Fiery": 2,
-"General Atomics": 5,
-"Goldman Sachs": 1,
-"IBM": 2,
-"Infineon Technologies": 2,
-"Infinite Computer Solutions": 1,
-"Infosys": 3,
-"JPMorgan Chase": 1,
-"MTSI": 1,
-"Matrix Global": 1,
-"Microsoft": 3,
-"NIKSUN": 1,
-"Nvidia": 2,
-"PayPal": 1,
-"Perplexity": 1,
-"Treatspace": 1,
-"Verkada": 1,
-"eBay": 2
-},
+"alerts": {},
 "companies": 523,
-"date": "2026-12-28",
-"errors": {
-"Anchorage Digital": 1,
-"Applied Intuition": 2,
-"Arcadia": 1,
-"BackOps AI": 135,
-"Gopuff": 3,
-"Groq": 135,
-"Hugging Face": 11,
-"Lyra Health": 3,
-"Microsoft": 19,
-"Obin AI": 135,
-"Oracle": 1,
-"Palona AI": 11,
-"Qualcomm": 2,
-"Retool": 135,
-"Ro": 1,
-"Simplify New Grad": 3,
-"SpeedyApply New Grad": 5,
-"Ultra": 136,
-"Unsiloed AI": 135,
-"Veeva": 4,
-"Wealthfront": 1,
-"Zip": 1
-},
-"runs": 290,
-"scanned": 40215,
-"sections": {
-"aggregator": 19,
-"big_tech": 14,
-"startup": 1
-},
-"sent": true
+"date": "2026-12-29",
+"errors": {},
+"runs": 1,
+"scanned": 40216,
+"sections": {}
 },
 "_week": {
 "alerts": {
@@ -60775,6 +60722,7 @@
 "3176a79e-55e3-4bed-97d3-2bdc3f69bd20",
 "331f865a-c956-431c-bd46-f6a5f61a4ac6",
 "35a4ffd3-4d00-45a4-af83-76ce11517b7a",
+"360729d4-67fe-42eb-9133-021d8e534c9e",
 "3638cedc-b16e-40d1-a450-df6d09ae2886",
 "3780e718-6ac9-4274-9d84-b3276921af5d",
 "381ea0a2-f2f0-4a0e-a715-7b1b37fd82ac",
