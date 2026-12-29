@@ -625,6 +625,7 @@
 "palantiryearatpalantirforwarddeployedsoftwareengineerinternshipusg",
 "palantiryearatpalantirsoftwareengineerinternship",
 "paypalsoftwareengineer",
+"paypalsoftwareengineerios",
 "perplexityappliedaiarchitectperplexitycomputer",
 "perplexitymemberoftechnicalstaffaiinferenceengineer",
 "perplexitymemberoftechnicalstaffaiproductsearlycareerindustry",
@@ -21079,6 +21080,7 @@
 "Amazon": 1,
 "Capital One": 1,
 "Nvidia": 1,
+"PayPal": 1,
 "Perplexity": 1,
 "Robinhood": 1,
 "Salesforce": 1,
@@ -21103,11 +21105,11 @@
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 203,
+"runs": 204,
 "scanned": 40177,
 "sections": {
 "aggregator": 1,
-"big_tech": 5,
+"big_tech": 6,
 "startup": 1
 }
 },
@@ -21130,7 +21132,7 @@
 "Microsoft": 3,
 "NIKSUN": 1,
 "Nvidia": 3,
-"PayPal": 1,
+"PayPal": 2,
 "Perplexity": 2,
 "Robinhood": 1,
 "Salesforce": 1,
@@ -21189,16 +21191,16 @@
 "https://mtsi-va.eightfold.ai/careers/job/1133916401127"
 ],
 [
+83,
+"PayPal",
+"Software Engineer, iOS",
+"https://paypal.eightfold.ai/careers/job/274923558958"
+],
+[
 80,
 "Microsoft",
 "Software Engineer",
 "https://apply.careers.microsoft.com/careers/job/1970393557073452"
-],
-[
-80,
-"Infosys",
-"Java Developer",
-"https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255597"
 ]
 ],
 "counted": [
@@ -21236,6 +21238,7 @@
 "nvidia:JR2032293",
 "nvidia:JR2032388",
 "nvidia:JR2032405",
+"paypal:R0139265",
 "paypal:R0139943",
 "perplexity:8-44b6-a8d6-2b9dbfeff725",
 "perplexity:a-4b2d-ba21-91b8e07c68d4",
@@ -21247,10 +21250,10 @@
 ],
 "sections": {
 "aggregator": 20,
-"big_tech": 19,
+"big_tech": 20,
 "startup": 2
 },
-"skill_jobs": 42,
+"skill_jobs": 43,
 "skills": {
 "AWS": 6,
 "Azure": 5,
@@ -21263,7 +21266,7 @@
 "ETL / data pipelines": 2,
 "Event-driven": 1,
 "GCP": 1,
-"Git": 1,
+"Git": 2,
 "Go": 1,
 "GraphQL": 1,
 "Java": 9,
@@ -21278,18 +21281,19 @@
 "PostgreSQL": 1,
 "PyTorch": 4,
 "Python": 15,
-"REST APIs": 2,
+"REST APIs": 3,
 "React": 3,
 "Redis": 1,
 "Rust": 2,
 "SQL": 5,
-"Security": 12,
+"Security": 13,
 "Spark": 1,
 "Spring": 1,
-"System design": 8,
+"Swift": 1,
+"System design": 9,
 "TensorFlow": 1,
 "Terraform": 3,
-"Testing": 2,
+"Testing": 3,
 "TypeScript": 4,
 "eBPF": 1
 },
@@ -40839,6 +40843,7 @@
 "R0139255",
 "R0139259",
 "R0139262",
+"R0139265",
 "R0139266",
 "R0139269",
 "R0139287",
@@ -52483,9 +52488,6 @@
 "8319517",
 "8327414",
 "8328598",
-"8330664",
-"8330665",
-"8330666",
 "8330945",
 "8331423",
 "8331435",
