@@ -324,6 +324,7 @@
 "notionsoftwareengineertrustsafety",
 "notionsoftwareengineeruserdatabaseinfrastructure",
 "notionsoftwareengineerwebinfrastructure",
+"nvidiaairesearchscientistnewcollegegrad2027",
 "nvidiacloudservicessoftwareengineer",
 "nvidiamlandaiphysicaldesignmethodologyengineer",
 "nvidiasoftwareengineerfullstacknewcollegegrad2027",
@@ -21077,7 +21078,7 @@
 "MTSI": 1,
 "Microsoft": 3,
 "NIKSUN": 1,
-"Nvidia": 1,
+"Nvidia": 2,
 "PayPal": 1,
 "Perplexity": 1,
 "Verkada": 1,
@@ -21108,11 +21109,11 @@
 "Wealthfront": 1,
 "Zip": 1
 },
-"runs": 233,
-"scanned": 40162,
+"runs": 234,
+"scanned": 40157,
 "sections": {
 "aggregator": 7,
-"big_tech": 12,
+"big_tech": 13,
 "startup": 1
 }
 },
@@ -21128,7 +21129,7 @@
 "MTSI": 1,
 "Microsoft": 3,
 "NIKSUN": 1,
-"Nvidia": 1,
+"Nvidia": 2,
 "PayPal": 1,
 "Perplexity": 1,
 "Verkada": 1,
@@ -21190,10 +21191,10 @@
 "https://jobs.nvidia.com/careers/job/893399617834"
 ],
 [
-60,
-"Fiery",
-"Software Engineer - Color, RIP & Imaging",
-"https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500/?ats=successfactors"
+75,
+"Nvidia",
+"AI Research Scientist - New College Grad 2027",
+"https://jobs.nvidia.com/careers/job/893399618223"
 ]
 ],
 "counted": [
@@ -21215,16 +21216,17 @@
 "mtsi:3-4e95-b646-da3dcce296c3",
 "niksun:f-47a8-822d-3e2b95a23e54",
 "nvidia:JR2032388",
+"nvidia:JR2032405",
 "paypal:R0139943",
 "perplexity:8-44b6-a8d6-2b9dbfeff725",
 "verkada:5328023007"
 ],
 "sections": {
 "aggregator": 7,
-"big_tech": 12,
+"big_tech": 13,
 "startup": 1
 },
-"skill_jobs": 21,
+"skill_jobs": 22,
 "skills": {
 "AWS": 2,
 "Azure": 3,
@@ -21241,13 +21243,14 @@
 "JavaScript": 6,
 "Kafka": 1,
 "Kubernetes": 1,
+"LLMs": 1,
 "Linux": 3,
-"Machine learning": 3,
+"Machine learning": 4,
 "NoSQL": 2,
 "Observability": 4,
 "PostgreSQL": 1,
-"PyTorch": 2,
-"Python": 9,
+"PyTorch": 3,
+"Python": 10,
 "REST APIs": 1,
 "Redis": 1,
 "Rust": 1,
@@ -39385,6 +39388,7 @@
 "JR2031849",
 "JR2031858",
 "JR2031862",
+"JR2031874",
 "JR2031894",
 "JR2031896",
 "JR2031898",
@@ -39392,6 +39396,7 @@
 "JR2031915",
 "JR2031953",
 "JR2031957",
+"JR2031959",
 "JR2031960",
 "JR2032015",
 "JR2032020",
@@ -39409,6 +39414,7 @@
 "JR2032146",
 "JR2032150",
 "JR2032151",
+"JR2032155",
 "JR2032164",
 "JR2032183",
 "JR2032191",
@@ -39437,6 +39443,7 @@
 "JR2032376",
 "JR2032382",
 "JR2032388",
+"JR2032405",
 "JR2032457",
 "JR2032514",
 "JR2032518",
