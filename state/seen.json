@@ -847,10 +847,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21076,7 +21073,7 @@
 "Perplexity": 1,
 "State of Hawaii": 1
 },
-"companies": 521,
+"companies": 523,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21094,8 +21091,8 @@
 "Veeva": 3,
 "Wealthfront": 1
 },
-"runs": 137,
-"scanned": 40185,
+"runs": 138,
+"scanned": 40196,
 "sections": {
 "aggregator": 1,
 "big_tech": 1,
@@ -30005,6 +30002,7 @@
 "/job/Plano-TX/Compliance-Advisor-Sr-Manager--Auto-Finance_R1008080-1",
 "/job/Plano-TX/Full-stack-Engineer-4--Java---Go-_R1005413-1",
 "/job/Plano-TX/Full-stack-Engineer-4_R1001705-1",
+"/job/Plano-TX/Full-stack-Engineer-4_R1001715",
 "/job/Plano-TX/Full-stack-Engineer-4_R1004594",
 "/job/Plano-TX/Manager--Full-stack-Engineer_R1008069-1",
 "/job/Plano-TX/Principal-Associate--Product-Designer_R1002332",
@@ -31749,6 +31747,7 @@
 "4738259006",
 "4738274006",
 "4738421006",
+"4739047006",
 "4739065006"
 ],
 "big_tech:DRW": [
@@ -56845,7 +56844,6 @@
 "4f66214c-7a46-4f79-a3f9-7ca66c0e2d2f",
 "530a74e8-ca12-44c2-9a3a-f4f2c309a41f",
 "7144f524-5857-4b55-93e2-fa77f491177f",
-"cc9331d3-cd3e-4459-8311-dfb21c7af09d",
 "cd3cb394-9f40-487e-86e5-2e045280f7c3",
 "d787f9c5-5713-476e-b66c-f847408564f2",
 "e09289f4-872c-4a93-96f1-11e72a5eac1d"
@@ -61285,6 +61283,7 @@
 "e1f46ed3-7938-49da-9486-5bd1ec99d6e1",
 "e28c6e08-79ca-442b-aae8-adb02ee56076",
 "e2b9ddd2-53f9-4a08-b7fe-ebe8904283d3",
+"e34f1c0c-8a9e-4c3c-a5ac-5631fedfc36f",
 "e4352b9f-b2e4-461f-a486-9073f0fe889f",
 "e4d89d32-5bee-4090-8bd0-5634803b6d3f",
 "e52eedf8-f847-4fb5-91c6-2c7521fb99cc",
@@ -63520,7 +63519,6 @@
 "25b4f656-d0a1-43fe-8bfd-2c47c4e6c623",
 "3ae3adab-a7ff-4ac0-b60b-f374300abcee",
 "3c36f521-a59a-4903-b765-b40037b27b96",
-"4953365e-f911-4652-94d8-997a843410f8",
 "4ed7222b-a4e6-4cf6-a4f9-9c4e16dcc19d",
 "5c9ff489-cd9b-4e8c-b740-62fd3b807247",
 "6d2519d9-cb83-48fa-a7f2-5f837bcfd69c",
@@ -69677,11 +69675,9 @@
 "startup:Vestwell": [
 "6212756003",
 "7627350003",
-"7775230003",
 "7787114003",
 "7807481003",
 "7871037003",
-"7992906003",
 "7997292003",
 "7997331003",
 "7998579003",
