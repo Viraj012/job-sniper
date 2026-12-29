@@ -3,6 +3,7 @@
 "abridgememberoftechnicalstaffmachinelearningplatform",
 "airbnbmachinelearningengineerassistanceengineering",
 "amazondeliveryconsultantdevopsawsprofessionalservices",
+"amazondronecontrolsresearchscientistprimeairdroneguidancenavigationandcontrols",
 "amazonembeddedsoftwaredevelopmentengineerhardwarecomputegrouphardwarecomputegroup",
 "amazonembeddedsoftwareengineerleoautopilot",
 "amazonfrontendengineer",
@@ -21080,7 +21081,7 @@
 },
 "_stats": {
 "alerts": {
-"Amazon": 2,
+"Amazon": 3,
 "Capital One": 1,
 "Cohere Health": 1,
 "Nvidia": 1,
@@ -21110,18 +21111,18 @@
 "Veeva": 4,
 "Wealthfront": 1
 },
-"runs": 217,
+"runs": 218,
 "scanned": 40170,
 "sections": {
 "aggregator": 1,
-"big_tech": 7,
+"big_tech": 8,
 "boston": 1,
 "startup": 2
 }
 },
 "_week": {
 "alerts": {
-"Amazon": 3,
+"Amazon": 4,
 "Bitdeer": 1,
 "Capital One": 1,
 "Cohere Health": 1,
@@ -21175,6 +21176,12 @@
 "https://www.amazon.jobs/en/jobs/10638298/software-development-engineer-robotics-ground-truth-and-data-fauna"
 ],
 [
+100,
+"Amazon",
+"Drone Controls Research Scientist, Prime Air, Drone Guidance Navigation and Cont",
+"https://www.amazon.jobs/en/jobs/10638944/drone-controls-research-scientist-prime-air-drone-guidance-navigation-and-controls"
+],
+[
 92,
 "Verkada",
 "Backend Engineer - Intercom ",
@@ -21203,18 +21210,13 @@
 "Treatspace",
 "Associate Full-Stack Product Engineer",
 "https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward"
-],
-[
-83,
-"MTSI",
-"Software Engineer",
-"https://mtsi-va.eightfold.ai/careers/job/1133916401127"
 ]
 ],
 "counted": [
 "amazon:10637849",
 "amazon:10638298",
 "amazon:10638885",
+"amazon:10638944",
 "amplitude:e-421d-a852-ba9607e1bacb",
 "bitdeer:2-4e21-a940-91bcdf3e72e4",
 "capitalone:s--NTP--DDoS-_R1008143-2",
@@ -21261,17 +21263,17 @@
 ],
 "sections": {
 "aggregator": 20,
-"big_tech": 21,
+"big_tech": 22,
 "boston": 1,
 "startup": 3
 },
-"skill_jobs": 46,
+"skill_jobs": 47,
 "skills": {
 "AWS": 8,
 "Azure": 5,
 "C#": 5,
-"C++": 12,
-"CI/CD": 3,
+"C++": 13,
+"CI/CD": 4,
 "Concurrency": 5,
 "Distributed systems": 3,
 "Docker": 11,
@@ -21287,12 +21289,12 @@
 "Kubernetes": 4,
 "LLMs": 3,
 "Linux": 6,
-"Machine learning": 5,
+"Machine learning": 6,
 "NoSQL": 4,
 "Observability": 10,
 "PostgreSQL": 2,
 "PyTorch": 4,
-"Python": 18,
+"Python": 19,
 "REST APIs": 3,
 "React": 3,
 "Redis": 2,
@@ -25988,7 +25990,8 @@
 "10638817",
 "10638852",
 "10638883",
-"10638885"
+"10638885",
+"10638944"
 ],
 "big_tech:Amplitude": [
 "0104b973-7037-48c8-a263-2131e186a561",
