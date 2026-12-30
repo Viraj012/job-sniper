@@ -179,6 +179,7 @@
 "coheresoftwareengineerdatainfrastructure",
 "coheresoftwareengineergpuinfrastructure",
 "commonwealthfusionembeddedsoftwareengineer",
+"coreweavebusinesssystemsengineer",
 "coreweaveprojectengineerprojectcontrolsselfdevelopment",
 "databricksaiengineerforwarddeployedengineeringaifde",
 "databricksaiengineerforwarddeployedengineeringaifdeuspublicsectorfederalfocus",
@@ -5235,7 +5236,7 @@
 "d": [
 0,
 1,
-0,
+1,
 0,
 0,
 0,
@@ -5255,7 +5256,7 @@
 0,
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -21096,6 +21097,7 @@
 },
 "_stats": {
 "alerts": {
+"CoreWeave": 1,
 "Loop": 1,
 "Nvidia": 4,
 "Oracle": 1,
@@ -21119,11 +21121,11 @@
 "Ro": 1,
 "Veeva": 3
 },
-"runs": 162,
-"scanned": 40149,
+"runs": 163,
+"scanned": 40153,
 "sections": {
 "aggregator": 3,
-"big_tech": 7,
+"big_tech": 8,
 "startup": 1
 }
 },
@@ -21133,7 +21135,7 @@
 "Bitdeer": 1,
 "Capital One": 1,
 "Cohere Health": 1,
-"CoreWeave": 1,
+"CoreWeave": 2,
 "DigiFlight": 1,
 "Fiery": 2,
 "General Atomics": 5,
@@ -21238,6 +21240,7 @@
 "capitalone:s--NTP--DDoS-_R1008143-2",
 "coherehealth:8239060003",
 "coreweave:4739151006",
+"coreweave:4739270006",
 "digiflight:f-4e15-8ace-7c47804f39d7",
 "ebay:R0076323",
 "ebay:R0077918",
@@ -21298,11 +21301,11 @@
 ],
 "sections": {
 "aggregator": 24,
-"big_tech": 35,
+"big_tech": 36,
 "boston": 1,
 "startup": 4
 },
-"skill_jobs": 66,
+"skill_jobs": 67,
 "skills": {
 "AWS": 12,
 "Azure": 7,
@@ -21339,12 +21342,12 @@
 "React": 5,
 "Redis": 2,
 "Rust": 2,
-"SQL": 9,
+"SQL": 10,
 "Scala": 1,
 "Security": 18,
 "Snowflake": 1,
 "Spark": 2,
-"Spring": 3,
+"Spring": 4,
 "Swift": 2,
 "System design": 16,
 "TensorFlow": 1,
@@ -30101,6 +30104,7 @@
 "/job/McLean-VA/Security-Engineer-4_R1008056-1",
 "/job/McLean-VA/Senior-Analyst--Financial-Planning---Analysis_R1008031-2",
 "/job/McLean-VA/Senior-Associate--Financial-Analyst---Card-External-Planning---Analysis_R1000656-2",
+"/job/McLean-VA/Senior-Associate--Financial-Analyst_R1000286",
 "/job/McLean-VA/Senior-Associate--Product-Manager--Customer-Restrictions_R1006686-1",
 "/job/McLean-VA/Senior-Business-Analyst--Enterprise-Services---Supplier-Product--Risk---Ops_R1007567-1",
 "/job/McLean-VA/Senior-Business-Analyst--Liquidity--Market--and-Capital-Risk-Oversight_R243495-1",
@@ -31909,7 +31913,8 @@
 "4739065006",
 "4739141006",
 "4739151006",
-"4739155006"
+"4739155006",
+"4739270006"
 ],
 "big_tech:DRW": [
 "5851712",
@@ -34216,7 +34221,8 @@
 "8996109002",
 "8996138002",
 "8999197002",
-"8999409002"
+"8999409002",
+"9003797002"
 ],
 "big_tech:Fivetran": [
 "4289730003",
@@ -65941,6 +65947,7 @@
 "75bbb9cb-cb15-493c-944c-eb536fbe7f81",
 "7748f47c-ee2a-4381-8b0b-8cee934f8326",
 "7c076e3d-9822-418a-b450-8b80c4476642",
+"7e5823d9-0f94-4ec3-8ea2-99f8ae4ce447",
 "7ffc652b-6cdc-44c0-8143-4c89229b7438",
 "81415960-5ced-447f-b67a-30567499cb21",
 "816c2ab6-7398-4cd8-b1b5-695d4673b476",
