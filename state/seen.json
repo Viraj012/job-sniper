@@ -859,7 +859,11 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Gopuff": 1,
+"Lyra Health": 1,
+"Veeva": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21094,15 +21098,15 @@
 "Salesforce": 1,
 "State of Hawaii": 1
 },
-"companies": 523,
+"companies": 520,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
 "Commonwealth Fusion": 1,
-"Gopuff": 6,
+"Gopuff": 7,
 "Hugging Face": 8,
 "IBM": 3,
-"Lyra Health": 3,
+"Lyra Health": 4,
 "Microsoft": 10,
 "Netflix": 1,
 "Nvidia": 3,
@@ -21110,11 +21114,11 @@
 "Palona AI": 8,
 "Pigment": 1,
 "Qualcomm": 3,
-"Veeva": 4,
+"Veeva": 5,
 "Wealthfront": 1
 },
-"runs": 231,
-"scanned": 40168,
+"runs": 232,
+"scanned": 38118,
 "sections": {
 "aggregator": 1,
 "big_tech": 9,
@@ -43243,6 +43247,7 @@
 "/job/New-York---New-York/Software-Engineering_JR373412",
 "/job/Norway---Oslo/Forward-Deployed-Engineer_JR373378",
 "/job/Norway---Oslo/Sr-Account-Executive---Retail---FMCG---Oslo_JR373877",
+"/job/Portugal---Lisbon/Principal-Solution-Engineer_JR373923",
 "/job/Singapore---Singapore/Named-Account-Executive--Malaysia_JR373427",
 "/job/Spain---Madrid/Lead-Forward-Deployed-Engineer_JR373221",
 "/job/Spain---Madrid/Lead-Forward-Deployed-Engineer_JR373222",
@@ -51486,7 +51491,6 @@
 "5270817007",
 "5270819007",
 "5270973007",
-"5270977007",
 "5271542007",
 "5271547007",
 "5271549007",
