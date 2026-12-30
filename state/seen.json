@@ -870,7 +870,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21096,20 +21098,20 @@
 "Qualcomm": 1,
 "Robinhood": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-30",
 "errors": {
 "Commonwealth Fusion": 1,
 "Gopuff": 3,
 "Hugging Face": 3,
 "Lyra Health": 3,
-"Microsoft": 9,
+"Microsoft": 10,
 "Palona AI": 3,
 "Ro": 1,
 "Veeva": 2
 },
-"runs": 117,
-"scanned": 40174,
+"runs": 118,
+"scanned": 40147,
 "sections": {
 "aggregator": 1,
 "big_tech": 5
@@ -29543,7 +29545,8 @@
 "5515805008",
 "5515919008",
 "5516018008",
-"5519291008"
+"5519291008",
+"5521714008"
 ],
 "big_tech:Bloomberg": [
 "12444",
@@ -40474,7 +40477,8 @@
 "8517833",
 "8517992",
 "8518004",
-"8521502"
+"8521502",
+"8521556"
 ],
 "big_tech:Oura": [
 "4024438009",
@@ -44526,7 +44530,8 @@
 "8243977003",
 "8243987003",
 "8244022003",
-"8244906003"
+"8244906003",
+"8244919003"
 ],
 "big_tech:SpaceX": [
 "8457155002",
