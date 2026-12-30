@@ -865,9 +865,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21089,14 +21087,14 @@
 "alerts": {
 "Robinhood": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-30",
 "errors": {
 "Microsoft": 2,
 "Ro": 1
 },
-"runs": 16,
-"scanned": 40143,
+"runs": 17,
+"scanned": 40176,
 "sections": {
 "big_tech": 1
 }
@@ -36318,6 +36316,7 @@
 "5086029101",
 "5087344101",
 "5087345101",
+"5087585101",
 "5087619101",
 "5089655101"
 ],
@@ -52831,6 +52830,7 @@
 "6225701",
 "7584492",
 "7741758",
+"7873690",
 "7988809",
 "8046596",
 "8066767",
@@ -52851,6 +52851,7 @@
 "8385609",
 "8385990",
 "8391693",
+"8401399",
 "8409809",
 "8438385",
 "8439050",
