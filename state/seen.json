@@ -871,9 +871,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Lyra Health": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21100,7 +21098,7 @@
 "Robinhood": 1,
 "Roblox": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-30",
 "errors": {
 "Apple": 1,
@@ -21113,8 +21111,8 @@
 "Ro": 1,
 "Veeva": 2
 },
-"runs": 128,
-"scanned": 39727,
+"runs": 129,
+"scanned": 40170,
 "sections": {
 "aggregator": 1,
 "big_tech": 6
@@ -38132,7 +38130,6 @@
 "06f6792b-20a8-4689-a33b-aeb4e4703585",
 "070d9e85-979c-4873-b828-4839408b8349",
 "084132fc-60cd-4221-b89c-5f35bfe1afe1",
-"0877dfad-52a8-45ed-96fa-8f7ff5f8b33e",
 "08b7fc85-fcdd-4f45-9b53-a52f7ac4b7e1",
 "0907d8b9-08ff-4d01-821f-9971c0bef7a0",
 "0934fa37-e878-4509-b66d-0b8d07d202df",
@@ -60555,7 +60552,6 @@
 "594f114f-8389-4412-a2ae-d78b16abfa12",
 "5a27de6d-c40e-4504-92f3-e116cd3518b0",
 "5b1cbabb-61c5-45c0-94f9-daa677e36c73",
-"5c9f4afc-2758-4852-88dd-698485c23618",
 "5f11f3f5-1437-446d-a4b7-d91d40e5adb8",
 "5fc18ede-0043-496c-a928-41acf9fedb51",
 "5ff0f7ba-fb2c-4a8d-9ffc-8fd6b4d18cde",
@@ -60678,7 +60674,6 @@
 "baca08b9-a1e0-4123-b4c8-0009120b7bb4",
 "baf63625-28db-45e7-a8d0-98bd60fe3688",
 "bc2cf43d-c37d-4496-b64e-277ba79ad415",
-"bc479bb5-445f-4e9f-a0bc-d2e1bab03947",
 "bd54cfd8-933d-46a8-9796-e249b82cef7f",
 "be87aefc-9e03-4294-a86f-a4c5e9fddb44",
 "bf9dffdb-be7e-40b0-a8cb-8073a6fa02a1",
@@ -68715,6 +68710,7 @@
 "1dd1b0a9-be50-4aca-b29e-7bd467e3d6c4",
 "1f01f764-f049-425b-8048-49c4bf41ea84",
 "2c9dcca5-ca27-45c9-a26b-7ebea84dbf36",
+"3448071a-9be2-43b7-9541-56afe1a5d54a",
 "3ec4141c-1b85-462c-8dfd-661570185457",
 "4aed48bd-f26f-44f2-ae9c-e8ae843d59ca",
 "4d44e5b1-ed77-491b-a5b0-546484f2544f",
