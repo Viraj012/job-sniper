@@ -870,9 +870,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Commonwealth Fusion": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21095,7 +21093,7 @@
 "Nvidia": 4,
 "Robinhood": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-30",
 "errors": {
 "Commonwealth Fusion": 1,
@@ -21103,8 +21101,8 @@
 "Microsoft": 4,
 "Ro": 1
 },
-"runs": 55,
-"scanned": 40053,
+"runs": 56,
+"scanned": 40186,
 "sections": {
 "big_tech": 5
 }
@@ -32626,7 +32624,6 @@
 "8964093002",
 "8964095002",
 "8965328002",
-"8966755002",
 "8966773002",
 "8967979002",
 "8968061002",
@@ -36689,7 +36686,8 @@
 "8516929",
 "8516933",
 "8516935",
-"8517128"
+"8517128",
+"8522048"
 ],
 "big_tech:JPMorgan Chase": [
 "210712716",
@@ -39582,6 +39580,7 @@
 "JR2028878",
 "JR2028906",
 "JR2029051",
+"JR2029162",
 "JR2029216",
 "JR2029252",
 "JR2029297",
@@ -43303,6 +43302,7 @@
 "/job/Mexico---Mexico-City/Success-Architect_JR371364-1",
 "/job/Netherlands---Amsterdam/Enterprise-Account-Executive---Mulesoft---Amsterdam_JR373465",
 "/job/Netherlands---Amsterdam/Enterprise-Service-Cloud-Account-Executive---Public-Sector--ITSM---HR-_JR370047",
+"/job/New-York---New-York-City-Metro---Remote/Qualified-Solution-Engineer_JR343815",
 "/job/New-York---New-York/Chief-of-Staff_JR373886",
 "/job/New-York---New-York/Enterprise-Account-Executive---Listen-Labs_JR373810",
 "/job/New-York---New-York/Industry-Security-Executive--Financial-Services--Office-of-the-CISO_JR372429",
@@ -59822,6 +59822,7 @@
 "59d7f405-ccb5-4160-b9e5-6216a35abbf1",
 "5bec2923-3b5f-400e-a63f-1170e7c71da5",
 "63f3cd4d-2e37-4a98-bd03-ec7d925d5787",
+"641d6179-5725-455a-a17f-b01a7732549c",
 "64d71965-b25d-4716-8e79-e19488f77309",
 "68d9e117-d883-4491-b53d-f474fa9b03a0",
 "6b03e3fc-1902-421d-a968-9b23a270ce66",
