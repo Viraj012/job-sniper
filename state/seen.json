@@ -874,7 +874,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Apple": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21105,10 +21107,10 @@
 "Socure": 1,
 "Westat": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-30",
 "errors": {
-"Apple": 1,
+"Apple": 2,
 "Commonwealth Fusion": 1,
 "Gopuff": 3,
 "Hugging Face": 3,
@@ -21119,8 +21121,8 @@
 "Ro": 1,
 "Veeva": 3
 },
-"runs": 145,
-"scanned": 40167,
+"runs": 146,
+"scanned": 40128,
 "sections": {
 "aggregator": 3,
 "big_tech": 7,
@@ -40421,7 +40423,6 @@
 "8379628",
 "8379636",
 "8379641",
-"8380019",
 "8380033",
 "8380138",
 "8380148",
