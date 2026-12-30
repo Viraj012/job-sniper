@@ -870,7 +870,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21091,22 +21093,24 @@
 "_stats": {
 "alerts": {
 "Nvidia": 4,
+"Qualcomm": 1,
 "Robinhood": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-30",
 "errors": {
 "Commonwealth Fusion": 1,
 "Gopuff": 1,
 "Hugging Face": 1,
 "Lyra Health": 1,
-"Microsoft": 5,
+"Microsoft": 6,
 "Palona AI": 1,
 "Ro": 1
 },
-"runs": 74,
-"scanned": 40182,
+"runs": 75,
+"scanned": 40154,
 "sections": {
+"aggregator": 1,
 "big_tech": 5
 }
 },
@@ -21135,6 +21139,7 @@
 "Obsidian Security": 1,
 "PayPal": 2,
 "Perplexity": 2,
+"Qualcomm": 1,
 "Robinhood": 2,
 "Salesforce": 1,
 "State of Hawaii": 1,
@@ -21259,6 +21264,7 @@
 "paypal:R0139943",
 "perplexity:8-44b6-a8d6-2b9dbfeff725",
 "perplexity:a-4b2d-ba21-91b8e07c68d4",
+"qualcomm:2-4698-9cd0-87b64dd00cba",
 "robinhood:8486080",
 "robinhood:8521254",
 "salesforce:--Early-Career-_JR371696",
@@ -21268,12 +21274,12 @@
 "verkada:5328023007"
 ],
 "sections": {
-"aggregator": 21,
+"aggregator": 22,
 "big_tech": 33,
 "boston": 1,
 "startup": 3
 },
-"skill_jobs": 60,
+"skill_jobs": 61,
 "skills": {
 "AWS": 11,
 "Azure": 7,
@@ -21305,13 +21311,13 @@
 "PostgreSQL": 2,
 "PyTorch": 5,
 "Python": 27,
-"REST APIs": 3,
+"REST APIs": 4,
 "React": 3,
 "Redis": 2,
 "Rust": 2,
 "SQL": 7,
 "Scala": 1,
-"Security": 16,
+"Security": 17,
 "Snowflake": 1,
 "Spark": 2,
 "Spring": 2,
@@ -22459,10 +22465,12 @@
 "8cdfea89-7a8a-4a4f-95f8-a9ba661d1212",
 "8cfa9946-db7d-430a-b0d7-0944b7376ba0",
 "8d99b019-5c4f-4228-8e7f-9ce6934f3d7d",
+"8d9f37dc-7e91-4b54-8583-f266af7d0c8a",
 "8dc8094b-3378-4b61-b2e0-e96ca5a69fc5",
 "8e0dafd5-3711-43fa-bbe8-8856ce9d0c60",
 "8e242020-2d94-4220-851a-85be8755a785",
 "8e4af5eb-1169-42d9-b552-ba119fb9f0a0",
+"8e4eb854-b702-4698-9cd0-87b64dd00cba",
 "8e7fdf34-5f0e-459c-b3b6-03c3509e3e73",
 "8e8f7392-2530-41cd-b2fe-8ba9e55a6f68",
 "8e903498-9152-4b0c-b91d-d3639d0b9203",
