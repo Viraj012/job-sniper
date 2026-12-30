@@ -874,9 +874,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Lyra Health": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21107,7 +21105,7 @@
 "Socure": 1,
 "Westat": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-30",
 "errors": {
 "Apple": 1,
@@ -21121,8 +21119,8 @@
 "Ro": 1,
 "Veeva": 3
 },
-"runs": 140,
-"scanned": 39720,
+"runs": 141,
+"scanned": 40171,
 "sections": {
 "aggregator": 3,
 "big_tech": 7,
@@ -36752,6 +36750,7 @@
 "210776096",
 "210779937",
 "210781634",
+"210784683",
 "210785146",
 "210785529",
 "210785531",
@@ -36778,6 +36777,7 @@
 "210803265",
 "210803426",
 "210803885",
+"210804042",
 "210804146",
 "210805153",
 "210807550",
@@ -43376,6 +43376,7 @@
 "/job/New-York---New-York/Senior-Director--Influencer-and-Social-Strategy_JR373320",
 "/job/New-York---New-York/Senior-Sales-Enablement-Manager---Listen-Labs_JR371561",
 "/job/New-York---New-York/Software-Engineering_JR373412",
+"/job/New-York---New-York/Solution-Engineer--Pre-Sales----All-Levels_JR317953",
 "/job/Norway---Oslo/Forward-Deployed-Engineer_JR373378",
 "/job/Norway---Oslo/Sr-Account-Executive---Retail---FMCG---Oslo_JR373877",
 "/job/Portugal---Lisbon/Principal-Solution-Engineer_JR373923",
@@ -60553,6 +60554,7 @@
 "43c53e4d-2808-4f2a-a542-dc9501daf1a0",
 "45f16834-5b6a-469d-b7ac-94e4e0773e0a",
 "46912896-5a97-4955-ae27-1b110b3487ec",
+"46ca5e0d-20c3-44e6-b30e-09eac08726ab",
 "47d3d763-8c64-4e33-b76e-ca15f584c1fd",
 "48513477-81ca-40c5-b099-0f587fd4e7fc",
 "491934a4-50ce-4df0-971c-a9aa7b2c2deb",
