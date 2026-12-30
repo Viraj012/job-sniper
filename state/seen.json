@@ -340,6 +340,7 @@
 "nvidiacloudservicessoftwareengineer",
 "nvidiahpcoperationsengineeredainfrastructure",
 "nvidiaimplementationmethodologyengineer",
+"nvidiaimplementationmethodologyengineergpu",
 "nvidiamlandaiphysicaldesignmethodologyengineer",
 "nvidiasoftwareengineerfullstacknewcollegegrad2027",
 "nvidiasoftwarerdengineerlogicsynthesis",
@@ -869,9 +870,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Lyra Health": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21091,20 +21090,20 @@
 },
 "_stats": {
 "alerts": {
-"Nvidia": 3,
+"Nvidia": 4,
 "Robinhood": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-30",
 "errors": {
 "Lyra Health": 1,
 "Microsoft": 4,
 "Ro": 1
 },
-"runs": 53,
-"scanned": 39742,
+"runs": 54,
+"scanned": 40186,
 "sections": {
-"big_tech": 4
+"big_tech": 5
 }
 },
 "_week": {
@@ -21128,7 +21127,7 @@
 "Matrix Global": 1,
 "Microsoft": 3,
 "NIKSUN": 1,
-"Nvidia": 6,
+"Nvidia": 7,
 "Obsidian Security": 1,
 "PayPal": 2,
 "Perplexity": 2,
@@ -21244,6 +21243,7 @@
 "microsoft:200072249",
 "mtsi:3-4e95-b646-da3dcce296c3",
 "niksun:f-47a8-822d-3e2b95a23e54",
+"nvidia:JR2011872",
 "nvidia:JR2030093",
 "nvidia:JR2030111",
 "nvidia:JR2030112",
@@ -21265,11 +21265,11 @@
 ],
 "sections": {
 "aggregator": 21,
-"big_tech": 32,
+"big_tech": 33,
 "boston": 1,
 "startup": 3
 },
-"skill_jobs": 59,
+"skill_jobs": 60,
 "skills": {
 "AWS": 11,
 "Azure": 7,
@@ -21300,7 +21300,7 @@
 "Observability": 16,
 "PostgreSQL": 2,
 "PyTorch": 5,
-"Python": 26,
+"Python": 27,
 "REST APIs": 3,
 "React": 3,
 "Redis": 2,
@@ -39514,6 +39514,7 @@
 "JR2007944",
 "JR2010637",
 "JR2011624",
+"JR2011872",
 "JR2012049",
 "JR2012806",
 "JR2013000",
@@ -53505,7 +53506,6 @@
 "8324623",
 "8327428",
 "8327674",
-"8333416",
 "8334826",
 "8347922",
 "8349440",
@@ -57200,6 +57200,7 @@
 "31f21f5f-1922-484d-9a38-d565c02b1fc4",
 "33313f14-1a98-4cd1-8baa-edb818316e2b",
 "34b4407c-b902-4745-9437-e25f9707bd9b",
+"34f9f534-67af-46ff-89a9-b3e0dece6a85",
 "3504db6e-e54e-4066-ac66-7ce65b7b2274",
 "3646aa4e-c900-4a10-9fc1-6b4669517bdb",
 "368bda6e-28bf-43ff-b2ec-3e3a6ad66a8d",
@@ -57494,7 +57495,6 @@
 "76bc9b58-8e80-4956-bc1b-e0fbacb97405",
 "8298b722-afb5-4d63-a0e1-f056d3cde0fe",
 "89563015-251f-4a66-a322-49bdcf52cf42",
-"8b3d46b8-6315-4186-82e5-138a5d3973c7",
 "8bda8e18-7f09-4152-9e92-c7457e3dae79",
 "8f17b66f-ea44-4e83-85f6-ef9427d61a01",
 "8fa615fb-94b8-41b3-a104-adcb9e48ec66",
