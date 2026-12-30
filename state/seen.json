@@ -286,6 +286,7 @@
 "liquidaimemberoftechnicalstaffappliedmlaudio",
 "liquidaimemberoftechnicalstaffcomputeinfrastructuresecurity",
 "liquidaimemberoftechnicalstaffdeveloperrelations",
+"liquidaimemberoftechnicalstaffdistributedmlsystemsalgorithms",
 "liquidaimemberoftechnicalstaffdistributedtraining",
 "liquidaimemberoftechnicalstaffgpuinference",
 "liquidaimemberoftechnicalstaffmlresearchengineerpretrainingdata",
@@ -878,7 +879,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -10974,7 +10977,7 @@
 "d": [
 0,
 0,
-1,
+2,
 0,
 0,
 0,
@@ -10996,7 +10999,7 @@
 0,
 0,
 0,
-1,
+2,
 0,
 0,
 0,
@@ -21103,7 +21106,7 @@
 "alerts": {
 "Amazon": 1,
 "CoreWeave": 1,
-"Liquid AI": 1,
+"Liquid AI": 2,
 "Loop": 1,
 "Nvidia": 4,
 "Oracle": 1,
@@ -21114,7 +21117,7 @@
 "Stuut": 1,
 "Westat": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-30",
 "errors": {
 "Apple": 2,
@@ -21122,7 +21125,7 @@
 "Gopuff": 5,
 "Hugging Face": 4,
 "Lyra Health": 6,
-"Microsoft": 11,
+"Microsoft": 12,
 "Netflix": 1,
 "Palona AI": 4,
 "Qualcomm": 2,
@@ -21130,12 +21133,12 @@
 "Veeva": 4,
 "Zoox": 1
 },
-"runs": 188,
-"scanned": 40127,
+"runs": 189,
+"scanned": 40098,
 "sections": {
 "aggregator": 3,
 "big_tech": 9,
-"boston": 1,
+"boston": 2,
 "startup": 2
 }
 },
@@ -21155,7 +21158,7 @@
 "Infinite Computer Solutions": 1,
 "Infosys": 3,
 "JPMorgan Chase": 1,
-"Liquid AI": 1,
+"Liquid AI": 2,
 "Loop": 1,
 "Lyft": 4,
 "MTSI": 1,
@@ -21276,6 +21279,7 @@
 "infosys:c-4fdc-9d08-aa1c03d4a50b",
 "infosys:e-4eba-b89f-45368fe80ce7",
 "jpmorganchase:210815898",
+"liquidai:3-4f1d-98a3-eb7a8cd4920e",
 "liquidai:e-4d6e-a469-dc346c977738",
 "loop:8-4aef-b16a-1ab877ceb461",
 "lyft:9003091002",
@@ -21317,10 +21321,10 @@
 "sections": {
 "aggregator": 24,
 "big_tech": 37,
-"boston": 2,
+"boston": 3,
 "startup": 5
 },
-"skill_jobs": 70,
+"skill_jobs": 71,
 "skills": {
 "AWS": 12,
 "Azure": 7,
@@ -21329,7 +21333,7 @@
 "CI/CD": 7,
 "Concurrency": 8,
 "Databricks": 1,
-"Distributed systems": 7,
+"Distributed systems": 8,
 "Docker": 16,
 "ETL / data pipelines": 5,
 "Event-driven": 1,
@@ -21341,18 +21345,18 @@
 "JavaScript": 16,
 "Kafka": 2,
 "Kubernetes": 8,
-"LLMs": 7,
+"LLMs": 8,
 "Linux": 8,
 "MLOps": 1,
-"Machine learning": 13,
+"Machine learning": 14,
 "Microservices": 2,
 "MongoDB": 1,
 "MySQL": 1,
 "NoSQL": 8,
 "Observability": 18,
 "PostgreSQL": 3,
-"PyTorch": 5,
-"Python": 29,
+"PyTorch": 6,
+"Python": 30,
 "REST APIs": 5,
 "React": 5,
 "Redis": 2,
@@ -21364,7 +21368,7 @@
 "Spark": 2,
 "Spring": 4,
 "Swift": 2,
-"System design": 16,
+"System design": 17,
 "TensorFlow": 1,
 "Terraform": 5,
 "Testing": 4,
@@ -51840,6 +51844,7 @@
 "5336490007",
 "5339170007",
 "5339172007",
+"5339174007",
 "5339180007"
 ],
 "big_tech:eBay": [
@@ -53319,6 +53324,7 @@
 "091f16ad-5d52-4337-89d8-c166c33577bf",
 "24b6d654-d703-4a49-941b-3461f2d7c28e",
 "288e7be0-5547-4fe5-b8db-fca0a9ae663f",
+"2a3d0db8-e6d3-4f1d-98a3-eb7a8cd4920e",
 "3914c96f-0fbe-4bae-92fa-5a98f9a927f1",
 "3fce1fe7-d70f-4f1b-8041-f9dc3af1279c",
 "599e0646-24a4-44bf-9cfb-ebc2bcdcfad2",
