@@ -342,6 +342,7 @@
 "nvidiamlandaiphysicaldesignmethodologyengineer",
 "nvidiasoftwareengineerfullstacknewcollegegrad2027",
 "nvidiasoftwarerdengineerlogicsynthesis",
+"nvidiasoftwarerdengineerstatictiminganalysis",
 "nvidiasoftwarerdengineertimingandphysicaloptimization",
 "nvidiasystemsoftwareengineer",
 "nvidiasystemsoftwareengineernewcollegegrad2027",
@@ -21087,7 +21088,7 @@
 },
 "_stats": {
 "alerts": {
-"Nvidia": 2,
+"Nvidia": 3,
 "Robinhood": 1
 },
 "companies": 523,
@@ -21096,10 +21097,10 @@
 "Microsoft": 2,
 "Ro": 1
 },
-"runs": 21,
-"scanned": 40176,
+"runs": 22,
+"scanned": 40175,
 "sections": {
-"big_tech": 3
+"big_tech": 4
 }
 },
 "_week": {
@@ -21123,7 +21124,7 @@
 "Matrix Global": 1,
 "Microsoft": 3,
 "NIKSUN": 1,
-"Nvidia": 5,
+"Nvidia": 6,
 "Obsidian Security": 1,
 "PayPal": 2,
 "Perplexity": 2,
@@ -21173,6 +21174,12 @@
 "https://jobs.nvidia.com/careers/job/893399094768"
 ],
 [
+100,
+"Nvidia",
+"Software R&D Engineer, Static Timing Analysis",
+"https://jobs.nvidia.com/careers/job/893399093049"
+],
+[
 92,
 "Verkada",
 "Backend Engineer - Intercom ",
@@ -21189,12 +21196,6 @@
 "Capital One",
 "Site Reliability Engineer - CORE Technologies (VPNs, Proxies and Secure Web Gate",
 "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Site-Reliability-Engineer---CORE-Technologies--VPNs--Proxies-and-Secure-Web-Gateways--NTP--DDoS-_R1008143-2"
-],
-[
-89,
-"Amazon",
-"Software Development Engineer II, Controllership Engineering, Stores FinTech",
-"https://www.amazon.jobs/en/jobs/10638885/software-development-engineer-ii-controllership-engineering-stores-fintech"
 ]
 ],
 "counted": [
@@ -21240,6 +21241,7 @@
 "mtsi:3-4e95-b646-da3dcce296c3",
 "niksun:f-47a8-822d-3e2b95a23e54",
 "nvidia:JR2030093",
+"nvidia:JR2030111",
 "nvidia:JR2030112",
 "nvidia:JR2032293",
 "nvidia:JR2032388",
@@ -21259,18 +21261,18 @@
 ],
 "sections": {
 "aggregator": 21,
-"big_tech": 31,
+"big_tech": 32,
 "boston": 1,
 "startup": 3
 },
-"skill_jobs": 58,
+"skill_jobs": 59,
 "skills": {
 "AWS": 11,
 "Azure": 7,
 "C#": 5,
-"C++": 18,
+"C++": 19,
 "CI/CD": 5,
-"Concurrency": 6,
+"Concurrency": 7,
 "Distributed systems": 6,
 "Docker": 14,
 "ETL / data pipelines": 3,
@@ -21306,7 +21308,7 @@
 "Spark": 2,
 "Spring": 2,
 "Swift": 2,
-"System design": 13,
+"System design": 14,
 "TensorFlow": 1,
 "Terraform": 5,
 "Testing": 4,
@@ -28747,7 +28749,8 @@
 "200702797",
 "200702834",
 "200702839",
-"200702844"
+"200702844",
+"200703294"
 ],
 "big_tech:Applied Intuition": [
 "0101ab30-af4e-44b3-8242-ae465936cc68",
@@ -39555,6 +39558,7 @@
 "JR2030035",
 "JR2030093",
 "JR2030110",
+"JR2030111",
 "JR2030112",
 "JR2030419",
 "JR2030465",
