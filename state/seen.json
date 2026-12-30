@@ -864,7 +864,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"JPMorgan Chase": 1
+"JPMorgan Chase": 2
 },
 "_hn_boards": [
 [
@@ -21111,7 +21111,7 @@
 "Gopuff": 7,
 "Hugging Face": 9,
 "IBM": 3,
-"JPMorgan Chase": 2,
+"JPMorgan Chase": 3,
 "Lyra Health": 4,
 "Microsoft": 11,
 "Netflix": 1,
@@ -21125,8 +21125,8 @@
 "Veeva": 5,
 "Wealthfront": 1
 },
-"runs": 274,
-"scanned": 40059,
+"runs": 275,
+"scanned": 40072,
 "sections": {
 "aggregator": 2,
 "big_tech": 14,
