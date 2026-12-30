@@ -1112,7 +1112,7 @@
 "United Risk"
 ]
 ],
-"_hn_boards_day": "2026-12-29",
+"_hn_boards_day": "2026-12-30",
 "_post_times": {
 "1Password": {
 "d": [
@@ -20541,11 +20541,8 @@
 }
 },
 "_reminders": {
-"date": "2026-12-29",
-"sent": [
-9,
-15
-]
+"date": "2026-12-30",
+"sent": []
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21086,54 +21083,13 @@
 "startup:dili": "{\"ats\": \"ashby\", \"category\": \"startup\", \"name\": \"dili\", \"slug\": \"dili\"}"
 },
 "_stats": {
-"alerts": {
-"Amazon": 3,
-"Capital One": 1,
-"Cohere Health": 1,
-"CoreWeave": 1,
-"IBM": 1,
-"Lyft": 4,
-"Nvidia": 1,
-"Obsidian Security": 1,
-"PayPal": 1,
-"Perplexity": 1,
-"Robinhood": 1,
-"Salesforce": 1,
-"State of Hawaii": 1,
-"Ventura Foods": 1
-},
+"alerts": {},
 "companies": 523,
-"date": "2026-12-29",
-"errors": {
-"Anchorage Digital": 1,
-"Apple": 1,
-"Commonwealth Fusion": 1,
-"Gopuff": 7,
-"Hugging Face": 9,
-"IBM": 4,
-"JPMorgan Chase": 5,
-"Lyra Health": 5,
-"Microsoft": 14,
-"Netflix": 1,
-"Nvidia": 3,
-"Oracle": 1,
-"Outreach": 1,
-"Palantir": 2,
-"Palona AI": 9,
-"Pigment": 1,
-"Qualcomm": 3,
-"Veeva": 5,
-"Wealthfront": 1
-},
-"runs": 292,
+"date": "2026-12-30",
+"errors": {},
+"runs": 1,
 "scanned": 40169,
-"sections": {
-"aggregator": 2,
-"big_tech": 14,
-"boston": 1,
-"startup": 2
-},
-"sent": true
+"sections": {}
 },
 "_week": {
 "alerts": {
@@ -43227,6 +43183,7 @@
 "/job/Illinois---Chicago/REWS-Tech-Workplace-Manager_JR368713",
 "/job/Illinois---Chicago/Sales-Development-Representative--Nonprofit--Early-Career-_JR371338-1",
 "/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
+"/job/India---Bangalore/Data-Engineering-SMTS_JR373946-1",
 "/job/India---Bangalore/Director--Technical-Consulting---FSC-Cloud-and--Financial-Services_JR371259",
 "/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173",
 "/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
