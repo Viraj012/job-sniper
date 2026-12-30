@@ -877,11 +877,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1,
-"Zoox": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21115,7 +21111,7 @@
 "Stuut": 1,
 "Westat": 1
 },
-"companies": 520,
+"companies": 523,
 "date": "2026-12-30",
 "errors": {
 "Apple": 2,
@@ -21131,8 +21127,8 @@
 "Veeva": 4,
 "Zoox": 1
 },
-"runs": 179,
-"scanned": 39829,
+"runs": 180,
+"scanned": 40128,
 "sections": {
 "aggregator": 3,
 "big_tech": 9,
@@ -31919,6 +31915,7 @@
 "4735688006",
 "4735691006",
 "4735716006",
+"4735742006",
 "4735802006",
 "4735857006",
 "4735873006",
@@ -43736,7 +43733,6 @@
 "8397804",
 "8397901",
 "8397935",
-"8400938",
 "8400940",
 "8400979",
 "8404531",
@@ -54288,6 +54284,7 @@
 "startup:Agave": [
 "17152c30-ad35-403d-a144-80bcfeee5cfa",
 "1741bdd8-8836-4d0d-8d52-a9699401fd75",
+"17b4ea67-2256-40e5-a026-7a7d9c98a884",
 "57c11918-f9e6-4ab5-9d15-252e7e16a5a2",
 "5ed2a50c-a3d1-4e8b-9532-4dbc39212c5d",
 "929b3239-7f09-42bc-9603-14b4c347b998",
@@ -56498,6 +56495,7 @@
 "18d456d1-587a-4cb2-8faa-5f43af7f700a",
 "24010e52-d18f-49a9-bd95-2e5af8a05cb0",
 "2a3f1de6-331b-4ace-b7c1-7319293fc099",
+"4aa83d06-fb58-46f4-9c1d-44263e95292a",
 "5185d636-251b-48b6-bda2-9014dc12cd99",
 "52561d10-a673-4a3e-b406-5aca23092626",
 "832c4e82-f2cc-4fd5-ab89-08164bbcdd2c",
