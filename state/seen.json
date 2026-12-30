@@ -870,9 +870,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Veeva": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21096,7 +21094,7 @@
 "Qualcomm": 1,
 "Robinhood": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-30",
 "errors": {
 "Commonwealth Fusion": 1,
@@ -21108,8 +21106,8 @@
 "Ro": 1,
 "Veeva": 1
 },
-"runs": 98,
-"scanned": 39309,
+"runs": 99,
+"scanned": 40178,
 "sections": {
 "aggregator": 1,
 "big_tech": 5
