@@ -21105,8 +21105,8 @@
 "Palona AI": 1,
 "Ro": 1
 },
-"runs": 77,
-"scanned": 40181,
+"runs": 78,
+"scanned": 40182,
 "sections": {
 "aggregator": 1,
 "big_tech": 5
@@ -39521,6 +39521,7 @@
 ],
 "big_tech:Nvidia": [
 "JR1997214",
+"JR1997977",
 "JR2003290",
 "JR2007944",
 "JR2010637",
