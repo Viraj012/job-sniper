@@ -873,7 +873,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Veeva": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21104,7 +21106,7 @@
 "Socure": 1,
 "Westat": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-30",
 "errors": {
 "Apple": 1,
@@ -21116,10 +21118,10 @@
 "Netflix": 1,
 "Palona AI": 3,
 "Ro": 1,
-"Veeva": 2
+"Veeva": 3
 },
-"runs": 136,
-"scanned": 40169,
+"runs": 137,
+"scanned": 39300,
 "sections": {
 "aggregator": 3,
 "big_tech": 7,
@@ -30048,6 +30050,7 @@
 "/job/Chicago-IL/Underwriting-Investment-Research-Analyst---FIG-Investment-Research-Group_R1008144-1",
 "/job/Cincinnati-OH/Area-Sales-Manager---Cincinnati--OH-_R1007361-1",
 "/job/Gainesville-VA/Part-Time-Branch-Ambassador---Virginia-Gateway_R1006205-1",
+"/job/Laurel-MD/Part-Time-Branch-Ambassador---Laurel-Shopping-Center_R1008202-1",
 "/job/London-Eng/Senior-Audit-Manager_R1007885",
 "/job/McLean-VA/AML-Investigations-Manager--List-Screening-Investigations--LSI-_R1007953-1",
 "/job/McLean-VA/AML-Sr-Investigator-I---Sanctions-Escalations_R1007955-1",
@@ -39680,6 +39683,7 @@
 "JR2031721",
 "JR2031739",
 "JR2031744",
+"JR2031746",
 "JR2031750",
 "JR2031757",
 "JR2031823",
@@ -42146,7 +42150,6 @@
 "7351220",
 "7360413",
 "7449585",
-"7482015",
 "7528249",
 "7540219",
 "7561743",
@@ -42336,7 +42339,6 @@
 "8384186",
 "8386080",
 "8386848",
-"8394163",
 "8394799",
 "8394812",
 "8395051",
@@ -48214,6 +48216,7 @@
 "8494016",
 "8498112",
 "8501956",
+"8506902",
 "8506912",
 "8507394",
 "8507419",
