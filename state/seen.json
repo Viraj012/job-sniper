@@ -20548,7 +20548,9 @@
 },
 "_reminders": {
 "date": "2026-12-30",
-"sent": []
+"sent": [
+9
+]
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21106,8 +21108,8 @@
 "Ro": 1,
 "Veeva": 2
 },
-"runs": 109,
-"scanned": 40180,
+"runs": 110,
+"scanned": 40181,
 "sections": {
 "aggregator": 1,
 "big_tech": 5
@@ -55700,6 +55702,7 @@
 "23bf438e-f5c7-4338-9f52-fb2aa47099fe",
 "241e4cb9-f99d-444c-a0f2-66cb39ac45bb",
 "2c4fd030-0a8f-4ed5-834d-e9de45e2b2b9",
+"3519ebc7-1a13-4ba7-96ba-3604080099c1",
 "3900ffeb-19f7-4636-9592-0f4249e2af3d",
 "41b8c1e8-8205-490d-bb69-7151806323de",
 "451534bf-98e7-4c84-828d-77338db729cb",
