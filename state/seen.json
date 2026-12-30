@@ -336,6 +336,7 @@
 "notionsoftwareengineeruserdatabaseinfrastructure",
 "notionsoftwareengineerwebinfrastructure",
 "nvidiaairesearchscientistnewcollegegrad2027",
+"nvidiaappliedresearchengineerchipdesign",
 "nvidiacloudservicessoftwareengineer",
 "nvidiahpcoperationsengineeredainfrastructure",
 "nvidiamlandaiphysicaldesignmethodologyengineer",
@@ -863,7 +864,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21101,7 +21104,7 @@
 "State of Hawaii": 1,
 "Ventura Foods": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21111,7 +21114,7 @@
 "IBM": 4,
 "JPMorgan Chase": 4,
 "Lyra Health": 5,
-"Microsoft": 12,
+"Microsoft": 13,
 "Netflix": 1,
 "Nvidia": 3,
 "Oracle": 1,
@@ -21123,8 +21126,8 @@
 "Veeva": 5,
 "Wealthfront": 1
 },
-"runs": 286,
-"scanned": 40168,
+"runs": 287,
+"scanned": 40137,
 "sections": {
 "aggregator": 2,
 "big_tech": 14,
@@ -39585,6 +39588,7 @@
 "JR2030917",
 "JR2030930",
 "JR2030987",
+"JR2030993",
 "JR2031045",
 "JR2031059",
 "JR2031083",
