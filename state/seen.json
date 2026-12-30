@@ -828,6 +828,7 @@
 "stripesoftwareengineersecuredevices",
 "stripesoftwareengineervulnerabilitymanagement",
 "stripetechnicalsolutionsengineer",
+"stuutforwarddeployedengineer",
 "tailscalesoftwareengineerbackend",
 "tailscalesoftwareengineerinfrastructuretooling",
 "tailscalesoftwareengineerprivilegedaccessmanagementandproxies",
@@ -17816,7 +17817,7 @@
 "d": [
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -17836,7 +17837,7 @@
 0,
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -21105,6 +21106,7 @@
 "Robinhood": 1,
 "Roblox": 1,
 "Socure": 1,
+"Stuut": 1,
 "Westat": 1
 },
 "companies": 523,
@@ -21121,12 +21123,12 @@
 "Ro": 1,
 "Veeva": 3
 },
-"runs": 169,
+"runs": 170,
 "scanned": 40147,
 "sections": {
 "aggregator": 3,
 "big_tech": 8,
-"startup": 1
+"startup": 2
 }
 },
 "_week": {
@@ -21162,6 +21164,7 @@
 "Salesforce": 1,
 "Socure": 1,
 "State of Hawaii": 1,
+"Stuut": 1,
 "Treatspace": 1,
 "Ventura Foods": 1,
 "Verkada": 1,
@@ -21212,6 +21215,12 @@
 "https://jobs.nvidia.com/careers/job/893399093049"
 ],
 [
+100,
+"Stuut",
+"Forward Deployed Engineer",
+"https://jobs.ashbyhq.com/stuut-ai/57d9df97-7aff-4f10-981b-348ec9337611"
+],
+[
 92,
 "Verkada",
 "Backend Engineer - Intercom ",
@@ -21222,12 +21231,6 @@
 "Ventura Foods",
 "Associate AI Engineer",
 "https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors"
-],
-[
-89,
-"Capital One",
-"Site Reliability Engineer - CORE Technologies (VPNs, Proxies and Secure Web Gate",
-"https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Site-Reliability-Engineer---CORE-Technologies--VPNs--Proxies-and-Secure-Web-Gateways--NTP--DDoS-_R1008143-2"
 ]
 ],
 "counted": [
@@ -21294,6 +21297,7 @@
 "salesforce:--Early-Career-_JR371696",
 "socure:b-4e9b-bad0-f70caae7c926",
 "stateofhawaii:0-4d73-8cf5-cef53b904efc",
+"stuut:f-4f10-981b-348ec9337611",
 "treatspace:8-46a8-8e12-2e6d8d599a4b",
 "venturafoods:2-46ae-a6a7-dd89840f4eba",
 "verkada:5328023007",
@@ -21303,9 +21307,9 @@
 "aggregator": 24,
 "big_tech": 36,
 "boston": 1,
-"startup": 4
+"startup": 5
 },
-"skill_jobs": 67,
+"skill_jobs": 68,
 "skills": {
 "AWS": 12,
 "Azure": 7,
@@ -21316,7 +21320,7 @@
 "Databricks": 1,
 "Distributed systems": 6,
 "Docker": 15,
-"ETL / data pipelines": 4,
+"ETL / data pipelines": 5,
 "Event-driven": 1,
 "GCP": 4,
 "Git": 4,
@@ -21326,7 +21330,7 @@
 "JavaScript": 15,
 "Kafka": 2,
 "Kubernetes": 7,
-"LLMs": 6,
+"LLMs": 7,
 "Linux": 7,
 "MLOps": 1,
 "Machine learning": 13,
@@ -21344,7 +21348,7 @@
 "Rust": 2,
 "SQL": 10,
 "Scala": 1,
-"Security": 18,
+"Security": 19,
 "Snowflake": 1,
 "Spark": 2,
 "Spring": 4,
@@ -30050,6 +30054,7 @@
 "/job/Cambridge-MA/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004243-1",
 "/job/Chicago-IL/Assistant-Relationship-Manager_R1008152-2",
 "/job/Chicago-IL/Data-Engineer-4_R1007551-1",
+"/job/Chicago-IL/Full-Stack-Engineer-5_R1004161-2",
 "/job/Chicago-IL/Full-stack-Engineer-5--Go--TypeScript-and-Angular-_R1001271-1",
 "/job/Chicago-IL/Inside-Sales-Manager_R1008154-1",
 "/job/Chicago-IL/Relationship-Manager_R1008153-1",
@@ -30184,6 +30189,7 @@
 "/job/Richmond-VA/Cloud-Engineer-4--Managing-Individual-Contributor----Core-Technologies---AWS--Python--Gen-AI-Tooling_R1007707-1",
 "/job/Richmond-VA/Full-Stack-Engineer-4--AWS--Java--Python--Go-_R1006765-2",
 "/job/Richmond-VA/Full-Stack-Engineer-4--Full-Stack-Engineer-4--Angular--React--AI-tools-_R1006964-1",
+"/job/Richmond-VA/Full-Stack-Engineer-4--Java--AWS-_R1002590-1",
 "/job/Richmond-VA/Full-Stack-Engineer-4_R1003306-1",
 "/job/Richmond-VA/Full-stack-Engineer-4--Python--Java-_R1001276-1",
 "/job/Richmond-VA/Full-stack-Engineer-4--Python-AWS-_R1003312",
@@ -68856,6 +68862,7 @@
 "37cc28af-0ce7-4ddb-a099-6fb88b0b593f",
 "48480e10-4f5d-4d05-991d-e313d598029b",
 "4ce03759-da39-4d4f-b4f3-3312a18047cb",
+"57d9df97-7aff-4f10-981b-348ec9337611",
 "5b56dfe7-7af7-447f-abec-56bfeec91989",
 "650a5771-7f7a-4a09-b691-102cb66aeb98",
 "67b84ac0-bd84-4851-aa9f-0659469812d4",
