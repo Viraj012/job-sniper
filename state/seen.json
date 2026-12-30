@@ -870,9 +870,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21096,7 +21094,7 @@
 "Qualcomm": 1,
 "Robinhood": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-30",
 "errors": {
 "Commonwealth Fusion": 1,
@@ -21107,8 +21105,8 @@
 "Palona AI": 1,
 "Ro": 1
 },
-"runs": 75,
-"scanned": 40154,
+"runs": 76,
+"scanned": 40181,
 "sections": {
 "aggregator": 1,
 "big_tech": 5
@@ -51630,7 +51628,6 @@
 "5295948007",
 "5295952007",
 "5295956007",
-"5295958007",
 "5296725007",
 "5296727007",
 "5296733007",
