@@ -874,9 +874,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Apple": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21107,7 +21105,7 @@
 "Socure": 1,
 "Westat": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-30",
 "errors": {
 "Apple": 2,
@@ -21121,8 +21119,8 @@
 "Ro": 1,
 "Veeva": 3
 },
-"runs": 146,
-"scanned": 40128,
+"runs": 147,
+"scanned": 40167,
 "sections": {
 "aggregator": 3,
 "big_tech": 7,
@@ -36065,7 +36063,6 @@
 "8084892003",
 "8194853003",
 "8203864003",
-"8206903003",
 "8206905003",
 "8206919003",
 "8206921003",
@@ -39776,7 +39773,8 @@
 "JR2032527",
 "JR2032529",
 "JR2032530",
-"JR2032531"
+"JR2032531",
+"JR2032572"
 ],
 "big_tech:Okta": [
 "6671260",
@@ -41545,6 +41543,7 @@
 "8868627002",
 "8869610002",
 "8869616002",
+"8870944002",
 "8873946002",
 "8877231002",
 "8877572002",
@@ -43411,6 +43410,7 @@
 "/job/Virginia---Mclean/Analyst--Central-Strategy---GPS_JR372169",
 "/job/Virginia---Mclean/Analyst--Sales-Strategy--AMER-_JR372166",
 "/job/Virginia---Mclean/Named-Account-Executive--Federal-Civilian_JR361795-1",
+"/job/Virginia---Mclean/Named-Account-Executive--SLG_JR371977",
 "/job/Virginia---Mclean/RVP--Sales---Service-Cloud_JR370035",
 "/job/Virginia---Mclean/Senior-Analyst--Central-Strategy---GPS_JR372170",
 "/job/Washington---Bellevue/Industry-Security-Executive--Healthcare---Life-Sciences--Office-of-the-CISO_JR372565-1",
@@ -52375,6 +52375,7 @@
 "13e2d546-12a6-4327-a87c-bfe0b946010b",
 "151b7111-fc9a-4da5-8636-facd4c84b8f0",
 "17bad01d-49ee-4c4c-b654-60a9767632ad",
+"17ff3ffd-17c0-4846-945c-605c3076cb47",
 "18650ee4-02f6-4954-b6f8-1abdcc8ac429",
 "1868c0a9-7401-462d-8b4d-b230d701480b",
 "19d7af03-573b-4b51-88d6-6aff91d7a60d",
