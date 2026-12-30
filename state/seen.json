@@ -877,9 +877,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Qualcomm": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21113,7 +21111,7 @@
 "Stuut": 1,
 "Westat": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-30",
 "errors": {
 "Apple": 2,
@@ -21128,8 +21126,8 @@
 "Ro": 1,
 "Veeva": 4
 },
-"runs": 177,
-"scanned": 40110,
+"runs": 178,
+"scanned": 40126,
 "sections": {
 "aggregator": 3,
 "big_tech": 9,
@@ -21543,6 +21541,7 @@
 "16ad3a34-6129-4b40-897e-41b2af48883c",
 "16c2d7a3-1fe5-4717-afa8-6f92a77428c4",
 "16d15172-a33e-465c-8d23-095d0910da42",
+"16e494cd-c3f9-4295-afc1-d865bbfac7e0",
 "1712cac2-b710-4c41-a381-3eb6e3155972",
 "173a8b63-ed46-4aa4-be9f-9519b5d3ebe2",
 "17ab38bf-40f6-40f0-be3f-313e9c8c4654",
@@ -36818,6 +36817,7 @@
 "210800381",
 "210800611",
 "210802087",
+"210802189",
 "210802556",
 "210803265",
 "210803426",
@@ -41994,7 +41994,6 @@
 "7958748",
 "7958750",
 "7979657",
-"7982916",
 "7997547",
 "8008723",
 "8011599",
@@ -42110,7 +42109,6 @@
 "8417835",
 "8417892",
 "8421058",
-"8421830",
 "8421861",
 "8421891",
 "8422091",
@@ -56498,7 +56496,8 @@
 "5185d636-251b-48b6-bda2-9014dc12cd99",
 "52561d10-a673-4a3e-b406-5aca23092626",
 "832c4e82-f2cc-4fd5-ab89-08164bbcdd2c",
-"b6c7ce3a-927a-47f5-a43a-100a44ab3b74"
+"b6c7ce3a-927a-47f5-a43a-100a44ab3b74",
+"f64fb540-9b07-45e2-b72b-7e0065ad1c90"
 ],
 "startup:Bonfire Analytics": [
 "184ebe95-be17-48e4-89ba-857b2240eb1d",
