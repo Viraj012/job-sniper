@@ -881,7 +881,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Veeva": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21117,7 +21119,7 @@
 "Stuut": 1,
 "Westat": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-30",
 "errors": {
 "Apple": 2,
@@ -21130,11 +21132,11 @@
 "Palona AI": 4,
 "Qualcomm": 2,
 "Ro": 1,
-"Veeva": 4,
+"Veeva": 5,
 "Zoox": 1
 },
-"runs": 220,
-"scanned": 40113,
+"runs": 221,
+"scanned": 39238,
 "sections": {
 "aggregator": 3,
 "big_tech": 12,
@@ -30057,7 +30059,8 @@
 "8511221",
 "8512529",
 "8512848",
-"8522301"
+"8522301",
+"8522589"
 ],
 "big_tech:Canva": [
 "6000000001379035",
@@ -34735,7 +34738,9 @@
 "8511217",
 "8512086",
 "8512746",
-"8521552"
+"8521552",
+"8522712",
+"8522714"
 ],
 "big_tech:GitLab": [
 "8478405002",
@@ -39321,7 +39326,6 @@
 "8248487",
 "8250935",
 "8257467",
-"8257917",
 "8262771",
 "8263160",
 "8263515",
@@ -54074,7 +54078,6 @@
 "64864564-14fc-47d7-868f-2c450c0795cd",
 "652d1ff1-6aa4-4f4e-b28f-ae929a5adc39",
 "652f06b9-47cf-476d-83f5-cb39e9984cb5",
-"6aeed425-b30b-48ed-ae2b-e2df08691343",
 "6d604f42-a0d1-4112-9e81-71899032e102",
 "7202d0de-3cbd-4896-ae2e-544f0a2975ca",
 "730967ec-2823-4674-aa7a-4d91fd482590",
@@ -58789,7 +58792,6 @@
 "ed5d50eb-e41a-48e4-bea0-3686176f0461",
 "ee02db36-19e1-4a0c-9b74-4cc8cda524df",
 "ef0a1e14-40ee-43d2-aab9-59fc9f6a4b8c",
-"f090d901-2305-4e72-b09d-32b7e2e0ca49",
 "f2bf078d-d104-4a7b-96fd-5187a550f4a0",
 "f805267e-2f77-4cdf-8d8a-a3ed5b07e726"
 ],
