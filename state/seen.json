@@ -295,6 +295,7 @@
 "liquidaimemberoftechnicalstaffresearchengineeromni",
 "loftorbitalbackendengineerexecutioninsights",
 "loftorbitalcustomerdeliveryengineer",
+"lyftdatascientist",
 "lyftdatascientistcausalinferencelyftgo",
 "lyftsoftwareengineer",
 "microsoftsoftwareengineer",
@@ -11327,7 +11328,7 @@
 "Lyft": {
 "d": [
 0,
-1,
+2,
 2,
 0,
 0,
@@ -11354,7 +11355,7 @@
 0,
 0,
 0,
-1,
+2,
 0,
 0,
 0,
@@ -21090,7 +21091,7 @@
 "Cohere Health": 1,
 "CoreWeave": 1,
 "IBM": 1,
-"Lyft": 1,
+"Lyft": 2,
 "Nvidia": 1,
 "Obsidian Security": 1,
 "PayPal": 1,
@@ -21119,11 +21120,11 @@
 "Veeva": 5,
 "Wealthfront": 1
 },
-"runs": 237,
-"scanned": 40171,
+"runs": 238,
+"scanned": 40172,
 "sections": {
 "aggregator": 2,
-"big_tech": 11,
+"big_tech": 12,
 "boston": 1,
 "startup": 2
 }
@@ -21144,7 +21145,7 @@
 "Infinite Computer Solutions": 1,
 "Infosys": 3,
 "JPMorgan Chase": 1,
-"Lyft": 1,
+"Lyft": 2,
 "MTSI": 1,
 "Matrix Global": 1,
 "Microsoft": 3,
@@ -21256,6 +21257,7 @@
 "infosys:e-4eba-b89f-45368fe80ce7",
 "jpmorganchase:210815898",
 "lyft:9003091002",
+"lyft:9003096002",
 "matrixglobal:4-4e84-8078-03f50a0a0242",
 "microsoft:200067396",
 "microsoft:200071054",
@@ -21279,11 +21281,11 @@
 ],
 "sections": {
 "aggregator": 21,
-"big_tech": 25,
+"big_tech": 26,
 "boston": 1,
 "startup": 3
 },
-"skill_jobs": 52,
+"skill_jobs": 53,
 "skills": {
 "AWS": 10,
 "Azure": 7,
@@ -21306,14 +21308,14 @@
 "LLMs": 4,
 "Linux": 7,
 "MLOps": 1,
-"Machine learning": 9,
+"Machine learning": 10,
 "MongoDB": 1,
 "MySQL": 1,
 "NoSQL": 5,
 "Observability": 13,
 "PostgreSQL": 2,
 "PyTorch": 5,
-"Python": 22,
+"Python": 23,
 "REST APIs": 3,
 "React": 3,
 "Redis": 2,
@@ -38090,7 +38092,8 @@
 "8996621002",
 "8996624002",
 "9001162002",
-"9003091002"
+"9003091002",
+"9003096002"
 ],
 "big_tech:Lyra Health": [
 "00801d32-7c7e-4ae3-a62b-9f560c33db6c",
@@ -39639,6 +39642,7 @@
 "JR2032221",
 "JR2032222",
 "JR2032225",
+"JR2032227",
 "JR2032228",
 "JR2032229",
 "JR2032238",
@@ -59462,7 +59466,6 @@
 "0cfa3284-d8cc-4a22-8e9f-f2b3d8d35e42",
 "0db73dd8-3ade-4da8-9a87-16ded8efe589",
 "124bffb0-b1ae-440f-957f-48324b82a19f",
-"14a2388e-3d7d-4f62-b5a4-44d5172a1520",
 "1c4bd96f-108a-4217-a30d-f110ce54bb46",
 "1cd31af8-b826-49eb-8f32-d8a0eda15e8b",
 "1e8064d8-27ed-41b9-9d7a-1f9129e24ce0",
