@@ -338,6 +338,7 @@
 "nvidiaairesearchscientistnewcollegegrad2027",
 "nvidiaappliedresearchengineerchipdesign",
 "nvidiacloudservicessoftwareengineer",
+"nvidiacybersecurityaiproductengineersoftwareenterpriseproducts",
 "nvidiahpcoperationsengineeredainfrastructure",
 "nvidiaimplementationmethodologyengineer",
 "nvidiaimplementationmethodologyengineergpu",
@@ -21118,8 +21119,8 @@
 "Ro": 1,
 "Veeva": 3
 },
-"runs": 138,
-"scanned": 40168,
+"runs": 139,
+"scanned": 40171,
 "sections": {
 "aggregator": 3,
 "big_tech": 7,
@@ -29993,7 +29994,8 @@
 "8510986",
 "8511221",
 "8512529",
-"8512848"
+"8512848",
+"8522301"
 ],
 "big_tech:Canva": [
 "6000000001379035",
@@ -39590,6 +39592,7 @@
 "JR2021967",
 "JR2022104",
 "JR2022434",
+"JR2022687",
 "JR2023042",
 "JR2023045",
 "JR2023094",
@@ -39758,6 +39761,7 @@
 "JR2032376",
 "JR2032382",
 "JR2032388",
+"JR2032392",
 "JR2032405",
 "JR2032413",
 "JR2032420",
