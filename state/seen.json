@@ -870,9 +870,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21095,7 +21093,7 @@
 "Nvidia": 4,
 "Robinhood": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-30",
 "errors": {
 "Commonwealth Fusion": 1,
@@ -21104,8 +21102,8 @@
 "Microsoft": 5,
 "Ro": 1
 },
-"runs": 68,
-"scanned": 40154,
+"runs": 69,
+"scanned": 40184,
 "sections": {
 "big_tech": 5
 }
@@ -21633,6 +21631,7 @@
 "27eb28eb-b1d7-4950-b120-4bcd348d7f04",
 "27eff2d2-a7ab-477e-b561-728947abe09b",
 "281fb399-0f01-46dc-9b50-d761b69e53ab",
+"2826d282-8f4d-4136-ac55-8b63c5942327",
 "2841155f-a6b5-417e-850c-c1fc194c2d3c",
 "28567561-232e-4d86-bb31-e684aa7ae533",
 "285b4498-ba93-4a58-af21-59a146c6c5b7",
