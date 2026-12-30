@@ -33,6 +33,7 @@
 "amazonsoftwaredevelopmentengineerfleettelematicsandtraceability",
 "amazonsoftwaredevelopmentengineerglacier",
 "amazonsoftwaredevelopmentengineerii",
+"amazonsoftwaredevelopmentengineeriiafx",
 "amazonsoftwaredevelopmentengineeriiamazoncompensationtechnology",
 "amazonsoftwaredevelopmentengineeriiamazonfoundationalsecurityservicesmidway",
 "amazonsoftwaredevelopmentengineeriiamazonsecurity",
@@ -21103,7 +21104,7 @@
 },
 "_stats": {
 "alerts": {
-"Amazon": 1,
+"Amazon": 2,
 "CoreWeave": 1,
 "Liquid AI": 2,
 "Loop": 1,
@@ -21132,18 +21133,18 @@
 "Veeva": 4,
 "Zoox": 1
 },
-"runs": 214,
-"scanned": 40120,
+"runs": 215,
+"scanned": 40113,
 "sections": {
 "aggregator": 3,
-"big_tech": 9,
+"big_tech": 10,
 "boston": 2,
 "startup": 2
 }
 },
 "_week": {
 "alerts": {
-"Amazon": 5,
+"Amazon": 6,
 "Bitdeer": 1,
 "Capital One": 1,
 "Cohere Health": 1,
@@ -21238,10 +21239,10 @@
 "https://www.amazon.jobs/en/jobs/10639512/software-development-engineer-agent-platforms-services"
 ],
 [
-92,
-"Verkada",
-"Backend Engineer - Intercom ",
-"https://job-boards.greenhouse.io/verkada/jobs/5328023007"
+100,
+"Amazon",
+"Software Development Engineer II, AFX",
+"https://www.amazon.jobs/en/jobs/10639341/software-development-engineer-ii-afx"
 ]
 ],
 "counted": [
@@ -21249,6 +21250,7 @@
 "amazon:10638298",
 "amazon:10638885",
 "amazon:10638944",
+"amazon:10639341",
 "amazon:10639512",
 "amplitude:e-421d-a852-ba9607e1bacb",
 "bitdeer:2-4e21-a940-91bcdf3e72e4",
@@ -21319,32 +21321,32 @@
 ],
 "sections": {
 "aggregator": 24,
-"big_tech": 37,
+"big_tech": 38,
 "boston": 3,
 "startup": 5
 },
-"skill_jobs": 71,
+"skill_jobs": 72,
 "skills": {
-"AWS": 12,
+"AWS": 13,
 "Azure": 7,
-"C#": 6,
-"C++": 21,
+"C#": 7,
+"C++": 22,
 "CI/CD": 7,
-"Concurrency": 8,
+"Concurrency": 9,
 "Databricks": 1,
-"Distributed systems": 8,
+"Distributed systems": 9,
 "Docker": 16,
-"ETL / data pipelines": 5,
+"ETL / data pipelines": 6,
 "Event-driven": 1,
 "GCP": 4,
 "Git": 4,
 "Go": 6,
 "GraphQL": 1,
-"Java": 14,
+"Java": 15,
 "JavaScript": 16,
 "Kafka": 2,
 "Kubernetes": 8,
-"LLMs": 8,
+"LLMs": 9,
 "Linux": 8,
 "MLOps": 1,
 "Machine learning": 14,
@@ -21367,7 +21369,7 @@
 "Spark": 2,
 "Spring": 4,
 "Swift": 2,
-"System design": 17,
+"System design": 18,
 "TensorFlow": 1,
 "Terraform": 5,
 "Testing": 4,
@@ -26102,6 +26104,7 @@
 "10638944",
 "10639025",
 "10639211",
+"10639341",
 "10639508",
 "10639512"
 ],
@@ -36385,7 +36388,6 @@
 "4983672101",
 "4983674101",
 "4983696101",
-"4986176101",
 "4986187101",
 "4986762101",
 "4986772101",
