@@ -863,7 +863,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Oracle": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21101,7 +21103,7 @@
 "State of Hawaii": 1,
 "Ventura Foods": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21113,6 +21115,7 @@
 "Microsoft": 10,
 "Netflix": 1,
 "Nvidia": 3,
+"Oracle": 1,
 "Outreach": 1,
 "Palantir": 2,
 "Palona AI": 9,
@@ -21121,14 +21124,15 @@
 "Veeva": 5,
 "Wealthfront": 1
 },
-"runs": 255,
-"scanned": 40173,
+"runs": 256,
+"scanned": 40074,
 "sections": {
 "aggregator": 2,
 "big_tech": 14,
 "boston": 1,
 "startup": 2
-}
+},
+"sent": true
 },
 "_week": {
 "alerts": {
@@ -34962,7 +34966,6 @@
 "4691977006",
 "4695581006",
 "4699279006",
-"4699486006",
 "4708432006",
 "4711619006",
 "4712924006",
