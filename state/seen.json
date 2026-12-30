@@ -871,7 +871,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Microsoft": 1
+"Apple": 1
 },
 "_hn_boards": [
 [
@@ -21101,6 +21101,7 @@
 "companies": 522,
 "date": "2026-12-30",
 "errors": {
+"Apple": 1,
 "Commonwealth Fusion": 1,
 "Gopuff": 3,
 "Hugging Face": 3,
@@ -21110,8 +21111,8 @@
 "Ro": 1,
 "Veeva": 2
 },
-"runs": 118,
-"scanned": 40147,
+"runs": 119,
+"scanned": 40139,
 "sections": {
 "aggregator": 1,
 "big_tech": 5
@@ -26025,7 +26026,8 @@
 "10638883",
 "10638885",
 "10638944",
-"10639025"
+"10639025",
+"10639211"
 ],
 "big_tech:Amplitude": [
 "0104b973-7037-48c8-a263-2131e186a561",
