@@ -17,6 +17,7 @@
 "amazonsoftwaredevelopmentengineeradsaicoreinfra",
 "amazonsoftwaredevelopmentengineerafxrai",
 "amazonsoftwaredevelopmentengineeragenticaivelocitylabs",
+"amazonsoftwaredevelopmentengineeragentplatformsservices",
 "amazonsoftwaredevelopmentengineeralexapersonalagents",
 "amazonsoftwaredevelopmentengineeramazonapiinfrastructure",
 "amazonsoftwaredevelopmentengineeramazoncloudmanagementfoundations",
@@ -21098,6 +21099,7 @@
 },
 "_stats": {
 "alerts": {
+"Amazon": 1,
 "CoreWeave": 1,
 "Loop": 1,
 "Nvidia": 4,
@@ -21123,17 +21125,17 @@
 "Ro": 1,
 "Veeva": 3
 },
-"runs": 171,
-"scanned": 40146,
+"runs": 172,
+"scanned": 40137,
 "sections": {
 "aggregator": 3,
-"big_tech": 8,
+"big_tech": 9,
 "startup": 2
 }
 },
 "_week": {
 "alerts": {
-"Amazon": 4,
+"Amazon": 5,
 "Bitdeer": 1,
 "Capital One": 1,
 "Cohere Health": 1,
@@ -21221,16 +21223,16 @@
 "https://jobs.ashbyhq.com/stuut-ai/57d9df97-7aff-4f10-981b-348ec9337611"
 ],
 [
+100,
+"Amazon",
+"Software Development Engineer, Agent Platforms & Services",
+"https://www.amazon.jobs/en/jobs/10639512/software-development-engineer-agent-platforms-services"
+],
+[
 92,
 "Verkada",
 "Backend Engineer - Intercom ",
 "https://job-boards.greenhouse.io/verkada/jobs/5328023007"
-],
-[
-91,
-"Ventura Foods",
-"Associate AI Engineer",
-"https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors"
 ]
 ],
 "counted": [
@@ -21238,6 +21240,7 @@
 "amazon:10638298",
 "amazon:10638885",
 "amazon:10638944",
+"amazon:10639512",
 "amplitude:e-421d-a852-ba9607e1bacb",
 "bitdeer:2-4e21-a940-91bcdf3e72e4",
 "capitalone:s--NTP--DDoS-_R1008143-2",
@@ -21305,18 +21308,18 @@
 ],
 "sections": {
 "aggregator": 24,
-"big_tech": 36,
+"big_tech": 37,
 "boston": 1,
 "startup": 5
 },
-"skill_jobs": 68,
+"skill_jobs": 69,
 "skills": {
 "AWS": 12,
 "Azure": 7,
-"C#": 5,
-"C++": 19,
+"C#": 6,
+"C++": 20,
 "CI/CD": 6,
-"Concurrency": 7,
+"Concurrency": 8,
 "Databricks": 1,
 "Distributed systems": 6,
 "Docker": 15,
@@ -21326,7 +21329,7 @@
 "Git": 4,
 "Go": 5,
 "GraphQL": 1,
-"Java": 13,
+"Java": 14,
 "JavaScript": 15,
 "Kafka": 2,
 "Kubernetes": 7,
@@ -25966,6 +25969,7 @@
 "10633736",
 "10633741",
 "10633772",
+"10633786",
 "10633811",
 "10633820",
 "10633825",
@@ -26058,7 +26062,8 @@
 "10638944",
 "10639025",
 "10639211",
-"10639508"
+"10639508",
+"10639512"
 ],
 "big_tech:Amplitude": [
 "0104b973-7037-48c8-a263-2131e186a561",
@@ -31738,7 +31743,6 @@
 "4715844006",
 "4716413006",
 "4716488006",
-"4716538006",
 "4717065006",
 "4717262006",
 "4717280006",
