@@ -569,6 +569,7 @@
 "openaisystemssoftwareengineersecurityfirstpartyhardware",
 "oracleoraclenetsuitecashtreasuryapplicationsoftwareengineer2",
 "oracleplatformsoftwareengineer2",
+"oraclesoftwaredeveloper",
 "oraclesoftwaredeveloper2",
 "palantirbackendsoftwareengineerapplicationdevelopment",
 "palantirbackendsoftwareengineerdataconnectors",
@@ -872,7 +873,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Netflix": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21096,13 +21099,14 @@
 "alerts": {
 "Loop": 1,
 "Nvidia": 4,
+"Oracle": 1,
 "Qualcomm": 1,
 "Robinhood": 1,
 "Roblox": 1,
 "Socure": 1,
 "Westat": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-30",
 "errors": {
 "Apple": 1,
@@ -21111,15 +21115,16 @@
 "Hugging Face": 3,
 "Lyra Health": 5,
 "Microsoft": 10,
+"Netflix": 1,
 "Palona AI": 3,
 "Ro": 1,
 "Veeva": 2
 },
-"runs": 134,
-"scanned": 40170,
+"runs": 135,
+"scanned": 40141,
 "sections": {
 "aggregator": 3,
-"big_tech": 6,
+"big_tech": 7,
 "startup": 1
 }
 },
@@ -21147,6 +21152,7 @@
 "NIKSUN": 1,
 "Nvidia": 7,
 "Obsidian Security": 1,
+"Oracle": 1,
 "PayPal": 2,
 "Perplexity": 2,
 "Qualcomm": 1,
@@ -21274,6 +21280,7 @@
 "nvidia:JR2032388",
 "nvidia:JR2032405",
 "obsidiansecuri:5521532008",
+"oracle:355446",
 "paypal:R0139265",
 "paypal:R0139943",
 "perplexity:8-44b6-a8d6-2b9dbfeff725",
@@ -21292,11 +21299,11 @@
 ],
 "sections": {
 "aggregator": 24,
-"big_tech": 34,
+"big_tech": 35,
 "boston": 1,
 "startup": 4
 },
-"skill_jobs": 65,
+"skill_jobs": 66,
 "skills": {
 "AWS": 12,
 "Azure": 7,
@@ -38122,6 +38129,7 @@
 "8996621002",
 "8996624002",
 "9001162002",
+"9001805002",
 "9003091002",
 "9003096002",
 "9003102002",
@@ -39663,6 +39671,7 @@
 "JR2031425",
 "JR2031509",
 "JR2031553",
+"JR2031561",
 "JR2031572",
 "JR2031573",
 "JR2031589",
@@ -39673,6 +39682,7 @@
 "JR2031687",
 "JR2031721",
 "JR2031739",
+"JR2031744",
 "JR2031750",
 "JR2031757",
 "JR2031823",
@@ -40332,7 +40342,8 @@
 "355411",
 "355413",
 "355417",
-"355441"
+"355441",
+"355446"
 ],
 "big_tech:Oscar Health": [
 "3083308",
