@@ -871,7 +871,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Microsoft": 1
+"Microsoft": 2
 },
 "_hn_boards": [
 [
@@ -21105,13 +21105,13 @@
 "Gopuff": 3,
 "Hugging Face": 3,
 "Lyra Health": 3,
-"Microsoft": 7,
+"Microsoft": 8,
 "Palona AI": 3,
 "Ro": 1,
 "Veeva": 2
 },
-"runs": 113,
-"scanned": 40150,
+"runs": 114,
+"scanned": 40147,
 "sections": {
 "aggregator": 1,
 "big_tech": 5
@@ -40009,7 +40009,6 @@
 "8472498",
 "8474229",
 "8484338",
-"8484344",
 "8484346",
 "8484371",
 "8485354",
@@ -40039,7 +40038,6 @@
 "8501357",
 "8501519",
 "8505853",
-"8505863",
 "8505865",
 "8505874",
 "8506507",
@@ -53583,7 +53581,6 @@
 "8402957",
 "8403418",
 "8405555",
-"8406160",
 "8406536",
 "8406780",
 "8406848",
