@@ -877,7 +877,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Qualcomm": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21111,7 +21113,7 @@
 "Stuut": 1,
 "Westat": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-30",
 "errors": {
 "Apple": 2,
@@ -21122,13 +21124,13 @@
 "Microsoft": 11,
 "Netflix": 1,
 "Palona AI": 4,
-"Qualcomm": 1,
+"Qualcomm": 2,
 "Ro": 1,
 "Veeva": 4,
 "Zoox": 1
 },
-"runs": 181,
-"scanned": 40128,
+"runs": 182,
+"scanned": 40108,
 "sections": {
 "aggregator": 3,
 "big_tech": 9,
