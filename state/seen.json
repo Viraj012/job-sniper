@@ -877,9 +877,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Qualcomm": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -20558,7 +20556,8 @@
 "_reminders": {
 "date": "2026-12-30",
 "sent": [
-9
+9,
+15
 ]
 },
 "_source_cfg": {
@@ -21113,7 +21112,7 @@
 "Stuut": 1,
 "Westat": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-30",
 "errors": {
 "Apple": 2,
@@ -21129,8 +21128,8 @@
 "Veeva": 4,
 "Zoox": 1
 },
-"runs": 182,
-"scanned": 40108,
+"runs": 183,
+"scanned": 40131,
 "sections": {
 "aggregator": 3,
 "big_tech": 9,
@@ -35072,6 +35071,7 @@
 "4732440006",
 "4733618006",
 "4734736006",
+"4735667006",
 "4737629006",
 "4738126006"
 ],
@@ -67878,6 +67878,7 @@
 "4744402005",
 "4747295005",
 "4747506005",
+"4748288005",
 "4748328005",
 "4748953005",
 "4748981005",
@@ -68616,6 +68617,7 @@
 "fe7d948c-b95c-451e-b4b8-7ebd201a3f04"
 ],
 "startup:Socure": [
+"03fa1a43-2341-400b-b43e-f3013e4c3188",
 "05533c4e-1c59-4ae8-b12c-6acad3757a77",
 "095be3e2-8fbc-49c6-84cb-1d765d0a8576",
 "0c0ba1fd-880b-4ace-b023-5d96a9edc86c",
