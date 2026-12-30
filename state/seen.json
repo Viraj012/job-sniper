@@ -864,7 +864,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21084,13 +21086,14 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 523,
+"companies": 522,
 "date": "2026-12-30",
 "errors": {
+"Microsoft": 1,
 "Ro": 1
 },
-"runs": 7,
-"scanned": 40171,
+"runs": 8,
+"scanned": 40141,
 "sections": {}
 },
 "_week": {
