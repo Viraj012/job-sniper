@@ -877,7 +877,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Veeva": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21111,7 +21113,7 @@
 "Stuut": 1,
 "Westat": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-30",
 "errors": {
 "Apple": 2,
@@ -21123,10 +21125,10 @@
 "Netflix": 1,
 "Palona AI": 3,
 "Ro": 1,
-"Veeva": 3
+"Veeva": 4
 },
-"runs": 173,
-"scanned": 40134,
+"runs": 174,
+"scanned": 39266,
 "sections": {
 "aggregator": 3,
 "big_tech": 9,
@@ -50716,6 +50718,7 @@
 "7561934",
 "7596467",
 "7680942",
+"7682770",
 "7686010",
 "7703602",
 "7733791",
@@ -53546,7 +53549,6 @@
 "8042228",
 "8042243",
 "8047274",
-"8048663",
 "8049264",
 "8051420",
 "8067483",
@@ -68900,6 +68902,7 @@
 "13ab742b-aac0-483b-a895-c0468a05e3e0",
 "16c7d5bf-e43c-4319-bdfc-6a7dbdf58e43",
 "1735f9af-fbce-4f6c-9fbe-ac42eca09009",
+"1d02a433-35f5-45f3-9efa-a9a48dce28a7",
 "2b0cd5e3-0e97-4c85-a959-56a421300ea4",
 "32eaac2d-5530-44bf-b0f1-a0e1e82ecf15",
 "358749e0-f9cd-418f-a302-a1debcdeaa40",
