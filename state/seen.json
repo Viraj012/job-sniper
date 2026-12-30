@@ -870,9 +870,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Apple": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21098,7 +21096,7 @@
 "Qualcomm": 1,
 "Robinhood": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-30",
 "errors": {
 "Apple": 1,
@@ -21111,8 +21109,8 @@
 "Ro": 1,
 "Veeva": 2
 },
-"runs": 119,
-"scanned": 40139,
+"runs": 120,
+"scanned": 40177,
 "sections": {
 "aggregator": 1,
 "big_tech": 5
@@ -29402,7 +29400,6 @@
 "5232007008",
 "5232008008",
 "5267739008",
-"5293278008",
 "5366911008",
 "5369947008",
 "5372210008",
@@ -29548,7 +29545,8 @@
 "5515919008",
 "5516018008",
 "5519291008",
-"5521714008"
+"5521714008",
+"5521727008"
 ],
 "big_tech:Bloomberg": [
 "12444",
@@ -36801,6 +36799,7 @@
 "210816083",
 "210816131",
 "210816157",
+"210816458",
 "210816512",
 "210816514",
 "210816517",
