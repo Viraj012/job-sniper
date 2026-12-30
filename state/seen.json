@@ -859,11 +859,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Gopuff": 1,
-"Lyra Health": 1,
-"Veeva": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21096,9 +21092,10 @@
 "Perplexity": 1,
 "Robinhood": 1,
 "Salesforce": 1,
-"State of Hawaii": 1
+"State of Hawaii": 1,
+"Ventura Foods": 1
 },
-"companies": 520,
+"companies": 523,
 "date": "2026-12-29",
 "errors": {
 "Anchorage Digital": 1,
@@ -21117,10 +21114,10 @@
 "Veeva": 5,
 "Wealthfront": 1
 },
-"runs": 232,
-"scanned": 38118,
+"runs": 233,
+"scanned": 40166,
 "sections": {
-"aggregator": 1,
+"aggregator": 2,
 "big_tech": 9,
 "boston": 1,
 "startup": 2
@@ -21153,6 +21150,7 @@
 "Salesforce": 1,
 "State of Hawaii": 1,
 "Treatspace": 1,
+"Ventura Foods": 1,
 "Verkada": 1,
 "eBay": 2
 },
@@ -21194,6 +21192,12 @@
 "https://job-boards.greenhouse.io/verkada/jobs/5328023007"
 ],
 [
+91,
+"Ventura Foods",
+"Associate AI Engineer",
+"https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors"
+],
+[
 89,
 "Capital One",
 "Site Reliability Engineer - CORE Technologies (VPNs, Proxies and Secure Web Gate",
@@ -21210,12 +21214,6 @@
 "Microsoft",
 "Software Engineer II",
 "https://apply.careers.microsoft.com/careers/job/1970393557138088"
-],
-[
-86,
-"Treatspace",
-"Associate Full-Stack Product Engineer",
-"https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward"
 ]
 ],
 "counted": [
@@ -21266,48 +21264,50 @@
 "salesforce:--Early-Career-_JR371696",
 "stateofhawaii:0-4d73-8cf5-cef53b904efc",
 "treatspace:8-46a8-8e12-2e6d8d599a4b",
+"venturafoods:2-46ae-a6a7-dd89840f4eba",
 "verkada:5328023007"
 ],
 "sections": {
-"aggregator": 20,
+"aggregator": 21,
 "big_tech": 23,
 "boston": 1,
 "startup": 3
 },
-"skill_jobs": 48,
+"skill_jobs": 49,
 "skills": {
 "AWS": 8,
 "Azure": 5,
 "C#": 5,
 "C++": 13,
-"CI/CD": 4,
+"CI/CD": 5,
 "Concurrency": 5,
 "Distributed systems": 3,
-"Docker": 11,
+"Docker": 12,
 "ETL / data pipelines": 3,
 "Event-driven": 1,
 "GCP": 1,
-"Git": 2,
+"Git": 3,
 "Go": 2,
 "GraphQL": 1,
 "Java": 11,
 "JavaScript": 10,
 "Kafka": 2,
 "Kubernetes": 4,
-"LLMs": 3,
+"LLMs": 4,
 "Linux": 6,
-"Machine learning": 6,
+"MLOps": 1,
+"Machine learning": 7,
 "NoSQL": 4,
-"Observability": 10,
+"Observability": 11,
 "PostgreSQL": 2,
 "PyTorch": 4,
-"Python": 19,
+"Python": 20,
 "REST APIs": 3,
 "React": 3,
 "Redis": 2,
 "Rust": 2,
-"SQL": 6,
-"Security": 14,
+"SQL": 7,
+"Security": 15,
 "Snowflake": 1,
 "Spark": 1,
 "Spring": 1,
@@ -21315,7 +21315,7 @@
 "System design": 10,
 "TensorFlow": 1,
 "Terraform": 4,
-"Testing": 3,
+"Testing": 4,
 "TypeScript": 4,
 "eBPF": 1
 },
@@ -22099,6 +22099,7 @@
 "5f4c313d-46fd-4741-b65c-70dbde4a0693",
 "5f55e672-fae6-4078-8e7b-c9afa79816b9",
 "5fc2f214-fe6b-4c1d-b9aa-0a1dcbec56d2",
+"5fef64d6-275c-416b-a532-48a0785c64f7",
 "601e5971-eb43-4ccb-a45f-09d6f1dddc35",
 "6052a761-2d5c-44a7-a666-f6975df25f03",
 "60617999-8547-4652-b6a8-04a4c95e2e9c",
@@ -22735,6 +22736,7 @@
 "af1c8d02-38a6-434d-9011-8739541c301c",
 "af4f4ac0-3acd-41cd-a174-720133d8be68",
 "af52521c-5483-4db1-958c-7dd4c6f19cd8",
+"af76c7bd-9c7f-4bb7-8258-217044808327",
 "afa65129-f403-434b-b3e4-e33ef27251aa",
 "afb43832-7cee-4c83-8071-d0ca2cef9447",
 "afc94aa9-cdbe-460e-935b-a5a0259d7438",
@@ -23124,6 +23126,7 @@
 "ddd8388b-32a1-40b4-8c3f-7eb9b9757a8d",
 "de1b7df6-c4f8-41ea-bdff-5598ed16df6d",
 "de1eceed-6782-43c0-9b0f-1d732c38d6d4",
+"de42d279-b3e2-46ae-a6a7-dd89840f4eba",
 "de4d23d6-ecc1-4aa2-9d2f-0d2113c4e5a5",
 "de626152-02c2-43fd-a9e7-a53d52c421a5",
 "de9a072a-921d-4142-a213-649f4035627b",
@@ -55190,7 +55193,6 @@
 "5470906008",
 "5471361008",
 "5471721008",
-"5471962008",
 "5472099008",
 "5472201008",
 "5472677008",
