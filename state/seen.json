@@ -21119,8 +21119,8 @@
 "Ro": 1,
 "Veeva": 3
 },
-"runs": 143,
-"scanned": 40168,
+"runs": 144,
+"scanned": 40167,
 "sections": {
 "aggregator": 3,
 "big_tech": 7,
@@ -41734,6 +41734,7 @@
 "8998107002",
 "8999083002",
 "8999086002",
+"9000850002",
 "9001252002"
 ],
 "big_tech:Riot Games": [
@@ -43271,6 +43272,7 @@
 "/job/California---San-Francisco/Senior-Motion-Designer_JR370384",
 "/job/California---San-Francisco/Senior-Product-Manager--Salesforce-Platform_JR360799",
 "/job/California---San-Francisco/Senior-Software-Engineer---Management-Plane-Engineering_JR369964",
+"/job/California---San-Francisco/Senior-Software-Engineer--Data-Infrastructure_JR365639-1",
 "/job/California---San-Francisco/Small--Medium-and-Growth-Business---Account-Executive---San-Francisco_JR283068",
 "/job/California---San-Francisco/Small--Medium-and-Growth-Business---Account-Executive---San-Francisco_JR364157",
 "/job/California---San-Francisco/Software-Engineer-SMTS_JR373274",
@@ -43296,6 +43298,7 @@
 "/job/France---Paris/Specialist-Solution-Engineer---Agentforce-Operations_JR370447",
 "/job/Georgia---Atlanta/Partner-Marketing-Sr-Lead---A-C-Co-Marketing_JR371861",
 "/job/Georgia---Atlanta/Product-Marketing-Senior-Manager_JR370459",
+"/job/Georgia---Atlanta/Senior-Software-Engineer--Data-Ingestion_JR368008-1",
 "/job/Georgia---Remote/Named-Account-Executive--Higher-Education_JR361787",
 "/job/Germany---Berlin/Senior-Recruiter_JR373437",
 "/job/Germany---Frankfurt/Account-Executive---Mid-Market---Germany_JR373789",
@@ -44353,7 +44356,6 @@
 "a5363c05-6def-43d1-9491-d7acea0061cf",
 "a5e82d44-7509-4e1b-a651-ea0934b82a82",
 "a6dffda1-3cb0-44da-99c0-f0f8e44b46ed",
-"a7283f1f-152d-4702-ab7e-3377866818d8",
 "a77eec40-989a-4f44-ab00-f67bea608821",
 "a7e02b19-d103-4ebe-9346-4f7be0b89949",
 "a86e6240-0a4c-45e0-bf0a-435bec348bca",
@@ -56315,7 +56317,6 @@
 "7dbd80b9-8973-4908-a3b5-21fe7ea350b3",
 "837f99a6-0eaa-40b7-91e5-1c55ef197e58",
 "83e6ab6f-70ff-4bde-bb02-8c320e54f9a7",
-"85673a43-e020-4056-8876-df9798989525",
 "85bad69a-ac4e-4090-910f-04d321001f73",
 "8927dd7e-a48d-49a2-92eb-09ec059432f4",
 "899993a6-5bf4-409c-9fbb-ca4985a1e5d6",
