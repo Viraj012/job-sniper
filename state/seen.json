@@ -890,7 +890,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21118,7 +21120,7 @@
 "Nvidia": 2,
 "Red Hawk Technologies": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-31",
 "errors": {
 "Arcadia": 1,
@@ -21127,7 +21129,7 @@
 "Gopuff": 5,
 "Hugging Face": 10,
 "Lyra Health": 1,
-"Microsoft": 13,
+"Microsoft": 14,
 "Netflix": 1,
 "Palona AI": 10,
 "Qualcomm": 2,
@@ -21135,8 +21137,8 @@
 "Veeva": 2,
 "Zoox": 1
 },
-"runs": 188,
-"scanned": 40105,
+"runs": 189,
+"scanned": 40075,
 "sections": {
 "aggregator": 1,
 "big_tech": 3,
@@ -36412,6 +36414,7 @@
 "149320",
 "149370",
 "149483",
+"149488",
 "149512",
 "149520",
 "149655",
@@ -39834,6 +39837,7 @@
 "JR2025466",
 "JR2025805",
 "JR2026403",
+"JR2026448",
 "JR2026496",
 "JR2026648",
 "JR2026658",
@@ -56686,7 +56690,6 @@
 "24010e52-d18f-49a9-bd95-2e5af8a05cb0",
 "2a3f1de6-331b-4ace-b7c1-7319293fc099",
 "4aa83d06-fb58-46f4-9c1d-44263e95292a",
-"5185d636-251b-48b6-bda2-9014dc12cd99",
 "52561d10-a673-4a3e-b406-5aca23092626",
 "832c4e82-f2cc-4fd5-ab89-08164bbcdd2c",
 "f64fb540-9b07-45e2-b72b-7e0065ad1c90"
