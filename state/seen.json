@@ -888,10 +888,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21113,7 +21110,7 @@
 "alerts": {
 "Nvidia": 2
 },
-"companies": 521,
+"companies": 523,
 "date": "2026-12-31",
 "errors": {
 "Arcadia": 1,
@@ -21123,8 +21120,8 @@
 "Palona AI": 5,
 "Qualcomm": 1
 },
-"runs": 77,
-"scanned": 40041,
+"runs": 78,
+"scanned": 40054,
 "sections": {
 "big_tech": 2
 }
@@ -30117,7 +30114,8 @@
 "6000000001662751",
 "6000000001662772",
 "6000000001662793",
-"6000000001662814"
+"6000000001662814",
+"6000000001676594"
 ],
 "big_tech:Capital One": [
 "/job/Bangalore-In/Accounting--Audit-and-Tax-Manager_R247703",
