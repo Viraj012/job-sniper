@@ -21123,8 +21123,8 @@
 "Veeva": 1,
 "Zoox": 1
 },
-"runs": 107,
-"scanned": 40044,
+"runs": 108,
+"scanned": 40045,
 "sections": {
 "big_tech": 2
 }
@@ -58664,6 +58664,7 @@
 "e058cc91-a97f-4eb1-8609-41499a259889"
 ],
 "startup:Duck Duck Go (via HN)": [
+"290c31dd-5397-45dc-a67d-6fc96f0f2ed7",
 "75e9682a-a4e8-496d-a1a8-e91c36be4a89",
 "9c381171-f346-4d7a-876a-509fe046760f",
 "bee59aed-f5d9-4539-8a01-2204a170246a",
