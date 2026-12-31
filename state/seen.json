@@ -886,10 +886,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -1137,7 +1134,7 @@
 "United Risk"
 ]
 ],
-"_hn_boards_day": "2026-12-30",
+"_hn_boards_day": "2026-12-31",
 "_post_times": {
 "1Password": {
 "d": [
@@ -20566,11 +20563,8 @@
 }
 },
 "_reminders": {
-"date": "2026-12-30",
-"sent": [
-9,
-15
-]
+"date": "2026-12-31",
+"sent": []
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21111,52 +21105,13 @@
 "startup:dili": "{\"ats\": \"ashby\", \"category\": \"startup\", \"name\": \"dili\", \"slug\": \"dili\"}"
 },
 "_stats": {
-"alerts": {
-"Amazon": 6,
-"Cisco": 3,
-"CoreWeave": 1,
-"Liquid AI": 2,
-"Loop": 1,
-"MITRE": 1,
-"Nvidia": 4,
-"Oracle": 1,
-"Phenom People": 1,
-"Qualcomm": 1,
-"Robinhood": 1,
-"Roblox": 1,
-"Socure": 1,
-"Stuut": 1,
-"Tesla": 1,
-"Tutor Intelligence": 1,
-"Westat": 1
-},
-"companies": 521,
-"date": "2026-12-30",
-"errors": {
-"Apple": 2,
-"Commonwealth Fusion": 1,
-"Gopuff": 5,
-"HN Who's Hiring": 1,
-"Hugging Face": 9,
-"Lyra Health": 7,
-"Microsoft": 17,
-"Netflix": 1,
-"Oracle": 1,
-"Palona AI": 8,
-"Qualcomm": 3,
-"Ro": 1,
-"Veeva": 5,
-"Zoox": 1
-},
-"runs": 292,
-"scanned": 40080,
-"sections": {
-"aggregator": 6,
-"big_tech": 17,
-"boston": 3,
-"startup": 2
-},
-"sent": true
+"alerts": {},
+"companies": 523,
+"date": "2026-12-31",
+"errors": {},
+"runs": 1,
+"scanned": 40093,
+"sections": {}
 },
 "_week": {
 "alerts": {
@@ -36778,7 +36733,6 @@
 "8250376",
 "8255562",
 "8255858",
-"8257273",
 "8264438",
 "8272023",
 "8272726",
@@ -40656,7 +40610,8 @@
 "8517992",
 "8518004",
 "8521502",
-"8521556"
+"8521556",
+"8522797"
 ],
 "big_tech:Oura": [
 "4024438009",
