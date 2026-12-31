@@ -37,6 +37,7 @@
 "amazonsoftwaredevelopmentengineeriiafx",
 "amazonsoftwaredevelopmentengineeriiamazoncompensationtechnology",
 "amazonsoftwaredevelopmentengineeriiamazonfoundationalsecurityservicesmidway",
+"amazonsoftwaredevelopmentengineeriiamazonmskmanagedstreamingkafkamsk",
 "amazonsoftwaredevelopmentengineeriiamazonsecurity",
 "amazonsoftwaredevelopmentengineeriiamazonsecuritydataengineeringboat",
 "amazonsoftwaredevelopmentengineeriiawscompliancesecurityassuranceawscompliancesecurityassurance",
@@ -21111,6 +21112,7 @@
 },
 "_stats": {
 "alerts": {
+"Amazon": 1,
 "Boston Scientific": 1,
 "Nvidia": 2,
 "Red Hawk Technologies": 1
@@ -21131,17 +21133,17 @@
 "Veeva": 2,
 "Zoox": 1
 },
-"runs": 167,
+"runs": 168,
 "scanned": 40034,
 "sections": {
 "aggregator": 1,
-"big_tech": 2,
+"big_tech": 3,
 "boston": 1
 }
 },
 "_week": {
 "alerts": {
-"Amazon": 10,
+"Amazon": 11,
 "Bitdeer": 1,
 "Boston Scientific": 1,
 "Capital One": 1,
@@ -21260,6 +21262,7 @@
 "amazon:10639512",
 "amazon:10639720",
 "amazon:10639823",
+"amazon:10640266",
 "amplitude:e-421d-a852-ba9607e1bacb",
 "bitdeer:2-4e21-a940-91bcdf3e72e4",
 "bostonscientif:639526",
@@ -21340,19 +21343,19 @@
 ],
 "sections": {
 "aggregator": 28,
-"big_tech": 47,
+"big_tech": 48,
 "boston": 5,
 "startup": 5
 },
-"skill_jobs": 87,
+"skill_jobs": 88,
 "skills": {
 ".NET": 1,
-"AWS": 20,
+"AWS": 21,
 "Azure": 10,
-"C#": 11,
-"C++": 26,
+"C#": 12,
+"C++": 27,
 "CI/CD": 10,
-"Concurrency": 12,
+"Concurrency": 13,
 "Databricks": 1,
 "Distributed systems": 12,
 "Docker": 17,
@@ -21362,9 +21365,9 @@
 "Git": 7,
 "Go": 9,
 "GraphQL": 1,
-"Java": 21,
+"Java": 22,
 "JavaScript": 19,
-"Kafka": 2,
+"Kafka": 3,
 "Kubernetes": 10,
 "LLMs": 15,
 "Linux": 11,
@@ -21385,12 +21388,12 @@
 "Rust": 3,
 "SQL": 12,
 "Scala": 1,
-"Security": 25,
+"Security": 26,
 "Snowflake": 1,
-"Spark": 2,
+"Spark": 3,
 "Spring": 4,
 "Swift": 2,
-"System design": 21,
+"System design": 22,
 "TensorFlow": 1,
 "Terraform": 6,
 "Testing": 7,
@@ -26151,7 +26154,8 @@
 "10639693",
 "10639720",
 "10639822",
-"10639823"
+"10639823",
+"10640266"
 ],
 "big_tech:Amplitude": [
 "0104b973-7037-48c8-a263-2131e186a561",
@@ -53912,6 +53916,7 @@
 "8499011",
 "8499119",
 "8500814",
+"8500880",
 "8500932",
 "8500936",
 "8501886",
