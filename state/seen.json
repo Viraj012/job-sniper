@@ -356,8 +356,10 @@
 "nvidiasoftwarerdengineerlogicsynthesis",
 "nvidiasoftwarerdengineerstatictiminganalysis",
 "nvidiasoftwarerdengineertimingandphysicaloptimization",
+"nvidiasramdesignengineer",
 "nvidiasystemsoftwareengineer",
 "nvidiasystemsoftwareengineernewcollegegrad2027",
+"nvidiasystemverificationcodesignengineerspeedandrel",
 "obsidiansecuritydataengineerdatainfrastructure",
 "openaiandroidengineerappliedfoundations",
 "openaiandroidengineerchatgptlibraryteam",
@@ -21105,16 +21107,20 @@
 "startup:dili": "{\"ats\": \"ashby\", \"category\": \"startup\", \"name\": \"dili\", \"slug\": \"dili\"}"
 },
 "_stats": {
-"alerts": {},
+"alerts": {
+"Nvidia": 2
+},
 "companies": 523,
 "date": "2026-12-31",
 "errors": {
 "Hugging Face": 1,
 "Palona AI": 1
 },
-"runs": 12,
-"scanned": 40095,
-"sections": {}
+"runs": 13,
+"scanned": 40090,
+"sections": {
+"big_tech": 2
+}
 },
 "_week": {
 "alerts": {
@@ -21141,7 +21147,7 @@
 "Matrix Global": 1,
 "Microsoft": 3,
 "NIKSUN": 1,
-"Nvidia": 7,
+"Nvidia": 9,
 "Obsidian Security": 1,
 "Oracle": 1,
 "PayPal": 2,
@@ -21281,6 +21287,8 @@
 "mtsi:3-4e95-b646-da3dcce296c3",
 "niksun:f-47a8-822d-3e2b95a23e54",
 "nvidia:JR2011872",
+"nvidia:JR2020424",
+"nvidia:JR2027684",
 "nvidia:JR2030093",
 "nvidia:JR2030111",
 "nvidia:JR2030112",
@@ -21311,11 +21319,11 @@
 ],
 "sections": {
 "aggregator": 27,
-"big_tech": 45,
+"big_tech": 47,
 "boston": 4,
 "startup": 5
 },
-"skill_jobs": 83,
+"skill_jobs": 85,
 "skills": {
 ".NET": 1,
 "AWS": 20,
@@ -21337,8 +21345,8 @@
 "JavaScript": 18,
 "Kafka": 2,
 "Kubernetes": 10,
-"LLMs": 13,
-"Linux": 10,
+"LLMs": 14,
+"Linux": 11,
 "MLOps": 1,
 "Machine learning": 16,
 "Microservices": 3,
@@ -21348,7 +21356,7 @@
 "Observability": 23,
 "PostgreSQL": 3,
 "PyTorch": 6,
-"Python": 34,
+"Python": 35,
 "REST APIs": 6,
 "React": 5,
 "Redis": 2,
@@ -39647,6 +39655,7 @@
 "JR2011624",
 "JR2011872",
 "JR2012049",
+"JR2012481",
 "JR2012806",
 "JR2013000",
 "JR2013271",
@@ -39669,6 +39678,7 @@
 "JR2019907",
 "JR2019986",
 "JR2020277",
+"JR2020424",
 "JR2021407",
 "JR2021961",
 "JR2021967",
@@ -39707,6 +39717,7 @@
 "JR2027461",
 "JR2027642",
 "JR2027645",
+"JR2027684",
 "JR2027859",
 "JR2027873",
 "JR2028050",
@@ -39723,6 +39734,7 @@
 "JR2028777",
 "JR2028878",
 "JR2028906",
+"JR2029043",
 "JR2029051",
 "JR2029162",
 "JR2029216",
@@ -40195,7 +40207,6 @@
 "7903387002",
 "8011956002",
 "8091957002",
-"8120686002",
 "8142036002",
 "8142708002",
 "8151869002",
@@ -40211,7 +40222,6 @@
 "8402079002",
 "8403304002",
 "8405271002",
-"8440604002",
 "8450243002",
 "8450282002",
 "8450287002",
@@ -40219,7 +40229,6 @@
 "8451763002",
 "8451764002",
 "8452858002",
-"8455668002",
 "8459273002",
 "8478446002",
 "8482419002",
