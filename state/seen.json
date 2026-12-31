@@ -889,10 +889,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21118,7 +21115,7 @@
 "Nvidia": 2,
 "Red Hawk Technologies": 1
 },
-"companies": 521,
+"companies": 523,
 "date": "2026-12-31",
 "errors": {
 "Arcadia": 1,
@@ -21134,8 +21131,8 @@
 "Veeva": 2,
 "Zoox": 1
 },
-"runs": 163,
-"scanned": 40028,
+"runs": 164,
+"scanned": 40039,
 "sections": {
 "aggregator": 1,
 "big_tech": 2,
@@ -43653,7 +43650,6 @@
 "8053880",
 "8055217",
 "8064742",
-"8068523",
 "8082093",
 "8094156",
 "8094314",
