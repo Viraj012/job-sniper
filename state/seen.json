@@ -889,9 +889,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21114,9 +21112,10 @@
 "_stats": {
 "alerts": {
 "Boston Scientific": 1,
-"Nvidia": 2
+"Nvidia": 2,
+"Red Hawk Technologies": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-31",
 "errors": {
 "Arcadia": 1,
@@ -21131,9 +21130,10 @@
 "Veeva": 1,
 "Zoox": 1
 },
-"runs": 139,
-"scanned": 40005,
+"runs": 140,
+"scanned": 40040,
 "sections": {
+"aggregator": 1,
 "big_tech": 2,
 "boston": 1
 }
@@ -21171,6 +21171,7 @@
 "Perplexity": 2,
 "Phenom People": 1,
 "Qualcomm": 1,
+"Red Hawk Technologies": 1,
 "Robinhood": 2,
 "Roblox": 1,
 "Salesforce": 1,
@@ -21321,6 +21322,7 @@
 "perplexity:a-4b2d-ba21-91b8e07c68d4",
 "phenompeople:4-4048-b4ae-46640efc18df",
 "qualcomm:2-4698-9cd0-87b64dd00cba",
+"redhawktechnol:5-4a4c-84a5-43a7c77327c5",
 "robinhood:8486080",
 "robinhood:8521254",
 "roblox:8493017",
@@ -21336,12 +21338,12 @@
 "westat:d-4254-8ad2-096b48f03d5c"
 ],
 "sections": {
-"aggregator": 27,
+"aggregator": 28,
 "big_tech": 47,
 "boston": 5,
 "startup": 5
 },
-"skill_jobs": 86,
+"skill_jobs": 87,
 "skills": {
 ".NET": 1,
 "AWS": 20,
@@ -21356,14 +21358,14 @@
 "ETL / data pipelines": 9,
 "Event-driven": 1,
 "GCP": 7,
-"Git": 6,
+"Git": 7,
 "Go": 9,
 "GraphQL": 1,
 "Java": 21,
-"JavaScript": 18,
+"JavaScript": 19,
 "Kafka": 2,
 "Kubernetes": 10,
-"LLMs": 14,
+"LLMs": 15,
 "Linux": 11,
 "MLOps": 1,
 "Machine learning": 16,
@@ -21374,12 +21376,13 @@
 "Observability": 23,
 "PostgreSQL": 3,
 "PyTorch": 6,
-"Python": 35,
-"REST APIs": 6,
+"Python": 36,
+"REST APIs": 7,
 "React": 5,
 "Redis": 2,
+"Ruby": 1,
 "Rust": 3,
-"SQL": 11,
+"SQL": 12,
 "Scala": 1,
 "Security": 25,
 "Snowflake": 1,
@@ -21390,7 +21393,7 @@
 "TensorFlow": 1,
 "Terraform": 6,
 "Testing": 7,
-"TypeScript": 8,
+"TypeScript": 9,
 "eBPF": 1
 },
 "start": "Dec 28",
@@ -21412,6 +21415,7 @@
 "019180f8-f0b3-4a07-8244-ad20c9322b7d",
 "01b25e77-d266-4fd0-b7a5-b44915daf85f",
 "01be2107-628e-452c-8aaa-2e2adf5e2556",
+"01cedd17-174f-4899-a94b-8f8c77f1867f",
 "02078f49-acab-4cb2-b9b8-2bc610f4b8da",
 "021f015b-b917-463c-b8e2-3be7537190e8",
 "0243fda8-ee44-49ba-b33f-d9bd2da4261a",
@@ -22569,6 +22573,7 @@
 "906a54ba-479e-4593-8fae-3ac47867717b",
 "907ad581-276d-4187-9876-b6f0e0f5bdb7",
 "90b92c02-68ac-4402-b8f2-91494bc89e19",
+"90cc9561-ef65-4a4c-84a5-43a7c77327c5",
 "90e4443e-dd1d-448c-bb21-43af38d9ee82",
 "913c7106-5fff-4cfb-baa8-e22f46406cf1",
 "91458814-fa46-4935-a016-3cc3466b9c7d",
@@ -22614,6 +22619,7 @@
 "9574d95c-1f8d-4d90-9aae-511f98db0d93",
 "95a5494d-7e7c-40f3-a76d-2c2234eaf50c",
 "95aa47dc-146b-4b77-b4bf-c6e32f6d99ad",
+"95b54e99-9c11-4927-b65f-6b45e61e43c2",
 "95d082c6-f1fc-4a1f-929b-dc4e0aa369db",
 "95e3d3ae-bbc6-4105-8ec0-dc66cc12a47e",
 "95ed956b-cce6-4ac7-92e6-4710d56abf6d",
