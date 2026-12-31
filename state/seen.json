@@ -39,6 +39,7 @@
 "amazonsoftwaredevelopmentengineeriiamazonfoundationalsecurityservicesmidway",
 "amazonsoftwaredevelopmentengineeriiamazonsecurity",
 "amazonsoftwaredevelopmentengineeriiamazonsecuritydataengineeringboat",
+"amazonsoftwaredevelopmentengineeriiawscompliancesecurityassuranceawscompliancesecurityassurance",
 "amazonsoftwaredevelopmentengineeriibusinessdatatechnologieshuron",
 "amazonsoftwaredevelopmentengineeriicontrollershipengineeringstoresfintech",
 "amazonsoftwaredevelopmentengineeriiembeddednetworkingamazonleo",
@@ -884,7 +885,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"HN Who's Hiring": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21107,7 +21110,7 @@
 },
 "_stats": {
 "alerts": {
-"Amazon": 5,
+"Amazon": 6,
 "Cisco": 3,
 "CoreWeave": 1,
 "Liquid AI": 2,
@@ -21130,6 +21133,7 @@
 "Apple": 2,
 "Commonwealth Fusion": 1,
 "Gopuff": 5,
+"HN Who's Hiring": 1,
 "Hugging Face": 8,
 "Lyra Health": 7,
 "Microsoft": 15,
@@ -21141,11 +21145,11 @@
 "Veeva": 5,
 "Zoox": 1
 },
-"runs": 267,
-"scanned": 40106,
+"runs": 268,
+"scanned": 40104,
 "sections": {
 "aggregator": 6,
-"big_tech": 16,
+"big_tech": 17,
 "boston": 2,
 "startup": 2
 },
@@ -21153,7 +21157,7 @@
 },
 "_week": {
 "alerts": {
-"Amazon": 9,
+"Amazon": 10,
 "Bitdeer": 1,
 "Capital One": 1,
 "Cisco": 3,
@@ -21268,6 +21272,7 @@
 "amazon:10639342",
 "amazon:10639512",
 "amazon:10639720",
+"amazon:10639823",
 "amplitude:e-421d-a852-ba9607e1bacb",
 "bitdeer:2-4e21-a940-91bcdf3e72e4",
 "capitalone:s--NTP--DDoS-_R1008143-2",
@@ -21343,19 +21348,19 @@
 ],
 "sections": {
 "aggregator": 27,
-"big_tech": 44,
+"big_tech": 45,
 "boston": 3,
 "startup": 5
 },
-"skill_jobs": 81,
+"skill_jobs": 82,
 "skills": {
 ".NET": 1,
-"AWS": 19,
+"AWS": 20,
 "Azure": 10,
-"C#": 10,
-"C++": 25,
+"C#": 11,
+"C++": 26,
 "CI/CD": 10,
-"Concurrency": 11,
+"Concurrency": 12,
 "Databricks": 1,
 "Distributed systems": 12,
 "Docker": 17,
@@ -21365,19 +21370,19 @@
 "Git": 6,
 "Go": 9,
 "GraphQL": 1,
-"Java": 20,
+"Java": 21,
 "JavaScript": 18,
 "Kafka": 2,
 "Kubernetes": 10,
-"LLMs": 12,
+"LLMs": 13,
 "Linux": 10,
 "MLOps": 1,
 "Machine learning": 16,
-"Microservices": 2,
+"Microservices": 3,
 "MongoDB": 1,
 "MySQL": 1,
 "NoSQL": 9,
-"Observability": 22,
+"Observability": 23,
 "PostgreSQL": 3,
 "PyTorch": 6,
 "Python": 34,
@@ -21387,12 +21392,12 @@
 "Rust": 3,
 "SQL": 11,
 "Scala": 1,
-"Security": 24,
+"Security": 25,
 "Snowflake": 1,
 "Spark": 2,
 "Spring": 4,
 "Swift": 2,
-"System design": 20,
+"System design": 21,
 "TensorFlow": 1,
 "Terraform": 6,
 "Testing": 7,
@@ -26147,7 +26152,8 @@
 "10639512",
 "10639693",
 "10639720",
-"10639822"
+"10639822",
+"10639823"
 ],
 "big_tech:Amplitude": [
 "0104b973-7037-48c8-a263-2131e186a561",
@@ -43410,6 +43416,7 @@
 "/job/California---San-Francisco/Software-Engineering-LMTS_JR373317",
 "/job/California---San-Francisco/Software-Engineering-PMTS_JR372718",
 "/job/California---San-Francisco/Software-Engineering-SMTS_JR357622",
+"/job/California---San-Francisco/Sr-Infrastructure-Engineer_JR368921",
 "/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1",
 "/job/California---San-Francisco/Staff-Software-Engineer--Data-Infrastructure_JR363305-1",
 "/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1",
