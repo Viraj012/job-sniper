@@ -886,7 +886,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21127,7 +21129,7 @@
 "Tutor Intelligence": 1,
 "Westat": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-30",
 "errors": {
 "Apple": 2,
@@ -21136,7 +21138,7 @@
 "HN Who's Hiring": 1,
 "Hugging Face": 8,
 "Lyra Health": 7,
-"Microsoft": 15,
+"Microsoft": 16,
 "Netflix": 1,
 "Oracle": 1,
 "Palona AI": 7,
@@ -21145,8 +21147,8 @@
 "Veeva": 5,
 "Zoox": 1
 },
-"runs": 274,
-"scanned": 40090,
+"runs": 275,
+"scanned": 40073,
 "sections": {
 "aggregator": 6,
 "big_tech": 17,
