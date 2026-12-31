@@ -889,7 +889,11 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Atlassian": 1,
+"Microsoft": 1,
+"Qualcomm": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21115,23 +21119,24 @@
 "Nvidia": 2,
 "Red Hawk Technologies": 1
 },
-"companies": 523,
+"companies": 520,
 "date": "2026-12-31",
 "errors": {
 "Arcadia": 1,
+"Atlassian": 1,
 "Commonwealth Fusion": 1,
 "Gopuff": 5,
 "Hugging Face": 9,
 "Lyra Health": 1,
-"Microsoft": 10,
+"Microsoft": 11,
 "Palona AI": 9,
-"Qualcomm": 1,
+"Qualcomm": 2,
 "Salesforce": 1,
 "Veeva": 2,
 "Zoox": 1
 },
-"runs": 156,
-"scanned": 40040,
+"runs": 157,
+"scanned": 39789,
 "sections": {
 "aggregator": 1,
 "big_tech": 2,
@@ -30405,6 +30410,7 @@
 "ae2bdf9f-cd9a-40bc-810f-239ae5a61c03",
 "b62ea34a-4c15-4317-95dd-3d8e7e06d33f",
 "c02539f9-cec5-453d-b8f6-9c4f45f1b953",
+"c3ec3253-fe4e-4f28-b6c7-b5ec2b74dd69",
 "c46d0677-78e6-4f5a-b90d-7e9c9fa837c9",
 "c8d62394-dfb4-40ac-9cf7-7224f32fcf76",
 "d5239a5d-5c16-47e1-a0ba-fa4a103af2fb",
@@ -61862,7 +61868,6 @@
 "25523852-7d9f-4c56-95b3-071cc3868490",
 "4e72f07d-efa7-4835-b73f-b0a87c9114e9",
 "4f4f88a6-6cca-49bb-b988-b0130930db52",
-"553e9083-2d24-4dba-8ee1-75f47095b926",
 "6200a119-fe94-4750-87fe-1c32323413bb",
 "637f7df9-facc-45a7-a616-f38217f4736c",
 "70748bd2-8135-41a1-bde2-d75e131e18bb",
