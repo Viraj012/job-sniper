@@ -882,12 +882,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Hugging Face": 2,
-"Microsoft": 1,
-"Palona AI": 2,
-"Qualcomm": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21126,7 +21121,7 @@
 "Tesla": 1,
 "Westat": 1
 },
-"companies": 519,
+"companies": 523,
 "date": "2026-12-30",
 "errors": {
 "Apple": 2,
@@ -21142,8 +21137,8 @@
 "Veeva": 5,
 "Zoox": 1
 },
-"runs": 238,
-"scanned": 40045,
+"runs": 239,
+"scanned": 40110,
 "sections": {
 "aggregator": 6,
 "big_tech": 13,
@@ -22353,6 +22348,7 @@
 "74e63cee-7e63-4b47-9dcd-f6b3b72a68f7",
 "74ecf24a-3da9-4055-ae12-5927fed9f147",
 "7507bea3-1273-4bb1-a43b-50395c17f1b4",
+"752a8ce5-2428-499e-9dc8-02819ea71194",
 "75a66528-c177-480e-9924-cde2ebd6a6d4",
 "75b8591d-0408-4c28-b660-7ad3e0eb4b3d",
 "75bf5d37-53a9-4048-bcbc-3cffdeec39a7",
@@ -66399,7 +66395,6 @@
 "baf0a4d2-e07e-4f76-af85-d85c91f479a4",
 "be496b52-cfbf-494e-b862-61fb4a188b24",
 "be75224c-854c-4a55-9da5-62ca2dcc09df",
-"be7b0a9e-44b0-4c0f-b947-563c83f5ca10",
 "c0a71032-1efb-40dc-b1e8-aa0f30cd5961",
 "c0fe115a-6251-4608-af07-d222ab6a0f42",
 "c495a261-789f-4718-9286-3bba81052b4b",
