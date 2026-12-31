@@ -164,6 +164,7 @@
 "bloombergitsecurityanalystthreatandvulnerabilitymanagementteam",
 "bloomberglogisticsfinanceanalystfinancecontrols",
 "bloombergnetworktriageengineer",
+"bostonscientificengineerii",
 "capitalonesitereliabilityengineercoretechnologiesvpnsproxiesandsecurewebgatewaysntpddos",
 "chimesoftwareengineermembershipexperience",
 "ciscodatabasereliabilityengineerelasticsearchopensearch",
@@ -888,7 +889,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Commonwealth Fusion": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21110,12 +21113,14 @@
 },
 "_stats": {
 "alerts": {
+"Boston Scientific": 1,
 "Nvidia": 2
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-31",
 "errors": {
 "Arcadia": 1,
+"Commonwealth Fusion": 1,
 "Gopuff": 2,
 "Hugging Face": 7,
 "Lyra Health": 1,
@@ -21126,16 +21131,18 @@
 "Veeva": 1,
 "Zoox": 1
 },
-"runs": 120,
-"scanned": 40045,
+"runs": 121,
+"scanned": 39908,
 "sections": {
-"big_tech": 2
+"big_tech": 2,
+"boston": 1
 }
 },
 "_week": {
 "alerts": {
 "Amazon": 10,
 "Bitdeer": 1,
+"Boston Scientific": 1,
 "Capital One": 1,
 "Cisco": 3,
 "Cohere Health": 1,
@@ -21253,6 +21260,7 @@
 "amazon:10639823",
 "amplitude:e-421d-a852-ba9607e1bacb",
 "bitdeer:2-4e21-a940-91bcdf3e72e4",
+"bostonscientif:639526",
 "capitalone:s--NTP--DDoS-_R1008143-2",
 "cisco:2034298",
 "cisco:2035072",
@@ -21330,10 +21338,10 @@
 "sections": {
 "aggregator": 27,
 "big_tech": 47,
-"boston": 4,
+"boston": 5,
 "startup": 5
 },
-"skill_jobs": 85,
+"skill_jobs": 86,
 "skills": {
 ".NET": 1,
 "AWS": 20,
@@ -52027,6 +52035,7 @@
 "639504",
 "639509",
 "639525",
+"639526",
 "639529",
 "639530",
 "639541",
@@ -53547,7 +53556,6 @@
 "8811865002",
 "8812464002",
 "8853002002",
-"8868303002",
 "8891774002",
 "8894334002",
 "8907592002",
