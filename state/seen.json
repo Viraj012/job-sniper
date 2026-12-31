@@ -21114,8 +21114,10 @@
 },
 "_stats": {
 "alerts": {
+"AMETEK": 1,
 "Amazon": 1,
 "Boston Scientific": 1,
+"HMSA": 1,
 "Nvidia": 2,
 "Red Hawk Technologies": 1
 },
@@ -21136,16 +21138,17 @@
 "Veeva": 2,
 "Zoox": 1
 },
-"runs": 225,
-"scanned": 40103,
+"runs": 226,
+"scanned": 40105,
 "sections": {
-"aggregator": 1,
+"aggregator": 3,
 "big_tech": 3,
 "boston": 1
 }
 },
 "_week": {
 "alerts": {
+"AMETEK": 1,
 "Amazon": 11,
 "Bitdeer": 1,
 "Boston Scientific": 1,
@@ -21157,6 +21160,7 @@
 "Fiery": 2,
 "General Atomics": 5,
 "Goldman Sachs": 1,
+"HMSA": 1,
 "IBM": 3,
 "Infineon Technologies": 2,
 "Infinite Computer Solutions": 1,
@@ -21266,6 +21270,7 @@
 "amazon:10639720",
 "amazon:10639823",
 "amazon:10640266",
+"ametek:c-4ba3-845f-d0aa7f09d830",
 "amplitude:e-421d-a852-ba9607e1bacb",
 "bitdeer:2-4e21-a940-91bcdf3e72e4",
 "bostonscientif:639526",
@@ -21345,18 +21350,18 @@
 "westat:d-4254-8ad2-096b48f03d5c"
 ],
 "sections": {
-"aggregator": 28,
+"aggregator": 30,
 "big_tech": 48,
 "boston": 5,
 "startup": 5
 },
-"skill_jobs": 88,
+"skill_jobs": 89,
 "skills": {
-".NET": 1,
+".NET": 2,
 "AWS": 21,
 "Azure": 10,
-"C#": 12,
-"C++": 27,
+"C#": 13,
+"C++": 28,
 "CI/CD": 10,
 "Concurrency": 13,
 "Databricks": 1,
@@ -21365,7 +21370,7 @@
 "ETL / data pipelines": 9,
 "Event-driven": 1,
 "GCP": 7,
-"Git": 7,
+"Git": 8,
 "Go": 9,
 "GraphQL": 1,
 "Java": 22,
@@ -21383,7 +21388,7 @@
 "Observability": 23,
 "PostgreSQL": 3,
 "PyTorch": 6,
-"Python": 36,
+"Python": 37,
 "REST APIs": 7,
 "React": 5,
 "Redis": 2,
@@ -21399,7 +21404,7 @@
 "System design": 22,
 "TensorFlow": 1,
 "Terraform": 6,
-"Testing": 7,
+"Testing": 8,
 "TypeScript": 9,
 "eBPF": 1
 },
@@ -22057,6 +22062,7 @@
 "4def3c49-c217-4bc0-9d97-163c5f109d02",
 "4df9725a-ec43-49ab-8c3c-6f32fb995c9c",
 "4e2d4aa8-3825-4d49-bb96-d3194a6ced1f",
+"4e648930-915c-4ba3-845f-d0aa7f09d830",
 "4e77131c-36ed-4472-a799-7e3e206e8492",
 "4e81e707-3e88-46a8-8e12-2e6d8d599a4b",
 "4ec8e592-f297-479a-ab56-d80abf24fa27",
@@ -23132,6 +23138,7 @@
 "cfb9fca3-22b5-49d5-aa22-bdb43af80cbb",
 "cfc6f441-d93a-423b-bf14-b3f6c86a7d95",
 "cff3ff4e-4715-480b-b754-520ffd3968d5",
+"d01c76b4-234e-46df-b428-6158d345c91d",
 "d035f031-de18-4ded-a961-d262f70c022e",
 "d062290a-e9c2-4f17-86d9-cb19e959476e",
 "d07ef26a-a384-4037-8679-db8b775437c3",
