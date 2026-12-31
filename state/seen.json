@@ -2,6 +2,7 @@
 "_caught": [
 "abridgememberoftechnicalstaffmachinelearningplatform",
 "airbnbmachinelearningengineerassistanceengineering",
+"amazonappliedscientistiiroboticsautonomouslabwwsustainability",
 "amazondeliveryconsultantdevopsawsprofessionalservices",
 "amazondronecontrolsresearchscientistprimeairdroneguidancenavigationandcontrols",
 "amazonembeddedsoftwaredevelopmentengineerhardwarecomputegrouphardwarecomputegroup",
@@ -881,7 +882,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21104,7 +21108,7 @@
 },
 "_stats": {
 "alerts": {
-"Amazon": 4,
+"Amazon": 5,
 "CoreWeave": 1,
 "Liquid AI": 2,
 "Loop": 1,
@@ -21120,34 +21124,34 @@
 "Tesla": 1,
 "Westat": 1
 },
-"companies": 523,
+"companies": 521,
 "date": "2026-12-30",
 "errors": {
 "Apple": 2,
 "Commonwealth Fusion": 1,
 "Gopuff": 5,
-"Hugging Face": 4,
+"Hugging Face": 5,
 "Lyra Health": 6,
 "Microsoft": 13,
 "Netflix": 1,
-"Palona AI": 4,
+"Palona AI": 5,
 "Qualcomm": 2,
 "Ro": 1,
 "Veeva": 5,
 "Zoox": 1
 },
-"runs": 236,
-"scanned": 40109,
+"runs": 237,
+"scanned": 40094,
 "sections": {
 "aggregator": 6,
-"big_tech": 12,
+"big_tech": 13,
 "boston": 2,
 "startup": 2
 }
 },
 "_week": {
 "alerts": {
-"Amazon": 8,
+"Amazon": 9,
 "Bitdeer": 1,
 "Capital One": 1,
 "Cohere Health": 1,
@@ -21260,6 +21264,7 @@
 "amazon:10639341",
 "amazon:10639342",
 "amazon:10639512",
+"amazon:10639720",
 "amplitude:e-421d-a852-ba9607e1bacb",
 "bitdeer:2-4e21-a940-91bcdf3e72e4",
 "capitalone:s--NTP--DDoS-_R1008143-2",
@@ -21332,36 +21337,36 @@
 ],
 "sections": {
 "aggregator": 27,
-"big_tech": 40,
+"big_tech": 41,
 "boston": 3,
 "startup": 5
 },
-"skill_jobs": 77,
+"skill_jobs": 78,
 "skills": {
 ".NET": 1,
-"AWS": 17,
+"AWS": 18,
 "Azure": 9,
 "C#": 10,
-"C++": 24,
+"C++": 25,
 "CI/CD": 9,
 "Concurrency": 11,
 "Databricks": 1,
 "Distributed systems": 11,
 "Docker": 16,
-"ETL / data pipelines": 8,
+"ETL / data pipelines": 9,
 "Event-driven": 1,
 "GCP": 6,
 "Git": 6,
 "Go": 8,
 "GraphQL": 1,
-"Java": 19,
+"Java": 20,
 "JavaScript": 18,
 "Kafka": 2,
 "Kubernetes": 9,
 "LLMs": 12,
 "Linux": 10,
 "MLOps": 1,
-"Machine learning": 15,
+"Machine learning": 16,
 "Microservices": 2,
 "MongoDB": 1,
 "MySQL": 1,
@@ -21369,7 +21374,7 @@
 "Observability": 19,
 "PostgreSQL": 3,
 "PyTorch": 6,
-"Python": 32,
+"Python": 33,
 "REST APIs": 6,
 "React": 5,
 "Redis": 2,
@@ -26132,7 +26137,8 @@
 "10639342",
 "10639508",
 "10639512",
-"10639693"
+"10639693",
+"10639720"
 ],
 "big_tech:Amplitude": [
 "0104b973-7037-48c8-a263-2131e186a561",
@@ -53218,7 +53224,6 @@
 "5382139008",
 "5386629008",
 "5386967008",
-"5393601008",
 "5394690008",
 "5407374008",
 "5407375008",
@@ -54127,7 +54132,6 @@
 "e8d34bba-c332-4af3-9f1c-ac3725234da4",
 "e9c53109-cff8-406f-bcc1-aa420ed783fe",
 "ebf3f803-4036-4508-9e44-2d8934bc161b",
-"ec23b9fe-69d5-4398-9c15-80e35f7ac40a",
 "ede6f6c2-ddec-4769-a2a4-b712e72339fe",
 "eefc60a9-fec8-4df6-bd4b-5b75bf57e04c",
 "f11a9cfe-8073-4658-9c6a-c78c3d7e8d93",
