@@ -889,7 +889,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Microsoft": 1
+"Salesforce": 1
 },
 "_hn_boards": [
 [
@@ -21124,11 +21124,12 @@
 "Microsoft": 7,
 "Palona AI": 7,
 "Qualcomm": 1,
+"Salesforce": 1,
 "Veeva": 1,
 "Zoox": 1
 },
-"runs": 115,
-"scanned": 40015,
+"runs": 116,
+"scanned": 39945,
 "sections": {
 "big_tech": 2
 }
