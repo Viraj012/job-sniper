@@ -888,9 +888,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Gopuff": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21114,7 +21112,7 @@
 "alerts": {
 "Nvidia": 2
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-31",
 "errors": {
 "Arcadia": 1,
@@ -21127,8 +21125,8 @@
 "Veeva": 1,
 "Zoox": 1
 },
-"runs": 109,
-"scanned": 39285,
+"runs": 110,
+"scanned": 40043,
 "sections": {
 "big_tech": 2
 }
@@ -52507,7 +52505,6 @@
 "11a3fe8a-379d-4e2b-a4d7-158f636ac41d",
 "13844e3b-8781-4344-82d4-72864f709d72",
 "13b4fad1-d060-489d-8362-e8a388c46386",
-"13e2d546-12a6-4327-a87c-bfe0b946010b",
 "151b7111-fc9a-4da5-8636-facd4c84b8f0",
 "17bad01d-49ee-4c4c-b654-60a9767632ad",
 "17ff3ffd-17c0-4846-945c-605c3076cb47",
