@@ -890,7 +890,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Gopuff": 1
+"Microsoft": 1
 },
 "_hn_boards": [
 [
@@ -21124,15 +21124,15 @@
 "Gopuff": 4,
 "Hugging Face": 7,
 "Lyra Health": 1,
-"Microsoft": 7,
+"Microsoft": 8,
 "Palona AI": 7,
 "Qualcomm": 1,
 "Salesforce": 1,
 "Veeva": 1,
 "Zoox": 1
 },
-"runs": 126,
-"scanned": 39285,
+"runs": 127,
+"scanned": 40014,
 "sections": {
 "big_tech": 2,
 "boston": 1
@@ -43819,7 +43819,6 @@
 "8393592",
 "8393895",
 "8395114",
-"8395384",
 "8396821",
 "8397679",
 "8397804",
@@ -49446,7 +49445,8 @@
 "14449",
 "14452",
 "14455",
-"14457"
+"14457",
+"14473"
 ],
 "big_tech:Uber": [
 "149797",
