@@ -890,7 +890,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1,
+"Netflix": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21117,7 +21120,7 @@
 "Nvidia": 2,
 "Red Hawk Technologies": 1
 },
-"companies": 523,
+"companies": 521,
 "date": "2026-12-31",
 "errors": {
 "Arcadia": 1,
@@ -21126,15 +21129,16 @@
 "Gopuff": 5,
 "Hugging Face": 10,
 "Lyra Health": 1,
-"Microsoft": 11,
+"Microsoft": 12,
+"Netflix": 1,
 "Palona AI": 10,
 "Qualcomm": 2,
 "Salesforce": 1,
 "Veeva": 2,
 "Zoox": 1
 },
-"runs": 169,
-"scanned": 40037,
+"runs": 170,
+"scanned": 39973,
 "sections": {
 "aggregator": 1,
 "big_tech": 3,
@@ -26144,6 +26148,7 @@
 "10638852",
 "10638883",
 "10638885",
+"10638898",
 "10638944",
 "10639025",
 "10639211",
@@ -26156,6 +26161,7 @@
 "10639720",
 "10639822",
 "10639823",
+"10640245",
 "10640266"
 ],
 "big_tech:Amplitude": [
@@ -65231,7 +65237,6 @@
 "a1ea3e42-3b7f-4ef0-a588-c34a2ff3a36a",
 "a78775bd-8238-4f21-b623-a916abeed2c1",
 "b7eb292a-f68f-4266-b67a-049c6cafba48",
-"c169ccd7-bed1-4337-84ec-5ebd659e23cb",
 "c5e06601-bf7d-4a5d-9a95-8aab54e8f9de",
 "c9d67492-439a-4f98-b9a2-89bd3853d95d",
 "f1269ea2-0b24-43bb-b3ac-dce85cb0e993",
