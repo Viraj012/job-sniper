@@ -883,8 +883,10 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
+"Hugging Face": 2,
+"Microsoft": 1,
+"Palona AI": 2,
+"Qualcomm": 1
 },
 "_hn_boards": [
 [
@@ -21124,24 +21126,24 @@
 "Tesla": 1,
 "Westat": 1
 },
-"companies": 521,
+"companies": 519,
 "date": "2026-12-30",
 "errors": {
 "Apple": 2,
 "Commonwealth Fusion": 1,
 "Gopuff": 5,
-"Hugging Face": 5,
+"Hugging Face": 6,
 "Lyra Health": 6,
-"Microsoft": 13,
+"Microsoft": 14,
 "Netflix": 1,
-"Palona AI": 5,
-"Qualcomm": 2,
+"Palona AI": 6,
+"Qualcomm": 3,
 "Ro": 1,
 "Veeva": 5,
 "Zoox": 1
 },
-"runs": 237,
-"scanned": 40094,
+"runs": 238,
+"scanned": 40045,
 "sections": {
 "aggregator": 6,
 "big_tech": 13,
@@ -68816,6 +68818,7 @@
 "259bb94f-1dfd-458f-88f8-5d1f61c56847",
 "379f32f7-8849-4a51-a383-84a5c47a62c0",
 "3b895f53-9bb3-4b0f-a6da-6745a7736f58",
+"476481d8-93f1-4308-b8be-f414acbf092a",
 "5681cc06-a546-4bd6-b95d-d081ddd20f1d",
 "5f076dfd-80ff-4d09-bbcb-b7342cee4f7d",
 "7b7749b7-c868-45df-8f39-1913c1cce7b0",
