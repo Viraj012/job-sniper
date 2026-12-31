@@ -888,7 +888,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Gopuff": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -20566,7 +20568,9 @@
 },
 "_reminders": {
 "date": "2026-12-31",
-"sent": []
+"sent": [
+9
+]
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21110,11 +21114,11 @@
 "alerts": {
 "Nvidia": 2
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-31",
 "errors": {
 "Arcadia": 1,
-"Gopuff": 1,
+"Gopuff": 2,
 "Hugging Face": 7,
 "Lyra Health": 1,
 "Microsoft": 6,
@@ -21123,8 +21127,8 @@
 "Veeva": 1,
 "Zoox": 1
 },
-"runs": 108,
-"scanned": 40045,
+"runs": 109,
+"scanned": 39285,
 "sections": {
 "big_tech": 2
 }
@@ -32336,7 +32340,6 @@
 "8510921002",
 "8512856002",
 "8514430002",
-"8517065002",
 "8517555002",
 "8517577002",
 "8519350002",
