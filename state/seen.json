@@ -207,6 +207,7 @@
 "decagonresearchengineerspeechmodels",
 "decagonsoftwareengineercloudinfrastructure",
 "decagonsoftwareengineerdeveloperplatform",
+"dropboxinfrastructuresoftwareengineerfleetautomation",
 "durantaaidataengineer",
 "ebaymts2aiplatforms",
 "ebayplatformengineerjavaframeworks",
@@ -6103,7 +6104,7 @@
 0,
 0,
 0,
-0,
+1,
 0,
 0,
 0
@@ -6124,7 +6125,7 @@
 0,
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -21135,8 +21136,8 @@
 "Veeva": 2,
 "Zoox": 1
 },
-"runs": 192,
-"scanned": 40104,
+"runs": 193,
+"scanned": 40107,
 "sections": {
 "aggregator": 1,
 "big_tech": 3,
@@ -30056,6 +30057,7 @@
 "7496830",
 "7608739",
 "7895315",
+"7922991",
 "7948483",
 "7960383",
 "7988102",
@@ -33823,7 +33825,8 @@
 "8494957",
 "8494967",
 "8494968",
-"8509807"
+"8509807",
+"8522670"
 ],
 "big_tech:Elastic": [
 "7349982",
