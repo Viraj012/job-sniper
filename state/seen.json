@@ -886,9 +886,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21129,7 +21127,7 @@
 "Tutor Intelligence": 1,
 "Westat": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-30",
 "errors": {
 "Apple": 2,
@@ -21147,8 +21145,8 @@
 "Veeva": 5,
 "Zoox": 1
 },
-"runs": 275,
-"scanned": 40073,
+"runs": 276,
+"scanned": 40097,
 "sections": {
 "aggregator": 6,
 "big_tech": 17,
