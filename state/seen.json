@@ -890,7 +890,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21118,7 +21120,7 @@
 "Nvidia": 2,
 "Red Hawk Technologies": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-31",
 "errors": {
 "Arcadia": 1,
@@ -21127,7 +21129,7 @@
 "Gopuff": 5,
 "Hugging Face": 10,
 "Lyra Health": 1,
-"Microsoft": 14,
+"Microsoft": 15,
 "Netflix": 1,
 "Palona AI": 10,
 "Qualcomm": 2,
@@ -21135,8 +21137,8 @@
 "Veeva": 2,
 "Zoox": 1
 },
-"runs": 190,
-"scanned": 40104,
+"runs": 191,
+"scanned": 40075,
 "sections": {
 "aggregator": 1,
 "big_tech": 3,
@@ -30225,6 +30227,7 @@
 "/job/Bangalore-In/Accounting--Audit-and-Tax-Manager_R247703",
 "/job/Bangalore-In/Director---HR-Operations-and-Risk_R249605",
 "/job/Bangalore-In/Senior-Manager--Total-Rewards_R1007055-1",
+"/job/Bloomington-MN/Investment-Banking-Summer-Internship-Analyst---TripleTree---Summer-2028_R1006810-1",
 "/job/Cambridge-MA/Full-Stack-Engineer-4--Python--React--AWS-_R1003263",
 "/job/Cambridge-MA/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004243-1",
 "/job/Cambridge-MA/Full-stack-Engineer-4_R1001232-1",
@@ -40000,6 +40003,7 @@
 "JR2032349",
 "JR2032359",
 "JR2032362",
+"JR2032365",
 "JR2032376",
 "JR2032382",
 "JR2032388",
