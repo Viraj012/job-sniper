@@ -891,9 +891,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Lyra Health": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21121,7 +21119,7 @@
 "Nvidia": 2,
 "Red Hawk Technologies": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2026-12-31",
 "errors": {
 "Arcadia": 1,
@@ -21138,8 +21136,8 @@
 "Veeva": 2,
 "Zoox": 1
 },
-"runs": 220,
-"scanned": 39660,
+"runs": 221,
+"scanned": 40103,
 "sections": {
 "aggregator": 1,
 "big_tech": 3,
@@ -43967,7 +43965,6 @@
 "8430147",
 "8431404",
 "8433297",
-"8433321",
 "8433718",
 "8435201",
 "8435457",
