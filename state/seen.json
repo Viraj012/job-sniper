@@ -882,7 +882,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21121,24 +21124,24 @@
 "Tesla": 1,
 "Westat": 1
 },
-"companies": 523,
+"companies": 521,
 "date": "2026-12-30",
 "errors": {
 "Apple": 2,
 "Commonwealth Fusion": 1,
 "Gopuff": 5,
-"Hugging Face": 6,
+"Hugging Face": 7,
 "Lyra Health": 6,
 "Microsoft": 14,
 "Netflix": 1,
-"Palona AI": 6,
+"Palona AI": 7,
 "Qualcomm": 3,
 "Ro": 1,
 "Veeva": 5,
 "Zoox": 1
 },
-"runs": 246,
-"scanned": 40109,
+"runs": 247,
+"scanned": 40095,
 "sections": {
 "aggregator": 6,
 "big_tech": 13,
@@ -38701,6 +38704,7 @@
 "200067528",
 "200067549",
 "200067758",
+"200067993",
 "200067996",
 "200068115",
 "200068224",
@@ -62778,7 +62782,6 @@
 "7c7f92d0-7d7c-40fc-889d-15147b815fb1",
 "7d376c46-3a10-4b71-95e6-54f404d443eb",
 "82b97af9-b18a-4862-b56c-58906e0605e9",
-"88bb7601-1cdc-4755-8e9d-99cc45b6ca3c",
 "89914bad-9186-41de-abf1-656ca374bc90",
 "8a38ed2d-48af-4b25-8b57-a75def3f3b70",
 "8e86edba-02b0-452f-8c24-28da091deef2",
