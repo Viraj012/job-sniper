@@ -889,7 +889,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Gopuff": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21114,12 +21116,12 @@
 "Boston Scientific": 1,
 "Nvidia": 2
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-31",
 "errors": {
 "Arcadia": 1,
 "Commonwealth Fusion": 1,
-"Gopuff": 2,
+"Gopuff": 3,
 "Hugging Face": 7,
 "Lyra Health": 1,
 "Microsoft": 7,
@@ -21129,8 +21131,8 @@
 "Veeva": 1,
 "Zoox": 1
 },
-"runs": 122,
-"scanned": 40041,
+"runs": 123,
+"scanned": 39285,
 "sections": {
 "big_tech": 2,
 "boston": 1
@@ -32010,7 +32012,8 @@
 "4739141006",
 "4739151006",
 "4739155006",
-"4739270006"
+"4739270006",
+"4739273006"
 ],
 "big_tech:DRW": [
 "5851712",
@@ -38743,6 +38746,7 @@
 "200072249",
 "200072309",
 "200072330",
+"200072371",
 "200072390"
 ],
 "big_tech:Mixpanel": [
@@ -51979,6 +51983,7 @@
 "633704",
 "635479",
 "635565",
+"635654",
 "635965",
 "636102",
 "636276",
