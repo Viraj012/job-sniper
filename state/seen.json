@@ -890,10 +890,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1,
-"Netflix": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21120,7 +21117,7 @@
 "Nvidia": 2,
 "Red Hawk Technologies": 1
 },
-"companies": 521,
+"companies": 523,
 "date": "2026-12-31",
 "errors": {
 "Arcadia": 1,
@@ -21137,8 +21134,8 @@
 "Veeva": 2,
 "Zoox": 1
 },
-"runs": 170,
-"scanned": 39973,
+"runs": 171,
+"scanned": 40036,
 "sections": {
 "aggregator": 1,
 "big_tech": 3,
@@ -26162,7 +26159,9 @@
 "10639822",
 "10639823",
 "10640245",
-"10640266"
+"10640266",
+"10640393",
+"10640394"
 ],
 "big_tech:Amplitude": [
 "0104b973-7037-48c8-a263-2131e186a561",
@@ -39542,6 +39541,7 @@
 "5480569008",
 "5497331008",
 "5497332008",
+"5499399008",
 "5506207008",
 "5506211008",
 "5508017008",
@@ -41239,7 +41239,8 @@
 "8509015",
 "8509026",
 "8509803",
-"8511962"
+"8511962",
+"8512032"
 ],
 "big_tech:Pinterest": [
 "5572858",
@@ -52019,6 +52020,7 @@
 "636429",
 "636568",
 "636755",
+"636763",
 "637028",
 "637105",
 "637408",
