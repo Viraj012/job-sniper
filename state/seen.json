@@ -842,6 +842,7 @@
 "tailscalesoftwareengineerinfrastructuretooling",
 "tailscalesoftwareengineerprivilegedaccessmanagementandproxies",
 "toastsoftwareengineerembeddedfinance",
+"tutorintelligencememberoftechnicalstaffagentichardwaredesign",
 "twiliosoftwareengineerl3",
 "twosigmainfrastructureengineerlinux",
 "twosigmaquantitativeresearchermachinelearning",
@@ -18751,7 +18752,7 @@
 "d": [
 0,
 0,
-0,
+1,
 0,
 0,
 0,
@@ -18780,7 +18781,7 @@
 0,
 0,
 0,
-0,
+1,
 0
 ]
 },
@@ -21123,6 +21124,7 @@
 "Socure": 1,
 "Stuut": 1,
 "Tesla": 1,
+"Tutor Intelligence": 1,
 "Westat": 1
 },
 "companies": 523,
@@ -21143,12 +21145,12 @@
 "Veeva": 5,
 "Zoox": 1
 },
-"runs": 273,
-"scanned": 40103,
+"runs": 274,
+"scanned": 40090,
 "sections": {
 "aggregator": 6,
 "big_tech": 17,
-"boston": 2,
+"boston": 3,
 "startup": 2
 },
 "sent": true
@@ -21193,6 +21195,7 @@
 "Stuut": 1,
 "Tesla": 1,
 "Treatspace": 1,
+"Tutor Intelligence": 1,
 "Ventura Foods": 1,
 "Verkada": 1,
 "Westat": 1,
@@ -21340,6 +21343,7 @@
 "stuut:f-4f10-981b-348ec9337611",
 "tesla:1-4105-a773-f6d8cf21bca7",
 "treatspace:8-46a8-8e12-2e6d8d599a4b",
+"tutorintellige:9-4fef-ab4b-5c13963903a6",
 "venturafoods:2-46ae-a6a7-dd89840f4eba",
 "verkada:5328023007",
 "westat:d-4254-8ad2-096b48f03d5c"
@@ -21347,10 +21351,10 @@
 "sections": {
 "aggregator": 27,
 "big_tech": 45,
-"boston": 3,
+"boston": 4,
 "startup": 5
 },
-"skill_jobs": 82,
+"skill_jobs": 83,
 "skills": {
 ".NET": 1,
 "AWS": 20,
@@ -53976,24 +53980,24 @@
 "279ac3d2-c074-4770-a56a-feee7e80288b",
 "2a71c975-0e18-4a6b-9034-92544373ca8a",
 "326065e9-2d2b-4e7c-bccf-2fd994adcbed",
-"3409e03b-2c28-41c5-bceb-5dd2096f2cbe",
 "3593feb9-865c-427a-ab5a-dbaac7f78b94",
 "3690432c-6da0-425a-ba48-17c49495929e",
 "39bceb7b-2b63-48f8-903e-82b47892ca7f",
 "3d3fee15-4f70-4c03-a0a6-0acc0054efb3",
+"3e32234c-7798-4a92-9cea-9dc30cd898c8",
 "437dbc78-2554-4ed9-a2d6-2d57524410ef",
 "459f073f-4f4e-45d3-abdf-805bb7184567",
 "479504ab-9055-418c-aa93-10afce6a3456",
-"50653fae-0e41-4f27-901f-748a228a9bd5",
 "54affc99-f62a-4263-b440-9e675ccb6960",
 "55bb35cb-dba1-4e78-96d9-3a4503d1fe43",
 "5918d3c0-fe80-4b19-a52d-a0ca4689e5a5",
 "593acd15-36d6-4467-b144-84ae4b8a9acf",
+"5cbfdcc5-059b-4b90-acca-91c212b61405",
 "63167344-839f-44de-8aec-02df3605b006",
+"72e5615b-fdad-4041-817f-1eff948fdda3",
 "7db52092-04ec-49f7-9859-97fab9f1926b",
 "7e5b1747-355c-42a2-b7e5-a3bfca912c21",
 "7eaf36a7-6684-488c-b49f-12ef5222ffc8",
-"8653184b-6d2c-4494-94d2-bef36767c7cd",
 "8919c0ca-438a-4c5d-9927-3c2c3ddfca8f",
 "917d6418-9336-44e3-bff1-40daa924ab82",
 "96527aae-2b79-4f72-96eb-d6b91e0b50ab",
@@ -54013,17 +54017,17 @@
 "bf949eaf-146c-4356-832a-25901f127167",
 "c41273b1-38ec-43a1-a126-24f4dc708050",
 "c6c454c0-0358-4ea3-bb8d-69587ae45129",
-"ce897be6-e6e5-417f-990f-1021f2e534e1",
 "ceb44924-2fed-4596-92e7-df80942486b3",
 "dbe340ea-bd72-4b8a-ac40-156aa42486f6",
 "df00a4c3-f521-4f5a-a066-16cc687052cf",
-"e735c679-a9da-4b3b-acf1-59e92e30a6d8",
 "ecf787ee-0c17-4de3-9ac4-02104dff9b9a",
 "ed865711-1689-4710-9f3f-a91334c916ad",
+"f1617cc7-e249-4fef-ab4b-5c13963903a6",
 "f1bf56c5-910b-4c6d-84b3-344e7fe3a9e7",
 "f21e1043-b65c-46fe-a3ba-dd1ad35ec3da",
 "f6590f58-d7af-40fd-ac9b-af2aed26963d",
-"f7102b56-933a-4686-b0e0-e771f6434a3b"
+"f7102b56-933a-4686-b0e0-e771f6434a3b",
+"fb58df4b-e7dd-4cc3-a89d-0dab923009c0"
 ],
 "boston:Vertex Pharmaceuticals": [
 "/job/Boston-MA/Associate-Director--Clinical-Study-Quality-Lead--Hybrid-_REQ-29461",
