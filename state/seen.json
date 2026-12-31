@@ -889,8 +889,8 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
+"Hugging Face": 2,
+"Palona AI": 2
 },
 "_hn_boards": [
 [
@@ -21118,12 +21118,12 @@
 "errors": {
 "Arcadia": 1,
 "Gopuff": 1,
-"Hugging Face": 3,
+"Hugging Face": 4,
 "Microsoft": 4,
-"Palona AI": 3,
+"Palona AI": 4,
 "Qualcomm": 1
 },
-"runs": 64,
+"runs": 65,
 "scanned": 40058,
 "sections": {
 "big_tech": 2
