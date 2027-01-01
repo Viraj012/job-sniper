@@ -192,6 +192,8 @@
 "commonwealthfusionembeddedsoftwareengineer",
 "coreweavebusinesssystemsengineer",
 "coreweaveprojectengineerprojectcontrolsselfdevelopment",
+"coreweavespecialistfieldengineeruseastcomputeinfra",
+"coreweavetechnicalsupportengineeruswestinfra",
 "databricksaiengineerforwarddeployedengineeringaifde",
 "databricksaiengineerforwarddeployedengineeringaifdeuspublicsectorfederalfocus",
 "databricksaifdeforwarddeployedengineermastersphdnewgrad2027",
@@ -5257,7 +5259,7 @@
 1,
 1,
 0,
-0,
+2,
 0,
 0
 ],
@@ -5272,7 +5274,7 @@
 0,
 0,
 0,
-0,
+2,
 0,
 0,
 1,
@@ -21127,8 +21129,8 @@
 "Qualcomm": 2,
 "Veeva": 1
 },
-"runs": 124,
-"scanned": 40035,
+"runs": 125,
+"scanned": 40039,
 "sections": {}
 },
 "_week": {
@@ -32126,7 +32128,11 @@
 "4739273006",
 "4739368006",
 "4739370006",
-"4739372006"
+"4739372006",
+"4739481006",
+"4739489006",
+"4739516006",
+"4739530006"
 ],
 "big_tech:DRW": [
 "5851712",
