@@ -894,7 +894,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21127,26 +21130,26 @@
 "Nvidia": 2,
 "Red Hawk Technologies": 1
 },
-"companies": 523,
+"companies": 521,
 "date": "2026-12-31",
 "errors": {
 "Arcadia": 1,
 "Atlassian": 1,
 "Commonwealth Fusion": 1,
 "Gopuff": 5,
-"Hugging Face": 12,
+"Hugging Face": 13,
 "Lyra Health": 2,
 "Microsoft": 25,
 "Netflix": 2,
 "Oracle": 1,
-"Palona AI": 12,
+"Palona AI": 13,
 "Qualcomm": 3,
 "Salesforce": 1,
 "Veeva": 3,
 "Zoox": 1
 },
-"runs": 274,
-"scanned": 40105,
+"runs": 275,
+"scanned": 40094,
 "sections": {
 "aggregator": 5,
 "big_tech": 4,
@@ -33770,7 +33773,8 @@
 "8512872",
 "8517869",
 "8518419",
-"8522115"
+"8522115",
+"8523069"
 ],
 "big_tech:Dropbox": [
 "6330333",
