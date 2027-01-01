@@ -217,6 +217,7 @@
 "durantaaidataengineer",
 "ebaymts2aiplatforms",
 "ebayplatformengineerjavaframeworks",
+"eliseaiassociatesolutionsengineerhealthcare",
 "eliseaiassociatesolutionsengineerhousing",
 "fireworksaimemberoftechnicalstaffinfrabets",
 "formlabs3dprintoptimizationengineerjune2027newgrads",
@@ -6408,7 +6409,7 @@
 0,
 0,
 0,
-1,
+2,
 0,
 0
 ],
@@ -6428,7 +6429,7 @@
 0,
 0,
 0,
-1,
+2,
 0,
 0,
 0,
@@ -21122,7 +21123,7 @@
 "_stats": {
 "alerts": {
 "Amazon": 1,
-"EliseAI": 1
+"EliseAI": 2
 },
 "companies": 523,
 "date": "2027-01-01",
@@ -21135,11 +21136,11 @@
 "Qualcomm": 2,
 "Veeva": 2
 },
-"runs": 190,
-"scanned": 40074,
+"runs": 191,
+"scanned": 40073,
 "sections": {
 "big_tech": 1,
-"startup": 1
+"startup": 2
 }
 },
 "_week": {
@@ -21153,7 +21154,7 @@
 "Cohere Health": 1,
 "CoreWeave": 2,
 "DigiFlight": 1,
-"EliseAI": 1,
+"EliseAI": 2,
 "Fiery": 2,
 "Fortinet": 1,
 "General Atomics": 5,
@@ -21285,6 +21286,7 @@
 "digiflight:f-4e15-8ace-7c47804f39d7",
 "ebay:R0076323",
 "ebay:R0077918",
+"eliseai:4-4ba3-87c9-59cf56679d81",
 "eliseai:d-4f97-88ba-f697143c9b2f",
 "fiery:2-4176-8adb-17d15c288a2d",
 "fiery:c-4132-b708-f015ed141d31",
@@ -21357,9 +21359,9 @@
 "aggregator": 32,
 "big_tech": 50,
 "boston": 5,
-"startup": 6
+"startup": 7
 },
-"skill_jobs": 94,
+"skill_jobs": 95,
 "skills": {
 ".NET": 2,
 "AWS": 22,
@@ -21389,16 +21391,16 @@
 "MongoDB": 1,
 "MySQL": 1,
 "NoSQL": 9,
-"Observability": 25,
+"Observability": 26,
 "PostgreSQL": 3,
 "PyTorch": 6,
 "Python": 37,
-"REST APIs": 8,
+"REST APIs": 9,
 "React": 5,
 "Redis": 2,
 "Ruby": 1,
 "Rust": 3,
-"SQL": 13,
+"SQL": 14,
 "Scala": 1,
 "Security": 27,
 "Snowflake": 1,
@@ -59039,12 +59041,10 @@
 "54f71abf-9184-4b4a-8d41-43ebf1600eba",
 "5e7aa733-7739-408b-80e6-d04d7b0f3ded",
 "623e129d-500d-4ec9-99ec-a4798d76621f",
-"65b1db32-1ff5-4ce7-b546-3a4c2df9ad2c",
-"68e1e7e0-0089-4cd5-9603-24bae85891a9",
 "6af6b7b0-cb56-4944-926d-5ffdb3dc3ae1",
-"6b756f91-4355-49af-901b-77d3b62d656a",
 "6d3f03f6-bd27-4d04-93f7-abd554550352",
 "71f6bfb6-32c4-4bf7-82cb-8ae171019fb6",
+"73e01340-fef0-490b-8aec-11aa07806b9d",
 "748cce5f-04b5-4900-b449-f0d1fbb34d5a",
 "750f55ac-8a38-45db-abe8-e6637772256e",
 "75188477-8fd8-4e18-85e0-b212496a4edd",
@@ -59119,6 +59119,7 @@
 "db00f2a7-fc4f-48b6-b47c-9a1ab045b271",
 "dbeae549-c62d-4f97-88ba-f697143c9b2f",
 "dc08433d-67d7-4498-891d-f7f174e312c1",
+"dc9307ff-1924-4ba3-87c9-59cf56679d81",
 "e29ccfc9-1d40-4d68-9d49-bff754efed3a",
 "e714c311-efc4-416a-bd6e-747ec60d6a48",
 "e72e295c-0e4e-4465-92bd-70f5ff4e743e",
