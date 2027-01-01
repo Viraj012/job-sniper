@@ -899,24 +899,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Cambridge Mobile Telematics": 1,
-"CarGurus": 1,
-"Cohere Health": 1,
-"Formlabs": 1,
-"Generate Biomedicines": 1,
-"Ginkgo Bioworks": 1,
-"Lazarus AI": 1,
-"Lightmatter": 1,
-"Lila Sciences": 1,
-"Locus Robotics": 1,
-"Motional": 1,
-"PathAI": 1,
-"Recorded Future": 1,
-"Salsify": 1,
-"Tulip": 1,
-"ezCater": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21142,7 +21125,7 @@
 "Amazon": 1,
 "EliseAI": 2
 },
-"companies": 502,
+"companies": 523,
 "date": "2027-01-01",
 "errors": {
 "Cambridge Mobile Telematics": 1,
@@ -21169,8 +21152,8 @@
 "Veeva": 2,
 "ezCater": 1
 },
-"runs": 204,
-"scanned": 39089,
+"runs": 205,
+"scanned": 40072,
 "sections": {
 "big_tech": 1,
 "startup": 2
@@ -59127,6 +59110,7 @@
 "b02c1d7f-7943-42f8-bc8c-52e3e1fe1924",
 "b03f6cf5-3129-40d8-a263-ef2c4fab9a6e",
 "b47c0c11-bbf1-4de1-bd07-4f0800c6da89",
+"b6b0225a-b0ad-452f-8fef-f6f8764ef797",
 "b6cc0e6c-9476-4b4e-8d4f-68e0255e05d4",
 "b8836e8d-d0f9-44cd-a7ab-1bfad8fb3b31",
 "b8bb3c9d-5bc4-4f4c-814b-858bc416f082",
@@ -59150,7 +59134,6 @@
 "dc9307ff-1924-4ba3-87c9-59cf56679d81",
 "e29ccfc9-1d40-4d68-9d49-bff754efed3a",
 "e714c311-efc4-416a-bd6e-747ec60d6a48",
-"e72e295c-0e4e-4465-92bd-70f5ff4e743e",
 "eb170de5-c3ae-4780-9587-13be016ecdc8",
 "ebacc8d4-32d0-43ba-aeb5-9d8dd2133a77",
 "ee6ccccf-5e68-4179-b20a-dcd800e50bc8",
