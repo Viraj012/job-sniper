@@ -896,7 +896,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21118,19 +21121,19 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 523,
+"companies": 521,
 "date": "2027-01-01",
 "errors": {
 "Gopuff": 1,
-"Hugging Face": 9,
+"Hugging Face": 10,
 "Lyra Health": 1,
 "Microsoft": 10,
-"Palona AI": 9,
+"Palona AI": 10,
 "Qualcomm": 2,
 "Veeva": 2
 },
-"runs": 179,
-"scanned": 40073,
+"runs": 180,
+"scanned": 40060,
 "sections": {}
 },
 "_week": {
@@ -42490,7 +42493,6 @@
 "8037101",
 "8037805",
 "8042554",
-"8042572",
 "8046794",
 "8047829",
 "8052237",
@@ -59020,10 +59022,7 @@
 "438964d6-cc25-436e-901b-42ec3ffbc2d3",
 "448d20a2-4bc9-4508-9483-48221d581fcb",
 "49922abe-7eeb-4ec0-8072-a6aa1f95625b",
-"5025f40b-79da-4c4d-874c-2ffdea9bcc4e",
-"51270e3c-3b0d-40b0-8f81-b49aeec2b757",
 "52c9713f-6c64-45bb-b63d-bc3f0d95821a",
-"53606755-076f-4259-810b-372cfd187240",
 "54f71abf-9184-4b4a-8d41-43ebf1600eba",
 "5905dd79-717e-47ce-8888-90a4db4a41ca",
 "59437d93-4f47-467c-86be-d45c84b0485c",
@@ -59045,6 +59044,7 @@
 "7893a621-612e-4f59-b3f5-3df62a8d3455",
 "797045c8-b962-48d1-a2ca-4fb751fa2c84",
 "79b7ec3d-12cc-4182-98ce-491fc4e7ae12",
+"7a48beb4-44d2-4bd3-9334-05d6c7a1ce20",
 "7ada3ab7-b595-47cc-84d6-6787a55cc0b4",
 "7aef2fab-63a6-4029-adad-c3418da06f08",
 "7bc15b47-e510-43ce-b157-8a5ca17161cc",
@@ -59062,6 +59062,7 @@
 "866d9768-9a9e-4e7d-aa2a-da977c5b5dde",
 "8a341934-e5ee-4ae8-924c-a4f246087c6a",
 "8a58b4ac-e6a3-4a5f-827d-9d1169d883d3",
+"8a64fc95-7b79-4cb4-babc-65c3503d01b5",
 "8ba4a378-b115-45eb-b0db-7ad13689fd63",
 "8fb57aa3-c66e-4b46-b170-2ab27002d07b",
 "91bfa853-fb7a-461f-a02f-76804fdc7083",
@@ -59079,6 +59080,7 @@
 "a6c8e5d3-13f7-414a-ac1c-e32fb5ea3ebe",
 "a9ae6d71-6938-4597-b4e1-10de48d89dca",
 "a9f880a6-6dfd-4e12-91a4-87ae2d491285",
+"aa373e5c-e780-4b7a-9c46-18d2c1b0028c",
 "abb1b455-6a5b-4dc5-b608-23e0c8decab5",
 "abed2b2f-e0c1-41ff-8316-e9f0cba9c46c",
 "ace2ba35-b2fa-41a2-a3da-e9279241d3da",
@@ -59118,6 +59120,7 @@
 "f1a89dbd-707e-4017-9db9-d1e5cee78024",
 "f2d9974f-29f7-416f-be19-8d7a796c7abb",
 "f5ffe1fb-ac50-41ee-ae45-db8b278aba5a",
+"f61cf924-ed46-4d98-8da6-e12500b1f234",
 "f7a11e7e-689b-441b-8b7d-7130d51f296a",
 "fbf773e6-f063-4432-812a-ea566a019f0e",
 "fc5cfb48-4f4e-4eaf-bc9a-5a8c00aa5c6a",
