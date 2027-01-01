@@ -55,6 +55,7 @@
 "amazonsoftwaredevelopmentengineermeasurementadtechanddatasciencemads",
 "amazonsoftwaredevelopmentengineerroboticsgroundtruthanddatafauna",
 "amazonsoftwaredevelopmentengineerserverplatformsoftwaretrainiumsystems",
+"amazonsoftwaredevelopmentengineertextractengineering",
 "amazonsoftwaredevengineeramazonleoaifoundations",
 "amazonsoftwaredevengineeriiaccessmanagementservicesamazonfoundationalsecurityservices",
 "amazonsoftwaredevengineeriiaza",
@@ -897,8 +898,8 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
+"Hugging Face": 2,
+"Palona AI": 2
 },
 "_hn_boards": [
 [
@@ -20578,7 +20579,8 @@
 "_reminders": {
 "date": "2027-01-01",
 "sent": [
-9
+9,
+15
 ]
 },
 "_source_cfg": {
@@ -21120,26 +21122,30 @@
 "startup:dili": "{\"ats\": \"ashby\", \"category\": \"startup\", \"name\": \"dili\", \"slug\": \"dili\"}"
 },
 "_stats": {
-"alerts": {},
+"alerts": {
+"Amazon": 1
+},
 "companies": 521,
 "date": "2027-01-01",
 "errors": {
 "Gopuff": 1,
-"Hugging Face": 11,
+"Hugging Face": 12,
 "Lyra Health": 1,
 "Microsoft": 10,
-"Palona AI": 11,
+"Palona AI": 12,
 "Qualcomm": 2,
 "Veeva": 2
 },
-"runs": 182,
+"runs": 183,
 "scanned": 40059,
-"sections": {}
+"sections": {
+"big_tech": 1
+}
 },
 "_week": {
 "alerts": {
 "AMETEK": 1,
-"Amazon": 11,
+"Amazon": 12,
 "Bitdeer": 1,
 "Boston Scientific": 1,
 "Capital One": 1,
@@ -21251,6 +21257,7 @@
 ]
 ],
 "counted": [
+"amazon:10635424",
 "amazon:10637849",
 "amazon:10638298",
 "amazon:10638885",
@@ -21346,19 +21353,19 @@
 ],
 "sections": {
 "aggregator": 32,
-"big_tech": 49,
+"big_tech": 50,
 "boston": 5,
 "startup": 5
 },
-"skill_jobs": 92,
+"skill_jobs": 93,
 "skills": {
 ".NET": 2,
-"AWS": 21,
+"AWS": 22,
 "Azure": 10,
-"C#": 13,
-"C++": 28,
+"C#": 14,
+"C++": 29,
 "CI/CD": 11,
-"Concurrency": 13,
+"Concurrency": 14,
 "Databricks": 1,
 "Distributed systems": 13,
 "Docker": 17,
@@ -21368,11 +21375,11 @@
 "Git": 8,
 "Go": 9,
 "GraphQL": 1,
-"Java": 23,
+"Java": 24,
 "JavaScript": 19,
 "Kafka": 4,
 "Kubernetes": 11,
-"LLMs": 15,
+"LLMs": 16,
 "Linux": 12,
 "MLOps": 1,
 "Machine learning": 16,
@@ -26204,6 +26211,7 @@
 "10635311",
 "10635341",
 "10635413",
+"10635424",
 "10635474",
 "10635999",
 "10636036",
