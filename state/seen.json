@@ -895,7 +895,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Qualcomm": 1
+"Microsoft": 1
 },
 "_hn_boards": [
 [
@@ -21120,11 +21120,12 @@
 "date": "2027-01-01",
 "errors": {
 "Hugging Face": 1,
+"Microsoft": 1,
 "Palona AI": 1,
 "Qualcomm": 1
 },
-"runs": 28,
-"scanned": 40069,
+"runs": 29,
+"scanned": 40060,
 "sections": {}
 },
 "_week": {
@@ -30811,6 +30812,7 @@
 "2031692",
 "2031695",
 "2031747",
+"2031785",
 "2031788",
 "2031815",
 "2031816",
