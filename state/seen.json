@@ -894,7 +894,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Veeva": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21116,7 +21118,7 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 523,
+"companies": 522,
 "date": "2027-01-01",
 "errors": {
 "Gopuff": 1,
@@ -21124,10 +21126,11 @@
 "Lyra Health": 1,
 "Microsoft": 7,
 "Palona AI": 6,
-"Qualcomm": 2
+"Qualcomm": 2,
+"Veeva": 1
 },
-"runs": 117,
-"scanned": 40062,
+"runs": 118,
+"scanned": 39166,
 "sections": {}
 },
 "_week": {
@@ -58957,7 +58960,6 @@
 "f805267e-2f77-4cdf-8d8a-a3ed5b07e726"
 ],
 "startup:EliseAI": [
-"10ac7fef-4ff8-4286-b545-91bfb79cd1e8",
 "1f59c180-e4e0-4c35-a5e8-37eff6fa4910",
 "20a34eb4-d3bd-4a29-90db-782bccd25ea5",
 "20f406ef-5ab3-4df4-8ba6-99afeb6fa079",
@@ -58981,6 +58983,7 @@
 "438964d6-cc25-436e-901b-42ec3ffbc2d3",
 "442e5420-f8c9-4ca3-a613-c665f29e355e",
 "49862861-ead9-4fef-a3bf-6c5026bf913f",
+"49922abe-7eeb-4ec0-8072-a6aa1f95625b",
 "49e9c0b6-fd1e-4a5e-a66f-1b4874193efb",
 "4aecb9e2-907b-47af-8e61-4bc37a3af4e7",
 "4e9ccad9-e633-4c9a-b869-8745788ab4a4",
@@ -58997,6 +59000,7 @@
 "5b6f3775-3e79-4269-a255-47ee3057265d",
 "65b1db32-1ff5-4ce7-b546-3a4c2df9ad2c",
 "68e1e7e0-0089-4cd5-9603-24bae85891a9",
+"6af6b7b0-cb56-4944-926d-5ffdb3dc3ae1",
 "6b756f91-4355-49af-901b-77d3b62d656a",
 "6d3f03f6-bd27-4d04-93f7-abd554550352",
 "6d7e0113-e9f2-472d-9583-d85e6f8ba22c",
