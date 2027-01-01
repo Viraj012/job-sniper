@@ -21129,8 +21129,8 @@
 "Qualcomm": 2,
 "Veeva": 2
 },
-"runs": 164,
-"scanned": 40043,
+"runs": 165,
+"scanned": 40044,
 "sections": {}
 },
 "_week": {
@@ -58968,6 +58968,7 @@
 "startup:EliseAI": [
 "0e3aa26e-a6cd-4134-9cdd-9fa9c328ed7d",
 "161c96b1-c49d-446a-a15e-880ee942e4cf",
+"165ff363-c18a-4484-95cb-3530214153c3",
 "217cfe96-be72-41bd-9b8f-90125b9a5365",
 "2c7b711e-2fd2-439f-a3da-f9ac435e900a",
 "2fbe0df2-77cc-46ac-a639-1dada0b7627a",
@@ -58975,7 +58976,6 @@
 "39ec1266-f3fd-4557-8eea-a2ef91e939e7",
 "3e00e9af-9ea9-4f79-a000-0921a98a2fe4",
 "438964d6-cc25-436e-901b-42ec3ffbc2d3",
-"442e5420-f8c9-4ca3-a613-c665f29e355e",
 "448d20a2-4bc9-4508-9483-48221d581fcb",
 "49862861-ead9-4fef-a3bf-6c5026bf913f",
 "49922abe-7eeb-4ec0-8072-a6aa1f95625b",
@@ -59037,7 +59037,6 @@
 "a337f050-4f80-41a7-b20c-0963619812c9",
 "a3f5a582-7613-498e-8705-2dcaeae2511e",
 "a50ad007-5543-4183-b51c-cde174f82834",
-"a99c415c-cf07-4bde-a232-85b52b9803ec",
 "a9ae6d71-6938-4597-b4e1-10de48d89dca",
 "a9f880a6-6dfd-4e12-91a4-87ae2d491285",
 "abb1b455-6a5b-4dc5-b608-23e0c8decab5",
@@ -59078,8 +59077,10 @@
 "efc949ef-22ce-401c-8161-091e387e776d",
 "f0a1f54d-aa6b-4f1b-9a12-6c66cd095dba",
 "f0c8d0af-8021-4a04-b0f9-de1baff48ee4",
+"f1a89dbd-707e-4017-9db9-d1e5cee78024",
 "f2d9974f-29f7-416f-be19-8d7a796c7abb",
 "f5ffe1fb-ac50-41ee-ae45-db8b278aba5a",
+"f7a11e7e-689b-441b-8b7d-7130d51f296a",
 "fbf773e6-f063-4432-812a-ea566a019f0e",
 "fc5cfb48-4f4e-4eaf-bc9a-5a8c00aa5c6a",
 "fc7c616c-edd9-4aaf-852f-c7cab0f0f186",
