@@ -894,9 +894,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Veeva": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21118,7 +21116,7 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 522,
+"companies": 523,
 "date": "2027-01-01",
 "errors": {
 "Gopuff": 1,
@@ -21129,8 +21127,8 @@
 "Qualcomm": 2,
 "Veeva": 1
 },
-"runs": 118,
-"scanned": 39166,
+"runs": 119,
+"scanned": 40035,
 "sections": {}
 },
 "_week": {
@@ -58982,6 +58980,7 @@
 "42e18fe8-8347-46c4-a18d-590f4e6d1977",
 "438964d6-cc25-436e-901b-42ec3ffbc2d3",
 "442e5420-f8c9-4ca3-a613-c665f29e355e",
+"448d20a2-4bc9-4508-9483-48221d581fcb",
 "49862861-ead9-4fef-a3bf-6c5026bf913f",
 "49922abe-7eeb-4ec0-8072-a6aa1f95625b",
 "49e9c0b6-fd1e-4a5e-a66f-1b4874193efb",
@@ -59003,8 +59002,6 @@
 "6af6b7b0-cb56-4944-926d-5ffdb3dc3ae1",
 "6b756f91-4355-49af-901b-77d3b62d656a",
 "6d3f03f6-bd27-4d04-93f7-abd554550352",
-"6d7e0113-e9f2-472d-9583-d85e6f8ba22c",
-"6dae94a0-f18d-4828-b409-e70d9d5ebabc",
 "748cce5f-04b5-4900-b449-f0d1fbb34d5a",
 "750f55ac-8a38-45db-abe8-e6637772256e",
 "75188477-8fd8-4e18-85e0-b212496a4edd",
@@ -59076,6 +59073,7 @@
 "f0c8d0af-8021-4a04-b0f9-de1baff48ee4",
 "f2d9974f-29f7-416f-be19-8d7a796c7abb",
 "f5ffe1fb-ac50-41ee-ae45-db8b278aba5a",
+"fbf773e6-f063-4432-812a-ea566a019f0e",
 "fc5cfb48-4f4e-4eaf-bc9a-5a8c00aa5c6a",
 "fc7c616c-edd9-4aaf-852f-c7cab0f0f186",
 "fe19cade-c6ec-4552-8b49-3f45107f2466",
