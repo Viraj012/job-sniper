@@ -21145,8 +21145,8 @@
 "Veeva": 3,
 "Zoox": 1
 },
-"runs": 283,
-"scanned": 40104,
+"runs": 284,
+"scanned": 40103,
 "sections": {
 "aggregator": 5,
 "big_tech": 4,
@@ -61631,8 +61631,7 @@
 "cc5c9238-ff86-4e67-9bed-f15a3e423600",
 "d0d57bcf-8b09-415a-aacd-51b5f50b26de",
 "d502a262-5764-4505-a00c-67a0b403664a",
-"e3710cbd-806e-4d84-b973-e430dcdade3d",
-"fd861fe3-88a2-436d-8391-c5c8f35e5793"
+"e3710cbd-806e-4d84-b973-e430dcdade3d"
 ],
 "startup:ICEYE (via HN)": [
 "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
