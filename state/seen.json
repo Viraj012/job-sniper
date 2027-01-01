@@ -894,7 +894,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21116,17 +21118,17 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 523,
+"companies": 522,
 "date": "2027-01-01",
 "errors": {
 "Hugging Face": 6,
 "Lyra Health": 1,
-"Microsoft": 5,
+"Microsoft": 6,
 "Palona AI": 6,
 "Qualcomm": 2
 },
-"runs": 111,
-"scanned": 40062,
+"runs": 112,
+"scanned": 40032,
 "sections": {}
 },
 "_week": {
@@ -58956,7 +58958,6 @@
 "f805267e-2f77-4cdf-8d8a-a3ed5b07e726"
 ],
 "startup:EliseAI": [
-"0cb9604c-1a23-4e0f-90b3-ee9fd1fd76ba",
 "10ac7fef-4ff8-4286-b545-91bfb79cd1e8",
 "1f59c180-e4e0-4c35-a5e8-37eff6fa4910",
 "20a34eb4-d3bd-4a29-90db-782bccd25ea5",
@@ -58987,6 +58988,7 @@
 "4ec9e29c-1281-44d4-8b4c-2ad1c52e7b33",
 "5025f40b-79da-4c4d-874c-2ffdea9bcc4e",
 "51270e3c-3b0d-40b0-8f81-b49aeec2b757",
+"52c9713f-6c64-45bb-b63d-bc3f0d95821a",
 "53606755-076f-4259-810b-372cfd187240",
 "54f71abf-9184-4b4a-8d41-43ebf1600eba",
 "5905dd79-717e-47ce-8888-90a4db4a41ca",
@@ -59005,6 +59007,7 @@
 "75188477-8fd8-4e18-85e0-b212496a4edd",
 "754c4912-a2db-47b0-a42e-411fa9d72b0c",
 "7893a621-612e-4f59-b3f5-3df62a8d3455",
+"797045c8-b962-48d1-a2ca-4fb751fa2c84",
 "79b7ec3d-12cc-4182-98ce-491fc4e7ae12",
 "7ada3ab7-b595-47cc-84d6-6787a55cc0b4",
 "7bc15b47-e510-43ce-b157-8a5ca17161cc",
@@ -59061,7 +59064,6 @@
 "e29ccfc9-1d40-4d68-9d49-bff754efed3a",
 "e714c311-efc4-416a-bd6e-747ec60d6a48",
 "e72e295c-0e4e-4465-92bd-70f5ff4e743e",
-"ea55a73a-a0d2-4c74-9265-e731b302dc01",
 "eb170de5-c3ae-4780-9587-13be016ecdc8",
 "ebacc8d4-32d0-43ba-aeb5-9d8dd2133a77",
 "ec0df8c7-9c72-4d05-ae22-f1b89e0c7774",
