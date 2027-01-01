@@ -894,7 +894,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Gopuff": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21116,17 +21118,18 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 523,
+"companies": 522,
 "date": "2027-01-01",
 "errors": {
+"Gopuff": 1,
 "Hugging Face": 6,
 "Lyra Health": 1,
 "Microsoft": 6,
 "Palona AI": 6,
 "Qualcomm": 2
 },
-"runs": 113,
-"scanned": 40062,
+"runs": 114,
+"scanned": 39303,
 "sections": {}
 },
 "_week": {
