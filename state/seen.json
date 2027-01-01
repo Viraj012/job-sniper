@@ -895,7 +895,8 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Microsoft": 1
+"Hugging Face": 1,
+"Palona AI": 1
 },
 "_hn_boards": [
 [
@@ -21116,16 +21117,16 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 522,
+"companies": 521,
 "date": "2027-01-01",
 "errors": {
-"Hugging Face": 3,
+"Hugging Face": 4,
 "Microsoft": 4,
-"Palona AI": 3,
+"Palona AI": 4,
 "Qualcomm": 2
 },
-"runs": 87,
-"scanned": 40029,
+"runs": 88,
+"scanned": 40046,
 "sections": {}
 },
 "_week": {
