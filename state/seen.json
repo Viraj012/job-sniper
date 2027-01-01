@@ -899,9 +899,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21127,7 +21125,7 @@
 "Amazon": 1,
 "EliseAI": 2
 },
-"companies": 522,
+"companies": 523,
 "date": "2027-01-01",
 "errors": {
 "Gopuff": 1,
@@ -21138,8 +21136,8 @@
 "Qualcomm": 2,
 "Veeva": 2
 },
-"runs": 202,
-"scanned": 40043,
+"runs": 203,
+"scanned": 40073,
 "sections": {
 "big_tech": 1,
 "startup": 2
@@ -59031,6 +59029,7 @@
 "217cfe96-be72-41bd-9b8f-90125b9a5365",
 "28370fff-0151-49f9-9060-41fcc4849336",
 "28aaa3d4-21f6-49f0-bac8-9813a45900d7",
+"2adc13d2-9884-410c-9a98-9d80db86c7ea",
 "2c7b711e-2fd2-439f-a3da-f9ac435e900a",
 "2fbe0df2-77cc-46ac-a639-1dada0b7627a",
 "340fa6df-ef2a-4333-9426-75359c946d53",
@@ -59047,16 +59046,13 @@
 "5e7aa733-7739-408b-80e6-d04d7b0f3ded",
 "623e129d-500d-4ec9-99ec-a4798d76621f",
 "6af6b7b0-cb56-4944-926d-5ffdb3dc3ae1",
+"6db86605-001e-41bc-b802-a16c74970b7f",
 "71f6bfb6-32c4-4bf7-82cb-8ae171019fb6",
 "73e01340-fef0-490b-8aec-11aa07806b9d",
 "748cce5f-04b5-4900-b449-f0d1fbb34d5a",
 "797045c8-b962-48d1-a2ca-4fb751fa2c84",
 "7a48beb4-44d2-4bd3-9334-05d6c7a1ce20",
-"7ada3ab7-b595-47cc-84d6-6787a55cc0b4",
 "7aef2fab-63a6-4029-adad-c3418da06f08",
-"7bc15b47-e510-43ce-b157-8a5ca17161cc",
-"7d2f5728-1ddf-49d6-87e8-54fc81cba65c",
-"7fa18983-1f46-4df5-9af7-4f6c5d797a5d",
 "7ff38370-865b-4c0a-802f-235bd87a74c3",
 "802cb467-799d-4977-97d9-5727eea39643",
 "80c37c9a-9f4b-49da-9253-c6fa636e4682",
@@ -59092,6 +59088,7 @@
 "aa373e5c-e780-4b7a-9c46-18d2c1b0028c",
 "abb1b455-6a5b-4dc5-b608-23e0c8decab5",
 "abed2b2f-e0c1-41ff-8316-e9f0cba9c46c",
+"ac8a7836-0650-4576-ac7a-9a8b43c513a9",
 "ace2ba35-b2fa-41a2-a3da-e9279241d3da",
 "ad895d3f-6c6c-4c8e-902f-0bd0312a6540",
 "b0234ab0-73db-43ae-ba44-fcd0dddda179",
@@ -59139,6 +59136,7 @@
 "fbf773e6-f063-4432-812a-ea566a019f0e",
 "fc5cfb48-4f4e-4eaf-bc9a-5a8c00aa5c6a",
 "fe19cade-c6ec-4552-8b49-3f45107f2466",
+"feda3028-f8b0-4df0-878a-5b3ee078c0ae",
 "fee68f4b-4789-4a89-9fcb-2bec51d30c8f"
 ],
 "startup:Ellipsis Health": [
