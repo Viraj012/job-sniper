@@ -899,7 +899,11 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Microsoft": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21125,7 +21129,7 @@
 "Amazon": 1,
 "EliseAI": 2
 },
-"companies": 523,
+"companies": 520,
 "date": "2027-01-01",
 "errors": {
 "Cambridge Mobile Telematics": 1,
@@ -21135,15 +21139,15 @@
 "Generate Biomedicines": 1,
 "Ginkgo Bioworks": 1,
 "Gopuff": 1,
-"Hugging Face": 12,
+"Hugging Face": 13,
 "Lazarus AI": 1,
 "Lightmatter": 1,
 "Lila Sciences": 1,
 "Locus Robotics": 1,
 "Lyra Health": 1,
-"Microsoft": 11,
+"Microsoft": 12,
 "Motional": 1,
-"Palona AI": 12,
+"Palona AI": 13,
 "PathAI": 1,
 "Qualcomm": 3,
 "Recorded Future": 1,
@@ -21152,8 +21156,8 @@
 "Veeva": 2,
 "ezCater": 1
 },
-"runs": 213,
-"scanned": 40072,
+"runs": 214,
+"scanned": 40029,
 "sections": {
 "big_tech": 1,
 "startup": 2
@@ -59042,6 +59046,7 @@
 "165ff363-c18a-4484-95cb-3530214153c3",
 "19296d82-c02a-40fc-8782-a700beda0de5",
 "217cfe96-be72-41bd-9b8f-90125b9a5365",
+"228ae464-0964-470a-8bad-ee38c1401146",
 "28370fff-0151-49f9-9060-41fcc4849336",
 "28aaa3d4-21f6-49f0-bac8-9813a45900d7",
 "2adc13d2-9884-410c-9a98-9d80db86c7ea",
@@ -59071,14 +59076,12 @@
 "7a48beb4-44d2-4bd3-9334-05d6c7a1ce20",
 "7aef2fab-63a6-4029-adad-c3418da06f08",
 "802cb467-799d-4977-97d9-5727eea39643",
-"814b3781-a2ad-49f8-9b8f-eaaf8e54abb5",
 "81595c91-8a0f-4d12-b986-785c81cffd0a",
-"81978ddf-8101-4d7c-8f35-8cadcfecc197",
-"84468a61-9af1-452b-9120-0d72db28a29b",
 "850e96da-63d4-469a-9003-7e7e48b3e53a",
 "85c00ebc-7d74-4f63-bebd-ed1dfdf0b442",
 "85db5edc-d93e-4b7b-be46-3895046f1dab",
 "866d9768-9a9e-4e7d-aa2a-da977c5b5dde",
+"89ae7d67-96d2-439e-915d-e613b7afc0a2",
 "8a341934-e5ee-4ae8-924c-a4f246087c6a",
 "8a58b4ac-e6a3-4a5f-827d-9d1169d883d3",
 "8a64fc95-7b79-4cb4-babc-65c3503d01b5",
@@ -59140,6 +59143,7 @@
 "efc949ef-22ce-401c-8161-091e387e776d",
 "f0a1f54d-aa6b-4f1b-9a12-6c66cd095dba",
 "f0c8d0af-8021-4a04-b0f9-de1baff48ee4",
+"f18f27d9-440a-4e34-90d8-34f384306d6c",
 "f1a89dbd-707e-4017-9db9-d1e5cee78024",
 "f1ac7fa6-8659-4591-84ab-6dc117995220",
 "f2d9974f-29f7-416f-be19-8d7a796c7abb",
