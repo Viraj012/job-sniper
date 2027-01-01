@@ -896,7 +896,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21118,19 +21121,19 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 523,
+"companies": 521,
 "date": "2027-01-01",
 "errors": {
 "Gopuff": 1,
-"Hugging Face": 6,
+"Hugging Face": 7,
 "Lyra Health": 1,
 "Microsoft": 8,
-"Palona AI": 6,
+"Palona AI": 7,
 "Qualcomm": 2,
 "Veeva": 1
 },
-"runs": 130,
-"scanned": 40038,
+"runs": 131,
+"scanned": 40026,
 "sections": {}
 },
 "_week": {
@@ -43932,6 +43935,7 @@
 "8393592",
 "8393895",
 "8395114",
+"8395384",
 "8396821",
 "8397679",
 "8397935",
@@ -58962,8 +58966,7 @@
 "f805267e-2f77-4cdf-8d8a-a3ed5b07e726"
 ],
 "startup:EliseAI": [
-"25b630b5-88db-4fcd-a9be-3a567e975b74",
-"2756b585-961b-46e2-90bd-67a495597c25",
+"0e3aa26e-a6cd-4134-9cdd-9fa9c328ed7d",
 "29cf3652-b6ce-45d2-9de6-d2ad7b9e4dd9",
 "2b794cdc-49fc-4e0b-9a7f-c94c0a40abe9",
 "2c7b711e-2fd2-439f-a3da-f9ac435e900a",
@@ -58976,7 +58979,6 @@
 "3afcb4d9-0adf-4b7f-973b-4c6f474f2bdf",
 "3cfc00a3-68a2-48e4-acec-187c77425b2e",
 "3dbbc964-defa-482a-8695-3b67712b7722",
-"3e165ca5-0fb6-412d-b76c-d8f8045bd418",
 "3e8782a8-f397-413d-8939-ab5e4913d954",
 "400dee1c-63ba-407e-8f88-ffa0af15c86c",
 "42e18fe8-8347-46c4-a18d-590f4e6d1977",
@@ -59055,12 +59057,14 @@
 "bec3a7d9-3ee0-4fdf-8918-81f7a36f08b9",
 "c1e78a97-68a0-4f71-8239-e62ab8fe8646",
 "c4cfd7ee-6a65-40a5-889a-368e751402b5",
+"c80a6b47-d0e5-4be7-8146-7476089bbff1",
 "cb72955f-3ea4-421c-93bd-e9b97907cdfc",
 "cf8410ec-5cb0-4278-ba0d-f1b22c37f7c4",
 "d066c56c-24ce-4dfe-b6a8-4975c65b89bb",
 "d2fa8099-0cd1-47f3-928e-073aece1f7cf",
 "d400f45b-bc78-41c2-96ab-9c6c9eaecf06",
 "d64ad5f1-7266-4b94-bf99-fd4ab5f18693",
+"d68dcdb8-cc7f-4cf7-8258-e2e09122130f",
 "d9178355-392e-4197-811f-32a1f9c2887e",
 "db00f2a7-fc4f-48b6-b47c-9a1ab045b271",
 "dc08433d-67d7-4498-891d-f7f174e312c1",
