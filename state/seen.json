@@ -1142,7 +1142,7 @@
 "United Risk"
 ]
 ],
-"_hn_boards_day": "2026-12-31",
+"_hn_boards_day": "2027-01-01",
 "_post_times": {
 "1Password": {
 "d": [
@@ -20571,11 +20571,8 @@
 }
 },
 "_reminders": {
-"date": "2026-12-31",
-"sent": [
-9,
-15
-]
+"date": "2027-01-01",
+"sent": []
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21116,43 +21113,13 @@
 "startup:dili": "{\"ats\": \"ashby\", \"category\": \"startup\", \"name\": \"dili\", \"slug\": \"dili\"}"
 },
 "_stats": {
-"alerts": {
-"AMETEK": 1,
-"Amazon": 1,
-"Boston Scientific": 1,
-"Cisco": 1,
-"Fortinet": 1,
-"HMSA": 1,
-"Medical Mutual of Ohio": 1,
-"Nvidia": 2,
-"Red Hawk Technologies": 1
-},
+"alerts": {},
 "companies": 523,
-"date": "2026-12-31",
-"errors": {
-"Arcadia": 1,
-"Atlassian": 1,
-"Commonwealth Fusion": 1,
-"Gopuff": 5,
-"Hugging Face": 13,
-"Lyra Health": 2,
-"Microsoft": 26,
-"Netflix": 2,
-"Oracle": 1,
-"Palona AI": 13,
-"Qualcomm": 3,
-"Salesforce": 1,
-"Veeva": 3,
-"Zoox": 1
-},
-"runs": 291,
-"scanned": 40104,
-"sections": {
-"aggregator": 5,
-"big_tech": 4,
-"boston": 1
-},
-"sent": true
+"date": "2027-01-01",
+"errors": {},
+"runs": 1,
+"scanned": 40103,
+"sections": {}
 },
 "_week": {
 "alerts": {
@@ -53744,7 +53711,6 @@
 "8966299002",
 "8966301002",
 "8966303002",
-"8972261002",
 "8981355002",
 "8981827002",
 "8986828002",
