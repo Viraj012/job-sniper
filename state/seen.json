@@ -899,7 +899,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Qualcomm": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21125,7 +21127,7 @@
 "Amazon": 1,
 "EliseAI": 2
 },
-"companies": 523,
+"companies": 522,
 "date": "2027-01-01",
 "errors": {
 "Cambridge Mobile Telematics": 1,
@@ -21145,15 +21147,15 @@
 "Motional": 1,
 "Palona AI": 12,
 "PathAI": 1,
-"Qualcomm": 2,
+"Qualcomm": 3,
 "Recorded Future": 1,
 "Salsify": 1,
 "Tulip": 1,
 "Veeva": 2,
 "ezCater": 1
 },
-"runs": 208,
-"scanned": 40072,
+"runs": 209,
+"scanned": 40052,
 "sections": {
 "big_tech": 1,
 "startup": 2
