@@ -20572,7 +20572,9 @@
 },
 "_reminders": {
 "date": "2027-01-01",
-"sent": []
+"sent": [
+9
+]
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21123,8 +21125,8 @@
 "Palona AI": 6,
 "Qualcomm": 2
 },
-"runs": 109,
-"scanned": 40061,
+"runs": 110,
+"scanned": 40062,
 "sections": {}
 },
 "_week": {
@@ -43954,6 +43956,7 @@
 "8430147",
 "8431404",
 "8433297",
+"8433469",
 "8433718",
 "8435201",
 "8435457",
