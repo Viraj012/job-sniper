@@ -896,9 +896,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Veeva": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21120,7 +21118,7 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 522,
+"companies": 523,
 "date": "2027-01-01",
 "errors": {
 "Gopuff": 1,
@@ -21131,8 +21129,8 @@
 "Qualcomm": 2,
 "Veeva": 2
 },
-"runs": 140,
-"scanned": 39170,
+"runs": 141,
+"scanned": 40040,
 "sections": {}
 },
 "_week": {
@@ -58966,6 +58964,7 @@
 ],
 "startup:EliseAI": [
 "0e3aa26e-a6cd-4134-9cdd-9fa9c328ed7d",
+"217cfe96-be72-41bd-9b8f-90125b9a5365",
 "2c7b711e-2fd2-439f-a3da-f9ac435e900a",
 "2fbe0df2-77cc-46ac-a639-1dada0b7627a",
 "329fce06-5fe8-4dbd-935e-c2eae06b7f53",
