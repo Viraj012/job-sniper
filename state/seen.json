@@ -891,7 +891,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21117,11 +21119,12 @@
 "AMETEK": 1,
 "Amazon": 1,
 "Boston Scientific": 1,
+"Fortinet": 1,
 "HMSA": 1,
 "Nvidia": 2,
 "Red Hawk Technologies": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2026-12-31",
 "errors": {
 "Arcadia": 1,
@@ -21130,7 +21133,7 @@
 "Gopuff": 5,
 "Hugging Face": 12,
 "Lyra Health": 2,
-"Microsoft": 17,
+"Microsoft": 18,
 "Netflix": 2,
 "Palona AI": 12,
 "Qualcomm": 2,
@@ -21138,10 +21141,10 @@
 "Veeva": 2,
 "Zoox": 1
 },
-"runs": 232,
-"scanned": 40101,
+"runs": 233,
+"scanned": 40072,
 "sections": {
-"aggregator": 3,
+"aggregator": 4,
 "big_tech": 3,
 "boston": 1
 }
@@ -21158,6 +21161,7 @@
 "CoreWeave": 2,
 "DigiFlight": 1,
 "Fiery": 2,
+"Fortinet": 1,
 "General Atomics": 5,
 "Goldman Sachs": 1,
 "HMSA": 1,
@@ -21287,6 +21291,7 @@
 "fiery:2-4176-8adb-17d15c288a2d",
 "fiery:c-4132-b708-f015ed141d31",
 "fireworksai:4-4892-99c7-edb3a1dc1801",
+"fortinet:8-405d-bcee-883c0951cf71",
 "generalatomics:5-42ed-82b0-d62daf88eb0f",
 "generalatomics:5-482f-94ee-85911dd9b54d",
 "generalatomics:6-4f8e-9518-981a1138e475",
@@ -21350,12 +21355,12 @@
 "westat:d-4254-8ad2-096b48f03d5c"
 ],
 "sections": {
-"aggregator": 30,
+"aggregator": 31,
 "big_tech": 48,
 "boston": 5,
 "startup": 5
 },
-"skill_jobs": 89,
+"skill_jobs": 90,
 "skills": {
 ".NET": 2,
 "AWS": 21,
@@ -22232,6 +22237,7 @@
 "63769e52-b828-43fb-8622-a8a2774138df",
 "63848af9-c211-4b79-b264-401610b828f6",
 "63acbea3-5828-4315-8daa-d1b33d6b868c",
+"63aeb6b8-ac78-405d-bcee-883c0951cf71",
 "63b734f3-ef25-4f57-bf17-32b0036f8b43",
 "63c8f9f0-63df-4da7-814f-a0c46291dda0",
 "63d3a410-73ec-4b27-b3d5-b089f0ef4dd8",
@@ -39914,6 +39920,7 @@
 "JR2031191",
 "JR2031280",
 "JR2031321",
+"JR2031416",
 "JR2031425",
 "JR2031509",
 "JR2031553",
