@@ -903,7 +903,8 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Netflix": 1
+"Hugging Face": 1,
+"Palona AI": 1
 },
 "_hn_boards": [
 [
@@ -21126,12 +21127,12 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 522,
+"companies": 521,
 "date": "2027-01-02",
 "errors": {
 "Cambridge Mobile Telematics": 1,
 "Gopuff": 2,
-"Hugging Face": 6,
+"Hugging Face": 7,
 "Justworks": 1,
 "Lyra Health": 2,
 "Microsoft": 9,
@@ -21139,12 +21140,12 @@
 "Obin AI": 1,
 "Oura": 1,
 "Palantir": 1,
-"Palona AI": 6,
+"Palona AI": 7,
 "PayPal": 1,
 "Veeva": 3
 },
-"runs": 135,
-"scanned": 40036,
+"runs": 136,
+"scanned": 40052,
 "sections": {}
 },
 "_week": {
@@ -33919,8 +33920,7 @@
 "8494957",
 "8494967",
 "8494968",
-"8509807",
-"8522670"
+"8509807"
 ],
 "big_tech:Elastic": [
 "7349982",
