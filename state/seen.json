@@ -902,7 +902,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Netflix": 1,
+"Palantir": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21122,7 +21125,7 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 523,
+"companies": 521,
 "date": "2027-01-02",
 "errors": {
 "Cambridge Mobile Telematics": 1,
@@ -21130,15 +21133,16 @@
 "Justworks": 1,
 "Lyra Health": 2,
 "Microsoft": 5,
-"Netflix": 1,
+"Netflix": 2,
 "Obin AI": 1,
 "Oura": 1,
+"Palantir": 1,
 "Palona AI": 4,
 "PayPal": 1,
 "Veeva": 1
 },
-"runs": 85,
-"scanned": 40066,
+"runs": 86,
+"scanned": 39721,
 "sections": {}
 },
 "_week": {
