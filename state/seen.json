@@ -902,7 +902,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1,
+"Palantir": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21130,7 +21133,7 @@
 "EliseAI": 5,
 "Flexi Software": 1
 },
-"companies": 523,
+"companies": 521,
 "date": "2027-01-01",
 "errors": {
 "Cambridge Mobile Telematics": 1,
@@ -21146,11 +21149,11 @@
 "Lila Sciences": 1,
 "Locus Robotics": 1,
 "Lyra Health": 1,
-"Microsoft": 16,
+"Microsoft": 17,
 "Motional": 1,
 "Nvidia": 1,
 "Oracle": 1,
-"Palantir": 1,
+"Palantir": 2,
 "Palona AI": 16,
 "PathAI": 1,
 "Qualcomm": 4,
@@ -21160,8 +21163,8 @@
 "Veeva": 2,
 "ezCater": 1
 },
-"runs": 267,
-"scanned": 40076,
+"runs": 268,
+"scanned": 39730,
 "sections": {
 "aggregator": 1,
 "big_tech": 2,
@@ -31528,7 +31531,6 @@
 "6784618",
 "7483221",
 "7572514",
-"7611263",
 "7629141",
 "7676009",
 "7701642",
