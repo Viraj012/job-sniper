@@ -902,9 +902,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Veeva": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21124,14 +21122,14 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 522,
+"companies": 523,
 "date": "2027-01-02",
 "errors": {
 "Lyra Health": 1,
 "Veeva": 1
 },
-"runs": 2,
-"scanned": 39206,
+"runs": 3,
+"scanned": 40075,
 "sections": {}
 },
 "_week": {
