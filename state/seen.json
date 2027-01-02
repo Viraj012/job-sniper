@@ -902,7 +902,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21122,11 +21125,11 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 523,
+"companies": 521,
 "date": "2027-01-02",
 "errors": {
 "Cambridge Mobile Telematics": 1,
-"Hugging Face": 4,
+"Hugging Face": 5,
 "Justworks": 1,
 "Lyra Health": 2,
 "Microsoft": 5,
@@ -21134,12 +21137,12 @@
 "Obin AI": 1,
 "Oura": 1,
 "Palantir": 1,
-"Palona AI": 4,
+"Palona AI": 5,
 "PayPal": 1,
 "Veeva": 1
 },
-"runs": 87,
-"scanned": 40066,
+"runs": 88,
+"scanned": 40053,
 "sections": {}
 },
 "_week": {
