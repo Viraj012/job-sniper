@@ -902,10 +902,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1,
-"Qualcomm": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21132,7 +21129,7 @@
 "Cisco": 1,
 "EliseAI": 5
 },
-"companies": 521,
+"companies": 523,
 "date": "2027-01-01",
 "errors": {
 "Cambridge Mobile Telematics": 1,
@@ -21161,8 +21158,8 @@
 "Veeva": 2,
 "ezCater": 1
 },
-"runs": 253,
-"scanned": 40029,
+"runs": 254,
+"scanned": 40079,
 "sections": {
 "big_tech": 2,
 "startup": 5
@@ -59057,6 +59054,7 @@
 "026387f2-8c25-4d2f-9353-7ac920491fbc",
 "0546f4f7-53a7-4ec4-8fdf-4e1d5062e4ab",
 "06e6947f-5336-40ed-bd61-fd1d035171e4",
+"0812dc46-9056-4299-8760-931afb4b2d18",
 "0c2a4c4a-acb8-4fb1-9945-86e1fcd64657",
 "0e3aa26e-a6cd-4134-9cdd-9fa9c328ed7d",
 "14b860b4-d61b-4b60-9056-6387005ef85e",
@@ -59084,6 +59082,7 @@
 "49922abe-7eeb-4ec0-8072-a6aa1f95625b",
 "4c33722f-9850-48bf-b1bd-d2f07fd562ff",
 "52c9713f-6c64-45bb-b63d-bc3f0d95821a",
+"54d788f7-7585-4404-b62a-4cfe4f494216",
 "54f71abf-9184-4b4a-8d41-43ebf1600eba",
 "57b7448e-6819-42c3-8fee-4f113b505f0c",
 "59ea1f32-70a2-410d-9f47-46a086cb5853",
@@ -59112,6 +59111,7 @@
 "89bc8f0f-7e31-47f9-91e4-0d35aa41fd3a",
 "8a58b4ac-e6a3-4a5f-827d-9d1169d883d3",
 "8a64fc95-7b79-4cb4-babc-65c3503d01b5",
+"8bd19ecf-fd1d-4218-8a28-9f78a8262779",
 "8eea6355-b588-477e-aaa4-fdc445c4a451",
 "8f89198d-91ef-4573-a5b0-98ac242978fc",
 "94efa288-a94d-465e-a732-e49745bc6637",
@@ -59138,13 +59138,9 @@
 "cae8e17c-feaf-4ebc-94b0-32d4e4eb69e2",
 "d0f56380-d10a-4774-a6f0-5c6edadf72ce",
 "d642e7ce-8643-478a-a3a2-4b0be44b9471",
-"d64ad5f1-7266-4b94-bf99-fd4ab5f18693",
 "d68dcdb8-cc7f-4cf7-8258-e2e09122130f",
 "d7b600c2-bea7-4d7f-b352-d7f7808939c5",
-"d9178355-392e-4197-811f-32a1f9c2887e",
-"db00f2a7-fc4f-48b6-b47c-9a1ab045b271",
 "dbeae549-c62d-4f97-88ba-f697143c9b2f",
-"dc08433d-67d7-4498-891d-f7f174e312c1",
 "dc9307ff-1924-4ba3-87c9-59cf56679d81",
 "e20b96bc-b131-476b-8df5-0dd030835b7c",
 "e29ccfc9-1d40-4d68-9d49-bff754efed3a",
