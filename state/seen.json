@@ -902,13 +902,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Cambridge Mobile Telematics": 1,
-"Justworks": 1,
-"Obin AI": 1,
-"Oura": 1,
-"PayPal": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21128,7 +21122,7 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 518,
+"companies": 523,
 "date": "2027-01-02",
 "errors": {
 "Cambridge Mobile Telematics": 1,
@@ -21143,8 +21137,8 @@
 "PayPal": 1,
 "Veeva": 1
 },
-"runs": 74,
-"scanned": 39836,
+"runs": 75,
+"scanned": 40065,
 "sections": {}
 },
 "_week": {
@@ -22486,6 +22480,7 @@
 "81fd4aa4-8dc3-46fd-986a-9b247deedee5",
 "820a36bc-a4b9-4755-9d3b-32bf83d00c95",
 "821b8f90-dfea-4ed9-b42f-afc50d5fe33f",
+"822b37cc-a0a6-437f-94cb-e1d7221ab0e9",
 "8237dab8-20bb-43a6-bf06-c66fa0f411ac",
 "823a7be9-cb88-4730-9ad3-398c9d28363c",
 "823dc91a-f895-469a-b516-b3be2e1894e7",
