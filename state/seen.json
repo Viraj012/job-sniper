@@ -902,7 +902,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21122,18 +21125,18 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 523,
+"companies": 521,
 "date": "2027-01-02",
 "errors": {
-"Hugging Face": 2,
+"Hugging Face": 3,
 "Lyra Health": 2,
 "Microsoft": 2,
 "Netflix": 1,
-"Palona AI": 2,
+"Palona AI": 3,
 "Veeva": 1
 },
-"runs": 52,
-"scanned": 40070,
+"runs": 53,
+"scanned": 40057,
 "sections": {}
 },
 "_week": {
