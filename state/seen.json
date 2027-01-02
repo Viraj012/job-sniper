@@ -902,7 +902,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21130,7 +21132,7 @@
 "EliseAI": 5,
 "Flexi Software": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2027-01-01",
 "errors": {
 "Apple": 1,
@@ -21148,7 +21150,7 @@
 "Lila Sciences": 1,
 "Locus Robotics": 1,
 "Lyra Health": 2,
-"Microsoft": 17,
+"Microsoft": 18,
 "Motional": 1,
 "Nvidia": 1,
 "Oracle": 1,
@@ -21162,8 +21164,8 @@
 "Veeva": 2,
 "ezCater": 1
 },
-"runs": 274,
-"scanned": 40074,
+"runs": 275,
+"scanned": 40045,
 "sections": {
 "aggregator": 1,
 "big_tech": 2,
@@ -59083,6 +59085,7 @@
 "34c3d9bf-0529-40f0-aee3-8947e1330868",
 "39ec1266-f3fd-4557-8eea-a2ef91e939e7",
 "3e00e9af-9ea9-4f79-a000-0921a98a2fe4",
+"3f58efac-3f90-4076-ad2f-0b381c5b136a",
 "41821e0c-f2f9-4483-a394-a2175bc86c77",
 "41feaad6-95b0-4f15-959d-4fcbba75bc7a",
 "438964d6-cc25-436e-901b-42ec3ffbc2d3",
@@ -59146,6 +59149,8 @@
 "be621d3f-b466-4167-b547-6e70168a706c",
 "bfb79064-53bf-4d2c-9255-f84941ce0724",
 "c3255e54-960f-456c-b7a6-8528b7715f2a",
+"c3e38a72-9b4f-48d2-8582-da5e14c8c5ef",
+"c4bb80d3-b9e3-4961-97c7-0a394f2febe0",
 "c527a621-dbaa-4a49-877e-a7dd593a332a",
 "c5b9c294-0fae-482c-99f0-6c35ac24eca5",
 "c79b65bd-a23a-446b-b043-0787dc55760f",
@@ -59172,10 +59177,7 @@
 "fa3d6612-ff8a-4e24-930c-e9973e1395e7",
 "fb80231b-2f6f-47cb-8dc7-97e636bd0949",
 "fbf773e6-f063-4432-812a-ea566a019f0e",
-"fc5cfb48-4f4e-4eaf-bc9a-5a8c00aa5c6a",
-"fe19cade-c6ec-4552-8b49-3f45107f2466",
-"feda3028-f8b0-4df0-878a-5b3ee078c0ae",
-"fee68f4b-4789-4a89-9fcb-2bec51d30c8f"
+"feda3028-f8b0-4df0-878a-5b3ee078c0ae"
 ],
 "startup:Ellipsis Health": [
 "098d8d49-8687-45c7-a0b3-8897df2c5186",
