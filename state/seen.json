@@ -901,7 +901,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21127,7 +21130,7 @@
 "Amazon": 1,
 "EliseAI": 4
 },
-"companies": 523,
+"companies": 521,
 "date": "2027-01-01",
 "errors": {
 "Cambridge Mobile Telematics": 1,
@@ -21137,7 +21140,7 @@
 "Generate Biomedicines": 1,
 "Ginkgo Bioworks": 1,
 "Gopuff": 1,
-"Hugging Face": 14,
+"Hugging Face": 15,
 "Lazarus AI": 1,
 "Lightmatter": 1,
 "Lila Sciences": 1,
@@ -21146,7 +21149,7 @@
 "Microsoft": 14,
 "Motional": 1,
 "Palantir": 1,
-"Palona AI": 14,
+"Palona AI": 15,
 "PathAI": 1,
 "Qualcomm": 3,
 "Recorded Future": 1,
@@ -21155,8 +21158,8 @@
 "Veeva": 2,
 "ezCater": 1
 },
-"runs": 234,
-"scanned": 40073,
+"runs": 235,
+"scanned": 40061,
 "sections": {
 "big_tech": 1,
 "startup": 4
@@ -68007,6 +68010,7 @@
 "128e9bdc-0909-486b-bd35-0ea9d3e24429",
 "14acb822-9ce3-48b1-9476-3fc215f9c9ef",
 "15318f91-0604-4218-8206-b228e9dff7b9",
+"20f40b25-3250-4f74-a988-8759aa1326df",
 "3003667b-0c14-48be-9537-6d262321e4f3",
 "3aca9c3a-d4b5-43b0-8947-7d42087ed0a1",
 "49e32457-b3c5-4d47-9010-074f26176252",
