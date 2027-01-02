@@ -220,6 +220,7 @@
 "eliseaiassociatesolutionsengineerhealthcare",
 "eliseaiassociatesolutionsengineerhousing",
 "eliseaisoftwareengineerfullstackandmobile",
+"eliseaisolutionsengineerimplementationdeliveryhousing",
 "eliseaisolutionsengineerproductexperthousing",
 "fireworksaimemberoftechnicalstaffinfrabets",
 "formlabs3dprintoptimizationengineerjune2027newgrads",
@@ -901,7 +902,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Microsoft": 1,
+"Qualcomm": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -6411,7 +6415,7 @@
 0,
 0,
 0,
-4,
+5,
 0,
 0
 ],
@@ -6436,7 +6440,7 @@
 1,
 1,
 0,
-0,
+1,
 0,
 0,
 0
@@ -21126,9 +21130,9 @@
 "alerts": {
 "Amazon": 1,
 "Cisco": 1,
-"EliseAI": 4
+"EliseAI": 5
 },
-"companies": 523,
+"companies": 521,
 "date": "2027-01-01",
 "errors": {
 "Cambridge Mobile Telematics": 1,
@@ -21144,24 +21148,24 @@
 "Lila Sciences": 1,
 "Locus Robotics": 1,
 "Lyra Health": 1,
-"Microsoft": 14,
+"Microsoft": 15,
 "Motional": 1,
 "Nvidia": 1,
 "Palantir": 1,
 "Palona AI": 16,
 "PathAI": 1,
-"Qualcomm": 3,
+"Qualcomm": 4,
 "Recorded Future": 1,
 "Salsify": 1,
 "Tulip": 1,
 "Veeva": 2,
 "ezCater": 1
 },
-"runs": 252,
-"scanned": 40077,
+"runs": 253,
+"scanned": 40029,
 "sections": {
 "big_tech": 2,
-"startup": 4
+"startup": 5
 }
 },
 "_week": {
@@ -21175,7 +21179,7 @@
 "Cohere Health": 1,
 "CoreWeave": 2,
 "DigiFlight": 1,
-"EliseAI": 4,
+"EliseAI": 5,
 "Fiery": 2,
 "Fortinet": 1,
 "General Atomics": 5,
@@ -21310,6 +21314,7 @@
 "ebay:R0077918",
 "eliseai:0-407f-969b-19211c5b3746",
 "eliseai:4-4ba3-87c9-59cf56679d81",
+"eliseai:4-4bb6-86a6-b86687a2ec47",
 "eliseai:a-4774-a6f0-5c6edadf72ce",
 "eliseai:d-4f97-88ba-f697143c9b2f",
 "fiery:2-4176-8adb-17d15c288a2d",
@@ -21383,9 +21388,9 @@
 "aggregator": 32,
 "big_tech": 51,
 "boston": 5,
-"startup": 9
+"startup": 10
 },
-"skill_jobs": 98,
+"skill_jobs": 99,
 "skills": {
 ".NET": 2,
 "AWS": 24,
@@ -21411,7 +21416,7 @@
 "LLMs": 17,
 "Linux": 12,
 "MLOps": 1,
-"Machine learning": 18,
+"Machine learning": 19,
 "Microservices": 5,
 "MongoDB": 1,
 "MySQL": 1,
@@ -21425,14 +21430,14 @@
 "Redis": 2,
 "Ruby": 1,
 "Rust": 3,
-"SQL": 14,
+"SQL": 15,
 "Scala": 1,
 "Security": 28,
 "Snowflake": 1,
 "Spark": 3,
 "Spring": 4,
 "Swift": 3,
-"System design": 24,
+"System design": 25,
 "TensorFlow": 1,
 "Terraform": 7,
 "Testing": 8,
@@ -59087,6 +59092,7 @@
 "60b67fac-3d31-405a-919c-5c3531de9e78",
 "623e129d-500d-4ec9-99ec-a4798d76621f",
 "6522933f-1dc0-48c3-9f57-4ff30d678b16",
+"656ddad8-dd56-4147-b721-33e148d0de8e",
 "6af6b7b0-cb56-4944-926d-5ffdb3dc3ae1",
 "6db86605-001e-41bc-b802-a16c74970b7f",
 "6eb8906a-6ebf-46c8-a151-c40fbdd333ee",
@@ -59118,6 +59124,7 @@
 "abed2b2f-e0c1-41ff-8316-e9f0cba9c46c",
 "ac8a7836-0650-4576-ac7a-9a8b43c513a9",
 "ad895d3f-6c6c-4c8e-902f-0bd0312a6540",
+"ae3190cf-6c14-4bb6-86a6-b86687a2ec47",
 "b47c0c11-bbf1-4de1-bd07-4f0800c6da89",
 "b5fcc76b-ffd0-4433-b723-acef34e58c82",
 "b6b0225a-b0ad-452f-8fef-f6f8764ef797",
@@ -59130,11 +59137,10 @@
 "c9e3d1e9-5233-4e53-b7ee-9240cb60ff2a",
 "cae8e17c-feaf-4ebc-94b0-32d4e4eb69e2",
 "d0f56380-d10a-4774-a6f0-5c6edadf72ce",
-"d2fa8099-0cd1-47f3-928e-073aece1f7cf",
-"d400f45b-bc78-41c2-96ab-9c6c9eaecf06",
 "d642e7ce-8643-478a-a3a2-4b0be44b9471",
 "d64ad5f1-7266-4b94-bf99-fd4ab5f18693",
 "d68dcdb8-cc7f-4cf7-8258-e2e09122130f",
+"d7b600c2-bea7-4d7f-b352-d7f7808939c5",
 "d9178355-392e-4197-811f-32a1f9c2887e",
 "db00f2a7-fc4f-48b6-b47c-9a1ab045b271",
 "dbeae549-c62d-4f97-88ba-f697143c9b2f",
