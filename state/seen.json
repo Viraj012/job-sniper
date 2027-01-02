@@ -902,9 +902,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21126,7 +21124,7 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 522,
+"companies": 523,
 "date": "2027-01-02",
 "errors": {
 "Cambridge Mobile Telematics": 1,
@@ -21143,8 +21141,8 @@
 "PayPal": 1,
 "Veeva": 3
 },
-"runs": 131,
-"scanned": 40042,
+"runs": 132,
+"scanned": 40067,
 "sections": {}
 },
 "_week": {
@@ -43998,7 +43996,6 @@
 "8392893",
 "8392903",
 "8392962",
-"8392968",
 "8393354",
 "8393540",
 "8393592",
@@ -51095,7 +51092,6 @@
 "8165014",
 "8165872",
 "8172377",
-"8173977",
 "8178551",
 "8191840",
 "8193731",
@@ -51154,7 +51150,6 @@
 "8289816",
 "8292367",
 "8301854",
-"8301900",
 "8304574",
 "8304640",
 "8304776",
@@ -51271,7 +51266,6 @@
 "8512457",
 "8512480",
 "8517664",
-"8517668",
 "8518007"
 ],
 "big_tech:Western Digital": [
@@ -59933,7 +59927,6 @@
 "ac12f5da-fe76-4ded-8e15-b55cb8856978",
 "ad58a098-ef75-4a4b-8475-55c2653213ef",
 "aea2ba8a-2500-4d6a-a4f6-4ae7fcb58c07",
-"b04aeb44-a1f4-4851-8637-f84c95f3b744",
 "b6366240-4106-4898-ac07-af0c266b78f2",
 "b636aa3f-f51d-4265-9cf5-f00b83dc8f30",
 "b6ed8557-1fd1-4ffa-ac43-bdf52cb0ced9",
