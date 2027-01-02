@@ -902,9 +902,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Apple": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21132,7 +21130,7 @@
 "EliseAI": 5,
 "Flexi Software": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2027-01-01",
 "errors": {
 "Apple": 1,
@@ -21164,8 +21162,8 @@
 "Veeva": 2,
 "ezCater": 1
 },
-"runs": 273,
-"scanned": 40028,
+"runs": 274,
+"scanned": 40074,
 "sections": {
 "aggregator": 1,
 "big_tech": 2,
@@ -59066,6 +59064,7 @@
 "0812dc46-9056-4299-8760-931afb4b2d18",
 "0c2a4c4a-acb8-4fb1-9945-86e1fcd64657",
 "0e3aa26e-a6cd-4134-9cdd-9fa9c328ed7d",
+"107686b2-98cb-4b9a-94c7-8ba0612c9d47",
 "14b860b4-d61b-4b60-9056-6387005ef85e",
 "161c96b1-c49d-446a-a15e-880ee942e4cf",
 "165ff363-c18a-4484-95cb-3530214153c3",
@@ -59168,7 +59167,6 @@
 "f1ac7fa6-8659-4591-84ab-6dc117995220",
 "f556d5b2-4e4d-496f-a8d6-9e555efed12d",
 "f57a6882-5167-4727-b9a9-8dc0c18024b4",
-"f5ffe1fb-ac50-41ee-ae45-db8b278aba5a",
 "f61cf924-ed46-4d98-8da6-e12500b1f234",
 "f7a11e7e-689b-441b-8b7d-7130d51f296a",
 "fa3d6612-ff8a-4e24-930c-e9973e1395e7",
