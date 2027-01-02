@@ -902,9 +902,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Veeva": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21126,7 +21124,7 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 522,
+"companies": 523,
 "date": "2027-01-02",
 "errors": {
 "Cambridge Mobile Telematics": 1,
@@ -21143,8 +21141,8 @@
 "PayPal": 1,
 "Veeva": 4
 },
-"runs": 166,
-"scanned": 39196,
+"runs": 167,
+"scanned": 40065,
 "sections": {}
 },
 "_week": {
