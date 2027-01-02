@@ -901,9 +901,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Nvidia": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21129,7 +21127,7 @@
 "Amazon": 1,
 "EliseAI": 4
 },
-"companies": 522,
+"companies": 523,
 "date": "2027-01-01",
 "errors": {
 "Cambridge Mobile Telematics": 1,
@@ -21158,8 +21156,8 @@
 "Veeva": 2,
 "ezCater": 1
 },
-"runs": 244,
-"scanned": 40018,
+"runs": 245,
+"scanned": 40077,
 "sections": {
 "big_tech": 1,
 "startup": 4
@@ -68032,7 +68030,6 @@
 "8b3f030b-57da-4f7b-84b5-bb0db8f14ead",
 "8eff43ec-a720-4d88-a33c-f933ff411f75",
 "90602fc4-1827-406c-beba-16cd602e8344",
-"a19d1fc5-3e77-499e-958c-f37e58726ce9",
 "adc5d0c4-0944-49a0-8cf4-aaf573dda8cb",
 "b5e5329d-f929-48fd-8656-f57b4ca8ac84",
 "bb129229-28c0-439f-9cc8-72d6ca0add56",
