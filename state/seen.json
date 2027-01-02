@@ -902,7 +902,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Gopuff": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21122,10 +21124,11 @@
 },
 "_stats": {
 "alerts": {},
-"companies": 523,
+"companies": 522,
 "date": "2027-01-02",
 "errors": {
 "Cambridge Mobile Telematics": 1,
+"Gopuff": 1,
 "Hugging Face": 5,
 "Justworks": 1,
 "Lyra Health": 2,
@@ -21138,8 +21141,8 @@
 "PayPal": 1,
 "Veeva": 3
 },
-"runs": 106,
-"scanned": 40072,
+"runs": 107,
+"scanned": 39313,
 "sections": {}
 },
 "_week": {
