@@ -903,8 +903,10 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
+"DraftKings": 1,
+"Hugging Face": 2,
+"Lyra Health": 1,
+"Palona AI": 2
 },
 "_hn_boards": [
 [
@@ -21133,28 +21135,29 @@
 "EliseAI": 5,
 "Flexi Software": 1
 },
-"companies": 521,
+"companies": 519,
 "date": "2027-01-01",
 "errors": {
 "Cambridge Mobile Telematics": 1,
 "CarGurus": 1,
 "Cohere Health": 1,
+"DraftKings": 1,
 "Formlabs": 1,
 "Generate Biomedicines": 1,
 "Ginkgo Bioworks": 1,
 "Gopuff": 1,
-"Hugging Face": 17,
+"Hugging Face": 18,
 "Lazarus AI": 1,
 "Lightmatter": 1,
 "Lila Sciences": 1,
 "Locus Robotics": 1,
-"Lyra Health": 1,
+"Lyra Health": 2,
 "Microsoft": 17,
 "Motional": 1,
 "Nvidia": 1,
 "Oracle": 1,
 "Palantir": 2,
-"Palona AI": 17,
+"Palona AI": 18,
 "PathAI": 1,
 "Qualcomm": 4,
 "Recorded Future": 1,
@@ -21163,8 +21166,8 @@
 "Veeva": 2,
 "ezCater": 1
 },
-"runs": 270,
-"scanned": 40063,
+"runs": 271,
+"scanned": 39585,
 "sections": {
 "aggregator": 1,
 "big_tech": 2,
@@ -41010,6 +41013,7 @@
 "6265911004",
 "6265913004",
 "6266689004",
+"6267039004",
 "6267042004",
 "6267055004",
 "6267056004",
