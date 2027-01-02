@@ -902,7 +902,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Oracle": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21129,7 +21131,7 @@
 "Cisco": 1,
 "EliseAI": 5
 },
-"companies": 523,
+"companies": 522,
 "date": "2027-01-01",
 "errors": {
 "Cambridge Mobile Telematics": 1,
@@ -21148,6 +21150,7 @@
 "Microsoft": 15,
 "Motional": 1,
 "Nvidia": 1,
+"Oracle": 1,
 "Palantir": 1,
 "Palona AI": 16,
 "PathAI": 1,
@@ -21158,12 +21161,13 @@
 "Veeva": 2,
 "ezCater": 1
 },
-"runs": 255,
-"scanned": 40079,
+"runs": 256,
+"scanned": 39976,
 "sections": {
 "big_tech": 2,
 "startup": 5
-}
+},
+"sent": true
 },
 "_week": {
 "alerts": {
@@ -59383,7 +59387,6 @@
 "35bd4464-745b-4e33-a407-c1870e86abb0",
 "36daa8de-b491-4053-ace7-dfda7717fe55",
 "41eb773d-9909-422c-b6b8-5bbdc407d318",
-"489f5539-4e1c-44e7-bc73-624003f85757",
 "4f76ad03-138b-48d3-a5f4-a3aae104da79",
 "508f3b2e-980b-41e9-ae02-26c72ce6b775",
 "54f689ac-ab9a-4e41-8e84-556526582b54",
