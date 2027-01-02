@@ -903,7 +903,7 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Lyra Health": 1
+"Veeva": 1
 },
 "_hn_boards": [
 [
@@ -21127,10 +21127,11 @@
 "companies": 522,
 "date": "2027-01-02",
 "errors": {
-"Lyra Health": 1
+"Lyra Health": 1,
+"Veeva": 1
 },
-"runs": 1,
-"scanned": 39631,
+"runs": 2,
+"scanned": 39206,
 "sections": {}
 },
 "_week": {
