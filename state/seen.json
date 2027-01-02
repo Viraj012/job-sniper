@@ -902,9 +902,7 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {
-"Microsoft": 1
-},
+"_fail_streak": {},
 "_hn_boards": [
 [
 "ashby",
@@ -21132,7 +21130,7 @@
 "EliseAI": 5,
 "Flexi Software": 1
 },
-"companies": 522,
+"companies": 523,
 "date": "2027-01-01",
 "errors": {
 "Cambridge Mobile Telematics": 1,
@@ -21162,8 +21160,8 @@
 "Veeva": 2,
 "ezCater": 1
 },
-"runs": 263,
-"scanned": 40049,
+"runs": 264,
+"scanned": 40079,
 "sections": {
 "aggregator": 1,
 "big_tech": 2,
@@ -59070,6 +59068,7 @@
 "161c96b1-c49d-446a-a15e-880ee942e4cf",
 "165ff363-c18a-4484-95cb-3530214153c3",
 "19296d82-c02a-40fc-8782-a700beda0de5",
+"1a171c37-e3d9-4823-93a2-c38eb32b761d",
 "1b09d67e-f573-422b-bcca-80c2f50d67a5",
 "217cfe96-be72-41bd-9b8f-90125b9a5365",
 "228ae464-0964-470a-8bad-ee38c1401146",
@@ -59129,6 +59128,7 @@
 "9d5b80d5-1756-4c2c-a7fb-035954f17e2d",
 "a3ca22db-b0fa-447b-abbd-968f8750be43",
 "a50ad007-5543-4183-b51c-cde174f82834",
+"a6327925-8b80-4b55-83ba-760668e13d0c",
 "a6c8e5d3-13f7-414a-ac1c-e32fb5ea3ebe",
 "aa373e5c-e780-4b7a-9c46-18d2c1b0028c",
 "abed2b2f-e0c1-41ff-8316-e9f0cba9c46c",
@@ -59154,8 +59154,6 @@
 "dc9307ff-1924-4ba3-87c9-59cf56679d81",
 "e20b96bc-b131-476b-8df5-0dd030835b7c",
 "e4888dee-fef4-4792-88f7-472761bffd97",
-"e714c311-efc4-416a-bd6e-747ec60d6a48",
-"eb170de5-c3ae-4780-9587-13be016ecdc8",
 "ebacc8d4-32d0-43ba-aeb5-9d8dd2133a77",
 "ee6ccccf-5e68-4179-b20a-dcd800e50bc8",
 "efc949ef-22ce-401c-8161-091e387e776d",
