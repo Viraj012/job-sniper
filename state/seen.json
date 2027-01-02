@@ -902,7 +902,10 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Hugging Face": 1,
+"Palona AI": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21130,7 +21133,7 @@
 "EliseAI": 5,
 "Flexi Software": 1
 },
-"companies": 523,
+"companies": 521,
 "date": "2027-01-01",
 "errors": {
 "Apple": 1,
@@ -21142,7 +21145,7 @@
 "Generate Biomedicines": 1,
 "Ginkgo Bioworks": 1,
 "Gopuff": 1,
-"Hugging Face": 19,
+"Hugging Face": 20,
 "Lazarus AI": 1,
 "Lightmatter": 1,
 "Lila Sciences": 1,
@@ -21153,7 +21156,7 @@
 "Nvidia": 1,
 "Oracle": 1,
 "Palantir": 2,
-"Palona AI": 19,
+"Palona AI": 20,
 "PathAI": 1,
 "Qualcomm": 4,
 "Recorded Future": 1,
@@ -21162,8 +21165,8 @@
 "Veeva": 2,
 "ezCater": 1
 },
-"runs": 282,
-"scanned": 40076,
+"runs": 283,
+"scanned": 40063,
 "sections": {
 "aggregator": 1,
 "big_tech": 2,
