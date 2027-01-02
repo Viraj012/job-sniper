@@ -902,7 +902,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Apple": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -21130,9 +21132,10 @@
 "EliseAI": 5,
 "Flexi Software": 1
 },
-"companies": 523,
+"companies": 522,
 "date": "2027-01-01",
 "errors": {
+"Apple": 1,
 "Cambridge Mobile Telematics": 1,
 "CarGurus": 1,
 "Cohere Health": 1,
@@ -21161,8 +21164,8 @@
 "Veeva": 2,
 "ezCater": 1
 },
-"runs": 272,
-"scanned": 40076,
+"runs": 273,
+"scanned": 40028,
 "sections": {
 "aggregator": 1,
 "big_tech": 2,
