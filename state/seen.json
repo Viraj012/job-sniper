@@ -902,7 +902,9 @@
 "westerndigitalwaferyieldfailureanalysisengineer",
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
-"_fail_streak": {},
+"_fail_streak": {
+"Lyra Health": 1
+},
 "_hn_boards": [
 [
 "ashby",
@@ -1150,7 +1152,7 @@
 "United Risk"
 ]
 ],
-"_hn_boards_day": "2027-01-01",
+"_hn_boards_day": "2027-01-02",
 "_post_times": {
 "1Password": {
 "d": [
@@ -20579,11 +20581,8 @@
 }
 },
 "_reminders": {
-"date": "2027-01-01",
-"sent": [
-9,
-15
-]
+"date": "2027-01-02",
+"sent": []
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21124,52 +21123,15 @@
 "startup:dili": "{\"ats\": \"ashby\", \"category\": \"startup\", \"name\": \"dili\", \"slug\": \"dili\"}"
 },
 "_stats": {
-"alerts": {
-"Amazon": 1,
-"Cisco": 1,
-"EliseAI": 5,
-"Flexi Software": 1
-},
-"companies": 523,
-"date": "2027-01-01",
+"alerts": {},
+"companies": 522,
+"date": "2027-01-02",
 "errors": {
-"Apple": 1,
-"Cambridge Mobile Telematics": 1,
-"CarGurus": 1,
-"Cohere Health": 1,
-"DraftKings": 1,
-"Formlabs": 1,
-"Generate Biomedicines": 1,
-"Ginkgo Bioworks": 1,
-"Gopuff": 1,
-"Hugging Face": 20,
-"Lazarus AI": 1,
-"Lightmatter": 1,
-"Lila Sciences": 1,
-"Locus Robotics": 1,
-"Lyra Health": 2,
-"Microsoft": 18,
-"Motional": 1,
-"Nvidia": 1,
-"Oracle": 1,
-"Palantir": 2,
-"Palona AI": 20,
-"PathAI": 1,
-"Qualcomm": 4,
-"Recorded Future": 1,
-"Salsify": 1,
-"Tulip": 1,
-"Veeva": 2,
-"ezCater": 1
+"Lyra Health": 1
 },
-"runs": 291,
-"scanned": 40075,
-"sections": {
-"aggregator": 1,
-"big_tech": 2,
-"startup": 5
-},
-"sent": true
+"runs": 1,
+"scanned": 39631,
+"sections": {}
 },
 "_week": {
 "alerts": {
