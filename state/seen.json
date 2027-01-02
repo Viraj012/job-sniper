@@ -903,8 +903,8 @@
 "whoopsoftwareengineeriibackendbusinesssystems"
 ],
 "_fail_streak": {
-"Hugging Face": 1,
-"Palona AI": 1
+"Hugging Face": 2,
+"Palona AI": 2
 },
 "_hn_boards": [
 [
@@ -21132,7 +21132,7 @@
 "errors": {
 "Cambridge Mobile Telematics": 1,
 "Gopuff": 2,
-"Hugging Face": 11,
+"Hugging Face": 12,
 "Justworks": 1,
 "Lyra Health": 2,
 "Microsoft": 9,
@@ -21140,11 +21140,11 @@
 "Obin AI": 1,
 "Oura": 1,
 "Palantir": 1,
-"Palona AI": 11,
+"Palona AI": 12,
 "PayPal": 1,
 "Veeva": 3
 },
-"runs": 162,
+"runs": 163,
 "scanned": 40052,
 "sections": {}
 },
