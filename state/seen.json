@@ -20580,7 +20580,9 @@
 },
 "_reminders": {
 "date": "2027-01-02",
-"sent": []
+"sent": [
+9
+]
 },
 "_source_cfg": {
 "aggregator:HN Who's Hiring": "{\"ats\": \"hn\", \"category\": \"aggregator\", \"channel\": \"startup\", \"lookback_hours\": 6, \"max_age_hours\": 1, \"name\": \"HN Who's Hiring\"}",
@@ -21139,7 +21141,7 @@
 "PayPal": 1,
 "Veeva": 3
 },
-"runs": 109,
+"runs": 110,
 "scanned": 40072,
 "sections": {}
 },
